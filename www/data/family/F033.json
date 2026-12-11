@@ -1,0 +1,614 @@
+{
+  "family_id": "F033",
+  "variants": [
+    {
+      "variant_id": "F033-V01",
+      "source": "tactics",
+      "source_url": "https://tactics.tools/team-compositions",
+      "roster": [
+        {
+          "chessId": 919002,
+          "unit_key": "DA_Olaf19",
+          "name": "奥拉夫",
+          "cost": 1,
+          "star": 3,
+          "icon": "assets/images/heros/default/919002.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919044,
+          "unit_key": "DA_Taric19",
+          "name": "塔里克",
+          "cost": 1,
+          "star": 2,
+          "icon": "assets/images/heros/default/919044.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919001,
+          "unit_key": "DA_Annie19",
+          "name": "安妮",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919001.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919030,
+          "unit_key": "DA_Karthus19",
+          "name": "卡尔萨斯",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919030.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919147,
+          "unit_key": "DA_SeraphineIndie19",
+          "name": "萨勒芬妮",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919147.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919201,
+          "unit_key": "DA_Braum19",
+          "name": "布隆",
+          "cost": 3,
+          "star": 2,
+          "icon": "assets/images/heros/default/919201.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919083,
+          "unit_key": "DA_Yorick19",
+          "name": "约里克",
+          "cost": 4,
+          "star": 1,
+          "icon": "assets/images/heros/default/919083.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919154,
+          "unit_key": "DA_Zac19",
+          "name": "扎克",
+          "cost": 4,
+          "star": 1,
+          "icon": "assets/images/heros/default/919154.jpg",
+          "items_resolved": []
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Juggernaut19",
+          "name": "主宰",
+          "name_en": "Juggernaut",
+          "count": 6
+        },
+        {
+          "key": "DA_Pentakill19",
+          "name": "五杀乐队",
+          "name_en": "Pentakill",
+          "count": 3
+        },
+        {
+          "key": "DA_OceanSong19",
+          "name": "海之歌",
+          "name_en": "Beach Pop",
+          "count": 2
+        },
+        {
+          "key": "DA_Arcanist19",
+          "name": "法师",
+          "name_en": "Arcanist",
+          "count": 2
+        },
+        {
+          "key": "DA_DemonVision19",
+          "name": "摇滚恶魔",
+          "name_en": "Rock",
+          "count": 1
+        },
+        {
+          "key": "DA_IonicSpark19",
+          "name": "离子火花",
+          "name_en": "Ionic Spark",
+          "count": 1
+        },
+        {
+          "key": "DA_Seraphine19_IndieTrait",
+          "name": "独立音乐人",
+          "name_en": "Indie",
+          "count": 1
+        },
+        {
+          "key": "DA_Illbeats19",
+          "name": "大触打击乐",
+          "name_en": "Illbeats",
+          "count": 1
+        }
+      ],
+      "positioning": null
+    },
+    {
+      "variant_id": "F033-V02",
+      "source": "opgg",
+      "source_url": "https://op.gg/tft/meta-trends/comps",
+      "roster": [
+        {
+          "chessId": 919030,
+          "unit_key": "DA_Karthus19",
+          "name": "卡尔萨斯",
+          "cost": 2,
+          "star": null,
+          "icon": "assets/images/heros/default/919030.jpg",
+          "items_resolved": [
+            {
+              "raw": "Jeweled Gauntlet",
+              "raw_key": "DA_JeweledGauntlet",
+              "name_cn": "珠光护手",
+              "equipId": 565,
+              "icon": "assets/images/equips/565.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Spear of Shojin",
+              "raw_key": "DA_SpearOfShojin",
+              "name_cn": "朔极之矛",
+              "equipId": 525,
+              "icon": "assets/images/equips/525.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Rabadon's Deathcap",
+              "raw_key": "DA_RabadonsDeathcap",
+              "name_cn": "灭世者的死亡之帽",
+              "equipId": 553,
+              "icon": "assets/images/equips/553.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919147,
+          "unit_key": "DA_SeraphineIndie19",
+          "name": "萨勒芬妮",
+          "cost": 2,
+          "star": null,
+          "icon": "assets/images/heros/default/919147.jpg",
+          "items_resolved": [
+            {
+              "raw": "Void Staff",
+              "raw_key": "DA_VoidStaff",
+              "name_cn": "虚空之杖",
+              "equipId": 31008,
+              "icon": "assets/images/equips/31008.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Morellonomicon",
+              "raw_key": "DA_Morellonomicon",
+              "name_cn": "莫雷洛秘典",
+              "equipId": 561,
+              "icon": "assets/images/equips/561.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Spear of Shojin",
+              "raw_key": "DA_SpearOfShojin",
+              "name_cn": "朔极之矛",
+              "equipId": 525,
+              "icon": "assets/images/equips/525.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919001,
+          "unit_key": "DA_Annie19",
+          "name": "安妮",
+          "cost": 2,
+          "star": null,
+          "icon": "assets/images/heros/default/919001.jpg",
+          "items_resolved": [
+            {
+              "raw": "Gargoyle Stoneplate",
+              "raw_key": "DA_GargoyleStoneplate",
+              "name_cn": "石像鬼石板甲",
+              "equipId": 581,
+              "icon": "assets/images/equips/581.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Warmog's Armor",
+              "raw_key": "DA_WarmogsArmor",
+              "name_cn": "狂徒铠甲",
+              "equipId": 597,
+              "icon": "assets/images/equips/597.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Crownguard",
+              "raw_key": "DA_Crownguard",
+              "name_cn": "冕卫",
+              "equipId": 620,
+              "icon": "assets/images/equips/620.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919079,
+          "unit_key": "DA_Gragas19",
+          "name": "古拉加斯",
+          "cost": 2,
+          "star": null,
+          "icon": "assets/images/heros/default/919079.jpg",
+          "items_resolved": [
+            {
+              "raw": "Gargoyle Stoneplate",
+              "raw_key": "DA_GargoyleStoneplate",
+              "name_cn": "石像鬼石板甲",
+              "equipId": 581,
+              "icon": "assets/images/equips/581.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Warmog's Armor",
+              "raw_key": "DA_WarmogsArmor",
+              "name_cn": "狂徒铠甲",
+              "equipId": 597,
+              "icon": "assets/images/equips/597.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Spirit Visage",
+              "raw_key": "DA_SpiritVisage",
+              "name_cn": "振奋盔甲",
+              "equipId": 31012,
+              "icon": "assets/images/equips/31012.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919044,
+          "unit_key": "DA_Taric19",
+          "name": "塔里克",
+          "cost": 1,
+          "star": null,
+          "icon": "assets/images/heros/default/919044.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919083,
+          "unit_key": "DA_Yorick19",
+          "name": "约里克",
+          "cost": 4,
+          "star": null,
+          "icon": "assets/images/heros/default/919083.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919154,
+          "unit_key": "DA_Zac19",
+          "name": "扎克",
+          "cost": 4,
+          "star": null,
+          "icon": "assets/images/heros/default/919154.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919002,
+          "unit_key": "DA_Olaf19",
+          "name": "奥拉夫",
+          "cost": 1,
+          "star": null,
+          "icon": "assets/images/heros/default/919002.jpg",
+          "items_resolved": []
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Arcanist19",
+          "name": "法师",
+          "name_en": "Arcanist",
+          "count": 2
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "name": "主宰",
+          "name_en": "Juggernaut",
+          "count": 6
+        },
+        {
+          "key": "DA_KDA19",
+          "name": "K/DA",
+          "name_en": "K/DA",
+          "count": 3
+        },
+        {
+          "key": "DA_Pentakill19",
+          "name": "五杀乐队",
+          "name_en": "Pentakill",
+          "count": 3
+        },
+        {
+          "key": "DA_Seraphine19_IndieTrait",
+          "name": "独立音乐人",
+          "name_en": "Indie",
+          "count": 1
+        }
+      ],
+      "positioning": null
+    },
+    {
+      "variant_id": "F033-V03",
+      "source": "tftlabs",
+      "source_url": "https://www.tftlabs.cc/en",
+      "roster": [
+        {
+          "chessId": 919030,
+          "unit_key": "DA_Karthus19",
+          "name": "卡尔萨斯",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919030.jpg",
+          "items_resolved": [
+            {
+              "raw": "Blue Buff",
+              "raw_key": "TFT_Item_BlueBuff",
+              "name_cn": "蓝霸符",
+              "equipId": 567,
+              "icon": "assets/images/equips/567.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Jeweled Gauntlet",
+              "raw_key": "TFT_Item_JeweledGauntlet",
+              "name_cn": "珠光护手",
+              "equipId": 565,
+              "icon": "assets/images/equips/565.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Archangel's Staff",
+              "raw_key": "TFT_Item_ArchangelsStaff",
+              "name_cn": "大天使之杖",
+              "equipId": 555,
+              "icon": "assets/images/equips/555.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919002,
+          "unit_key": "DA_Olaf19",
+          "name": "奥拉夫",
+          "cost": 1,
+          "star": 2,
+          "icon": "assets/images/heros/default/919002.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919083,
+          "unit_key": "DA_Yorick19",
+          "name": "约里克",
+          "cost": 4,
+          "star": 2,
+          "icon": "assets/images/heros/default/919083.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919079,
+          "unit_key": "DA_Gragas19",
+          "name": "古拉加斯",
+          "cost": 2,
+          "star": 2,
+          "icon": "assets/images/heros/default/919079.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919147,
+          "unit_key": "DA_SeraphineIndie19",
+          "name": "萨勒芬妮",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919147.jpg",
+          "items_resolved": [
+            {
+              "raw": "Statikk Shiv",
+              "raw_key": "TFT_Item_StatikkShiv",
+              "name_cn": "虚空之杖",
+              "equipId": 31008,
+              "icon": "assets/images/equips/31008.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Morellonomicon",
+              "raw_key": "TFT_Item_Morellonomicon",
+              "name_cn": "莫雷洛秘典",
+              "equipId": 561,
+              "icon": "assets/images/equips/561.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Spear of Shojin",
+              "raw_key": "TFT_Item_SpearOfShojin",
+              "name_cn": "朔极之矛",
+              "equipId": 525,
+              "icon": "assets/images/equips/525.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919044,
+          "unit_key": "DA_Taric19",
+          "name": "塔里克",
+          "cost": 1,
+          "star": 3,
+          "icon": "assets/images/heros/default/919044.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919154,
+          "unit_key": "DA_Zac19",
+          "name": "扎克",
+          "cost": 4,
+          "star": 2,
+          "icon": "assets/images/heros/default/919154.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919001,
+          "unit_key": "DA_Annie19",
+          "name": "安妮",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919001.jpg",
+          "items_resolved": [
+            {
+              "raw": "Gargoyle Stoneplate",
+              "raw_key": "TFT_Item_GargoyleStoneplate",
+              "name_cn": "石像鬼石板甲",
+              "equipId": 581,
+              "icon": "assets/images/equips/581.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Warmog's Armor",
+              "raw_key": "TFT_Item_WarmogsArmor",
+              "name_cn": "狂徒铠甲",
+              "equipId": 597,
+              "icon": "assets/images/equips/597.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Redemption",
+              "raw_key": "TFT_Item_Redemption",
+              "name_cn": "振奋盔甲",
+              "equipId": 31012,
+              "icon": "assets/images/equips/31012.png",
+              "evidence": "confirmed"
+            }
+          ]
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Juggernaut19",
+          "name": "主宰",
+          "name_en": "Juggernaut",
+          "count": 6
+        },
+        {
+          "key": "DA_Pentakill19",
+          "name": "五杀乐队",
+          "name_en": "Pentakill",
+          "count": 3
+        },
+        {
+          "key": "DA_Arcanist19",
+          "name": "法师",
+          "name_en": "Arcanist",
+          "count": 2
+        },
+        {
+          "key": "DA_OceanSong19",
+          "name": "海之歌",
+          "name_en": "Beach Pop",
+          "count": 2
+        },
+        {
+          "key": "DA_DemonVision19",
+          "name": "摇滚恶魔",
+          "name_en": "Rock",
+          "count": 1
+        },
+        {
+          "key": "DA_KDA19",
+          "name": "K/DA",
+          "name_en": "K/DA",
+          "count": 1
+        },
+        {
+          "key": "DA_IonicSpark19",
+          "name": "离子火花",
+          "name_en": "Ionic Spark",
+          "count": 1
+        }
+      ],
+      "positioning": {
+        "basis": "tftlabs_board_hex",
+        "units": [
+          {
+            "unit_key": "DA_Karthus19",
+            "chessId": 919030,
+            "hex": {
+              "row": 0,
+              "col": 0
+            }
+          },
+          {
+            "unit_key": "DA_Olaf19",
+            "chessId": 919002,
+            "hex": {
+              "row": 3,
+              "col": 4
+            }
+          },
+          {
+            "unit_key": "DA_Yorick19",
+            "chessId": 919083,
+            "hex": {
+              "row": 3,
+              "col": 3
+            }
+          },
+          {
+            "unit_key": "DA_Gragas19",
+            "chessId": 919079,
+            "hex": {
+              "row": 3,
+              "col": 5
+            }
+          },
+          {
+            "unit_key": "DA_SeraphineIndie19",
+            "chessId": 919147,
+            "hex": {
+              "row": 0,
+              "col": 1
+            }
+          },
+          {
+            "unit_key": "DA_Taric19",
+            "chessId": 919044,
+            "hex": {
+              "row": 3,
+              "col": 6
+            }
+          },
+          {
+            "unit_key": "DA_Zac19",
+            "chessId": 919154,
+            "hex": {
+              "row": 3,
+              "col": 2
+            }
+          },
+          {
+            "unit_key": "DA_Annie19",
+            "chessId": 919001,
+            "hex": {
+              "row": 3,
+              "col": 1
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

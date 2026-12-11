@@ -1,0 +1,6083 @@
+[
+ {
+  "source": "datatft",
+  "source_comp_id": "16346",
+  "source_comp_name": "狂斧渐强音 奥拉夫",
+  "family_id": "F031",
+  "variant_id": "F031-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.42,
+   "top4_rate": 52.4,
+   "win_rate": 6.8,
+   "pick_rate": 0.125
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.01 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=674",
+  "roster": [
+   {
+    "chessId": 919001,
+    "unit_key": "DA_Annie19",
+    "name": "安妮",
+    "cost": 2,
+    "star": 3,
+    "items": [
+     "冕卫",
+     "石像鬼石板甲",
+     "振奋盔甲"
+    ]
+   },
+   {
+    "chessId": 919083,
+    "unit_key": "DA_Yorick19",
+    "name": "约里克",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919154,
+    "unit_key": "DA_Zac19",
+    "name": "扎克",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "冕卫",
+     "石像鬼石板甲",
+     "振奋盔甲"
+    ]
+   },
+   {
+    "chessId": 919245,
+    "unit_key": "DA_Ekko19",
+    "name": "艾克",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919201,
+    "unit_key": "DA_Braum19",
+    "name": "布隆",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919002,
+    "unit_key": "DA_Olaf19",
+    "name": "奥拉夫",
+    "cost": 1,
+    "star": 3,
+    "items": [
+     "鬼索的狂暴之刃",
+     "无尽之刃",
+     "海妖之怒"
+    ]
+   },
+   {
+    "chessId": 919150,
+    "unit_key": "DA_Gnar19",
+    "name": "纳尔",
+    "cost": 1,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Juggernaut19",
+    "name": "主宰",
+    "count": 6
+   },
+   {
+    "key": "DA_Pentakill19",
+    "name": "五杀乐队",
+    "count": 3
+   },
+   {
+    "key": "DA_Illbeats19",
+    "name": "大触打击乐",
+    "count": 1
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "法师",
+    "count": 1
+   },
+   {
+    "key": "DA_OceanSong19",
+    "name": "海之歌",
+    "count": 1
+   },
+   {
+    "key": "DA_Trickshot19",
+    "name": "花式射手",
+    "count": 1
+   },
+   {
+    "key": "DA_IonicSpark19",
+    "name": "离子火花",
+    "count": 1
+   },
+   {
+    "key": "DA_Prodigy19",
+    "name": "天才",
+    "count": 1
+   },
+   {
+    "key": "DA_DemonVision19",
+    "name": "摇滚恶魔",
+    "count": 1
+   },
+   {
+    "key": "DA_TrueDamage19",
+    "name": "真实伤害",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16346",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16347",
+  "source_comp_name": "爆梗重拳瑟提",
+  "family_id": "F035",
+  "variant_id": "F035-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.87,
+   "top4_rate": 42.2,
+   "win_rate": 6.7,
+   "pick_rate": 0
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=105",
+  "roster": [
+   {
+    "chessId": 919060,
+    "unit_key": "DA_Elise19",
+    "name": "伊莉丝",
+    "cost": 1,
+    "star": 3,
+    "items": [
+     "日炎斗篷"
+    ]
+   },
+   {
+    "chessId": 919897,
+    "unit_key": "DA_KSante19",
+    "name": "奎桑提",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919089,
+    "unit_key": "DA_Leona19",
+    "name": "蕾欧娜",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919777,
+    "unit_key": "DA_Yone19",
+    "name": "永恩",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919955,
+    "unit_key": "DA_Alune19",
+    "name": "拉露恩",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919875,
+    "unit_key": "DA_Sett19",
+    "name": "瑟提",
+    "cost": 1,
+    "star": 3,
+    "items": [
+     "薄暮法袍",
+     "石像鬼石板甲",
+     "日炎斗篷"
+    ]
+   },
+   {
+    "chessId": 919141,
+    "unit_key": "DA_Kayn19",
+    "name": "凯隐",
+    "cost": 1,
+    "star": 3,
+    "items": [
+     "正义之手",
+     "无尽之刃",
+     "斯特拉克的挑战护手"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Heartsteel19",
+    "name": "心之钢",
+    "count": 5
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "护卫",
+    "count": 2
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "经纪人",
+    "count": 2
+   },
+   {
+    "key": "DA_Mosher19",
+    "name": "舞者",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "主唱",
+    "count": 2
+   },
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 2
+   },
+   {
+    "key": "DA_IonicSpark19",
+    "name": "离子火花",
+    "count": 1
+   },
+   {
+    "key": "DA_Prodigy19",
+    "name": "天才",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16347",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16348",
+  "source_comp_name": "莉莉娅强化",
+  "family_id": "F020",
+  "variant_id": "F020-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 5.2,
+   "top4_rate": 38.2,
+   "win_rate": 9.1,
+   "pick_rate": 0.625
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.05 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=2548",
+  "roster": [
+   {
+    "chessId": 919079,
+    "unit_key": "DA_Gragas19",
+    "name": "古拉加斯",
+    "cost": 2,
+    "star": 3,
+    "items": [
+     "冕卫",
+     "石像鬼石板甲",
+     "振奋盔甲"
+    ]
+   },
+   {
+    "chessId": 919876,
+    "unit_key": "DA_Lillia19",
+    "name": "莉莉娅",
+    "cost": 1,
+    "star": 3,
+    "items": [
+     "大天使之杖",
+     "饮血剑",
+     "泰坦的坚决"
+    ]
+   },
+   {
+    "chessId": 919245,
+    "unit_key": "DA_Ekko19",
+    "name": "艾克",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919089,
+    "unit_key": "DA_Leona19",
+    "name": "蕾欧娜",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919028,
+    "unit_key": "DA_Evelynn19",
+    "name": "伊芙琳",
+    "cost": 3,
+    "star": 3,
+    "items": []
+   },
+   {
+    "chessId": 919952,
+    "unit_key": "DA_AkaliKDA19",
+    "name": "阿卡丽",
+    "cost": 5,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919518,
+    "unit_key": "DA_Neeko19",
+    "name": "妮蔻",
+    "cost": 1,
+    "star": 3,
+    "items": [
+     "珠光护手",
+     "朔极之矛",
+     "强袭者的链枷"
+    ]
+   },
+   {
+    "chessId": 919145,
+    "unit_key": "DA_Kaisa19",
+    "name": "卡莎",
+    "cost": 3,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 18
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "护卫",
+    "count": 2
+   },
+   {
+    "key": "DA_Prodigy19",
+    "name": "天才",
+    "count": 2
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "主宰",
+    "count": 2
+   },
+   {
+    "key": "DA_Encore19",
+    "name": "安可",
+    "count": 1
+   },
+   {
+    "key": "DA_Renegade19",
+    "name": "非主流",
+    "count": 1
+   },
+   {
+    "key": "DA_Trickshot19",
+    "name": "花式射手",
+    "count": 1
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "经纪人",
+    "count": 1
+   },
+   {
+    "key": "DA_TrueDamage19",
+    "name": "真实伤害",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16348",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16349",
+  "source_comp_name": "伊莉丝强化",
+  "family_id": "F037",
+  "variant_id": "F037-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.91,
+   "top4_rate": 40.4,
+   "win_rate": 4.3,
+   "pick_rate": 0
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=54",
+  "roster": [
+   {
+    "chessId": 919001,
+    "unit_key": "DA_Annie19",
+    "name": "安妮",
+    "cost": 2,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919420,
+    "unit_key": "DA_Illaoi19",
+    "name": "俄洛伊",
+    "cost": 2,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919060,
+    "unit_key": "DA_Elise19",
+    "name": "伊莉丝",
+    "cost": 1,
+    "star": 3,
+    "items": [
+     "正义之手",
+     "珠光护手",
+     "强袭者的链枷"
+    ]
+   },
+   {
+    "chessId": 919887,
+    "unit_key": "DA_Gwen19",
+    "name": "格温",
+    "cost": 5,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919875,
+    "unit_key": "DA_Sett19",
+    "name": "瑟提",
+    "cost": 1,
+    "star": 3,
+    "items": [
+     "石像鬼石板甲",
+     "振奋盔甲",
+     "狂徒铠甲"
+    ]
+   },
+   {
+    "chessId": 919102,
+    "unit_key": "DA_Shyvana19",
+    "name": "希瓦娜",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "石像鬼石板甲",
+     "振奋盔甲",
+     "狂徒铠甲"
+    ]
+   },
+   {
+    "chessId": 919050,
+    "unit_key": "DA_Swain19",
+    "name": "斯维因",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919003,
+    "unit_key": "DA_Galio19",
+    "name": "加里奥",
+    "cost": 3,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Frontman19",
+    "name": "主唱",
+    "count": 6
+   },
+   {
+    "key": "DA_IonicSpark19",
+    "name": "离子火花",
+    "count": 4
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "法师",
+    "count": 2
+   },
+   {
+    "key": "DA_Illbeats19",
+    "name": "大触打击乐",
+    "count": 1
+   },
+   {
+    "key": "DA_Jazz19",
+    "name": "爵士乐",
+    "count": 1
+   },
+   {
+    "key": "DA_Gwen19_UniqueTrait",
+    "name": "灵罗吉他",
+    "count": 1
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "心之钢",
+    "count": 1
+   },
+   {
+    "key": "DA_DemonVision19",
+    "name": "摇滚恶魔",
+    "count": 1
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "主宰",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16349",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16350",
+  "source_comp_name": "凯南强化",
+  "family_id": "F023",
+  "variant_id": "F023-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.17,
+   "top4_rate": 55.8,
+   "win_rate": 15.8,
+   "pick_rate": 0.375
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.03 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=1333",
+  "roster": [
+   {
+    "chessId": 919075,
+    "unit_key": "DA_Nasus19",
+    "name": "内瑟斯",
+    "cost": 2,
+    "star": 3,
+    "items": [
+     "石像鬼石板甲",
+     "振奋盔甲",
+     "狂徒铠甲"
+    ]
+   },
+   {
+    "chessId": 919245,
+    "unit_key": "DA_Ekko19",
+    "name": "艾克",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919876,
+    "unit_key": "DA_Lillia19",
+    "name": "莉莉娅",
+    "cost": 1,
+    "star": 3,
+    "items": []
+   },
+   {
+    "chessId": 919089,
+    "unit_key": "DA_Leona19",
+    "name": "蕾欧娜",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919897,
+    "unit_key": "DA_KSante19",
+    "name": "奎桑提",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919085,
+    "unit_key": "DA_Kennen19",
+    "name": "凯南",
+    "cost": 1,
+    "star": 3,
+    "items": [
+     "正义之手",
+     "珠光护手",
+     "强袭者的链枷"
+    ]
+   },
+   {
+    "chessId": 919024,
+    "unit_key": "DA_Jax19",
+    "name": "贾克斯",
+    "cost": 2,
+    "star": 3,
+    "items": [
+     "饮血剑",
+     "朔极之矛",
+     "泰坦的坚决"
+    ]
+   },
+   {
+    "chessId": 919235,
+    "unit_key": "DA_Senna19",
+    "name": "赛娜",
+    "cost": 3,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Bodyguard19",
+    "name": "护卫",
+    "count": 6
+   },
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 5
+   },
+   {
+    "key": "DA_TrueDamage19",
+    "name": "真实伤害",
+    "count": 3
+   },
+   {
+    "key": "DA_EDM19",
+    "name": "电子舞曲",
+    "count": 1
+   },
+   {
+    "key": "DA_Virtuosos19",
+    "name": "古典乐",
+    "count": 1
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "经纪人",
+    "count": 1
+   },
+   {
+    "key": "DA_Prodigy19",
+    "name": "天才",
+    "count": 1
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "心之钢",
+    "count": 1
+   },
+   {
+    "key": "DA_Swiftstriker19",
+    "name": "迅击鼓手",
+    "count": 1
+   },
+   {
+    "key": "DA_Hitmaker19",
+    "name": "音乐制作人",
+    "count": 1
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "主宰",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16350",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16351",
+  "source_comp_name": "高能流行吉格斯",
+  "family_id": "F007",
+  "variant_id": "F007-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.28,
+   "top4_rate": 53,
+   "win_rate": 18.8,
+   "pick_rate": 2.375
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.19 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=9857",
+  "roster": [
+   {
+    "chessId": 919954,
+    "unit_key": "DA_Kobuko19",
+    "name": "可酷伯",
+    "cost": 1,
+    "star": 3,
+    "items": [
+     "石像鬼石板甲",
+     "石像鬼石板甲",
+     "振奋盔甲"
+    ]
+   },
+   {
+    "chessId": 919050,
+    "unit_key": "DA_Swain19",
+    "name": "斯维因",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919086,
+    "unit_key": "DA_Garen19",
+    "name": "盖伦",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919018,
+    "unit_key": "DA_Tristana19",
+    "name": "崔丝塔娜",
+    "cost": 2,
+    "star": 3,
+    "items": []
+   },
+   {
+    "chessId": 919117,
+    "unit_key": "DA_Lulu19",
+    "name": "璐璐",
+    "cost": 2,
+    "star": 3,
+    "items": []
+   },
+   {
+    "chessId": 919147,
+    "unit_key": "DA_SeraphineIndie19",
+    "name": "萨勒芬妮",
+    "cost": 2,
+    "star": 3,
+    "items": [
+     "莫雷洛秘典",
+     "朔极之矛",
+     "虚空之杖"
+    ]
+   },
+   {
+    "chessId": 919017,
+    "unit_key": "DA_Teemo19",
+    "name": "提莫",
+    "cost": 5,
+    "star": null,
+    "items": [
+     "珠光护手",
+     "朔极之矛",
+     "强袭者的链枷"
+    ]
+   },
+   {
+    "chessId": 919115,
+    "unit_key": "DA_Ziggs19",
+    "name": "吉格斯",
+    "cost": 1,
+    "star": 3,
+    "items": [
+     "鬼索的狂暴之刃",
+     "珠光护手",
+     "强袭者的链枷"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_GlitterBomb19",
+    "name": "高能流行",
+    "count": 5
+   },
+   {
+    "key": "DA_Choreographer19",
+    "name": "编舞师",
+    "count": 2
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "法师",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "主唱",
+    "count": 2
+   },
+   {
+    "key": "DA_Seraphine19_SuperstarTrait",
+    "name": "超级巨星",
+    "count": 1
+   },
+   {
+    "key": "DA_Seraphine19_IndieTrait",
+    "name": "独立音乐人",
+    "count": 1
+   },
+   {
+    "key": "DA_Garen19_UniqueTrait",
+    "name": "合成器浪潮",
+    "count": 1
+   },
+   {
+    "key": "DA_Seraphine19_RisingStarTrait",
+    "name": "明日新星",
+    "count": 1
+   },
+   {
+    "key": "DA_Teemo19_UniqueTrait",
+    "name": "气氛大王",
+    "count": 1
+   },
+   {
+    "key": "DA_Swiftstriker19",
+    "name": "迅击鼓手",
+    "count": 1
+   },
+   {
+    "key": "DA_DemonVision19",
+    "name": "摇滚恶魔",
+    "count": 1
+   },
+   {
+    "key": "DA_Hitmaker19",
+    "name": "音乐制作人",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16351",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16352",
+  "source_comp_name": "kda妮蔻",
+  "family_id": "F009",
+  "variant_id": "F009-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 3.91,
+   "top4_rate": 60.3,
+   "win_rate": 18.8,
+   "pick_rate": 1.625
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.13 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=6808",
+  "roster": [
+   {
+    "chessId": 919079,
+    "unit_key": "DA_Gragas19",
+    "name": "古拉加斯",
+    "cost": 2,
+    "star": 3,
+    "items": [
+     "冕卫",
+     "石像鬼石板甲",
+     "振奋盔甲"
+    ]
+   },
+   {
+    "chessId": 919245,
+    "unit_key": "DA_Ekko19",
+    "name": "艾克",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919028,
+    "unit_key": "DA_Evelynn19",
+    "name": "伊芙琳",
+    "cost": 3,
+    "star": 3,
+    "items": []
+   },
+   {
+    "chessId": 919876,
+    "unit_key": "DA_Lillia19",
+    "name": "莉莉娅",
+    "cost": 1,
+    "star": 3,
+    "items": []
+   },
+   {
+    "chessId": 919089,
+    "unit_key": "DA_Leona19",
+    "name": "蕾欧娜",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919518,
+    "unit_key": "DA_Neeko19",
+    "name": "妮蔻",
+    "cost": 1,
+    "star": 3,
+    "items": [
+     "珠光护手",
+     "朔极之矛",
+     "强袭者的链枷"
+    ]
+   },
+   {
+    "chessId": 919147,
+    "unit_key": "DA_SeraphineIndie19",
+    "name": "萨勒芬妮",
+    "cost": 2,
+    "star": 3,
+    "items": [
+     "K/DA纹章",
+     "莫雷洛秘典",
+     "虚空之杖"
+    ]
+   },
+   {
+    "chessId": 919952,
+    "unit_key": "DA_AkaliKDA19",
+    "name": "阿卡丽",
+    "cost": 5,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 19
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "护卫",
+    "count": 2
+   },
+   {
+    "key": "DA_Prodigy19",
+    "name": "天才",
+    "count": 2
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "主宰",
+    "count": 2
+   },
+   {
+    "key": "DA_Encore19",
+    "name": "安可",
+    "count": 1
+   },
+   {
+    "key": "DA_Seraphine19_SuperstarTrait",
+    "name": "超级巨星",
+    "count": 1
+   },
+   {
+    "key": "DA_Seraphine19_IndieTrait",
+    "name": "独立音乐人",
+    "count": 1
+   },
+   {
+    "key": "DA_Renegade19",
+    "name": "非主流",
+    "count": 1
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "经纪人",
+    "count": 1
+   },
+   {
+    "key": "DA_Seraphine19_RisingStarTrait",
+    "name": "明日新星",
+    "count": 1
+   },
+   {
+    "key": "DA_TrueDamage19",
+    "name": "真实伤害",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16352",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16353",
+  "source_comp_name": "赌卡特琳娜",
+  "family_id": "F036",
+  "variant_id": "F036-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.89,
+   "top4_rate": 45.3,
+   "win_rate": 2.1,
+   "pick_rate": 0
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=106",
+  "roster": [
+   {
+    "chessId": 919075,
+    "unit_key": "DA_Nasus19",
+    "name": "内瑟斯",
+    "cost": 2,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919897,
+    "unit_key": "DA_KSante19",
+    "name": "奎桑提",
+    "cost": 3,
+    "star": null,
+    "items": [
+     "巨人腰带"
+    ]
+   },
+   {
+    "chessId": 919412,
+    "unit_key": "DA_Thresh19",
+    "name": "锤石",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919055,
+    "unit_key": "DA_Katarina19",
+    "name": "卡特琳娜",
+    "cost": 1,
+    "star": 3,
+    "items": [
+     "夜之锋刃",
+     "正义之手",
+     "珠光护手"
+    ]
+   },
+   {
+    "chessId": 919777,
+    "unit_key": "DA_Yone19",
+    "name": "永恩",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919141,
+    "unit_key": "DA_Kayn19",
+    "name": "凯隐",
+    "cost": 1,
+    "star": 3,
+    "items": [
+     "正义之手",
+     "无尽之刃",
+     "斯特拉克的挑战护手"
+    ]
+   },
+   {
+    "chessId": 919234,
+    "unit_key": "DA_Viego19",
+    "name": "佛耶戈",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919888,
+    "unit_key": "DA_RenataGlasc19",
+    "name": "烈娜塔·戈拉斯克",
+    "cost": 2,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Virtuosos19",
+    "name": "古典乐",
+    "count": 4
+   },
+   {
+    "key": "DA_Mosher19",
+    "name": "舞者",
+    "count": 4
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "心之钢",
+    "count": 3
+   },
+   {
+    "key": "DA_Choreographer19",
+    "name": "编舞师",
+    "count": 2
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "护卫",
+    "count": 2
+   },
+   {
+    "key": "DA_Pentakill19",
+    "name": "五杀乐队",
+    "count": 1
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "主唱",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16353",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16355",
+  "source_comp_name": "雷克顿专属强化",
+  "family_id": "F019",
+  "variant_id": "F019-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.42,
+   "top4_rate": 53.4,
+   "win_rate": 5.8,
+   "pick_rate": 0.625
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.05 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=2654",
+  "roster": [
+   {
+    "chessId": 919050,
+    "unit_key": "DA_Swain19",
+    "name": "斯维因",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919003,
+    "unit_key": "DA_Galio19",
+    "name": "加里奥",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919102,
+    "unit_key": "DA_Shyvana19",
+    "name": "希瓦娜",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919058,
+    "unit_key": "DA_Renekton19",
+    "name": "雷克顿",
+    "cost": 2,
+    "star": 3,
+    "items": [
+     "正义之手",
+     "无尽之刃",
+     "斯特拉克的挑战护手"
+    ]
+   },
+   {
+    "chessId": 919142,
+    "unit_key": "DA_Zoe19",
+    "name": "佐伊",
+    "cost": 1,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919022,
+    "unit_key": "DA_Ashe19",
+    "name": "艾希",
+    "cost": 2,
+    "star": 3,
+    "items": [
+     "鬼索的狂暴之刃",
+     "最后的轻语",
+     "红霸符"
+    ]
+   },
+   {
+    "chessId": 919432,
+    "unit_key": "DA_Bard19",
+    "name": "巴德",
+    "cost": 3,
+    "star": null,
+    "items": [
+     "巴德的旅者号角"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Frontman19",
+    "name": "主唱",
+    "count": 4
+   },
+   {
+    "key": "DA_OceanSong19",
+    "name": "海之歌",
+    "count": 3
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "法师",
+    "count": 2
+   },
+   {
+    "key": "DA_Jazz19",
+    "name": "爵士乐",
+    "count": 2
+   },
+   {
+    "key": "DA_Swiftstriker19",
+    "name": "迅击鼓手",
+    "count": 2
+   },
+   {
+    "key": "DA_IonicSpark19",
+    "name": "离子火花",
+    "count": 1
+   },
+   {
+    "key": "DA_DemonVision19",
+    "name": "摇滚恶魔",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16355",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16356",
+  "source_comp_name": "安妮专属强化",
+  "family_id": "F029",
+  "variant_id": "F029-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.35,
+   "top4_rate": 52.4,
+   "win_rate": 6.6,
+   "pick_rate": 0.125
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.01 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=596",
+  "roster": [
+   {
+    "chessId": 919986,
+    "unit_key": "DA_Tibbers19",
+    "name": "提伯斯",
+    "cost": 3,
+    "star": 3,
+    "items": [
+     "冕卫",
+     "石像鬼石板甲",
+     "振奋盔甲"
+    ]
+   },
+   {
+    "chessId": 919102,
+    "unit_key": "DA_Shyvana19",
+    "name": "希瓦娜",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "日炎斗篷"
+    ]
+   },
+   {
+    "chessId": 919060,
+    "unit_key": "DA_Elise19",
+    "name": "伊莉丝",
+    "cost": 1,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919887,
+    "unit_key": "DA_Gwen19",
+    "name": "格温",
+    "cost": 5,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919089,
+    "unit_key": "DA_Leona19",
+    "name": "蕾欧娜",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919001,
+    "unit_key": "DA_Annie19",
+    "name": "安妮",
+    "cost": 2,
+    "star": 3,
+    "items": [
+     "珠光护手",
+     "朔极之矛",
+     "强袭者的链枷"
+    ]
+   },
+   {
+    "chessId": 919222,
+    "unit_key": "DA_Jinx19",
+    "name": "金克丝",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919893,
+    "unit_key": "DA_Aurora19",
+    "name": "阿萝拉",
+    "cost": 4,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_IonicSpark19",
+    "name": "离子火花",
+    "count": 7
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "护卫",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "主唱",
+    "count": 2
+   },
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 2
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "法师",
+    "count": 1
+   },
+   {
+    "key": "DA_Renegade19",
+    "name": "非主流",
+    "count": 1
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "经纪人",
+    "count": 1
+   },
+   {
+    "key": "DA_Gwen19_UniqueTrait",
+    "name": "灵罗吉他",
+    "count": 1
+   },
+   {
+    "key": "DA_Hitmaker19",
+    "name": "音乐制作人",
+    "count": 1
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "主宰",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16356",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16360",
+  "source_comp_name": "爵士专属卢锡安",
+  "family_id": "F038",
+  "variant_id": "F038-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 5.16,
+   "top4_rate": 35.5,
+   "win_rate": 9.7,
+   "pick_rate": 0
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=41",
+  "roster": [
+   {
+    "chessId": 919003,
+    "unit_key": "DA_Galio19",
+    "name": "加里奥",
+    "cost": 3,
+    "star": 3,
+    "items": [
+     "冕卫",
+     "石像鬼石板甲",
+     "振奋盔甲"
+    ]
+   },
+   {
+    "chessId": 919875,
+    "unit_key": "DA_Sett19",
+    "name": "瑟提",
+    "cost": 1,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919897,
+    "unit_key": "DA_KSante19",
+    "name": "奎桑提",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919075,
+    "unit_key": "DA_Nasus19",
+    "name": "内瑟斯",
+    "cost": 2,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919236,
+    "unit_key": "DA_Lucian19",
+    "name": "卢锡安",
+    "cost": 2,
+    "star": 3,
+    "items": [
+     "无尽之刃",
+     "最后的轻语",
+     "朔极之矛"
+    ]
+   },
+   {
+    "chessId": 919432,
+    "unit_key": "DA_Bard19",
+    "name": "巴德",
+    "cost": 3,
+    "star": 3,
+    "items": [
+     "珠光护手",
+     "灭世者的死亡之帽",
+     "朔极之矛"
+    ]
+   },
+   {
+    "chessId": 919081,
+    "unit_key": "DA_Ezreal19",
+    "name": "伊泽瑞尔",
+    "cost": 2,
+    "star": 3,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Jazz19",
+    "name": "爵士乐",
+    "count": 3
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "心之钢",
+    "count": 3
+   },
+   {
+    "key": "DA_Encore19",
+    "name": "安可",
+    "count": 2
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "护卫",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "主唱",
+    "count": 2
+   },
+   {
+    "key": "DA_Virtuosos19",
+    "name": "古典乐",
+    "count": 1
+   },
+   {
+    "key": "DA_Swiftstriker19",
+    "name": "迅击鼓手",
+    "count": 1
+   },
+   {
+    "key": "DA_Hitmaker19",
+    "name": "音乐制作人",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16360",
+  "flags": [
+   "low_sample"
+  ]
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16362",
+  "source_comp_name": "艾克玛尔扎哈",
+  "family_id": "F014",
+  "variant_id": "F014-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.46,
+   "top4_rate": 50.5,
+   "win_rate": 12.8,
+   "pick_rate": 1.125
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.09 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=4533",
+  "roster": [
+   {
+    "chessId": 919032,
+    "unit_key": "DA_Amumu19",
+    "name": "阿木木",
+    "cost": 3,
+    "star": 3,
+    "items": [
+     "石像鬼石板甲",
+     "振奋盔甲",
+     "天才纹章"
+    ]
+   },
+   {
+    "chessId": 919245,
+    "unit_key": "DA_Ekko19",
+    "name": "艾克",
+    "cost": 3,
+    "star": 3,
+    "items": []
+   },
+   {
+    "chessId": 919201,
+    "unit_key": "DA_Braum19",
+    "name": "布隆",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919089,
+    "unit_key": "DA_Leona19",
+    "name": "蕾欧娜",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919518,
+    "unit_key": "DA_Neeko19",
+    "name": "妮蔻",
+    "cost": 1,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919350,
+    "unit_key": "DA_Yuumi19",
+    "name": "悠米",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919955,
+    "unit_key": "DA_Alune19",
+    "name": "拉露恩",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "莫雷洛秘典"
+    ]
+   },
+   {
+    "chessId": 919090,
+    "unit_key": "DA_Malzahar19",
+    "name": "玛尔扎哈",
+    "cost": 3,
+    "star": 3,
+    "items": [
+     "珠光护手",
+     "灭世者的死亡之帽",
+     "强袭者的链枷"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Prodigy19",
+    "name": "天才",
+    "count": 5
+   },
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 4
+   },
+   {
+    "key": "DA_Encore19",
+    "name": "安可",
+    "count": 2
+   },
+   {
+    "key": "DA_Illbeats19",
+    "name": "大触打击乐",
+    "count": 2
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "经纪人",
+    "count": 2
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "主宰",
+    "count": 2
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "护卫",
+    "count": 1
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "心之钢",
+    "count": 1
+   },
+   {
+    "key": "DA_TrueDamage19",
+    "name": "真实伤害",
+    "count": 1
+   },
+   {
+    "key": "DA_Malzahar19_UniqueTrait",
+    "name": "作曲家",
+    "count": 1
+   },
+   {
+    "key": "DA_Amumu19_UniqueTrait",
+    "name": "EMO",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16362",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16363",
+  "source_comp_name": "赌卡莎伊芙琳",
+  "family_id": "F030",
+  "variant_id": "F030-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.4,
+   "top4_rate": 50.1,
+   "win_rate": 15.3,
+   "pick_rate": 0.125
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.01 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=407",
+  "roster": [
+   {
+    "chessId": 919079,
+    "unit_key": "DA_Gragas19",
+    "name": "古拉加斯",
+    "cost": 2,
+    "star": 3,
+    "items": [
+     "冕卫",
+     "石像鬼石板甲",
+     "振奋盔甲"
+    ]
+   },
+   {
+    "chessId": 919245,
+    "unit_key": "DA_Ekko19",
+    "name": "艾克",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919876,
+    "unit_key": "DA_Lillia19",
+    "name": "莉莉娅",
+    "cost": 1,
+    "star": 3,
+    "items": []
+   },
+   {
+    "chessId": 919089,
+    "unit_key": "DA_Leona19",
+    "name": "蕾欧娜",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919028,
+    "unit_key": "DA_Evelynn19",
+    "name": "伊芙琳",
+    "cost": 3,
+    "star": 3,
+    "items": [
+     "珠光护手",
+     "朔极之矛",
+     "强袭者的链枷"
+    ]
+   },
+   {
+    "chessId": 919952,
+    "unit_key": "DA_AkaliKDA19",
+    "name": "阿卡丽",
+    "cost": 5,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919518,
+    "unit_key": "DA_Neeko19",
+    "name": "妮蔻",
+    "cost": 1,
+    "star": 3,
+    "items": [
+     "珠光护手",
+     "朔极之矛",
+     "强袭者的链枷"
+    ]
+   },
+   {
+    "chessId": 919145,
+    "unit_key": "DA_Kaisa19",
+    "name": "卡莎",
+    "cost": 3,
+    "star": 3,
+    "items": [
+     "鬼索的狂暴之刃",
+     "海妖之怒",
+     "最后的轻语"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 19
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "护卫",
+    "count": 2
+   },
+   {
+    "key": "DA_Prodigy19",
+    "name": "天才",
+    "count": 2
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "主宰",
+    "count": 2
+   },
+   {
+    "key": "DA_Encore19",
+    "name": "安可",
+    "count": 1
+   },
+   {
+    "key": "DA_Renegade19",
+    "name": "非主流",
+    "count": 1
+   },
+   {
+    "key": "DA_Trickshot19",
+    "name": "花式射手",
+    "count": 1
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "经纪人",
+    "count": 1
+   },
+   {
+    "key": "DA_TrueDamage19",
+    "name": "真实伤害",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16363",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16365",
+  "source_comp_name": "四射德莱文",
+  "family_id": "F027",
+  "variant_id": "F027-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 3.89,
+   "top4_rate": 60.2,
+   "win_rate": 22.6,
+   "pick_rate": 0.125
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.01 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=789",
+  "roster": [
+   {
+    "chessId": 919201,
+    "unit_key": "DA_Braum19",
+    "name": "布隆",
+    "cost": 3,
+    "star": 3,
+    "items": [
+     "冕卫",
+     "石像鬼石板甲",
+     "振奋盔甲"
+    ]
+   },
+   {
+    "chessId": 919079,
+    "unit_key": "DA_Gragas19",
+    "name": "古拉加斯",
+    "cost": 2,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919420,
+    "unit_key": "DA_Illaoi19",
+    "name": "俄洛伊",
+    "cost": 2,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919119,
+    "unit_key": "DA_Draven19",
+    "name": "德莱文",
+    "cost": 3,
+    "star": 3,
+    "items": [
+     "死亡之刃",
+     "无尽之刃",
+     "朔极之矛"
+    ]
+   },
+   {
+    "chessId": 919004,
+    "unit_key": "DA_TwistedFate19",
+    "name": "崔斯特",
+    "cost": 5,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919145,
+    "unit_key": "DA_Kaisa19",
+    "name": "卡莎",
+    "cost": 3,
+    "star": 3,
+    "items": [
+     "鬼索的狂暴之刃",
+     "海妖之怒",
+     "最后的轻语"
+    ]
+   },
+   {
+    "chessId": 919150,
+    "unit_key": "DA_Gnar19",
+    "name": "纳尔",
+    "cost": 1,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 5
+   },
+   {
+    "key": "DA_Trickshot19",
+    "name": "花式射手",
+    "count": 4
+   },
+   {
+    "key": "DA_Illbeats19",
+    "name": "大触打击乐",
+    "count": 3
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "主宰",
+    "count": 2
+   },
+   {
+    "key": "DA_TwistedFate19_UniqueTrait",
+    "name": "探戈",
+    "count": 1
+   },
+   {
+    "key": "DA_Pentakill19",
+    "name": "五杀乐队",
+    "count": 1
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "主唱",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16365",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16366",
+  "source_comp_name": "舞者佛耶戈阿木木",
+  "family_id": "F013",
+  "variant_id": "F013-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.27,
+   "top4_rate": 53.6,
+   "win_rate": 13.4,
+   "pick_rate": 1.25
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.1 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=5331",
+  "roster": [
+   {
+    "chessId": 919032,
+    "unit_key": "DA_Amumu19",
+    "name": "阿木木",
+    "cost": 3,
+    "star": 3,
+    "items": [
+     "冕卫",
+     "石像鬼石板甲",
+     "振奋盔甲"
+    ]
+   },
+   {
+    "chessId": 919086,
+    "unit_key": "DA_Garen19",
+    "name": "盖伦",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "舞者纹章"
+    ]
+   },
+   {
+    "chessId": 919234,
+    "unit_key": "DA_Viego19",
+    "name": "佛耶戈",
+    "cost": 3,
+    "star": 3,
+    "items": [
+     "夜之锋刃",
+     "正义之手",
+     "无尽之刃"
+    ]
+   },
+   {
+    "chessId": 919233,
+    "unit_key": "DA_Briar19",
+    "name": "贝蕾亚",
+    "cost": 3,
+    "star": 3,
+    "items": [
+     "饮血剑",
+     "斯特拉克的挑战护手",
+     "泰坦的坚决"
+    ]
+   },
+   {
+    "chessId": 919083,
+    "unit_key": "DA_Yorick19",
+    "name": "约里克",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919164,
+    "unit_key": "DA_Camille19",
+    "name": "卡蜜尔",
+    "cost": 2,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919002,
+    "unit_key": "DA_Olaf19",
+    "name": "奥拉夫",
+    "cost": 1,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919777,
+    "unit_key": "DA_Yone19",
+    "name": "永恩",
+    "cost": 4,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Mosher19",
+    "name": "舞者",
+    "count": 5
+   },
+   {
+    "key": "DA_Pentakill19",
+    "name": "五杀乐队",
+    "count": 3
+   },
+   {
+    "key": "DA_Choreographer19",
+    "name": "编舞师",
+    "count": 2
+   },
+   {
+    "key": "DA_DemonVision19",
+    "name": "摇滚恶魔",
+    "count": 2
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "主宰",
+    "count": 2
+   },
+   {
+    "key": "DA_Garen19_UniqueTrait",
+    "name": "合成器浪潮",
+    "count": 1
+   },
+   {
+    "key": "DA_IonicSpark19",
+    "name": "离子火花",
+    "count": 1
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "心之钢",
+    "count": 1
+   },
+   {
+    "key": "DA_Amumu19_UniqueTrait",
+    "name": "EMO",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16366",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16367",
+  "source_comp_name": "国风霞",
+  "family_id": "F010",
+  "variant_id": "F010-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.35,
+   "top4_rate": 50.9,
+   "win_rate": 15.4,
+   "pick_rate": 1.625
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.13 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=7158",
+  "roster": [
+   {
+    "chessId": 919062,
+    "unit_key": "DA_Wukong19",
+    "name": "孙悟空",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "冕卫",
+     "石像鬼石板甲",
+     "振奋盔甲"
+    ]
+   },
+   {
+    "chessId": 919089,
+    "unit_key": "DA_Leona19",
+    "name": "蕾欧娜",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919526,
+    "unit_key": "DA_Rell19",
+    "name": "芮尔",
+    "cost": 5,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919036,
+    "unit_key": "DA_DrMundo19",
+    "name": "蒙多医生",
+    "cost": 5,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919955,
+    "unit_key": "DA_Alune19",
+    "name": "拉露恩",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919021,
+    "unit_key": "DA_MissFortune19",
+    "name": "厄运小姐",
+    "cost": 5,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919064,
+    "unit_key": "DA_LeeSin19",
+    "name": "李青",
+    "cost": 5,
+    "star": null,
+    "items": [
+     "饮血剑",
+     "天祈绘卷",
+     "斯特拉克的挑战护手"
+    ]
+   },
+   {
+    "chessId": 919040,
+    "unit_key": "DA_Janna19",
+    "name": "迦娜",
+    "cost": 5,
+    "star": null,
+    "items": [
+     "莫雷洛秘典"
+    ]
+   },
+   {
+    "chessId": 919498,
+    "unit_key": "DA_Xayah19",
+    "name": "霞",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "无尽之刃",
+     "最后的轻语",
+     "朔极之矛"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Heavenscale19",
+    "name": "国风",
+    "count": 4
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "经纪人",
+    "count": 3
+   },
+   {
+    "key": "DA_Prodigy19",
+    "name": "天才",
+    "count": 2
+   },
+   {
+    "key": "DA_Hitmaker19",
+    "name": "音乐制作人",
+    "count": 2
+   },
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 2
+   },
+   {
+    "key": "DA_MissFortune19_UniqueTrait",
+    "name": "8比特音乐",
+    "count": 1
+   },
+   {
+    "key": "DA_DrMundo19_UniqueTrait",
+    "name": "唱片大亨",
+    "count": 1
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "护卫",
+    "count": 1
+   },
+   {
+    "key": "DA_Rell19_UniqueTrait",
+    "name": "节奏大师",
+    "count": 1
+   },
+   {
+    "key": "DA_Janna19_UniqueTrait",
+    "name": "乐风仙子",
+    "count": 1
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "心之钢",
+    "count": 1
+   },
+   {
+    "key": "DA_RnB19",
+    "name": "R&B",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16367",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16370",
+  "source_comp_name": "心之钢厄斐琉斯",
+  "family_id": "F017",
+  "variant_id": "F017-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.37,
+   "top4_rate": 52.5,
+   "win_rate": 9.8,
+   "pick_rate": 0.875
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.07 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=3679",
+  "roster": [
+   {
+    "chessId": 919036,
+    "unit_key": "DA_DrMundo19",
+    "name": "蒙多医生",
+    "cost": 5,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919089,
+    "unit_key": "DA_Leona19",
+    "name": "蕾欧娜",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "石像鬼石板甲",
+     "心之钢纹章",
+     "振奋盔甲"
+    ]
+   },
+   {
+    "chessId": 919141,
+    "unit_key": "DA_Kayn19",
+    "name": "凯隐",
+    "cost": 1,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919777,
+    "unit_key": "DA_Yone19",
+    "name": "永恩",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "夜之锋刃",
+     "正义之手",
+     "无尽之刃"
+    ]
+   },
+   {
+    "chessId": 919020,
+    "unit_key": "DA_Nunu19",
+    "name": "努努和威朗普",
+    "cost": 5,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919897,
+    "unit_key": "DA_KSante19",
+    "name": "奎桑提",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919875,
+    "unit_key": "DA_Sett19",
+    "name": "瑟提",
+    "cost": 1,
+    "star": null,
+    "items": [
+     "正义之手",
+     "无尽之刃",
+     "强袭者的链枷"
+    ]
+   },
+   {
+    "chessId": 919081,
+    "unit_key": "DA_Ezreal19",
+    "name": "伊泽瑞尔",
+    "cost": 2,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919955,
+    "unit_key": "DA_Alune19",
+    "name": "拉露恩",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "莫雷洛秘典"
+    ]
+   },
+   {
+    "chessId": 919523,
+    "unit_key": "DA_Aphelios19",
+    "name": "厄斐琉斯",
+    "cost": 5,
+    "star": null,
+    "items": [
+     "鬼索的狂暴之刃",
+     "无尽之刃",
+     "最后的轻语"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Heartsteel19",
+    "name": "心之钢",
+    "count": 8
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "经纪人",
+    "count": 3
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "护卫",
+    "count": 2
+   },
+   {
+    "key": "DA_Mosher19",
+    "name": "舞者",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "主唱",
+    "count": 2
+   },
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 2
+   },
+   {
+    "key": "DA_Encore19",
+    "name": "安可",
+    "count": 1
+   },
+   {
+    "key": "DA_DrMundo19_UniqueTrait",
+    "name": "唱片大亨",
+    "count": 1
+   },
+   {
+    "key": "DA_Nunu19_UniqueTrait",
+    "name": "迪斯科",
+    "count": 1
+   },
+   {
+    "key": "DA_Prodigy19",
+    "name": "天才",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16370",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16371",
+  "source_comp_name": "主宰格雷福斯",
+  "family_id": "F002",
+  "variant_id": "F002-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.05,
+   "top4_rate": 60.2,
+   "win_rate": 10.7,
+   "pick_rate": 5.875
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.47 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=25116",
+  "roster": [
+   {
+    "chessId": 919083,
+    "unit_key": "DA_Yorick19",
+    "name": "约里克",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "日炎斗篷"
+    ]
+   },
+   {
+    "chessId": 919154,
+    "unit_key": "DA_Zac19",
+    "name": "扎克",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "冕卫",
+     "石像鬼石板甲",
+     "振奋盔甲"
+    ]
+   },
+   {
+    "chessId": 919104,
+    "unit_key": "DA_Graves19",
+    "name": "格雷福斯",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "正义之手",
+     "斯特拉克的挑战护手",
+     "强袭者的链枷"
+    ]
+   },
+   {
+    "chessId": 919044,
+    "unit_key": "DA_Taric19",
+    "name": "塔里克",
+    "cost": 1,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919555,
+    "unit_key": "DA_Pyke19",
+    "name": "派克",
+    "cost": 5,
+    "star": null,
+    "items": [
+     "夜之锋刃"
+    ]
+   },
+   {
+    "chessId": 919067,
+    "unit_key": "DA_Vayne19",
+    "name": "薇恩",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "鬼索的狂暴之刃",
+     "海妖之怒",
+     "最后的轻语"
+    ]
+   },
+   {
+    "chessId": 919004,
+    "unit_key": "DA_TwistedFate19",
+    "name": "崔斯特",
+    "cost": 5,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919002,
+    "unit_key": "DA_Olaf19",
+    "name": "奥拉夫",
+    "cost": 1,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Juggernaut19",
+    "name": "主宰",
+    "count": 4
+   },
+   {
+    "key": "DA_OceanSong19",
+    "name": "海之歌",
+    "count": 3
+   },
+   {
+    "key": "DA_DemonVision19",
+    "name": "摇滚恶魔",
+    "count": 3
+   },
+   {
+    "key": "DA_Renegade19",
+    "name": "非主流",
+    "count": 2
+   },
+   {
+    "key": "DA_Trickshot19",
+    "name": "花式射手",
+    "count": 2
+   },
+   {
+    "key": "DA_Pentakill19",
+    "name": "五杀乐队",
+    "count": 2
+   },
+   {
+    "key": "DA_TwistedFate19_UniqueTrait",
+    "name": "探戈",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16371",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16372",
+  "source_comp_name": "古典乐 烬",
+  "family_id": "F001",
+  "variant_id": "F001-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.16,
+   "top4_rate": 55.5,
+   "win_rate": 14.8,
+   "pick_rate": 8
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.64 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=34076",
+  "roster": [
+   {
+    "chessId": 919412,
+    "unit_key": "DA_Thresh19",
+    "name": "锤石",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "冕卫",
+     "石像鬼石板甲",
+     "振奋盔甲"
+    ]
+   },
+   {
+    "chessId": 919003,
+    "unit_key": "DA_Galio19",
+    "name": "加里奥",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919008,
+    "unit_key": "DA_Vladimir19",
+    "name": "弗拉基米尔",
+    "cost": 5,
+    "star": null,
+    "items": [
+     "适应性头盔",
+     "蓝霸符",
+     "莫雷洛秘典"
+    ]
+   },
+   {
+    "chessId": 919075,
+    "unit_key": "DA_Nasus19",
+    "name": "内瑟斯",
+    "cost": 2,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919897,
+    "unit_key": "DA_KSante19",
+    "name": "奎桑提",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919958,
+    "unit_key": "DA_Smeech19",
+    "name": "史密奇",
+    "cost": 7,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919202,
+    "unit_key": "DA_Jhin19",
+    "name": "烬",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "死亡之刃",
+     "无尽之刃",
+     "最后的轻语"
+    ]
+   },
+   {
+    "chessId": 919236,
+    "unit_key": "DA_Lucian19",
+    "name": "卢锡安",
+    "cost": 2,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919800,
+    "unit_key": "DA_Mel19",
+    "name": "梅尔",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "莫雷洛秘典"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Virtuosos19",
+    "name": "古典乐",
+    "count": 4
+   },
+   {
+    "key": "DA_Jazz19",
+    "name": "爵士乐",
+    "count": 3
+   },
+   {
+    "key": "DA_Encore19",
+    "name": "安可",
+    "count": 2
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "法师",
+    "count": 2
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "护卫",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "主唱",
+    "count": 2
+   },
+   {
+    "key": "DA_Mosher19",
+    "name": "舞者",
+    "count": 1
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "心之钢",
+    "count": 1
+   },
+   {
+    "key": "DA_Hitmaker19",
+    "name": "音乐制作人",
+    "count": 1
+   },
+   {
+    "key": "DA_RnB19",
+    "name": "R&B",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16372",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16373",
+  "source_comp_name": "真实伤害 亚索",
+  "family_id": "F033",
+  "variant_id": "F033-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.72,
+   "top4_rate": 44.5,
+   "win_rate": 13,
+   "pick_rate": 0.125
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.01 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=616",
+  "roster": [
+   {
+    "chessId": 919089,
+    "unit_key": "DA_Leona19",
+    "name": "蕾欧娜",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "石像鬼石板甲",
+     "振奋盔甲",
+     "狂徒铠甲"
+    ]
+   },
+   {
+    "chessId": 919245,
+    "unit_key": "DA_Ekko19",
+    "name": "艾克",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919085,
+    "unit_key": "DA_Kennen19",
+    "name": "凯南",
+    "cost": 1,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919157,
+    "unit_key": "DA_Yasuo19",
+    "name": "亚索",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "夜之锋刃",
+     "正义之手",
+     "无尽之刃"
+    ]
+   },
+   {
+    "chessId": 919953,
+    "unit_key": "DA_Akali_TrueDamage19",
+    "name": "阿卡丽",
+    "cost": 5,
+    "star": null,
+    "items": [
+     "夜之锋刃",
+     "正义之手",
+     "珠光护手"
+    ]
+   },
+   {
+    "chessId": 919555,
+    "unit_key": "DA_Pyke19",
+    "name": "派克",
+    "cost": 5,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919254,
+    "unit_key": "DA_Vi19",
+    "name": "蔚",
+    "cost": 5,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919246,
+    "unit_key": "DA_Qiyana19",
+    "name": "奇亚娜",
+    "cost": 2,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919777,
+    "unit_key": "DA_Yone19",
+    "name": "永恩",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "真实伤害纹章"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_TrueDamage19",
+    "name": "真实伤害",
+    "count": 6
+   },
+   {
+    "key": "DA_Renegade19",
+    "name": "非主流",
+    "count": 2
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "护卫",
+    "count": 2
+   },
+   {
+    "key": "DA_Mosher19",
+    "name": "舞者",
+    "count": 2
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "主宰",
+    "count": 2
+   },
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 2
+   },
+   {
+    "key": "DA_EDM19",
+    "name": "电子舞曲",
+    "count": 1
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "经纪人",
+    "count": 1
+   },
+   {
+    "key": "DA_Akali_TrueDamage19_UniqueTrait",
+    "name": "说唱女王",
+    "count": 1
+   },
+   {
+    "key": "DA_Prodigy19",
+    "name": "天才",
+    "count": 1
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "心之钢",
+    "count": 1
+   },
+   {
+    "key": "DA_DemonVision19",
+    "name": "摇滚恶魔",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16373",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16377",
+  "source_comp_name": "爵士乐泽丽",
+  "family_id": "F008",
+  "variant_id": "F008-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 3.51,
+   "top4_rate": 65.1,
+   "win_rate": 32.4,
+   "pick_rate": 2.125
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.17 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=9045",
+  "roster": [
+   {
+    "chessId": 919089,
+    "unit_key": "DA_Leona19",
+    "name": "蕾欧娜",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919897,
+    "unit_key": "DA_KSante19",
+    "name": "奎桑提",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919003,
+    "unit_key": "DA_Galio19",
+    "name": "加里奥",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919526,
+    "unit_key": "DA_Rell19",
+    "name": "芮尔",
+    "cost": 5,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919036,
+    "unit_key": "DA_DrMundo19",
+    "name": "蒙多医生",
+    "cost": 5,
+    "star": null,
+    "items": [
+     "冕卫",
+     "石像鬼石板甲",
+     "振奋盔甲"
+    ]
+   },
+   {
+    "chessId": 919020,
+    "unit_key": "DA_Nunu19",
+    "name": "努努和威朗普",
+    "cost": 5,
+    "star": null,
+    "items": [
+     "莫雷洛秘典"
+    ]
+   },
+   {
+    "chessId": 919432,
+    "unit_key": "DA_Bard19",
+    "name": "巴德",
+    "cost": 3,
+    "star": null,
+    "items": [
+     "巴德的旅者号角"
+    ]
+   },
+   {
+    "chessId": 919958,
+    "unit_key": "DA_Smeech19",
+    "name": "史密奇",
+    "cost": 7,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919221,
+    "unit_key": "DA_Zeri19",
+    "name": "泽丽",
+    "cost": 5,
+    "star": null,
+    "items": [
+     "无尽之刃",
+     "最后的轻语",
+     "朔极之矛"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Jazz19",
+    "name": "爵士乐",
+    "count": 3
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "护卫",
+    "count": 2
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "经纪人",
+    "count": 2
+   },
+   {
+    "key": "DA_Swiftstriker19",
+    "name": "迅击鼓手",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "主唱",
+    "count": 2
+   },
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 2
+   },
+   {
+    "key": "DA_DrMundo19_UniqueTrait",
+    "name": "唱片大亨",
+    "count": 1
+   },
+   {
+    "key": "DA_Nunu19_UniqueTrait",
+    "name": "迪斯科",
+    "count": 1
+   },
+   {
+    "key": "DA_Zeri19_UniqueTrait",
+    "name": "哥特",
+    "count": 1
+   },
+   {
+    "key": "DA_Rell19_UniqueTrait",
+    "name": "节奏大师",
+    "count": 1
+   },
+   {
+    "key": "DA_Mosher19",
+    "name": "舞者",
+    "count": 1
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "心之钢",
+    "count": 1
+   },
+   {
+    "key": "DA_RnB19",
+    "name": "R&B",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16377",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16396",
+  "source_comp_name": "7离子火花金克丝",
+  "family_id": "F011",
+  "variant_id": "F011-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.44,
+   "top4_rate": 49.7,
+   "win_rate": 11.1,
+   "pick_rate": 1.625
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.13 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=6803",
+  "roster": [
+   {
+    "chessId": 919102,
+    "unit_key": "DA_Shyvana19",
+    "name": "希瓦娜",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "冕卫",
+     "石像鬼石板甲",
+     "振奋盔甲"
+    ]
+   },
+   {
+    "chessId": 919089,
+    "unit_key": "DA_Leona19",
+    "name": "蕾欧娜",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "离子火花纹章"
+    ]
+   },
+   {
+    "chessId": 919986,
+    "unit_key": "DA_Tibbers19",
+    "name": "提伯斯",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919887,
+    "unit_key": "DA_Gwen19",
+    "name": "格温",
+    "cost": 5,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919060,
+    "unit_key": "DA_Elise19",
+    "name": "伊莉丝",
+    "cost": 1,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919036,
+    "unit_key": "DA_DrMundo19",
+    "name": "蒙多医生",
+    "cost": 5,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919001,
+    "unit_key": "DA_Annie19",
+    "name": "安妮",
+    "cost": 2,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919893,
+    "unit_key": "DA_Aurora19",
+    "name": "阿萝拉",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919021,
+    "unit_key": "DA_MissFortune19",
+    "name": "厄运小姐",
+    "cost": 5,
+    "star": null,
+    "items": [
+     "离子火花纹章"
+    ]
+   },
+   {
+    "chessId": 919222,
+    "unit_key": "DA_Jinx19",
+    "name": "金克丝",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "鬼索的狂暴之刃",
+     "无尽之刃",
+     "最后的轻语"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_IonicSpark19",
+    "name": "离子火花",
+    "count": 9
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "护卫",
+    "count": 2
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "经纪人",
+    "count": 2
+   },
+   {
+    "key": "DA_Hitmaker19",
+    "name": "音乐制作人",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "主唱",
+    "count": 2
+   },
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 2
+   },
+   {
+    "key": "DA_MissFortune19_UniqueTrait",
+    "name": "8比特音乐",
+    "count": 1
+   },
+   {
+    "key": "DA_DrMundo19_UniqueTrait",
+    "name": "唱片大亨",
+    "count": 1
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "法师",
+    "count": 1
+   },
+   {
+    "key": "DA_Renegade19",
+    "name": "非主流",
+    "count": 1
+   },
+   {
+    "key": "DA_Gwen19_UniqueTrait",
+    "name": "灵罗吉他",
+    "count": 1
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "主宰",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16396",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16397",
+  "source_comp_name": "7五杀凯尔",
+  "family_id": "F012",
+  "variant_id": "F012-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.24,
+   "top4_rate": 54.2,
+   "win_rate": 12.1,
+   "pick_rate": 1.25
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.1 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=5432",
+  "roster": [
+   {
+    "chessId": 919083,
+    "unit_key": "DA_Yorick19",
+    "name": "约里克",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "石像鬼石板甲",
+     "振奋盔甲",
+     "狂徒铠甲"
+    ]
+   },
+   {
+    "chessId": 919050,
+    "unit_key": "DA_Swain19",
+    "name": "斯维因",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919082,
+    "unit_key": "DA_Mordekaiser19",
+    "name": "莫德凯撒",
+    "cost": 5,
+    "star": null,
+    "items": [
+     "饮血剑",
+     "夜之锋刃",
+     "鬼索的狂暴之刃"
+    ]
+   },
+   {
+    "chessId": 919805,
+    "unit_key": "DA_Locke19",
+    "name": "洛克",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "五杀乐队纹章"
+    ]
+   },
+   {
+    "chessId": 919234,
+    "unit_key": "DA_Viego19",
+    "name": "佛耶戈",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919010,
+    "unit_key": "DA_Kayle19",
+    "name": "凯尔",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "鬼索的狂暴之刃",
+     "珠光护手",
+     "虚空之杖"
+    ]
+   },
+   {
+    "chessId": 919030,
+    "unit_key": "DA_Karthus19",
+    "name": "卡尔萨斯",
+    "cost": 2,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919150,
+    "unit_key": "DA_Gnar19",
+    "name": "纳尔",
+    "cost": 1,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919002,
+    "unit_key": "DA_Olaf19",
+    "name": "奥拉夫",
+    "cost": 1,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Pentakill19",
+    "name": "五杀乐队",
+    "count": 8
+   },
+   {
+    "key": "DA_DemonVision19",
+    "name": "摇滚恶魔",
+    "count": 3
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "法师",
+    "count": 2
+   },
+   {
+    "key": "DA_Swiftstriker19",
+    "name": "迅击鼓手",
+    "count": 2
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "主宰",
+    "count": 2
+   },
+   {
+    "key": "DA_Choreographer19",
+    "name": "编舞师",
+    "count": 1
+   },
+   {
+    "key": "DA_Trickshot19",
+    "name": "花式射手",
+    "count": 1
+   },
+   {
+    "key": "DA_Mosher19",
+    "name": "舞者",
+    "count": 1
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "主唱",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16397",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16398",
+  "source_comp_name": "6护卫烈娜塔",
+  "family_id": "F022",
+  "variant_id": "F022-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.33,
+   "top4_rate": 53.6,
+   "win_rate": 10.5,
+   "pick_rate": 0.5
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.04 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=1852",
+  "roster": [
+   {
+    "chessId": 919075,
+    "unit_key": "DA_Nasus19",
+    "name": "内瑟斯",
+    "cost": 2,
+    "star": 3,
+    "items": [
+     "冕卫",
+     "振奋盔甲",
+     "狂徒铠甲"
+    ]
+   },
+   {
+    "chessId": 919876,
+    "unit_key": "DA_Lillia19",
+    "name": "莉莉娅",
+    "cost": 1,
+    "star": 3,
+    "items": []
+   },
+   {
+    "chessId": 919085,
+    "unit_key": "DA_Kennen19",
+    "name": "凯南",
+    "cost": 1,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919089,
+    "unit_key": "DA_Leona19",
+    "name": "蕾欧娜",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919086,
+    "unit_key": "DA_Garen19",
+    "name": "盖伦",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919897,
+    "unit_key": "DA_KSante19",
+    "name": "奎桑提",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919888,
+    "unit_key": "DA_RenataGlasc19",
+    "name": "烈娜塔·戈拉斯克",
+    "cost": 2,
+    "star": 3,
+    "items": [
+     "大天使之杖",
+     "蓝霸符",
+     "海克斯科技枪刃"
+    ]
+   },
+   {
+    "chessId": 919024,
+    "unit_key": "DA_Jax19",
+    "name": "贾克斯",
+    "cost": 2,
+    "star": 3,
+    "items": [
+     "饮血剑",
+     "朔极之矛",
+     "泰坦的坚决"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Bodyguard19",
+    "name": "护卫",
+    "count": 6
+   },
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 5
+   },
+   {
+    "key": "DA_Choreographer19",
+    "name": "编舞师",
+    "count": 2
+   },
+   {
+    "key": "DA_Virtuosos19",
+    "name": "古典乐",
+    "count": 2
+   },
+   {
+    "key": "DA_EDM19",
+    "name": "电子舞曲",
+    "count": 1
+   },
+   {
+    "key": "DA_Garen19_UniqueTrait",
+    "name": "合成器浪潮",
+    "count": 1
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "经纪人",
+    "count": 1
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "心之钢",
+    "count": 1
+   },
+   {
+    "key": "DA_Swiftstriker19",
+    "name": "迅击鼓手",
+    "count": 1
+   },
+   {
+    "key": "DA_TrueDamage19",
+    "name": "真实伤害",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16398",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16399",
+  "source_comp_name": "4安可伊泽瑞尔",
+  "family_id": "F026",
+  "variant_id": "F026-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.87,
+   "top4_rate": 41.4,
+   "win_rate": 6.2,
+   "pick_rate": 0.25
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.02 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=904",
+  "roster": [
+   {
+    "chessId": 919075,
+    "unit_key": "DA_Nasus19",
+    "name": "内瑟斯",
+    "cost": 2,
+    "star": 3,
+    "items": [
+     "冕卫",
+     "石像鬼石板甲",
+     "狂徒铠甲"
+    ]
+   },
+   {
+    "chessId": 919003,
+    "unit_key": "DA_Galio19",
+    "name": "加里奥",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919875,
+    "unit_key": "DA_Sett19",
+    "name": "瑟提",
+    "cost": 1,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919897,
+    "unit_key": "DA_KSante19",
+    "name": "奎桑提",
+    "cost": 3,
+    "star": null,
+    "items": [
+     "日炎斗篷"
+    ]
+   },
+   {
+    "chessId": 919081,
+    "unit_key": "DA_Ezreal19",
+    "name": "伊泽瑞尔",
+    "cost": 2,
+    "star": 3,
+    "items": [
+     "蓝霸符",
+     "无尽之刃",
+     "强袭者的链枷"
+    ]
+   },
+   {
+    "chessId": 919236,
+    "unit_key": "DA_Lucian19",
+    "name": "卢锡安",
+    "cost": 2,
+    "star": 3,
+    "items": [
+     "最后的轻语",
+     "红霸符",
+     "朔极之矛"
+    ]
+   },
+   {
+    "chessId": 919202,
+    "unit_key": "DA_Jhin19",
+    "name": "烬",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919518,
+    "unit_key": "DA_Neeko19",
+    "name": "妮蔻",
+    "cost": 1,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Encore19",
+    "name": "安可",
+    "count": 4
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "心之钢",
+    "count": 3
+   },
+   {
+    "key": "DA_Virtuosos19",
+    "name": "古典乐",
+    "count": 2
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "护卫",
+    "count": 2
+   },
+   {
+    "key": "DA_Jazz19",
+    "name": "爵士乐",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "主唱",
+    "count": 2
+   },
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 2
+   },
+   {
+    "key": "DA_Prodigy19",
+    "name": "天才",
+    "count": 1
+   },
+   {
+    "key": "DA_Hitmaker19",
+    "name": "音乐制作人",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16399",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16402",
+  "source_comp_name": "爵士乐凯尔",
+  "family_id": "F025",
+  "variant_id": "F025-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.49,
+   "top4_rate": 49.1,
+   "win_rate": 10.8,
+   "pick_rate": 0.25
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.02 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=852",
+  "roster": [
+   {
+    "chessId": 919083,
+    "unit_key": "DA_Yorick19",
+    "name": "约里克",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "石像鬼石板甲",
+     "振奋盔甲",
+     "狂徒铠甲"
+    ]
+   },
+   {
+    "chessId": 919003,
+    "unit_key": "DA_Galio19",
+    "name": "加里奥",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919002,
+    "unit_key": "DA_Olaf19",
+    "name": "奥拉夫",
+    "cost": 1,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919050,
+    "unit_key": "DA_Swain19",
+    "name": "斯维因",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919010,
+    "unit_key": "DA_Kayle19",
+    "name": "凯尔",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "鬼索的狂暴之刃",
+     "珠光护手",
+     "强袭者的链枷"
+    ]
+   },
+   {
+    "chessId": 919800,
+    "unit_key": "DA_Mel19",
+    "name": "梅尔",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "莫雷洛秘典",
+     "朔极之矛",
+     "虚空之杖"
+    ]
+   },
+   {
+    "chessId": 919958,
+    "unit_key": "DA_Smeech19",
+    "name": "史密奇",
+    "cost": 7,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919164,
+    "unit_key": "DA_Camille19",
+    "name": "卡蜜尔",
+    "cost": 2,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919432,
+    "unit_key": "DA_Bard19",
+    "name": "巴德",
+    "cost": 3,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Jazz19",
+    "name": "爵士乐",
+    "count": 3
+   },
+   {
+    "key": "DA_Pentakill19",
+    "name": "五杀乐队",
+    "count": 3
+   },
+   {
+    "key": "DA_DemonVision19",
+    "name": "摇滚恶魔",
+    "count": 3
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "法师",
+    "count": 2
+   },
+   {
+    "key": "DA_Mosher19",
+    "name": "舞者",
+    "count": 2
+   },
+   {
+    "key": "DA_Swiftstriker19",
+    "name": "迅击鼓手",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "主唱",
+    "count": 2
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "主宰",
+    "count": 2
+   },
+   {
+    "key": "DA_RnB19",
+    "name": "R&B",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16402",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16407",
+  "source_comp_name": "德莱文佛耶戈",
+  "family_id": "F028",
+  "variant_id": "F028-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.33,
+   "top4_rate": 53.3,
+   "win_rate": 14.3,
+   "pick_rate": 0.125
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.01 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=684",
+  "roster": [
+   {
+    "chessId": 919201,
+    "unit_key": "DA_Braum19",
+    "name": "布隆",
+    "cost": 3,
+    "star": 3,
+    "items": [
+     "冕卫",
+     "石像鬼石板甲",
+     "狂徒铠甲"
+    ]
+   },
+   {
+    "chessId": 919086,
+    "unit_key": "DA_Garen19",
+    "name": "盖伦",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919083,
+    "unit_key": "DA_Yorick19",
+    "name": "约里克",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "日炎斗篷"
+    ]
+   },
+   {
+    "chessId": 919119,
+    "unit_key": "DA_Draven19",
+    "name": "德莱文",
+    "cost": 3,
+    "star": 3,
+    "items": [
+     "蓝霸符",
+     "无尽之刃",
+     "最后的轻语"
+    ]
+   },
+   {
+    "chessId": 919234,
+    "unit_key": "DA_Viego19",
+    "name": "佛耶戈",
+    "cost": 3,
+    "star": 3,
+    "items": [
+     "夜之锋刃",
+     "正义之手",
+     "无尽之刃"
+    ]
+   },
+   {
+    "chessId": 919777,
+    "unit_key": "DA_Yone19",
+    "name": "永恩",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919150,
+    "unit_key": "DA_Gnar19",
+    "name": "纳尔",
+    "cost": 1,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Pentakill19",
+    "name": "五杀乐队",
+    "count": 3
+   },
+   {
+    "key": "DA_Choreographer19",
+    "name": "编舞师",
+    "count": 2
+   },
+   {
+    "key": "DA_Illbeats19",
+    "name": "大触打击乐",
+    "count": 2
+   },
+   {
+    "key": "DA_Trickshot19",
+    "name": "花式射手",
+    "count": 2
+   },
+   {
+    "key": "DA_Mosher19",
+    "name": "舞者",
+    "count": 2
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "主宰",
+    "count": 2
+   },
+   {
+    "key": "DA_Garen19_UniqueTrait",
+    "name": "合成器浪潮",
+    "count": 1
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "心之钢",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16407",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16408",
+  "source_comp_name": "拼多多阿狸梅尔",
+  "family_id": "F021",
+  "variant_id": "F021-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.02,
+   "top4_rate": 59.3,
+   "win_rate": 15.3,
+   "pick_rate": 0.5
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.04 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=1943",
+  "roster": [
+   {
+    "chessId": 919086,
+    "unit_key": "DA_Garen19",
+    "name": "盖伦",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "石像鬼石板甲",
+     "斯特拉克的挑战护手",
+     "斯特拉克的挑战护手"
+    ]
+   },
+   {
+    "chessId": 919089,
+    "unit_key": "DA_Leona19",
+    "name": "蕾欧娜",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919897,
+    "unit_key": "DA_KSante19",
+    "name": "奎桑提",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919003,
+    "unit_key": "DA_Galio19",
+    "name": "加里奥",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919050,
+    "unit_key": "DA_Swain19",
+    "name": "斯维因",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919036,
+    "unit_key": "DA_DrMundo19",
+    "name": "蒙多医生",
+    "cost": 5,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919958,
+    "unit_key": "DA_Smeech19",
+    "name": "史密奇",
+    "cost": 7,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919800,
+    "unit_key": "DA_Mel19",
+    "name": "梅尔",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "莫雷洛秘典",
+     "朔极之矛",
+     "虚空之杖"
+    ]
+   },
+   {
+    "chessId": 919103,
+    "unit_key": "DA_Ahri19",
+    "name": "阿狸",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "珠光护手",
+     "朔极之矛",
+     "强袭者的链枷"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 4
+   },
+   {
+    "key": "DA_Choreographer19",
+    "name": "编舞师",
+    "count": 2
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "法师",
+    "count": 2
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "护卫",
+    "count": 2
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "经纪人",
+    "count": 2
+   },
+   {
+    "key": "DA_Jazz19",
+    "name": "爵士乐",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "主唱",
+    "count": 2
+   },
+   {
+    "key": "DA_DrMundo19_UniqueTrait",
+    "name": "唱片大亨",
+    "count": 1
+   },
+   {
+    "key": "DA_Garen19_UniqueTrait",
+    "name": "合成器浪潮",
+    "count": 1
+   },
+   {
+    "key": "DA_Mosher19",
+    "name": "舞者",
+    "count": 1
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "心之钢",
+    "count": 1
+   },
+   {
+    "key": "DA_DemonVision19",
+    "name": "摇滚恶魔",
+    "count": 1
+   },
+   {
+    "key": "DA_RnB19",
+    "name": "R&B",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16408",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16409",
+  "source_comp_name": "爵士乐猫咪金克丝",
+  "family_id": "F006",
+  "variant_id": "F006-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.24,
+   "top4_rate": 55.8,
+   "win_rate": 9.1,
+   "pick_rate": 3.5
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.28 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=14805",
+  "roster": [
+   {
+    "chessId": 919102,
+    "unit_key": "DA_Shyvana19",
+    "name": "希瓦娜",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "冕卫",
+     "石像鬼石板甲",
+     "振奋盔甲"
+    ]
+   },
+   {
+    "chessId": 919003,
+    "unit_key": "DA_Galio19",
+    "name": "加里奥",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919001,
+    "unit_key": "DA_Annie19",
+    "name": "安妮",
+    "cost": 2,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919201,
+    "unit_key": "DA_Braum19",
+    "name": "布隆",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919350,
+    "unit_key": "DA_Yuumi19",
+    "name": "悠米",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919800,
+    "unit_key": "DA_Mel19",
+    "name": "梅尔",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "莫雷洛秘典"
+    ]
+   },
+   {
+    "chessId": 919958,
+    "unit_key": "DA_Smeech19",
+    "name": "史密奇",
+    "cost": 7,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919222,
+    "unit_key": "DA_Jinx19",
+    "name": "金克丝",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "鬼索的狂暴之刃",
+     "无尽之刃",
+     "最后的轻语"
+    ]
+   },
+   {
+    "chessId": 919236,
+    "unit_key": "DA_Lucian19",
+    "name": "卢锡安",
+    "cost": 2,
+    "star": null,
+    "items": [
+     "暴风大剑"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Jazz19",
+    "name": "爵士乐",
+    "count": 3
+   },
+   {
+    "key": "DA_IonicSpark19",
+    "name": "离子火花",
+    "count": 3
+   },
+   {
+    "key": "DA_Encore19",
+    "name": "安可",
+    "count": 2
+   },
+   {
+    "key": "DA_Illbeats19",
+    "name": "大触打击乐",
+    "count": 2
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "法师",
+    "count": 2
+   },
+   {
+    "key": "DA_Hitmaker19",
+    "name": "音乐制作人",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "主唱",
+    "count": 2
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "主宰",
+    "count": 2
+   },
+   {
+    "key": "DA_Mosher19",
+    "name": "舞者",
+    "count": 1
+   },
+   {
+    "key": "DA_RnB19",
+    "name": "R&B",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16409",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16413",
+  "source_comp_name": "牛头阿萝拉",
+  "family_id": "F004",
+  "variant_id": "F004-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.07,
+   "top4_rate": 59.7,
+   "win_rate": 12.4,
+   "pick_rate": 3.875
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.31 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=16732",
+  "roster": [
+   {
+    "chessId": 919050,
+    "unit_key": "DA_Swain19",
+    "name": "斯维因",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919003,
+    "unit_key": "DA_Galio19",
+    "name": "加里奥",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919805,
+    "unit_key": "DA_Locke19",
+    "name": "洛克",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "夜之锋刃",
+     "正义之手",
+     "珠光护手"
+    ]
+   },
+   {
+    "chessId": 919012,
+    "unit_key": "DA_Alistar19",
+    "name": "阿利斯塔",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "圣盾使的誓约",
+     "圣盾使的誓约",
+     "圣盾使的誓约"
+    ]
+   },
+   {
+    "chessId": 919555,
+    "unit_key": "DA_Pyke19",
+    "name": "派克",
+    "cost": 5,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919432,
+    "unit_key": "DA_Bard19",
+    "name": "巴德",
+    "cost": 3,
+    "star": null,
+    "items": [
+     "巴德的旅者号角"
+    ]
+   },
+   {
+    "chessId": 919800,
+    "unit_key": "DA_Mel19",
+    "name": "梅尔",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "莫雷洛秘典"
+    ]
+   },
+   {
+    "chessId": 919893,
+    "unit_key": "DA_Aurora19",
+    "name": "阿萝拉",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "珠光护手",
+     "朔极之矛",
+     "强袭者的链枷"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_DemonVision19",
+    "name": "摇滚恶魔",
+    "count": 3
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "法师",
+    "count": 2
+   },
+   {
+    "key": "DA_Renegade19",
+    "name": "非主流",
+    "count": 2
+   },
+   {
+    "key": "DA_Jazz19",
+    "name": "爵士乐",
+    "count": 2
+   },
+   {
+    "key": "DA_Swiftstriker19",
+    "name": "迅击鼓手",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "主唱",
+    "count": 2
+   },
+   {
+    "key": "DA_IonicSpark19",
+    "name": "离子火花",
+    "count": 1
+   },
+   {
+    "key": "DA_Alistar19_UniqueTrait",
+    "name": "乡村音乐",
+    "count": 1
+   },
+   {
+    "key": "DA_RnB19",
+    "name": "R&B",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16413",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16414",
+  "source_comp_name": "爵士乐薇恩",
+  "family_id": "F024",
+  "variant_id": "F024-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.17,
+   "top4_rate": 54,
+   "win_rate": 17.1,
+   "pick_rate": 0.375
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.03 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=1661",
+  "roster": [
+   {
+    "chessId": 919526,
+    "unit_key": "DA_Rell19",
+    "name": "芮尔",
+    "cost": 5,
+    "star": null,
+    "items": [
+     "石像鬼石板甲",
+     "振奋盔甲",
+     "狂徒铠甲"
+    ]
+   },
+   {
+    "chessId": 919050,
+    "unit_key": "DA_Swain19",
+    "name": "斯维因",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919003,
+    "unit_key": "DA_Galio19",
+    "name": "加里奥",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919555,
+    "unit_key": "DA_Pyke19",
+    "name": "派克",
+    "cost": 5,
+    "star": null,
+    "items": [
+     "夜之锋刃"
+    ]
+   },
+   {
+    "chessId": 919958,
+    "unit_key": "DA_Smeech19",
+    "name": "史密奇",
+    "cost": 7,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919008,
+    "unit_key": "DA_Vladimir19",
+    "name": "弗拉基米尔",
+    "cost": 5,
+    "star": null,
+    "items": [
+     "莫雷洛秘典"
+    ]
+   },
+   {
+    "chessId": 919067,
+    "unit_key": "DA_Vayne19",
+    "name": "薇恩",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "鬼索的狂暴之刃",
+     "无尽之刃",
+     "最后的轻语"
+    ]
+   },
+   {
+    "chessId": 919004,
+    "unit_key": "DA_TwistedFate19",
+    "name": "崔斯特",
+    "cost": 5,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919360,
+    "unit_key": "DA_Samira19",
+    "name": "莎弥拉",
+    "cost": 2,
+    "star": null,
+    "items": [
+     "最后的轻语"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Trickshot19",
+    "name": "花式射手",
+    "count": 3
+   },
+   {
+    "key": "DA_DemonVision19",
+    "name": "摇滚恶魔",
+    "count": 3
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "法师",
+    "count": 2
+   },
+   {
+    "key": "DA_Renegade19",
+    "name": "非主流",
+    "count": 2
+   },
+   {
+    "key": "DA_Virtuosos19",
+    "name": "古典乐",
+    "count": 2
+   },
+   {
+    "key": "DA_Jazz19",
+    "name": "爵士乐",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "主唱",
+    "count": 2
+   },
+   {
+    "key": "DA_Rell19_UniqueTrait",
+    "name": "节奏大师",
+    "count": 1
+   },
+   {
+    "key": "DA_TwistedFate19_UniqueTrait",
+    "name": "探戈",
+    "count": 1
+   },
+   {
+    "key": "DA_Mosher19",
+    "name": "舞者",
+    "count": 1
+   },
+   {
+    "key": "DA_RnB19",
+    "name": "R&B",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16414",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16415",
+  "source_comp_name": "合奏十七 娑娜",
+  "family_id": "F016",
+  "variant_id": "F016-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 2.96,
+   "top4_rate": 73,
+   "win_rate": 45.9,
+   "pick_rate": 0.875
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.07 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=3848",
+  "roster": [
+   {
+    "chessId": 919086,
+    "unit_key": "DA_Garen19",
+    "name": "盖伦",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "石像鬼石板甲",
+     "斯特拉克的挑战护手",
+     "斯特拉克的挑战护手"
+    ]
+   },
+   {
+    "chessId": 919050,
+    "unit_key": "DA_Swain19",
+    "name": "斯维因",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919897,
+    "unit_key": "DA_KSante19",
+    "name": "奎桑提",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919003,
+    "unit_key": "DA_Galio19",
+    "name": "加里奥",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919089,
+    "unit_key": "DA_Leona19",
+    "name": "蕾欧娜",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919036,
+    "unit_key": "DA_DrMundo19",
+    "name": "蒙多医生",
+    "cost": 5,
+    "star": null,
+    "items": [
+     "石像鬼石板甲",
+     "振奋盔甲",
+     "狂徒铠甲"
+    ]
+   },
+   {
+    "chessId": 919958,
+    "unit_key": "DA_Smeech19",
+    "name": "史密奇",
+    "cost": 7,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919103,
+    "unit_key": "DA_Ahri19",
+    "name": "阿狸",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "珠光护手",
+     "朔极之矛",
+     "强袭者的链枷"
+    ]
+   },
+   {
+    "chessId": 919800,
+    "unit_key": "DA_Mel19",
+    "name": "梅尔",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919037,
+    "unit_key": "DA_Sona19",
+    "name": "娑娜",
+    "cost": 7,
+    "star": null,
+    "items": [
+     "适应性头盔",
+     "蓝霸符",
+     "珠光护手"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 4
+   },
+   {
+    "key": "DA_Collab19",
+    "name": "合奏",
+    "count": 3
+   },
+   {
+    "key": "DA_Choreographer19",
+    "name": "编舞师",
+    "count": 2
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "法师",
+    "count": 2
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "护卫",
+    "count": 2
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "经纪人",
+    "count": 2
+   },
+   {
+    "key": "DA_Jazz19",
+    "name": "爵士乐",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "主唱",
+    "count": 2
+   },
+   {
+    "key": "DA_DrMundo19_UniqueTrait",
+    "name": "唱片大亨",
+    "count": 1
+   },
+   {
+    "key": "DA_Garen19_UniqueTrait",
+    "name": "合成器浪潮",
+    "count": 1
+   },
+   {
+    "key": "DA_Mosher19",
+    "name": "舞者",
+    "count": 1
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "心之钢",
+    "count": 1
+   },
+   {
+    "key": "DA_DemonVision19",
+    "name": "摇滚恶魔",
+    "count": 1
+   },
+   {
+    "key": "DA_Sona19_UniqueTrait",
+    "name": "音乐总监",
+    "count": 1
+   },
+   {
+    "key": "DA_RnB19",
+    "name": "R&B",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16415",
+  "flags": [
+   "anomaly"
+  ]
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16416",
+  "source_comp_name": "冰甲专属 俄洛伊",
+  "family_id": "F032",
+  "variant_id": "F032-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.44,
+   "top4_rate": 48.4,
+   "win_rate": 11.8,
+   "pick_rate": 0.125
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.01 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=456",
+  "roster": [
+   {
+    "chessId": 919420,
+    "unit_key": "DA_Illaoi19",
+    "name": "俄洛伊",
+    "cost": 2,
+    "star": 3,
+    "items": [
+     "冕卫",
+     "石像鬼石板甲",
+     "振奋盔甲"
+    ]
+   },
+   {
+    "chessId": 919412,
+    "unit_key": "DA_Thresh19",
+    "name": "锤石",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "日炎斗篷"
+    ]
+   },
+   {
+    "chessId": 919246,
+    "unit_key": "DA_Qiyana19",
+    "name": "奇亚娜",
+    "cost": 2,
+    "star": 3,
+    "items": []
+   },
+   {
+    "chessId": 919555,
+    "unit_key": "DA_Pyke19",
+    "name": "派克",
+    "cost": 5,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919360,
+    "unit_key": "DA_Samira19",
+    "name": "莎弥拉",
+    "cost": 2,
+    "star": 3,
+    "items": [
+     "无尽之刃",
+     "最后的轻语",
+     "朔极之矛"
+    ]
+   },
+   {
+    "chessId": 919004,
+    "unit_key": "DA_TwistedFate19",
+    "name": "崔斯特",
+    "cost": 5,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919067,
+    "unit_key": "DA_Vayne19",
+    "name": "薇恩",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "鬼索的狂暴之刃"
+    ]
+   },
+   {
+    "chessId": 919119,
+    "unit_key": "DA_Draven19",
+    "name": "德莱文",
+    "cost": 3,
+    "star": null,
+    "items": [
+     "红霸符"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Trickshot19",
+    "name": "花式射手",
+    "count": 4
+   },
+   {
+    "key": "DA_Renegade19",
+    "name": "非主流",
+    "count": 3
+   },
+   {
+    "key": "DA_Illbeats19",
+    "name": "大触打击乐",
+    "count": 2
+   },
+   {
+    "key": "DA_Virtuosos19",
+    "name": "古典乐",
+    "count": 2
+   },
+   {
+    "key": "DA_DemonVision19",
+    "name": "摇滚恶魔",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "主唱",
+    "count": 2
+   },
+   {
+    "key": "DA_TwistedFate19_UniqueTrait",
+    "name": "探戈",
+    "count": 1
+   },
+   {
+    "key": "DA_TrueDamage19",
+    "name": "真实伤害",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16416",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16417",
+  "source_comp_name": "寒冰露露",
+  "family_id": "F018",
+  "variant_id": "F018-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.96,
+   "top4_rate": 39.8,
+   "win_rate": 3.3,
+   "pick_rate": 0.75
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.06 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=3486",
+  "roster": [
+   {
+    "chessId": 919001,
+    "unit_key": "DA_Annie19",
+    "name": "安妮",
+    "cost": 2,
+    "star": 3,
+    "items": [
+     "冕卫",
+     "石像鬼石板甲",
+     "振奋盔甲"
+    ]
+   },
+   {
+    "chessId": 919058,
+    "unit_key": "DA_Renekton19",
+    "name": "雷克顿",
+    "cost": 2,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919044,
+    "unit_key": "DA_Taric19",
+    "name": "塔里克",
+    "cost": 1,
+    "star": 3,
+    "items": [
+     "日炎斗篷"
+    ]
+   },
+   {
+    "chessId": 919104,
+    "unit_key": "DA_Graves19",
+    "name": "格雷福斯",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919022,
+    "unit_key": "DA_Ashe19",
+    "name": "艾希",
+    "cost": 2,
+    "star": 3,
+    "items": [
+     "死亡之刃",
+     "无尽之刃",
+     "最后的轻语"
+    ]
+   },
+   {
+    "chessId": 919117,
+    "unit_key": "DA_Lulu19",
+    "name": "璐璐",
+    "cost": 2,
+    "star": 3,
+    "items": [
+     "大天使之杖",
+     "蓝霸符",
+     "朔极之矛"
+    ]
+   },
+   {
+    "chessId": 919134,
+    "unit_key": "DA_Syndra19",
+    "name": "辛德拉",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919115,
+    "unit_key": "DA_Ziggs19",
+    "name": "吉格斯",
+    "cost": 1,
+    "star": 3,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_OceanSong19",
+    "name": "海之歌",
+    "count": 5
+   },
+   {
+    "key": "DA_Choreographer19",
+    "name": "编舞师",
+    "count": 2
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "法师",
+    "count": 2
+   },
+   {
+    "key": "DA_GlitterBomb19",
+    "name": "高能流行",
+    "count": 2
+   },
+   {
+    "key": "DA_Swiftstriker19",
+    "name": "迅击鼓手",
+    "count": 2
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "主宰",
+    "count": 2
+   },
+   {
+    "key": "DA_Renegade19",
+    "name": "非主流",
+    "count": 1
+   },
+   {
+    "key": "DA_IonicSpark19",
+    "name": "离子火花",
+    "count": 1
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "主唱",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16417",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16418",
+  "source_comp_name": "阿狸 拉露恩",
+  "family_id": "F003",
+  "variant_id": "F003-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.08,
+   "top4_rate": 58.7,
+   "win_rate": 12.4,
+   "pick_rate": 4.5
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.36 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=19160",
+  "roster": [
+   {
+    "chessId": 919086,
+    "unit_key": "DA_Garen19",
+    "name": "盖伦",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "石像鬼石板甲",
+     "斯特拉克的挑战护手",
+     "斯特拉克的挑战护手"
+    ]
+   },
+   {
+    "chessId": 919897,
+    "unit_key": "DA_KSante19",
+    "name": "奎桑提",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919089,
+    "unit_key": "DA_Leona19",
+    "name": "蕾欧娜",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "石像鬼石板甲"
+    ]
+   },
+   {
+    "chessId": 919036,
+    "unit_key": "DA_DrMundo19",
+    "name": "蒙多医生",
+    "cost": 5,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919234,
+    "unit_key": "DA_Viego19",
+    "name": "佛耶戈",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919777,
+    "unit_key": "DA_Yone19",
+    "name": "永恩",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919955,
+    "unit_key": "DA_Alune19",
+    "name": "拉露恩",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "莫雷洛秘典",
+     "朔极之矛",
+     "虚空之杖"
+    ]
+   },
+   {
+    "chessId": 919090,
+    "unit_key": "DA_Malzahar19",
+    "name": "玛尔扎哈",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919103,
+    "unit_key": "DA_Ahri19",
+    "name": "阿狸",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "珠光护手",
+     "朔极之矛",
+     "强袭者的链枷"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 4
+   },
+   {
+    "key": "DA_Choreographer19",
+    "name": "编舞师",
+    "count": 3
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "经纪人",
+    "count": 3
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "心之钢",
+    "count": 3
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "护卫",
+    "count": 2
+   },
+   {
+    "key": "DA_Prodigy19",
+    "name": "天才",
+    "count": 2
+   },
+   {
+    "key": "DA_Mosher19",
+    "name": "舞者",
+    "count": 2
+   },
+   {
+    "key": "DA_DrMundo19_UniqueTrait",
+    "name": "唱片大亨",
+    "count": 1
+   },
+   {
+    "key": "DA_Garen19_UniqueTrait",
+    "name": "合成器浪潮",
+    "count": 1
+   },
+   {
+    "key": "DA_Pentakill19",
+    "name": "五杀乐队",
+    "count": 1
+   },
+   {
+    "key": "DA_Malzahar19_UniqueTrait",
+    "name": "作曲家",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16418",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16422",
+  "source_comp_name": "4主宰 薇恩",
+  "family_id": "F015",
+  "variant_id": "F015-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.04,
+   "top4_rate": 60.6,
+   "win_rate": 10.3,
+   "pick_rate": 1
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.08 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=3958",
+  "roster": [
+   {
+    "chessId": 919083,
+    "unit_key": "DA_Yorick19",
+    "name": "约里克",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919154,
+    "unit_key": "DA_Zac19",
+    "name": "扎克",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "冕卫",
+     "石像鬼石板甲",
+     "振奋盔甲"
+    ]
+   },
+   {
+    "chessId": 919002,
+    "unit_key": "DA_Olaf19",
+    "name": "奥拉夫",
+    "cost": 1,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919201,
+    "unit_key": "DA_Braum19",
+    "name": "布隆",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919555,
+    "unit_key": "DA_Pyke19",
+    "name": "派克",
+    "cost": 5,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919150,
+    "unit_key": "DA_Gnar19",
+    "name": "纳尔",
+    "cost": 1,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919119,
+    "unit_key": "DA_Draven19",
+    "name": "德莱文",
+    "cost": 3,
+    "star": null,
+    "items": [
+     "最后的轻语"
+    ]
+   },
+   {
+    "chessId": 919004,
+    "unit_key": "DA_TwistedFate19",
+    "name": "崔斯特",
+    "cost": 5,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919067,
+    "unit_key": "DA_Vayne19",
+    "name": "薇恩",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "鬼索的狂暴之刃",
+     "无尽之刃",
+     "海妖之怒"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Trickshot19",
+    "name": "花式射手",
+    "count": 4
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "主宰",
+    "count": 4
+   },
+   {
+    "key": "DA_Pentakill19",
+    "name": "五杀乐队",
+    "count": 3
+   },
+   {
+    "key": "DA_DemonVision19",
+    "name": "摇滚恶魔",
+    "count": 3
+   },
+   {
+    "key": "DA_Illbeats19",
+    "name": "大触打击乐",
+    "count": 2
+   },
+   {
+    "key": "DA_Renegade19",
+    "name": "非主流",
+    "count": 1
+   },
+   {
+    "key": "DA_OceanSong19",
+    "name": "海之歌",
+    "count": 1
+   },
+   {
+    "key": "DA_TwistedFate19_UniqueTrait",
+    "name": "探戈",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16422",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16423",
+  "source_comp_name": "非主流 伊芙琳 琪亚娜",
+  "family_id": "F005",
+  "variant_id": "F005-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 3.98,
+   "top4_rate": 60.3,
+   "win_rate": 14.4,
+   "pick_rate": 3.5
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0.28 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=14732",
+  "roster": [
+   {
+    "chessId": 919245,
+    "unit_key": "DA_Ekko19",
+    "name": "艾克",
+    "cost": 3,
+    "star": 3,
+    "items": [
+     "非主流纹章"
+    ]
+   },
+   {
+    "chessId": 919028,
+    "unit_key": "DA_Evelynn19",
+    "name": "伊芙琳",
+    "cost": 3,
+    "star": 3,
+    "items": [
+     "正义之手",
+     "纳什之牙",
+     "灭世者的死亡之帽"
+    ]
+   },
+   {
+    "chessId": 919246,
+    "unit_key": "DA_Qiyana19",
+    "name": "奇亚娜",
+    "cost": 2,
+    "star": 3,
+    "items": [
+     "死亡之刃",
+     "夜之锋刃",
+     "正义之手"
+    ]
+   },
+   {
+    "chessId": 919079,
+    "unit_key": "DA_Gragas19",
+    "name": "古拉加斯",
+    "cost": 2,
+    "star": 3,
+    "items": [
+     "冕卫",
+     "石像鬼石板甲",
+     "振奋盔甲"
+    ]
+   },
+   {
+    "chessId": 919104,
+    "unit_key": "DA_Graves19",
+    "name": "格雷福斯",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919360,
+    "unit_key": "DA_Samira19",
+    "name": "莎弥拉",
+    "cost": 2,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919893,
+    "unit_key": "DA_Aurora19",
+    "name": "阿萝拉",
+    "cost": 4,
+    "star": null,
+    "items": [
+     "红霸符"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Renegade19",
+    "name": "非主流",
+    "count": 6
+   },
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 6
+   },
+   {
+    "key": "DA_TrueDamage19",
+    "name": "真实伤害",
+    "count": 2
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "主宰",
+    "count": 2
+   },
+   {
+    "key": "DA_Virtuosos19",
+    "name": "古典乐",
+    "count": 1
+   },
+   {
+    "key": "DA_OceanSong19",
+    "name": "海之歌",
+    "count": 1
+   },
+   {
+    "key": "DA_Trickshot19",
+    "name": "花式射手",
+    "count": 1
+   },
+   {
+    "key": "DA_IonicSpark19",
+    "name": "离子火花",
+    "count": 1
+   },
+   {
+    "key": "DA_Prodigy19",
+    "name": "天才",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16423",
+  "flags": []
+ },
+ {
+  "source": "datatft",
+  "source_comp_id": "16424",
+  "source_comp_name": "贾克斯 璐璐",
+  "family_id": "F034",
+  "variant_id": "F034-V01",
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "cn",
+  "tier": "emerald",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "5d",
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.71,
+   "top4_rate": 42.9,
+   "win_rate": 28.6,
+   "pick_rate": 0
+  },
+  "pick_rate_basis": "share_percent=playRate/8*100 (x12.5); raw playRate=0 avg players per game (0-8); denominator=data.count=419136 games; comp_games(extra.base.count)=8",
+  "roster": [
+   {
+    "chessId": 919089,
+    "unit_key": "DA_Leona19",
+    "name": "蕾欧娜",
+    "cost": 4,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919085,
+    "unit_key": "DA_Kennen19",
+    "name": "凯南",
+    "cost": 1,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919876,
+    "unit_key": "DA_Lillia19",
+    "name": "莉莉娅",
+    "cost": 1,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919075,
+    "unit_key": "DA_Nasus19",
+    "name": "内瑟斯",
+    "cost": 2,
+    "star": 3,
+    "items": [
+     "黄昏圣盾",
+     "棘刺背心",
+     "振奋盔甲"
+    ]
+   },
+   {
+    "chessId": 919024,
+    "unit_key": "DA_Jax19",
+    "name": "贾克斯",
+    "cost": 2,
+    "star": 3,
+    "items": [
+     "饮血剑",
+     "朔极之矛",
+     "泰坦的坚决"
+    ]
+   },
+   {
+    "chessId": 919897,
+    "unit_key": "DA_KSante19",
+    "name": "奎桑提",
+    "cost": 3,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": 919117,
+    "unit_key": "DA_Lulu19",
+    "name": "璐璐",
+    "cost": 2,
+    "star": 3,
+    "items": [
+     "大天使之杖",
+     "蓝霸符"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Bodyguard19",
+    "name": "护卫",
+    "count": 6
+   },
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 4
+   },
+   {
+    "key": "DA_Choreographer19",
+    "name": "编舞师",
+    "count": 1
+   },
+   {
+    "key": "DA_EDM19",
+    "name": "电子舞曲",
+    "count": 1
+   },
+   {
+    "key": "DA_GlitterBomb19",
+    "name": "高能流行",
+    "count": 1
+   },
+   {
+    "key": "DA_Virtuosos19",
+    "name": "古典乐",
+    "count": 1
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "经纪人",
+    "count": 1
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "心之钢",
+    "count": 1
+   },
+   {
+    "key": "DA_Swiftstriker19",
+    "name": "迅击鼓手",
+    "count": 1
+   },
+   {
+    "key": "DA_TrueDamage19",
+    "name": "真实伤害",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "source_url": "https://www.datatft.com/comp/rank#16424",
+  "flags": [
+   "low_sample"
+  ]
+ }
+]

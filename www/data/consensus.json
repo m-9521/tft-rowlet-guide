@@ -1,0 +1,1939 @@
+{
+  "generated_at": "2026-12-11T05:10:57.073Z",
+  "algorithm": {
+    "percentile": "per source, all eligible observations sorted by avg_place ascending; midrank percentile 0–100 (higher is better); n=1 → 50",
+    "family_representative": "lowest avg_place eligible variant per source",
+    "consensus_score": "weighted median of source percentiles; weights = tier_match × freshness × stability (sources.yaml)",
+    "divergence": "max percentile − min percentile across contributing sources",
+    "excluded_levels": "excluded_low_sample 与 excluded_anomaly 为变体级（level=variant，含 family_included）；excluded_no_metrics 为家族级（level=family）。对账见 counts.reconciliation。",
+    "gates": {
+      "low_sample": "sample_size < 50; null sample uses sources.yaml proxy if defined, else sample_unverified",
+      "anomaly": "per-source rules in sources.yaml; excluded from ranking",
+      "patch_mismatch": "patches differ but patch_family equal → flagged with both patches",
+      "pick_rate": "pick_rate_basis 已由 A/B 定义（均为 players-per-board 份额百分比）；本轮共识不以 pick 排名，差异榜 delta 仅 avg_place/top4_rate/win_rate"
+    },
+    "tftlabs": "excluded (curated, no metrics)"
+  },
+  "weights": {
+    "_formula": "weight = tier_match × freshness × stability；tier_match 以 diamond_plus 为 1.0（最接近高分段），platinum_plus 0.9，emerald 0.75；freshness 24h=1.0,72h=0.95,5d=0.85,7d=0.8,patch=0.9,null=0.75；stability 按源内 sample 中位数：>=10000→1.0, >=1000→0.9, >=50→0.8, <50→0.7, null→0.75。tftlabs 权重 0（不参与）。",
+    "datatft": {
+      "tier_match": 0.75,
+      "freshness": 0.85,
+      "stability": 0.75,
+      "weight": 0.4781
+    },
+    "tactics": {
+      "tier_match": 1,
+      "freshness": 0.9,
+      "stability": 0.7,
+      "weight": 0.63
+    },
+    "opgg": {
+      "tier_match": 0.9,
+      "freshness": 0.95,
+      "stability": 1,
+      "weight": 0.855
+    },
+    "tftlabs": {
+      "tier_match": 0,
+      "freshness": 0,
+      "stability": 0,
+      "weight": 0
+    }
+  },
+  "ranking": [
+    {
+      "rank": 1,
+      "family_id": "F008",
+      "display_name": "艾希 · 主宰",
+      "consensus_score": 100,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": null,
+        "tactics": null,
+        "opgg": 100
+      },
+      "n_sources": 1,
+      "divergence_min_source": "opgg",
+      "divergence_max_source": "opgg",
+      "best_variant_id": "F008-V01",
+      "patches_by_source": {
+        "opgg": "19.1c"
+      },
+      "caliber_note": "opgg: global/platinum_plus/72h/ranked, sample=16562",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 2,
+      "family_id": "F018",
+      "display_name": "德莱文 · 花式射手",
+      "consensus_score": 97.1,
+      "divergence": 57.1,
+      "percentile_by_source": {
+        "datatft": 97.1,
+        "tactics": 100,
+        "opgg": 42.9
+      },
+      "n_sources": 3,
+      "divergence_min_source": "opgg",
+      "divergence_max_source": "tactics",
+      "best_variant_id": "F018-V02",
+      "patches_by_source": {
+        "datatft": "19.1c",
+        "tactics": "19.1d",
+        "opgg": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null | tactics: unspecified/diamond_plus/patch/ranked, sample=413 | opgg: global/platinum_plus/72h/ranked, sample=2871",
+      "flags": [
+        "patch_mismatch"
+      ]
+    },
+    {
+      "rank": 3,
+      "family_id": "F028",
+      "display_name": "烬 · 古典乐",
+      "consensus_score": 97.1,
+      "divergence": 23.6,
+      "percentile_by_source": {
+        "datatft": 73.5,
+        "tactics": null,
+        "opgg": 97.1
+      },
+      "n_sources": 2,
+      "divergence_min_source": "datatft",
+      "divergence_max_source": "opgg",
+      "best_variant_id": "F028-V02",
+      "patches_by_source": {
+        "datatft": "19.1c",
+        "opgg": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null | opgg: global/platinum_plus/72h/ranked, sample=96581",
+      "flags": []
+    },
+    {
+      "rank": 4,
+      "family_id": "F038",
+      "display_name": "凯尔 · 迅击鼓手",
+      "consensus_score": 94.3,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": null,
+        "tactics": null,
+        "opgg": 94.3
+      },
+      "n_sources": 1,
+      "divergence_min_source": "opgg",
+      "divergence_max_source": "opgg",
+      "best_variant_id": "F038-V01",
+      "patches_by_source": {
+        "opgg": "19.1c"
+      },
+      "caliber_note": "opgg: global/platinum_plus/72h/ranked, sample=49079",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 5,
+      "family_id": "F048",
+      "display_name": "妮蔻 · K/DA",
+      "consensus_score": 94.1,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": 94.1,
+        "tactics": null,
+        "opgg": null
+      },
+      "n_sources": 1,
+      "divergence_min_source": "datatft",
+      "divergence_max_source": "datatft",
+      "best_variant_id": "F048-V01",
+      "patches_by_source": {
+        "datatft": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 6,
+      "family_id": "F082",
+      "display_name": "吉格斯 · 高能流行",
+      "consensus_score": 91.4,
+      "divergence": 35.5,
+      "percentile_by_source": {
+        "datatft": 55.9,
+        "tactics": null,
+        "opgg": 91.4
+      },
+      "n_sources": 2,
+      "divergence_min_source": "datatft",
+      "divergence_max_source": "opgg",
+      "best_variant_id": "F082-V02",
+      "patches_by_source": {
+        "datatft": "19.1c",
+        "opgg": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null | opgg: global/platinum_plus/72h/ranked, sample=42191",
+      "flags": []
+    },
+    {
+      "rank": 7,
+      "family_id": "F050",
+      "display_name": "奇亚娜 · K/DA",
+      "consensus_score": 88.9,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": null,
+        "tactics": 88.9,
+        "opgg": null
+      },
+      "n_sources": 1,
+      "divergence_min_source": "tactics",
+      "divergence_max_source": "tactics",
+      "best_variant_id": "F050-V01",
+      "patches_by_source": {
+        "tactics": "19.1d"
+      },
+      "caliber_note": "tactics: unspecified/diamond_plus/patch/ranked, sample=1059",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 8,
+      "family_id": "F002",
+      "display_name": "阿狸 · 爵士乐",
+      "consensus_score": 88.2,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": 88.2,
+        "tactics": null,
+        "opgg": null
+      },
+      "n_sources": 1,
+      "divergence_min_source": "datatft",
+      "divergence_max_source": "datatft",
+      "best_variant_id": "F002-V01",
+      "patches_by_source": {
+        "datatft": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 9,
+      "family_id": "F068",
+      "display_name": "薇恩 · 主宰",
+      "consensus_score": 85.3,
+      "divergence": 13.5,
+      "percentile_by_source": {
+        "datatft": 85.3,
+        "tactics": 72.2,
+        "opgg": 85.7
+      },
+      "n_sources": 3,
+      "divergence_min_source": "tactics",
+      "divergence_max_source": "opgg",
+      "best_variant_id": "F068-V03",
+      "patches_by_source": {
+        "datatft": "19.1c",
+        "tactics": "19.1d",
+        "opgg": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null | tactics: unspecified/diamond_plus/patch/ranked, sample=2633 | opgg: global/platinum_plus/72h/ranked, sample=81082",
+      "flags": [
+        "patch_mismatch"
+      ]
+    },
+    {
+      "rank": 10,
+      "family_id": "F011",
+      "display_name": "阿萝拉 · 摇滚恶魔",
+      "consensus_score": 83.3,
+      "divergence": 3.9,
+      "percentile_by_source": {
+        "datatft": 79.4,
+        "tactics": 83.3,
+        "opgg": null
+      },
+      "n_sources": 2,
+      "divergence_min_source": "datatft",
+      "divergence_max_source": "tactics",
+      "best_variant_id": "F011-V02",
+      "patches_by_source": {
+        "datatft": "19.1c",
+        "tactics": "19.1d"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null | tactics: unspecified/diamond_plus/patch/ranked, sample=1257",
+      "flags": [
+        "patch_mismatch"
+      ]
+    },
+    {
+      "rank": 11,
+      "family_id": "F012",
+      "display_name": "巴德 · 法师",
+      "consensus_score": 82.9,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": null,
+        "tactics": null,
+        "opgg": 82.9
+      },
+      "n_sources": 1,
+      "divergence_min_source": "opgg",
+      "divergence_max_source": "opgg",
+      "best_variant_id": "F012-V01",
+      "patches_by_source": {
+        "opgg": "19.1c"
+      },
+      "caliber_note": "opgg: global/platinum_plus/72h/ranked, sample=3502",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 12,
+      "family_id": "F051",
+      "display_name": "奇亚娜 · 非主流",
+      "consensus_score": 80,
+      "divergence": 11.2,
+      "percentile_by_source": {
+        "datatft": 91.2,
+        "tactics": null,
+        "opgg": 80
+      },
+      "n_sources": 2,
+      "divergence_min_source": "opgg",
+      "divergence_max_source": "datatft",
+      "best_variant_id": "F051-V01",
+      "patches_by_source": {
+        "datatft": "19.1c",
+        "opgg": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null | opgg: global/platinum_plus/72h/ranked, sample=31305",
+      "flags": []
+    },
+    {
+      "rank": 13,
+      "family_id": "F031",
+      "display_name": "金克丝 · 爵士乐",
+      "consensus_score": 75.7,
+      "divergence": 12.5,
+      "percentile_by_source": {
+        "datatft": 63.2,
+        "tactics": null,
+        "opgg": 75.7
+      },
+      "n_sources": 2,
+      "divergence_min_source": "datatft",
+      "divergence_max_source": "opgg",
+      "best_variant_id": "F031-V02",
+      "patches_by_source": {
+        "datatft": "19.1c",
+        "opgg": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null | opgg: global/platinum_plus/72h/ranked, sample=30256",
+      "flags": []
+    },
+    {
+      "rank": 14,
+      "family_id": "F037",
+      "display_name": "凯尔 · 五杀乐队",
+      "consensus_score": 75.7,
+      "divergence": 12.5,
+      "percentile_by_source": {
+        "datatft": 63.2,
+        "tactics": null,
+        "opgg": 75.7
+      },
+      "n_sources": 2,
+      "divergence_min_source": "datatft",
+      "divergence_max_source": "opgg",
+      "best_variant_id": "F037-V02",
+      "patches_by_source": {
+        "datatft": "19.1c",
+        "opgg": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null | opgg: global/platinum_plus/72h/ranked, sample=23044",
+      "flags": []
+    },
+    {
+      "rank": 15,
+      "family_id": "F027",
+      "display_name": "贾克斯 · 护卫",
+      "consensus_score": 70,
+      "divergence": 24.4,
+      "percentile_by_source": {
+        "datatft": null,
+        "tactics": 94.4,
+        "opgg": 70
+      },
+      "n_sources": 2,
+      "divergence_min_source": "opgg",
+      "divergence_max_source": "tactics",
+      "best_variant_id": "F027-V02",
+      "patches_by_source": {
+        "tactics": "19.1d",
+        "opgg": "19.1c"
+      },
+      "caliber_note": "tactics: unspecified/diamond_plus/patch/ranked, sample=1247 | opgg: global/platinum_plus/72h/ranked, sample=32916",
+      "flags": [
+        "patch_mismatch"
+      ]
+    },
+    {
+      "rank": 16,
+      "family_id": "F010",
+      "display_name": "阿萝拉 · 法师",
+      "consensus_score": 70,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": null,
+        "tactics": null,
+        "opgg": 70
+      },
+      "n_sources": 1,
+      "divergence_min_source": "opgg",
+      "divergence_max_source": "opgg",
+      "best_variant_id": "F010-V01",
+      "patches_by_source": {
+        "opgg": "19.1c"
+      },
+      "caliber_note": "opgg: global/platinum_plus/72h/ranked, sample=30605",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 17,
+      "family_id": "F040",
+      "display_name": "凯南 · 护卫",
+      "consensus_score": 69.1,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": 69.1,
+        "tactics": null,
+        "opgg": null
+      },
+      "n_sources": 1,
+      "divergence_min_source": "datatft",
+      "divergence_max_source": "datatft",
+      "best_variant_id": "F040-V01",
+      "patches_by_source": {
+        "datatft": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 18,
+      "family_id": "F067",
+      "display_name": "薇恩 · 摇滚恶魔",
+      "consensus_score": 69.1,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": 69.1,
+        "tactics": null,
+        "opgg": null
+      },
+      "n_sources": 1,
+      "divergence_min_source": "datatft",
+      "divergence_max_source": "datatft",
+      "best_variant_id": "F067-V01",
+      "patches_by_source": {
+        "datatft": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 19,
+      "family_id": "F069",
+      "display_name": "佛耶戈 · 舞者",
+      "consensus_score": 66.7,
+      "divergence": 29.8,
+      "percentile_by_source": {
+        "datatft": 58.8,
+        "tactics": 66.7,
+        "opgg": 88.6
+      },
+      "n_sources": 3,
+      "divergence_min_source": "datatft",
+      "divergence_max_source": "opgg",
+      "best_variant_id": "F069-V03",
+      "patches_by_source": {
+        "datatft": "19.1c",
+        "tactics": "19.1d",
+        "opgg": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null | tactics: unspecified/diamond_plus/patch/ranked, sample=245 | opgg: global/platinum_plus/72h/ranked, sample=15579",
+      "flags": [
+        "patch_mismatch"
+      ]
+    },
+    {
+      "rank": 20,
+      "family_id": "F001",
+      "display_name": "阿狸 · 编舞师",
+      "consensus_score": 65.7,
+      "divergence": 10.8,
+      "percentile_by_source": {
+        "datatft": 76.5,
+        "tactics": null,
+        "opgg": 65.7
+      },
+      "n_sources": 2,
+      "divergence_min_source": "opgg",
+      "divergence_max_source": "datatft",
+      "best_variant_id": "F001-V01",
+      "patches_by_source": {
+        "datatft": "19.1c",
+        "opgg": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null | opgg: global/platinum_plus/72h/ranked, sample=76242",
+      "flags": []
+    },
+    {
+      "rank": 21,
+      "family_id": "F046",
+      "display_name": "玛尔扎哈 · 天才",
+      "consensus_score": 61.4,
+      "divergence": 54.3,
+      "percentile_by_source": {
+        "datatft": 23.5,
+        "tactics": 77.8,
+        "opgg": 61.4
+      },
+      "n_sources": 3,
+      "divergence_min_source": "datatft",
+      "divergence_max_source": "tactics",
+      "best_variant_id": "F046-V02",
+      "patches_by_source": {
+        "datatft": "19.1c",
+        "tactics": "19.1d",
+        "opgg": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null | tactics: unspecified/diamond_plus/patch/ranked, sample=202 | opgg: global/platinum_plus/72h/ranked, sample=13179",
+      "flags": [
+        "patch_mismatch"
+      ]
+    },
+    {
+      "rank": 22,
+      "family_id": "F015",
+      "display_name": "德莱文 · 主宰",
+      "consensus_score": 61.4,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": null,
+        "tactics": null,
+        "opgg": 61.4
+      },
+      "n_sources": 1,
+      "divergence_min_source": "opgg",
+      "divergence_max_source": "opgg",
+      "best_variant_id": "F015-V01",
+      "patches_by_source": {
+        "opgg": "19.1c"
+      },
+      "caliber_note": "opgg: global/platinum_plus/72h/ranked, sample=3757",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 23,
+      "family_id": "F009",
+      "display_name": "艾希 · 海之歌",
+      "consensus_score": 61.1,
+      "divergence": 58.2,
+      "percentile_by_source": {
+        "datatft": 2.9,
+        "tactics": 61.1,
+        "opgg": null
+      },
+      "n_sources": 2,
+      "divergence_min_source": "datatft",
+      "divergence_max_source": "tactics",
+      "best_variant_id": "F009-V02",
+      "patches_by_source": {
+        "datatft": "19.1c",
+        "tactics": "19.1d"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null | tactics: unspecified/diamond_plus/patch/ranked, sample=467",
+      "flags": [
+        "patch_mismatch"
+      ]
+    },
+    {
+      "rank": 24,
+      "family_id": "F013",
+      "display_name": "巴德 · 爵士乐",
+      "consensus_score": 55.6,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": null,
+        "tactics": 55.6,
+        "opgg": null
+      },
+      "n_sources": 1,
+      "divergence_min_source": "tactics",
+      "divergence_max_source": "tactics",
+      "best_variant_id": "F013-V01",
+      "patches_by_source": {
+        "tactics": "19.1d"
+      },
+      "caliber_note": "tactics: unspecified/diamond_plus/patch/ranked, sample=155",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 25,
+      "family_id": "F023",
+      "display_name": "格雷福斯 · 海之歌",
+      "consensus_score": 54.3,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": null,
+        "tactics": null,
+        "opgg": 54.3
+      },
+      "n_sources": 1,
+      "divergence_min_source": "opgg",
+      "divergence_max_source": "opgg",
+      "best_variant_id": "F023-V02",
+      "patches_by_source": {
+        "opgg": "19.1c"
+      },
+      "caliber_note": "opgg: global/platinum_plus/72h/ranked, sample=16452",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 26,
+      "family_id": "F017",
+      "display_name": "德莱文 · 五杀乐队",
+      "consensus_score": 51.5,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": 51.5,
+        "tactics": null,
+        "opgg": null
+      },
+      "n_sources": 1,
+      "divergence_min_source": "datatft",
+      "divergence_max_source": "datatft",
+      "best_variant_id": "F017-V01",
+      "patches_by_source": {
+        "datatft": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 27,
+      "family_id": "F053",
+      "display_name": "烈娜塔·戈拉斯克 · 护卫",
+      "consensus_score": 51.5,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": 51.5,
+        "tactics": null,
+        "opgg": null
+      },
+      "n_sources": 1,
+      "divergence_min_source": "datatft",
+      "divergence_max_source": "datatft",
+      "best_variant_id": "F053-V01",
+      "patches_by_source": {
+        "datatft": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 28,
+      "family_id": "F058",
+      "display_name": "萨勒芬妮 · K/DA",
+      "consensus_score": 51.4,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": null,
+        "tactics": null,
+        "opgg": 51.4
+      },
+      "n_sources": 1,
+      "divergence_min_source": "opgg",
+      "divergence_max_source": "opgg",
+      "best_variant_id": "F058-V01",
+      "patches_by_source": {
+        "opgg": "19.1c"
+      },
+      "caliber_note": "opgg: global/platinum_plus/72h/ranked, sample=37008",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 29,
+      "family_id": "F055",
+      "display_name": "雷克顿 · 海之歌",
+      "consensus_score": 50,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": null,
+        "tactics": 50,
+        "opgg": null
+      },
+      "n_sources": 1,
+      "divergence_min_source": "tactics",
+      "divergence_max_source": "tactics",
+      "best_variant_id": "F055-V01",
+      "patches_by_source": {
+        "tactics": "19.1d"
+      },
+      "caliber_note": "tactics: unspecified/diamond_plus/patch/ranked, sample=90",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 30,
+      "family_id": "F014",
+      "display_name": "德莱文 · 大触打击乐",
+      "consensus_score": 45.7,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": null,
+        "tactics": null,
+        "opgg": 45.7
+      },
+      "n_sources": 1,
+      "divergence_min_source": "opgg",
+      "divergence_max_source": "opgg",
+      "best_variant_id": "F014-V01",
+      "patches_by_source": {
+        "opgg": "19.1c"
+      },
+      "caliber_note": "opgg: global/platinum_plus/72h/ranked, sample=11445",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 31,
+      "family_id": "F071",
+      "display_name": "霞 · 国风",
+      "consensus_score": 45.6,
+      "divergence": 20.8,
+      "percentile_by_source": {
+        "datatft": 45.6,
+        "tactics": 27.8,
+        "opgg": 48.6
+      },
+      "n_sources": 3,
+      "divergence_min_source": "tactics",
+      "divergence_max_source": "opgg",
+      "best_variant_id": "F071-V03",
+      "patches_by_source": {
+        "datatft": "19.1c",
+        "tactics": "19.1d",
+        "opgg": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null | tactics: unspecified/diamond_plus/patch/ranked, sample=282 | opgg: global/platinum_plus/72h/ranked, sample=22551",
+      "flags": [
+        "patch_mismatch"
+      ]
+    },
+    {
+      "rank": 32,
+      "family_id": "F005",
+      "display_name": "安妮 · 离子火花",
+      "consensus_score": 45.6,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": 45.6,
+        "tactics": null,
+        "opgg": null
+      },
+      "n_sources": 1,
+      "divergence_min_source": "datatft",
+      "divergence_max_source": "datatft",
+      "best_variant_id": "F005-V01",
+      "patches_by_source": {
+        "datatft": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 33,
+      "family_id": "F004",
+      "display_name": "拉露恩 · 心之钢",
+      "consensus_score": 41.2,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": 41.2,
+        "tactics": null,
+        "opgg": null
+      },
+      "n_sources": 1,
+      "divergence_min_source": "datatft",
+      "divergence_max_source": "datatft",
+      "best_variant_id": "F004-V01",
+      "patches_by_source": {
+        "datatft": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 34,
+      "family_id": "F035",
+      "display_name": "凯尔 · 摇滚恶魔",
+      "consensus_score": 38.9,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": null,
+        "tactics": 38.9,
+        "opgg": null
+      },
+      "n_sources": 1,
+      "divergence_min_source": "tactics",
+      "divergence_max_source": "tactics",
+      "best_variant_id": "F035-V01",
+      "patches_by_source": {
+        "tactics": "19.1d"
+      },
+      "caliber_note": "tactics: unspecified/diamond_plus/patch/ranked, sample=1411",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 35,
+      "family_id": "F022",
+      "display_name": "格雷福斯 · 主宰",
+      "consensus_score": 38.6,
+      "divergence": 43.8,
+      "percentile_by_source": {
+        "datatft": 82.4,
+        "tactics": null,
+        "opgg": 38.6
+      },
+      "n_sources": 2,
+      "divergence_min_source": "opgg",
+      "divergence_max_source": "datatft",
+      "best_variant_id": "F022-V01",
+      "patches_by_source": {
+        "datatft": "19.1c",
+        "opgg": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null | opgg: global/platinum_plus/72h/ranked, sample=2963",
+      "flags": []
+    },
+    {
+      "rank": 36,
+      "family_id": "F077",
+      "display_name": "悠米 · 主宰",
+      "consensus_score": 38.6,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": null,
+        "tactics": null,
+        "opgg": 38.6
+      },
+      "n_sources": 1,
+      "divergence_min_source": "opgg",
+      "divergence_max_source": "opgg",
+      "best_variant_id": "F077-V02",
+      "patches_by_source": {
+        "opgg": "19.1c"
+      },
+      "caliber_note": "opgg: global/platinum_plus/72h/ranked, sample=1540",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 37,
+      "family_id": "F032",
+      "display_name": "卡莎 · K/DA",
+      "consensus_score": 38.2,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": 38.2,
+        "tactics": null,
+        "opgg": null
+      },
+      "n_sources": 1,
+      "divergence_min_source": "datatft",
+      "divergence_max_source": "datatft",
+      "best_variant_id": "F032-V01",
+      "patches_by_source": {
+        "datatft": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 38,
+      "family_id": "F016",
+      "display_name": "德莱文 · K/DA",
+      "consensus_score": 34.3,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": null,
+        "tactics": null,
+        "opgg": 34.3
+      },
+      "n_sources": 1,
+      "divergence_min_source": "opgg",
+      "divergence_max_source": "opgg",
+      "best_variant_id": "F016-V01",
+      "patches_by_source": {
+        "opgg": "19.1c"
+      },
+      "caliber_note": "opgg: global/platinum_plus/72h/ranked, sample=2713",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 39,
+      "family_id": "F049",
+      "display_name": "奥拉夫 · 主宰",
+      "consensus_score": 33.8,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": 33.8,
+        "tactics": null,
+        "opgg": null
+      },
+      "n_sources": 1,
+      "divergence_min_source": "datatft",
+      "divergence_max_source": "datatft",
+      "best_variant_id": "F049-V01",
+      "patches_by_source": {
+        "datatft": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 40,
+      "family_id": "F054",
+      "display_name": "雷克顿 · 主唱",
+      "consensus_score": 33.8,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": 33.8,
+        "tactics": null,
+        "opgg": null
+      },
+      "n_sources": 1,
+      "divergence_min_source": "datatft",
+      "divergence_max_source": "datatft",
+      "best_variant_id": "F054-V01",
+      "patches_by_source": {
+        "datatft": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 41,
+      "family_id": "F041",
+      "display_name": "可酷伯 · 高能流行",
+      "consensus_score": 33.3,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": null,
+        "tactics": 33.3,
+        "opgg": null
+      },
+      "n_sources": 1,
+      "divergence_min_source": "tactics",
+      "divergence_max_source": "tactics",
+      "best_variant_id": "F041-V01",
+      "patches_by_source": {
+        "tactics": "19.1d"
+      },
+      "caliber_note": "tactics: unspecified/diamond_plus/patch/ranked, sample=526",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 42,
+      "family_id": "F033",
+      "display_name": "卡尔萨斯 · 主宰",
+      "consensus_score": 30,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": null,
+        "tactics": null,
+        "opgg": 30
+      },
+      "n_sources": 1,
+      "divergence_min_source": "opgg",
+      "divergence_max_source": "opgg",
+      "best_variant_id": "F033-V02",
+      "patches_by_source": {
+        "opgg": "19.1c"
+      },
+      "caliber_note": "opgg: global/platinum_plus/72h/ranked, sample=2901",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 43,
+      "family_id": "F030",
+      "display_name": "金克丝 · 离子火花",
+      "consensus_score": 27.9,
+      "divergence": 51.5,
+      "percentile_by_source": {
+        "datatft": 27.9,
+        "tactics": 5.6,
+        "opgg": 57.1
+      },
+      "n_sources": 3,
+      "divergence_min_source": "tactics",
+      "divergence_max_source": "opgg",
+      "best_variant_id": "F030-V03",
+      "patches_by_source": {
+        "datatft": "19.1c",
+        "tactics": "19.1d",
+        "opgg": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null | tactics: unspecified/diamond_plus/patch/ranked, sample=1173 | opgg: global/platinum_plus/72h/ranked, sample=26526",
+      "flags": [
+        "patch_mismatch"
+      ]
+    },
+    {
+      "rank": 44,
+      "family_id": "F026",
+      "display_name": "俄洛伊 · 花式射手",
+      "consensus_score": 27.9,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": 27.9,
+        "tactics": null,
+        "opgg": null
+      },
+      "n_sources": 1,
+      "divergence_min_source": "datatft",
+      "divergence_max_source": "datatft",
+      "best_variant_id": "F026-V01",
+      "patches_by_source": {
+        "datatft": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 45,
+      "family_id": "F080",
+      "display_name": "泽丽 · 爵士乐",
+      "consensus_score": 24.3,
+      "divergence": 75.7,
+      "percentile_by_source": {
+        "datatft": 100,
+        "tactics": null,
+        "opgg": 24.3
+      },
+      "n_sources": 2,
+      "divergence_min_source": "opgg",
+      "divergence_max_source": "datatft",
+      "best_variant_id": "F080-V01",
+      "patches_by_source": {
+        "datatft": "19.1c",
+        "opgg": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null | opgg: global/platinum_plus/72h/ranked, sample=2899",
+      "flags": []
+    },
+    {
+      "rank": 46,
+      "family_id": "F081",
+      "display_name": "泽丽 · 迅击鼓手",
+      "consensus_score": 24.3,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": null,
+        "tactics": null,
+        "opgg": 24.3
+      },
+      "n_sources": 1,
+      "divergence_min_source": "opgg",
+      "divergence_max_source": "opgg",
+      "best_variant_id": "F081-V01",
+      "patches_by_source": {
+        "opgg": "19.1c"
+      },
+      "caliber_note": "opgg: global/platinum_plus/72h/ranked, sample=38915",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 47,
+      "family_id": "F036",
+      "display_name": "凯尔 · 爵士乐",
+      "consensus_score": 20.6,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": 20.6,
+        "tactics": null,
+        "opgg": null
+      },
+      "n_sources": 1,
+      "divergence_min_source": "datatft",
+      "divergence_max_source": "datatft",
+      "best_variant_id": "F036-V01",
+      "patches_by_source": {
+        "datatft": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 48,
+      "family_id": "F024",
+      "display_name": "格雷福斯 · 非主流",
+      "consensus_score": 20,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": null,
+        "tactics": null,
+        "opgg": 20
+      },
+      "n_sources": 1,
+      "divergence_min_source": "opgg",
+      "divergence_max_source": "opgg",
+      "best_variant_id": "F024-V01",
+      "patches_by_source": {
+        "opgg": "19.1c"
+      },
+      "caliber_note": "opgg: global/platinum_plus/72h/ranked, sample=2024",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 49,
+      "family_id": "F072",
+      "display_name": "亚索 · 真实伤害",
+      "consensus_score": 17.6,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": 17.6,
+        "tactics": null,
+        "opgg": null
+      },
+      "n_sources": 1,
+      "divergence_min_source": "datatft",
+      "divergence_max_source": "datatft",
+      "best_variant_id": "F072-V01",
+      "patches_by_source": {
+        "datatft": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 50,
+      "family_id": "F020",
+      "display_name": "伊泽瑞尔 · 安可",
+      "consensus_score": 17.1,
+      "divergence": 3.9,
+      "percentile_by_source": {
+        "datatft": 13.2,
+        "tactics": null,
+        "opgg": 17.1
+      },
+      "n_sources": 2,
+      "divergence_min_source": "datatft",
+      "divergence_max_source": "opgg",
+      "best_variant_id": "F020-V02",
+      "patches_by_source": {
+        "datatft": "19.1c",
+        "opgg": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null | opgg: global/platinum_plus/72h/ranked, sample=2450",
+      "flags": []
+    },
+    {
+      "rank": 51,
+      "family_id": "F064",
+      "display_name": "锤石 · 古典乐",
+      "consensus_score": 16.7,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": null,
+        "tactics": 16.7,
+        "opgg": null
+      },
+      "n_sources": 1,
+      "divergence_min_source": "tactics",
+      "divergence_max_source": "tactics",
+      "best_variant_id": "F064-V01",
+      "patches_by_source": {
+        "tactics": "19.1d"
+      },
+      "caliber_note": "tactics: unspecified/diamond_plus/patch/ranked, sample=1585",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 52,
+      "family_id": "F057",
+      "display_name": "赛娜 · 真实伤害",
+      "consensus_score": 14.3,
+      "divergence": 7.9,
+      "percentile_by_source": {
+        "datatft": null,
+        "tactics": 22.2,
+        "opgg": 14.3
+      },
+      "n_sources": 2,
+      "divergence_min_source": "opgg",
+      "divergence_max_source": "tactics",
+      "best_variant_id": "F057-V01",
+      "patches_by_source": {
+        "tactics": "19.1d",
+        "opgg": "19.1c"
+      },
+      "caliber_note": "tactics: unspecified/diamond_plus/patch/ranked, sample=260 | opgg: global/platinum_plus/72h/ranked, sample=8440",
+      "flags": [
+        "patch_mismatch"
+      ]
+    },
+    {
+      "rank": 53,
+      "family_id": "F059",
+      "display_name": "瑟提 · 心之钢",
+      "consensus_score": 13.2,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": 13.2,
+        "tactics": null,
+        "opgg": null
+      },
+      "n_sources": 1,
+      "divergence_min_source": "datatft",
+      "divergence_max_source": "datatft",
+      "best_variant_id": "F059-V01",
+      "patches_by_source": {
+        "datatft": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 54,
+      "family_id": "F066",
+      "display_name": "薇恩 · 法师",
+      "consensus_score": 11.4,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": null,
+        "tactics": null,
+        "opgg": 11.4
+      },
+      "n_sources": 1,
+      "divergence_min_source": "opgg",
+      "divergence_max_source": "opgg",
+      "best_variant_id": "F066-V01",
+      "patches_by_source": {
+        "opgg": "19.1c"
+      },
+      "caliber_note": "opgg: global/platinum_plus/72h/ranked, sample=4514",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 55,
+      "family_id": "F079",
+      "display_name": "扎克 · 海之歌",
+      "consensus_score": 11.1,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": null,
+        "tactics": 11.1,
+        "opgg": null
+      },
+      "n_sources": 1,
+      "divergence_min_source": "tactics",
+      "divergence_max_source": "tactics",
+      "best_variant_id": "F079-V01",
+      "patches_by_source": {
+        "tactics": "19.1d"
+      },
+      "caliber_note": "tactics: unspecified/diamond_plus/patch/ranked, sample=330",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 56,
+      "family_id": "F034",
+      "display_name": "卡特琳娜 · 古典乐",
+      "consensus_score": 8.8,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": 8.8,
+        "tactics": null,
+        "opgg": null
+      },
+      "n_sources": 1,
+      "divergence_min_source": "datatft",
+      "divergence_max_source": "datatft",
+      "best_variant_id": "F034-V01",
+      "patches_by_source": {
+        "datatft": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 57,
+      "family_id": "F007",
+      "display_name": "厄斐琉斯 · 心之钢",
+      "consensus_score": 8.6,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": null,
+        "tactics": null,
+        "opgg": 8.6
+      },
+      "n_sources": 1,
+      "divergence_min_source": "opgg",
+      "divergence_max_source": "opgg",
+      "best_variant_id": "F007-V01",
+      "patches_by_source": {
+        "opgg": "19.1c"
+      },
+      "caliber_note": "opgg: global/platinum_plus/72h/ranked, sample=12314",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 58,
+      "family_id": "F019",
+      "display_name": "伊莉丝 · 主唱",
+      "consensus_score": 5.9,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": 5.9,
+        "tactics": null,
+        "opgg": null
+      },
+      "n_sources": 1,
+      "divergence_min_source": "datatft",
+      "divergence_max_source": "datatft",
+      "best_variant_id": "F019-V01",
+      "patches_by_source": {
+        "datatft": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 59,
+      "family_id": "F070",
+      "display_name": "霞 · 安可",
+      "consensus_score": 5.7,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": null,
+        "tactics": null,
+        "opgg": 5.7
+      },
+      "n_sources": 1,
+      "divergence_min_source": "opgg",
+      "divergence_max_source": "opgg",
+      "best_variant_id": "F070-V01",
+      "patches_by_source": {
+        "opgg": "19.1c"
+      },
+      "caliber_note": "opgg: global/platinum_plus/72h/ranked, sample=1588",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 60,
+      "family_id": "F056",
+      "display_name": "莎弥拉 · 花式射手",
+      "consensus_score": 2.9,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": null,
+        "tactics": null,
+        "opgg": 2.9
+      },
+      "n_sources": 1,
+      "divergence_min_source": "opgg",
+      "divergence_max_source": "opgg",
+      "best_variant_id": "F056-V01",
+      "patches_by_source": {
+        "opgg": "19.1c"
+      },
+      "caliber_note": "opgg: global/platinum_plus/72h/ranked, sample=2358",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 61,
+      "family_id": "F003",
+      "display_name": "阿狸 · K/DA",
+      "consensus_score": 0,
+      "divergence": 44.4,
+      "percentile_by_source": {
+        "datatft": null,
+        "tactics": 44.4,
+        "opgg": 0
+      },
+      "n_sources": 2,
+      "divergence_min_source": "opgg",
+      "divergence_max_source": "tactics",
+      "best_variant_id": "F003-V01",
+      "patches_by_source": {
+        "tactics": "19.1d",
+        "opgg": "19.1c"
+      },
+      "caliber_note": "tactics: unspecified/diamond_plus/patch/ranked, sample=2062 | opgg: global/platinum_plus/72h/ranked, sample=2436",
+      "flags": [
+        "patch_mismatch"
+      ]
+    },
+    {
+      "rank": 62,
+      "family_id": "F042",
+      "display_name": "莉莉娅 · K/DA",
+      "consensus_score": 0,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": 0,
+        "tactics": null,
+        "opgg": null
+      },
+      "n_sources": 1,
+      "divergence_min_source": "datatft",
+      "divergence_max_source": "datatft",
+      "best_variant_id": "F042-V01",
+      "patches_by_source": {
+        "datatft": "19.1c"
+      },
+      "caliber_note": "datatft: cn/emerald/5d/ranked, sample=null",
+      "flags": [
+        "single_source"
+      ]
+    },
+    {
+      "rank": 63,
+      "family_id": "F073",
+      "display_name": "永恩 · 心之钢",
+      "consensus_score": 0,
+      "divergence": 0,
+      "percentile_by_source": {
+        "datatft": null,
+        "tactics": 0,
+        "opgg": null
+      },
+      "n_sources": 1,
+      "divergence_min_source": "tactics",
+      "divergence_max_source": "tactics",
+      "best_variant_id": "F073-V01",
+      "patches_by_source": {
+        "tactics": "19.1d"
+      },
+      "caliber_note": "tactics: unspecified/diamond_plus/patch/ranked, sample=232",
+      "flags": [
+        "single_source"
+      ]
+    }
+  ],
+  "excluded_low_sample": [
+    {
+      "family_id": "F005",
+      "display_name": "安妮 · 离子火花",
+      "source": "tactics",
+      "variant_id": "F005-V02",
+      "source_comp_name": "Ionic Spark Annie & Tibbers",
+      "sample_size": 47,
+      "pick_rate": 0.171,
+      "avg_place": 5.18,
+      "reason": "low_sample",
+      "level": "variant",
+      "family_included": true
+    },
+    {
+      "family_id": "F006",
+      "display_name": "厄斐琉斯 · 护卫",
+      "source": "tactics",
+      "variant_id": "F006-V01",
+      "source_comp_name": "Bodyguard Aphelios & Alune",
+      "sample_size": 3,
+      "pick_rate": 0.011,
+      "avg_place": 6.62,
+      "reason": "low_sample",
+      "level": "variant",
+      "family_included": false
+    },
+    {
+      "family_id": "F017",
+      "display_name": "德莱文 · 五杀乐队",
+      "source": "tactics",
+      "variant_id": "F017-V02",
+      "source_comp_name": "Pentakill Draven & Braum",
+      "sample_size": 49,
+      "pick_rate": 0.179,
+      "avg_place": 4.29,
+      "reason": "low_sample",
+      "level": "variant",
+      "family_included": true
+    },
+    {
+      "family_id": "F021",
+      "display_name": "伊泽瑞尔 · 心之钢",
+      "source": "tactics",
+      "variant_id": "F021-V01",
+      "source_comp_name": "Heartsteel Ezreal & Illaoi",
+      "sample_size": 24,
+      "pick_rate": 0.087,
+      "avg_place": 5.26,
+      "reason": "low_sample",
+      "level": "variant",
+      "family_included": false
+    },
+    {
+      "family_id": "F023",
+      "display_name": "格雷福斯 · 海之歌",
+      "source": "tactics",
+      "variant_id": "F023-V01",
+      "source_comp_name": "Beach Pop Graves",
+      "sample_size": 3,
+      "pick_rate": 0.011,
+      "avg_place": 2.33,
+      "reason": "low_sample",
+      "level": "variant",
+      "family_included": true
+    },
+    {
+      "family_id": "F025",
+      "display_name": "俄洛伊 · 天才",
+      "source": "tactics",
+      "variant_id": "F025-V01",
+      "source_comp_name": "Prodigy Illaoi & Malzahar",
+      "sample_size": 46,
+      "pick_rate": 0.168,
+      "avg_place": 5.46,
+      "reason": "low_sample",
+      "level": "variant",
+      "family_included": false
+    },
+    {
+      "family_id": "F026",
+      "display_name": "俄洛伊 · 花式射手",
+      "source": "tactics",
+      "variant_id": "F026-V02",
+      "source_comp_name": "Trickshot Illaoi & Samira",
+      "sample_size": 39,
+      "pick_rate": 0.142,
+      "avg_place": 5.54,
+      "reason": "low_sample",
+      "level": "variant",
+      "family_included": true
+    },
+    {
+      "family_id": "F027",
+      "display_name": "贾克斯 · 护卫",
+      "source": "datatft",
+      "variant_id": "F027-V01",
+      "source_comp_name": "贾克斯 璐璐",
+      "sample_size": null,
+      "pick_rate": 0,
+      "avg_place": 4.71,
+      "reason": "low_sample",
+      "level": "variant",
+      "family_included": true
+    },
+    {
+      "family_id": "F033",
+      "display_name": "卡尔萨斯 · 主宰",
+      "source": "tactics",
+      "variant_id": "F033-V01",
+      "source_comp_name": "Juggernaut Karthus & Annie",
+      "sample_size": 48,
+      "pick_rate": 0.175,
+      "avg_place": 4.92,
+      "reason": "low_sample",
+      "level": "variant",
+      "family_included": true
+    },
+    {
+      "family_id": "F039",
+      "display_name": "凯隐 · 心之钢",
+      "source": "tactics",
+      "variant_id": "F039-V01",
+      "source_comp_name": "Heartsteel Kayn & Katarina",
+      "sample_size": 4,
+      "pick_rate": 0.015,
+      "avg_place": 4.1,
+      "reason": "low_sample",
+      "level": "variant",
+      "family_included": false
+    },
+    {
+      "family_id": "F045",
+      "display_name": "卢锡安 · 爵士乐",
+      "source": "datatft",
+      "variant_id": "F045-V01",
+      "source_comp_name": "爵士专属卢锡安",
+      "sample_size": null,
+      "pick_rate": 0,
+      "avg_place": 5.16,
+      "reason": "low_sample",
+      "level": "variant",
+      "family_included": false
+    },
+    {
+      "family_id": "F046",
+      "display_name": "玛尔扎哈 · 天才",
+      "source": "tactics",
+      "variant_id": "F046-V03",
+      "source_comp_name": "Prodigy Malzahar & Lux",
+      "sample_size": 4,
+      "pick_rate": 0.015,
+      "avg_place": 4.71,
+      "reason": "low_sample",
+      "level": "variant",
+      "family_included": true
+    },
+    {
+      "family_id": "F049",
+      "display_name": "奥拉夫 · 主宰",
+      "source": "tactics",
+      "variant_id": "F049-V02",
+      "source_comp_name": "Juggernaut Olaf & Zac",
+      "sample_size": 18,
+      "pick_rate": 0.066,
+      "avg_place": 4.39,
+      "reason": "low_sample",
+      "level": "variant",
+      "family_included": true
+    },
+    {
+      "family_id": "F049",
+      "display_name": "奥拉夫 · 主宰",
+      "source": "tactics",
+      "variant_id": "F049-V03",
+      "source_comp_name": "Juggernaut Olaf & Karthus",
+      "sample_size": 6,
+      "pick_rate": 0.022,
+      "avg_place": 5.6,
+      "reason": "low_sample",
+      "level": "variant",
+      "family_included": true
+    },
+    {
+      "family_id": "F052",
+      "display_name": "奇亚娜 · 真实伤害",
+      "source": "tactics",
+      "variant_id": "F052-V01",
+      "source_comp_name": "True Damage Qiyana & Evelynn",
+      "sample_size": 12,
+      "pick_rate": 0.044,
+      "avg_place": 5.58,
+      "reason": "low_sample",
+      "level": "variant",
+      "family_included": false
+    },
+    {
+      "family_id": "F052",
+      "display_name": "奇亚娜 · 真实伤害",
+      "source": "tactics",
+      "variant_id": "F052-V02",
+      "source_comp_name": "True Damage Qiyana & Samira",
+      "sample_size": 3,
+      "pick_rate": 0.011,
+      "avg_place": 5.14,
+      "reason": "low_sample",
+      "level": "variant",
+      "family_included": false
+    },
+    {
+      "family_id": "F060",
+      "display_name": "希瓦娜 · 音乐制作人",
+      "source": "tactics",
+      "variant_id": "F060-V01",
+      "source_comp_name": "Hitmaker Shyvana & Xayah",
+      "sample_size": 2,
+      "pick_rate": 0.007,
+      "avg_place": 8,
+      "reason": "low_sample",
+      "level": "variant",
+      "family_included": false
+    },
+    {
+      "family_id": "F063",
+      "display_name": "斯维因 · 大触打击乐",
+      "source": "tactics",
+      "variant_id": "F063-V01",
+      "source_comp_name": "Illbeats Swain & Kai'Sa",
+      "sample_size": 2,
+      "pick_rate": 0.007,
+      "avg_place": 6.5,
+      "reason": "low_sample",
+      "level": "variant",
+      "family_included": false
+    },
+    {
+      "family_id": "F072",
+      "display_name": "亚索 · 真实伤害",
+      "source": "tactics",
+      "variant_id": "F072-V02",
+      "source_comp_name": "True Damage Yasuo & Yone",
+      "sample_size": 13,
+      "pick_rate": 0.047,
+      "avg_place": 6.09,
+      "reason": "low_sample",
+      "level": "variant",
+      "family_included": true
+    },
+    {
+      "family_id": "F074",
+      "display_name": "永恩 · 舞者",
+      "source": "tactics",
+      "variant_id": "F074-V01",
+      "source_comp_name": "Slayer Yone & Yasuo",
+      "sample_size": 5,
+      "pick_rate": 0.018,
+      "avg_place": 6,
+      "reason": "low_sample",
+      "level": "variant",
+      "family_included": false
+    },
+    {
+      "family_id": "F077",
+      "display_name": "悠米 · 主宰",
+      "source": "tactics",
+      "variant_id": "F077-V01",
+      "source_comp_name": "Juggernaut Yuumi & Zac",
+      "sample_size": 17,
+      "pick_rate": 0.062,
+      "avg_place": 5.46,
+      "reason": "low_sample",
+      "level": "variant",
+      "family_included": true
+    },
+    {
+      "family_id": "F079",
+      "display_name": "扎克 · 海之歌",
+      "source": "tactics",
+      "variant_id": "F079-V02",
+      "source_comp_name": "Beach Pop Zac & Zoe",
+      "sample_size": 2,
+      "pick_rate": 0.007,
+      "avg_place": 5.24,
+      "reason": "low_sample",
+      "level": "variant",
+      "family_included": true
+    }
+  ],
+  "excluded_anomaly": [
+    {
+      "family_id": "F061",
+      "display_name": "娑娜 · 合奏",
+      "source": "datatft",
+      "variant_id": "F061-V01",
+      "source_comp_name": "合奏十七 娑娜",
+      "sample_size": null,
+      "pick_rate": 0.875,
+      "avg_place": 2.96,
+      "reason": "anomaly",
+      "level": "variant",
+      "family_included": false
+    }
+  ],
+  "excluded_no_metrics": [
+    {
+      "family_id": "F029",
+      "display_name": "金克丝 · 主唱",
+      "sources": [
+        "tftlabs"
+      ],
+      "variant_count": 1,
+      "reason": "仅策展源收录，无率值，不参与共识排名",
+      "reason_code": "curated_only_no_metrics",
+      "level": "family"
+    },
+    {
+      "family_id": "F043",
+      "display_name": "洛克 · 摇滚恶魔",
+      "sources": [
+        "tftlabs"
+      ],
+      "variant_count": 1,
+      "reason": "仅策展源收录，无率值，不参与共识排名",
+      "reason_code": "curated_only_no_metrics",
+      "level": "family"
+    },
+    {
+      "family_id": "F044",
+      "display_name": "卢锡安 · 主唱",
+      "sources": [
+        "tftlabs"
+      ],
+      "variant_count": 1,
+      "reason": "仅策展源收录，无率值，不参与共识排名",
+      "reason_code": "curated_only_no_metrics",
+      "level": "family"
+    },
+    {
+      "family_id": "F047",
+      "display_name": "厄运小姐 · 真实伤害",
+      "sources": [
+        "tftlabs"
+      ],
+      "variant_count": 1,
+      "reason": "仅策展源收录，无率值，不参与共识排名",
+      "reason_code": "curated_only_no_metrics",
+      "level": "family"
+    },
+    {
+      "family_id": "F062",
+      "display_name": "娑娜 · 爵士乐",
+      "sources": [
+        "tftlabs"
+      ],
+      "variant_count": 1,
+      "reason": "仅策展源收录，无率值，不参与共识排名",
+      "reason_code": "curated_only_no_metrics",
+      "level": "family"
+    },
+    {
+      "family_id": "F065",
+      "display_name": "崔斯特 · 花式射手",
+      "sources": [
+        "tftlabs"
+      ],
+      "variant_count": 1,
+      "reason": "仅策展源收录，无率值，不参与共识排名",
+      "reason_code": "curated_only_no_metrics",
+      "level": "family"
+    },
+    {
+      "family_id": "F075",
+      "display_name": "芸阿娜 · 离子火花",
+      "sources": [
+        "tftlabs"
+      ],
+      "variant_count": 1,
+      "reason": "仅策展源收录，无率值，不参与共识排名",
+      "reason_code": "curated_only_no_metrics",
+      "level": "family"
+    },
+    {
+      "family_id": "F076",
+      "display_name": "悠米 · 大触打击乐",
+      "sources": [
+        "tftlabs"
+      ],
+      "variant_count": 1,
+      "reason": "仅策展源收录，无率值，不参与共识排名",
+      "reason_code": "curated_only_no_metrics",
+      "level": "family"
+    },
+    {
+      "family_id": "F078",
+      "display_name": "扎克 · 主宰",
+      "sources": [
+        "tftlabs"
+      ],
+      "variant_count": 1,
+      "reason": "仅策展源收录，无率值，不参与共识排名",
+      "reason_code": "curated_only_no_metrics",
+      "level": "family"
+    }
+  ],
+  "excluded_unaccounted": [],
+  "counts": {
+    "families_total": 82,
+    "ranked": 63,
+    "single_source": 43,
+    "patch_mismatch": 11,
+    "sample_unverified": 0,
+    "excluded_low_sample": 22,
+    "excluded_low_sample_entries": 22,
+    "excluded_low_sample_families": 20,
+    "excluded_low_sample_only_families": 9,
+    "excluded_anomaly": 1,
+    "excluded_anomaly_entries": 1,
+    "excluded_anomaly_families": 1,
+    "excluded_no_metrics": 9,
+    "excluded_unaccounted": 0,
+    "reconciliation": {
+      "families_total": 82,
+      "ranked": 63,
+      "low_sample_only": 9,
+      "anomaly_only": 1,
+      "curated_only_no_metrics": 9,
+      "unaccounted": 0,
+      "sum": 82,
+      "note": "ranked + low_sample_only + anomaly_only + curated_only_no_metrics + unaccounted = families_total；前四类互斥；low_sample/anomaly 的 excluded 明细是变体级，可能含已在榜家族。"
+    },
+    "sources_in_consensus": [
+      "datatft",
+      "tactics",
+      "opgg"
+    ]
+  }
+}

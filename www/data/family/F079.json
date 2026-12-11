@@ -1,0 +1,316 @@
+{
+  "family_id": "F079",
+  "variants": [
+    {
+      "variant_id": "F079-V01",
+      "source": "tactics",
+      "source_url": "https://tactics.tools/team-compositions",
+      "roster": [
+        {
+          "chessId": 919044,
+          "unit_key": "DA_Taric19",
+          "name": "塔里克",
+          "cost": 1,
+          "star": 2,
+          "icon": "assets/images/heros/default/919044.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919142,
+          "unit_key": "DA_Zoe19",
+          "name": "佐伊",
+          "cost": 1,
+          "star": 2,
+          "icon": "assets/images/heros/default/919142.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919420,
+          "unit_key": "DA_Illaoi19",
+          "name": "俄洛伊",
+          "cost": 2,
+          "star": 2,
+          "icon": "assets/images/heros/default/919420.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919058,
+          "unit_key": "DA_Renekton19",
+          "name": "雷克顿",
+          "cost": 2,
+          "star": 2,
+          "icon": "assets/images/heros/default/919058.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919104,
+          "unit_key": "DA_Graves19",
+          "name": "格雷福斯",
+          "cost": 4,
+          "star": 2,
+          "icon": "assets/images/heros/default/919104.jpg",
+          "items_resolved": [
+            {
+              "raw": "Sterak's Gage",
+              "raw_key": "DA_SteraksGage",
+              "name_cn": "斯特拉克的挑战护手",
+              "equipId": 618,
+              "icon": "assets/images/equips/618.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Hand Of Justice",
+              "raw_key": "DA_HandOfJustice",
+              "name_cn": "正义之手",
+              "equipId": 577,
+              "icon": "assets/images/equips/577.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919350,
+          "unit_key": "DA_Yuumi19",
+          "name": "悠米",
+          "cost": 4,
+          "star": 2,
+          "icon": "assets/images/heros/default/919350.jpg",
+          "items_resolved": [
+            {
+              "raw": "Beach Pop Emblem",
+              "raw_key": "DA_Oceansong19_Emblem",
+              "name_cn": "海之歌纹章",
+              "equipId": 33063,
+              "icon": "assets/images/equips/33063.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919154,
+          "unit_key": "DA_Zac19",
+          "name": "扎克",
+          "cost": 4,
+          "star": 2,
+          "icon": "assets/images/heros/default/919154.jpg",
+          "items_resolved": [
+            {
+              "raw": "Gargoyle Stoneplate",
+              "raw_key": "DA_GargoyleStoneplate",
+              "name_cn": "石像鬼石板甲",
+              "equipId": 581,
+              "icon": "assets/images/equips/581.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Spirit Visage",
+              "raw_key": "DA_SpiritVisage",
+              "name_cn": "振奋盔甲",
+              "equipId": 31012,
+              "icon": "assets/images/equips/31012.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Crownguard",
+              "raw_key": "DA_Crownguard",
+              "name_cn": "冕卫",
+              "equipId": 620,
+              "icon": "assets/images/equips/620.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919163,
+          "unit_key": "DA_Taliyah19",
+          "name": "塔莉垭",
+          "cost": 5,
+          "star": 1,
+          "icon": "assets/images/heros/default/919163.jpg",
+          "items_resolved": []
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_OceanSong19",
+          "name": "海之歌",
+          "name_en": "Beach Pop",
+          "count": 6
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "name": "主宰",
+          "name_en": "Juggernaut",
+          "count": 2
+        },
+        {
+          "key": "DA_Illbeats19",
+          "name": "大触打击乐",
+          "name_en": "Illbeats",
+          "count": 2
+        },
+        {
+          "key": "DA_Frontman19",
+          "name": "主唱",
+          "name_en": "Frontman",
+          "count": 2
+        },
+        {
+          "key": "DA_Encore19",
+          "name": "安可",
+          "name_en": "Encore",
+          "count": 2
+        },
+        {
+          "key": "DA_Arcanist19",
+          "name": "法师",
+          "name_en": "Arcanist",
+          "count": 1
+        },
+        {
+          "key": "DA_Renegade19",
+          "name": "非主流",
+          "name_en": "Renegade",
+          "count": 1
+        },
+        {
+          "key": "DA_OceanSong19",
+          "name": "海之歌",
+          "name_en": "Beach Pop",
+          "count": 1
+        }
+      ],
+      "positioning": null
+    },
+    {
+      "variant_id": "F079-V02",
+      "source": "tactics",
+      "source_url": "https://tactics.tools/team-compositions",
+      "roster": [
+        {
+          "chessId": 919044,
+          "unit_key": "DA_Taric19",
+          "name": "塔里克",
+          "cost": 1,
+          "star": 2,
+          "icon": "assets/images/heros/default/919044.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919142,
+          "unit_key": "DA_Zoe19",
+          "name": "佐伊",
+          "cost": 1,
+          "star": 3,
+          "icon": "assets/images/heros/default/919142.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919058,
+          "unit_key": "DA_Renekton19",
+          "name": "雷克顿",
+          "cost": 2,
+          "star": 2,
+          "icon": "assets/images/heros/default/919058.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919050,
+          "unit_key": "DA_Swain19",
+          "name": "斯维因",
+          "cost": 3,
+          "star": 2,
+          "icon": "assets/images/heros/default/919050.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919134,
+          "unit_key": "DA_Syndra19",
+          "name": "辛德拉",
+          "cost": 3,
+          "star": 2,
+          "icon": "assets/images/heros/default/919134.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919104,
+          "unit_key": "DA_Graves19",
+          "name": "格雷福斯",
+          "cost": 4,
+          "star": 2,
+          "icon": "assets/images/heros/default/919104.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919154,
+          "unit_key": "DA_Zac19",
+          "name": "扎克",
+          "cost": 4,
+          "star": 2,
+          "icon": "assets/images/heros/default/919154.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919163,
+          "unit_key": "DA_Taliyah19",
+          "name": "塔莉垭",
+          "cost": 5,
+          "star": 1,
+          "icon": "assets/images/heros/default/919163.jpg",
+          "items_resolved": []
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_OceanSong19",
+          "name": "海之歌",
+          "name_en": "Beach Pop",
+          "count": 7
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "name": "主宰",
+          "name_en": "Juggernaut",
+          "count": 2
+        },
+        {
+          "key": "DA_Arcanist19",
+          "name": "法师",
+          "name_en": "Arcanist",
+          "count": 2
+        },
+        {
+          "key": "DA_Frontman19",
+          "name": "主唱",
+          "name_en": "Frontman",
+          "count": 2
+        },
+        {
+          "key": "DA_DemonVision19",
+          "name": "摇滚恶魔",
+          "name_en": "Rock",
+          "count": 1
+        },
+        {
+          "key": "DA_Choreographer19",
+          "name": "编舞师",
+          "name_en": "Choreographer",
+          "count": 1
+        },
+        {
+          "key": "DA_Renegade19",
+          "name": "非主流",
+          "name_en": "Renegade",
+          "count": 1
+        },
+        {
+          "key": "DA_Encore19",
+          "name": "安可",
+          "name_en": "Encore",
+          "count": 1
+        }
+      ],
+      "positioning": null
+    }
+  ]
+}

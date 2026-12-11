@@ -1,0 +1,169 @@
+# 海外源口径登记（B 会话，CONTRACT.md §0/§1）
+# generated_at: 2026-12-10T17:40:00+08:00
+# 所有率值在 normalized/*.json 中已统一为百分数值（51.2 = 51.2%）。
+
+sources:
+
+  - source: tactics
+    status: ok
+    entry_url: https://tactics.tools/team-compositions
+    data_endpoint: https://api.tft.tools/team-compositions/1/16243
+    fetch_method: curl-SSR + 同站 JSON API（页面自身调用）+ headless Chrome 仅用于取全部卡片名做校验
+    set: 19
+    patch: "19.1d"
+    patch_family: "19.1"
+    region: unspecified        # 界面无地区选择，接口无 region 参数；未明示，不猜 global
+    tier: diamond_plus         # 页面过滤器 "Ranked Diamond+", rankGroup=1
+    window: patch              # 定案：补丁下拉 = ["Last 2 Days"] + 19.1d/19.1c/…，默认选中当前补丁
+                               # 19.1d(16243) dateStats 覆盖 2026-12-08..09；19.1c(16242) 仅 12-08（半日）
+                               # → 当前补丁累计（patch-to-date）。证据：raw/tactics/rendered_dom.html（select value=16243, 显示 19.1d）
+                               # 与 raw/tactics/chunks/6446-*.js（"Last 2 Days" 选项）。
+    cohort: null
+    queue: ranked              # 页面过滤器 "Ranked"，队列 1100
+    sample_size_availability: >-
+      逐阵容 board 数由接口 count 字段公开（用作 sample_size）；
+      接口顶层 count=27,441 被用作 pick_rate 分母（实测复现 29 张卡片的显示值，见 report）；
+      页面另印 "112k comps analyzed"，与本窗口口径不一致，未采用。
+    pick_rate_semantics: >-
+      站点 "Play Rate" 显示为「每局平均人数」（0.12 ≈ 8×board 份额）；
+      适配器换算为份额百分比 pick_rate = count/27441×100，证据见 REPORT。
+    comp_count: 39
+    snapshot_at: "2026-12-10T16:45:45+08:00"
+    artifacts:
+      - raw/tactics/api_team-compositions_1_16243.json
+      - raw/tactics/team-compositions.html
+      - raw/tactics/cards_dom.json
+      - raw/tactics/rendered_dom.html
+      - raw/tactics/s19_data.js
+      - raw/tactics/set190_traits_units.json
+      - normalized/tactics.json
+    known_limits:
+      - 页面默认只渲染 16 张顶层卡片 + 子阵容；"Show low play rate" 开关实测不增加卡片，全量 39 组来自站点自身 JSON 接口。
+      - 阵容名由站点客户端用「主羁绊 + 前两位 carry」公式生成；适配器按源字段复现该公式，并在 27/27 可对照卡片上验证一致（2 处 place 撞车的人工对照已排除）。
+      - 两套不同 board 共用同一 team-planner code，第二套 id 追加 "#2" 以保证唯一。
+      - 单卡不展示装备推荐语义；roster.items 取该阵容内该棋子出场次数最高的 3 件装备（频次，非站点推荐位）。
+      - 未取 augments（该页无结构化强化数据）。
+
+  - source: opgg
+    status: ok
+    entry_url: https://op.gg/tft/meta-trends/comps
+    fetch_method: curl-SSR（Next.js RSC 内嵌数据可直接解析）
+    set: 19
+    patch: "19.1c"
+    patch_family: "19.1"
+    region: global             # 页面过滤器 "Global"，JSON-LD 明示 "all regions"
+    tier: platinum_plus        # 页面过滤器 "Platinum+"
+    window: 72h                # "in the last 72 hours"
+    cohort: null
+    queue: ranked              # 站点 FAQ 将 comps 定义为 ranked games；页面无显式队列选择器
+    sample_size_availability: >-
+      逐阵容 games 公开（Games 列）；总盘子 898,174 boards 由 JSON-LD 明示，
+      用作 pick_rate 分母（pick% = games/boards×100）。
+    pick_rate_semantics: >-
+      卡片 "Pick rate" 显示为「每局平均人数」（0.86）；898,174/8=112,271.75 局，
+      96,581/112,271.75=0.86，故 pick_rate = games/898174×100 = 10.75。
+    comp_count: 36
+    snapshot_at: "2026-12-10T17:10:54+08:00"
+    version: set19-v44
+    run_id: 20261210T071054Z
+    regions:
+      note: >-
+        差异榜主口径：固定 tier=platinum_plus / window=72h / queue=ranked / patch=19.1c，只变 region。
+        区域枚举取自站点 i18n key tft.region.name；全部 15 个平台区均返回数据（见 normalized/opgg_regions.json）。
+        pick_rate 分母 = 各区域自己的 "Analyzed boards"（页面 DOM 明示），不沿用 global 898,174。
+      fetched: [na, me, euw, eune, oce, kr, jp, br, las, lan, ru, tr, sea, tw, vn]
+      global_total_boards: 898174
+      region_rows_total: 528
+      failed_regions: []
+      snapshot_times_utc: "2026-12-10T09:04Z..09:29Z（逐区）"
+    artifacts:
+      - raw/opgg/meta-trends-comps.html
+      - raw/opgg/regions/<region>/meta-trends-comps.html
+      - raw/opgg/tft.html
+      - raw/opgg/challenger-picks.html
+      - normalized/opgg.json
+      - normalized/opgg_regions.json
+    known_limits:
+      - 卡片不展示星级 → roster[].star 全部 null（不推断）。
+      - Prodigy Malzahar 在源站出现两条不同 deckId 的同名阵容（样本 13,179 / 1,724），按源原样保留两条。
+      - 仅 36 条（页面无分页/加载更多）；Challenger picks 页（TFT Labs 供货的策展梯度）无数值指标，未并入本表。
+      - 站点另有 /tft 主阵容页（梯度 S/A/B/C）无数值，未采集。
+
+  - source: tftlabs
+    status: ok
+    domain_verification: "由 OP.GG 页面内嵌资源确认真实域名 www.tftlabs.cc（此前 tftlabs.gg 未证实，未使用）"
+    entry_url: https://www.tftlabs.cc/en
+    fetch_method: curl-SSR（Next.js RSC 内嵌 comps 数组，含 board_json）
+    set: 19
+    patch: "19.1C"
+    patch_family: "19.1"
+    region: unspecified        # 站点未声明地区
+    tier: null                 # 字母梯度（OP/S/A/B/C）不是段位，不入 tier；梯度分布 S10/A11/B10/C11/+9
+    window: null
+    cohort: null
+    queue: null
+    sample_size_availability: 不公开
+    metrics_availability: 不提供 avg_place / top4 / win / pick（纯策展梯度）
+    comp_count: 51
+    snapshot_at: "2026-12-10T17:04:00+08:00"
+    artifacts:
+      - raw/tftlabs/en.html
+      - raw/tftlabs/comps.json
+      - raw/tftlabs/rsc_payload.txt
+      - normalized/tftlabs.json
+    known_limits:
+      - 全部 metrics 与 sample_size 为 null；仅提供 board（含星级/装备/站位）、梯度字母、伤害类型。
+      - 阵容名为韩文原文；棋子 key 为 Riot championKey（如 Viego），无 set 前缀，映射由 C 用 catalog 完成。
+      - traits 由适配器用 championKey→DA_* 映射后按棋盘计数得出（非源站声明字段），仅作结构辅助。
+      - augment 语义已定案：comp.augment_priority（돈/아이템/전투）与详情页 "1st Gold / 2nd Items / 3rd Combat" 对应；
+        名称/可用回合取自站点强化词典（326 key），stage 仅在单一回合时填入。37/51 套有强化清单，14 套为空。
+      - 部分装备为跨赛季/神器（Frozen Heart 等），图标缺失，见 icons 缺失清单。
+
+icons:
+  dir: collector/icons-overseas/
+  manifest: collector/icons-overseas/manifest.json
+  units_files: 94
+  units_key_coverage: 181 个 unit_key 映射到文件
+  units_missing: [AkaliAP, SeraphineSuperstar]
+  items_files: 36
+  items_missing_15:
+    - Frozen Heart
+    - Guardian Angel
+    - Leviathan
+    - Madreds Bloodrazor
+    - Night Harvester
+    - Power Gauntlet
+    - Rapid Fire Cannon
+    - Redemption
+    - Runaans Hurricane
+    - Spectral Gauntlet
+    - Unstable Concoction
+    - emblem-beachpop
+    - emblem-heartsteel
+    - emblem-kda
+    - emblem-pentakill
+  source_urls:
+    units_primary: https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/*.jpg
+    units_fallback: https://ap.tft.tools/img/s99/face/da_*.jpg
+    items_primary: https://c-tft-api.op.gg/img/set/19/tft-item/*.png
+    items_fallback: https://ap.tft.tools/img/items_s14/*.png
+  note: 仅下载素材到本地；产物页不得外链以上 CDN。
+
+augments:
+  file: collector/normalized/augments.json
+  policy: 只列「适合哪些强化」+ class/stage，不做强化胜率排名（契约 §5）
+  tftlabs:
+    status: ok
+    comps_with_augments: 37
+    comps_empty: 14
+    augment_entries: 273
+    class_source: 源站行级 augment_priority（돈→经济 / 아이템→装备 / 전투→战力），非逐强化判定
+    stage_source: 强化词典 rounds[]；仅当恰好 1 个回合时填写，否则 null
+    name_source: tftlabs 强化词典 name_ko（缺失时 name_en，再缺失用原 key）；8 个旧赛季 key 无显示名
+    basis: curated
+  tactics:
+    status: empty
+    evidence: api.tft.tools comps groups 39/39 的 augmentSingles/aug1s/aug2s/aug3s 均为空数组；阵容卡无强化 UI
+  opgg:
+    status: empty
+    evidence: meta-trends comps 无强化字段；challenger-picks 的强化来自 TFT Labs 且无法与 opgg 自有 comp 集群对齐

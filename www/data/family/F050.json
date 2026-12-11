@@ -1,0 +1,261 @@
+{
+  "family_id": "F050",
+  "variants": [
+    {
+      "variant_id": "F050-V01",
+      "source": "tactics",
+      "source_url": "https://tactics.tools/team-compositions",
+      "roster": [
+        {
+          "chessId": 919085,
+          "unit_key": "DA_Kennen19",
+          "name": "凯南",
+          "cost": 1,
+          "star": 2,
+          "icon": "assets/images/heros/default/919085.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919079,
+          "unit_key": "DA_Gragas19",
+          "name": "古拉加斯",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919079.jpg",
+          "items_resolved": [
+            {
+              "raw": "Gargoyle Stoneplate",
+              "raw_key": "DA_GargoyleStoneplate",
+              "name_cn": "石像鬼石板甲",
+              "equipId": 581,
+              "icon": "assets/images/equips/581.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Evenshroud",
+              "raw_key": "DA_Evenshroud",
+              "name_cn": "薄暮法袍",
+              "equipId": 623,
+              "icon": "assets/images/equips/623.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Crownguard",
+              "raw_key": "DA_Crownguard",
+              "name_cn": "冕卫",
+              "equipId": 620,
+              "icon": "assets/images/equips/620.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919246,
+          "unit_key": "DA_Qiyana19",
+          "name": "奇亚娜",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919246.jpg",
+          "items_resolved": [
+            {
+              "raw": "Edge of Night",
+              "raw_key": "DA_EdgeOfNight",
+              "name_cn": "夜之锋刃",
+              "equipId": 615,
+              "icon": "assets/images/equips/615.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Hand Of Justice",
+              "raw_key": "DA_HandOfJustice",
+              "name_cn": "正义之手",
+              "equipId": 577,
+              "icon": "assets/images/equips/577.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Deathblade",
+              "raw_key": "DA_Deathblade",
+              "name_cn": "死亡之刃",
+              "equipId": 519,
+              "icon": "assets/images/equips/519.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919245,
+          "unit_key": "DA_Ekko19",
+          "name": "艾克",
+          "cost": 3,
+          "star": 2,
+          "icon": "assets/images/heros/default/919245.jpg",
+          "items_resolved": [
+            {
+              "raw": "Evenshroud",
+              "raw_key": "DA_Evenshroud",
+              "name_cn": "薄暮法袍",
+              "equipId": 623,
+              "icon": "assets/images/equips/623.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Gargoyle Stoneplate",
+              "raw_key": "DA_GargoyleStoneplate",
+              "name_cn": "石像鬼石板甲",
+              "equipId": 581,
+              "icon": "assets/images/equips/581.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Sunfire Cape",
+              "raw_key": "DA_SunfireCape",
+              "name_cn": "日炎斗篷",
+              "equipId": 583,
+              "icon": "assets/images/equips/583.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919028,
+          "unit_key": "DA_Evelynn19",
+          "name": "伊芙琳",
+          "cost": 3,
+          "star": 3,
+          "icon": "assets/images/heros/default/919028.jpg",
+          "items_resolved": [
+            {
+              "raw": "Rabadon's Deathcap",
+              "raw_key": "DA_RabadonsDeathcap",
+              "name_cn": "灭世者的死亡之帽",
+              "equipId": 553,
+              "icon": "assets/images/equips/553.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Hand Of Justice",
+              "raw_key": "DA_HandOfJustice",
+              "name_cn": "正义之手",
+              "equipId": 577,
+              "icon": "assets/images/equips/577.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Jeweled Gauntlet",
+              "raw_key": "DA_JeweledGauntlet",
+              "name_cn": "珠光护手",
+              "equipId": 565,
+              "icon": "assets/images/equips/565.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919897,
+          "unit_key": "DA_KSante19",
+          "name": "奎桑提",
+          "cost": 3,
+          "star": 2,
+          "icon": "assets/images/heros/default/919897.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919893,
+          "unit_key": "DA_Aurora19",
+          "name": "阿萝拉",
+          "cost": 4,
+          "star": 1,
+          "icon": "assets/images/heros/default/919893.jpg",
+          "items_resolved": [
+            {
+              "raw": "Red Buff",
+              "raw_key": "DA_RedBuff",
+              "name_cn": "红霸符",
+              "equipId": 624,
+              "icon": "assets/images/equips/624.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Morellonomicon",
+              "raw_key": "DA_Morellonomicon",
+              "name_cn": "莫雷洛秘典",
+              "equipId": 561,
+              "icon": "assets/images/equips/561.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919104,
+          "unit_key": "DA_Graves19",
+          "name": "格雷福斯",
+          "cost": 4,
+          "star": 2,
+          "icon": "assets/images/heros/default/919104.jpg",
+          "items_resolved": [
+            {
+              "raw": "Last Whisper",
+              "raw_key": "DA_LastWhisper",
+              "name_cn": "最后的轻语",
+              "equipId": 551,
+              "icon": "assets/images/equips/551.png",
+              "evidence": "confirmed"
+            }
+          ]
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Renegade19",
+          "name": "非主流",
+          "name_en": "Renegade",
+          "count": 4
+        },
+        {
+          "key": "DA_TrueDamage19",
+          "name": "真实伤害",
+          "name_en": "True Damage",
+          "count": 3
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "name": "护卫",
+          "name_en": "Bodyguard",
+          "count": 2
+        },
+        {
+          "key": "DA_KDA19",
+          "name": "K/DA",
+          "name_en": "K/DA",
+          "count": 2
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "name": "主宰",
+          "name_en": "Juggernaut",
+          "count": 2
+        },
+        {
+          "key": "DA_Prodigy19",
+          "name": "天才",
+          "name_en": "Prodigy",
+          "count": 1
+        },
+        {
+          "key": "DA_Heartsteel19",
+          "name": "心之钢",
+          "name_en": "Heartsteel",
+          "count": 1
+        },
+        {
+          "key": "DA_IonicSpark19",
+          "name": "离子火花",
+          "name_en": "Ionic Spark",
+          "count": 1
+        }
+      ],
+      "positioning": null
+    }
+  ]
+}

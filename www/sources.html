@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f0e6">
+<title>数据源与证据链 · 云顶之弈 S19 数据聚合</title>
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">云顶之弈 <b>S19</b> 数据聚合站<span class="sub">全球共识 · 跨服差异 · 证据链</span></div>
+  <nav class="topnav" aria-label="主导航">
+    <a href="index.html">攻略首页</a>
+    <a href="editor.html">阵容编辑器</a>
+    <a href="meta.html">全球共识</a>
+    <a href="diff.html">跨服差异</a>
+    <a href="sources.html" class="on" aria-current="page">数据源</a>
+  </nav>
+</header>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="badges" id="hero-badges"></div>
+    <h1>数据源与证据链 <span class="accent">口径、样本、留空</span></h1>
+    <p class="lede">这一页回答「数字从哪来、能不能比、缺了什么」。四个已采源、15 个分地区、每个源的端点与抓取方式、pick_rate 的换算语义、可比性闸门、所有已知留空与未采集源，全部如实列出。</p>
+  </div>
+</header>
+
+<div class="wrap">
+  <section id="caliber">
+    <h2><span class="no">01</span>源口径总表</h2>
+    <p class="sub">同一行内的字段属于同一个口径。region 是差异榜的分组维度，不是闸门项；tier / window / cohort / queue 任一不同就不能出差值。<b>本页只覆盖表中列出的已采源，其余未采源见第 06 节，不代表全源覆盖。</b></p>
+    <div class="scroll">
+      <table id="src-table">
+        <thead><tr>
+          <th>源</th><th>入口 / 数据端点</th><th>抓取方式</th><th>set</th><th>patch</th><th>region</th><th>tier</th><th>window</th><th>cohort / queue</th><th>样本量</th><th>快照</th><th>状态</th>
+        </tr></thead>
+        <tbody id="src-body"></tbody>
+      </table>
+    </div>
+    <div id="src-cards"></div>
+  </section>
+
+  <section id="regions">
+    <h2><span class="no">02</span>OP.GG 分地区快照</h2>
+    <p class="sub">差异榜主口径的数据基础：固定 platinum_plus / 72h / ranked / patch 19.1c，逐区抓取。region 是唯一变化量。</p>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>地区</th><th class="n">阵容数</th><th class="n">总 boards</th><th class="n">可比 Δ 行</th><th>说明</th></tr></thead>
+        <tbody id="region-body"></tbody>
+      </table>
+    </div>
+    <p class="small" id="region-note"></p>
+  </section>
+
+  <section id="pick">
+    <h2><span class="no">03</span>pick_rate 的语义与换算</h2>
+    <p class="sub">三个统计源的 pick 都已换算成「棋盘份额百分比」，但换算前源站显示的是「每局平均人数」（0–8）。各源收录的阵容覆盖不同，所以 pick 只展示、不排名，差异榜的 Δ 也不含 pick。</p>
+    <div class="panel pad" id="pick-body"></div>
+  </section>
+
+  <section id="gates">
+    <h2><span class="no">04</span>可比性闸门规则</h2>
+    <div class="panel pad" id="gate-body"></div>
+  </section>
+
+  <section id="limits">
+    <h2><span class="no">05</span>已知局限与留空</h2>
+    <p class="sub">以下内容均按数据如实列出：没采到就写没采到，映射不上就占位，绝不代填。</p>
+    <div id="limits-body"></div>
+  </section>
+
+  <section id="missing-sources">
+    <h2><span class="no">06</span>未采集的源</h2>
+    <p class="sub">初版只覆盖 <b><span id="covered-n">4</span> 个已采源</b>（DataTFT / Tactics.tools / OP.GG / TFT Labs）；另有 <b id="nc-n">登记待补</b> 个源未采集或可选未启用。以下登记来自 <code>data/sources.json</code> 的 <code>not_consumed</code>，逐条写明状态、原因码、证据与批次，避免把「没采」误读成「没有数据」，也避免误以为已全源覆盖。</p>
+    <div id="missing-coverage"></div>
+    <div class="panel pad" id="missing-body"></div>
+  </section>
+
+  <section id="ops">
+    <h2><span class="no">07</span>采集频率与重跑</h2>
+    <div class="panel pad" id="ops-body"></div>
+  </section>
+</div>
+
+<footer class="site">
+  <div class="foot-inner" id="foot-meta"></div>
+  <div class="foot-inner" style="margin-top:10px">
+    <b>站内互链</b>：<a href="index.html">攻略首页</a> · <a href="editor.html">阵容编辑器</a> · <a href="meta.html">全球共识榜</a> · <a href="diff.html">跨服客观差异</a>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+<script>
+TFT.boot(['manifest', 'sources'], function (D) {
+  const man = D.manifest, S = D.sources;
+  const order = ['datatft', 'tactics', 'opgg', 'tftlabs'];
+  const srcs = S.sources;
+  const nc = Array.isArray(S.not_consumed) ? S.not_consumed : null;
+  const val = v => v == null ? '未提供' : v;
+  const statusHTML = s => s === 'ok' ? '<span class="flag curated">ok</span>' : '<span class="flag anomaly">' + TFT.esc(val(s)) + '</span>';
+
+  document.getElementById('covered-n').textContent = order.length;
+  document.getElementById('hero-badges').innerHTML =
+    '<span class="badge gold">赛季 ' + TFT.esc(man.set) + ' · patch_family ' + TFT.esc(man.patch_family) + '</span>' +
+    '<span class="badge">已采源 ' + TFT.esc(order.length) + '（统计 ' + TFT.esc((man.gates.consensus_sources || []).length) + ' + 策展 ' + TFT.esc(Object.keys(man.gates.excluded_sources || {}).length) + '）</span>' +
+    '<span class="badge plain">未采/未启用 ' + (nc ? TFT.esc(nc.length) : '登记待补') + '</span>' +
+    '<span class="badge">观测 ' + TFT.esc(man.counts.observations) + ' 条</span>' +
+    '<span class="badge" id="region-badge">分地区 加载中…</span>' +
+    '<span class="badge plain">构建 ' + TFT.esc(TFT.fmtTime(man.generated_at)) + '</span>';
+
+  /* ---------- source table ---------- */
+  document.getElementById('src-body').innerHTML = order.map(k => {
+    const x = srcs[k];
+    return '<tr><td><b>' + TFT.esc(x.display_name) + '</b><div class="small">' + TFT.esc(k) + '</div></td>' +
+      '<td><a href="' + TFT.esc(x.entry_url) + '" target="_blank" rel="noopener noreferrer">' + TFT.esc(x.entry_url) + '</a>' +
+        '<div class="small"><code>' + TFT.esc(x.data_endpoint) + '</code></div></td>' +
+      '<td class="small">' + TFT.esc(x.fetch_method) + '</td>' +
+      '<td class="n">' + TFT.esc(val(x.set)) + '</td>' +
+      '<td class="n">' + TFT.esc(val(x.patch)) + '</td>' +
+      '<td>' + TFT.esc(val(x.region)) + '</td>' +
+      '<td>' + TFT.esc(val(x.tier)) + '</td>' +
+      '<td>' + TFT.esc(val(x.window)) + '</td>' +
+      '<td>' + TFT.esc(val(x.cohort)) + ' / ' + TFT.esc(val(x.queue)) + '</td>' +
+      '<td>' + (x.sample_size_available ? '公开' : '<b>不公开</b>') + '</td>' +
+      '<td class="small">' + TFT.esc(TFT.fmtTime(x.snapshot_at)) + '</td>' +
+      '<td>' + statusHTML(x.status) + '</td></tr>';
+  }).join('');
+
+  document.getElementById('src-cards').innerHTML = order.map(k => {
+    const x = srcs[k];
+    const limits = (x.known_limits || []).map(l => '<li>' + TFT.esc(l) + '</li>').join('');
+    return '<div class="src-card"><h3>' + TFT.esc(x.display_name) + ' <span class="small">' + TFT.esc(x.site) + '</span></h3>' +
+      '<dl class="kv">' +
+      '<dt>口径</dt><dd>' + TFT.esc([x.set == null ? 'set 未提供' : 'set ' + x.set, 'patch ' + val(x.patch), val(x.region) + (x.region_note ? '（' + x.region_note + '）' : ''), 'tier ' + val(x.tier), 'window ' + val(x.window) + (x.window_note ? '（' + x.window_note + '）' : ''), 'queue ' + val(x.queue), 'cohort ' + val(x.cohort)].join(' · ')) + '</dd>' +
+      '<dt>样本量</dt><dd>' + (x.sample_size_available ? '公开' : '不公开') + (x.sample_size_note ? '：' + TFT.esc(x.sample_size_note) : '') + '</dd>' +
+      '<dt>pick 语义</dt><dd>' + TFT.esc(x.pick_rate_note || val(x.pick_rate_basis)) + '</dd>' +
+      (x.curated_tier_note ? '<dt>策展梯度</dt><dd>' + TFT.esc(x.curated_tier_note) + '</dd>' : '') +
+      '<dt>快照</dt><dd>' + TFT.esc(TFT.fmtTime(x.snapshot_at)) + ' · ' + TFT.esc(x.comp_count) + ' 套</dd>' +
+      '<dt>已知限制</dt><dd><ul style="margin:0;padding-left:18px">' + (limits || '<li>未登记</li>') + '</ul></dd>' +
+      '</dl></div>';
+  }).join('');
+
+  /* ---------- pick ---------- */
+  const pickCaveat = (man.caveats || []).find(c => c.indexOf('pick_rate_basis') >= 0);
+  document.getElementById('pick-body').innerHTML =
+    '<div class="formula">DataTFT：<b>份额% = raw playRate ÷ 8 × 100</b>（×12.5）；raw playRate 是每局平均人数 0–8，分母为站点 data.count。</div>' +
+    '<div class="formula">Tactics：<b>份额% = count ÷ 全部棋盘数 × 100</b>；站点显示的 Play Rate 是每局平均人数。</div>' +
+    '<div class="formula">OP.GG：<b>份额% = games ÷ 区分母 × 100</b>；卡片 Pick rate 同样是每局平均人数。</div>' +
+    (pickCaveat ? '<p>' + TFT.esc(pickCaveat) + '</p>' : '') +
+    '<p class="small">三源换算后都表示「棋盘份额百分比」，但各源收录的阵容覆盖范围不同，所以不能拿 pick 做跨源排名，差异榜的 Δ 只含 avg_place / top4_rate / win_rate。</p>';
+
+  /* ---------- gates（核心字段先渲染，规则列表延迟补） ---------- */
+  function gateBaseHTML(rulesHTML) {
+    return rulesHTML +
+      '<h3>字段定义</h3><dl class="kv">' +
+      '<dt>闸门字段</dt><dd>' + TFT.esc((man.gates.comparable_fields || []).join(' / ')) + '</dd>' +
+      '<dt>低样本阈值</dt><dd>sample_size &lt; ' + TFT.esc(man.gates.low_sample_min_sample) + '（不公开样本的源按登记的代理规则或标 sample_unverified，不臆造）</dd>' +
+      '<dt>异常值</dt><dd>' + order.filter(k => man.gates.anomaly[k]).map(k => TFT.esc(TFT.sourceName(k)) + '：' + TFT.esc(man.gates.anomaly[k])).join('；') + '</dd>' +
+      '<dt>共识源</dt><dd>' + TFT.esc((man.gates.consensus_sources || []).map(k => TFT.sourceName(k)).join(' / ')) + '；TFT Labs 权重 0，只进变体树</dd>' +
+      '</dl>';
+  }
+  document.getElementById('gate-body').innerHTML = gateBaseHTML('<p class="small">闸门规则列表加载中…</p>');
+
+  /* ---------- missing sources ---------- */
+  const covered = order.map(k => TFT.sourceName(k)).join(' / ');
+  if (nc) {
+    document.getElementById('nc-n').textContent = nc.length;
+    const notConsumed = nc.filter(x => x.status === 'not_consumed').length;
+    const optional = nc.filter(x => x.status !== 'not_consumed').length;
+    document.getElementById('missing-coverage').innerHTML =
+      '<div class="callout"><b>覆盖范围</b>：已采 4 源（' + TFT.esc(covered) + '）；未采集 ' + TFT.esc(notConsumed) +
+      ' 个、可选未启用 ' + TFT.esc(optional) + ' 个。以下清单来自数据层登记，不参与共识榜与差异榜。</div>';
+    document.getElementById('missing-body').innerHTML = nc.length
+      ? '<div class="sbs-grid">' + nc.map(x => {
+          const isOpt = x.status !== 'not_consumed';
+          const label = isOpt ? (x.status === 'optional_not_enabled' ? '可选 · 未启用' : x.status) : '未采集';
+          return '<div class="sbs-card" data-not-consumed="' + TFT.esc(x.name) + '">' +
+            '<div class="sbs-head"><b>' + TFT.esc(x.name) + '</b><span class="flag ' + (isOpt ? 'patch_mismatch' : 'low_sample') + '">' + TFT.esc(label) + '</span>' +
+            (x.batch ? '<span class="flag ghost">批次 ' + TFT.esc(x.batch) + '</span>' : '') + '</div>' +
+            '<div class="small">' + (x.site ? '<a href="' + TFT.esc(x.site) + '" target="_blank" rel="noopener noreferrer">' + TFT.esc(x.site) + '</a> · ' : '') +
+            'reason_code <code>' + TFT.esc(val(x.reason_code)) + '</code></div>' +
+            '<div style="margin-top:6px">' + TFT.esc(val(x.reason)) + '</div>' +
+            '<div class="small" style="margin-top:4px">证据：' + TFT.esc(val(x.evidence)) + '</div>' +
+            '</div>';
+        }).join('') + '</div>'
+      : '<div class="small">not_consumed 为空（登记待补）。</div>';
+  } else {
+    document.getElementById('nc-n').textContent = '登记待补';
+    document.getElementById('missing-coverage').innerHTML =
+      '<div class="warnbox"><b>登记待补</b>：data/sources.json 尚未提供 <code>not_consumed</code>，未采集源清单暂缺。页面不写死站点名，等数据层落盘后自动显示。</div>';
+    document.getElementById('missing-body').innerHTML = '<div class="small">登记待补（字段缺失）。</div>';
+  }
+
+  /* ---------- ops ---------- */
+  document.getElementById('ops-body').innerHTML =
+    '<dl class="kv">' +
+    '<dt>频率</dt><dd>每日全量一次（凌晨）；补丁日额外触发一次。版本号每小时只读探测。</dd>' +
+    '<dt>一键重跑</dt><dd><code>node collector/build.mjs</code>（在项目根目录执行）。产物写入 <code>www/data/</code>。</dd>' +
+    '<dt>本地打开</dt><dd>页面需要读取同源 JSON，请起静态服务器：<code>cd /d "…\\tft-site-v2\\www"</code> 后 <code>python -m http.server 8787</code>，或直接双击 <code>assets/start-local.cmd</code>。</dd>' +
+    '<dt>数据契约</dt><dd>collector/CONTRACT.md v1；字段为 null 一律显示「未提供 / 不公开」，不估算、不代填。</dd>' +
+    '<dt>构建时间</dt><dd>' + TFT.esc(TFT.fmtTime(man.generated_at)) + '</dd>' +
+    '</dl>';
+
+  TFT.renderCodeNote('code-note');
+  TFT.renderFooter('<div><b>证据链</b>：表格直接来自 <code>www/data/sources.json</code>、<code>manifest.json</code>、<code>divergence.json</code>、<code>catalog.json</code>、<code>families.json</code> 与 <code>augments.json</code>，未手工转抄数值。地区与映射明细在首屏后按需加载。</div>');
+
+  window.__coreRendered = true;
+
+  /* ---------- lazy: 地区表 + 映射/留空明细 ---------- */
+  setTimeout(async function () {
+    window.__lazyStarted = true;
+    try {
+      await TFT.ensure(['divergence', 'catalog', 'families', 'augments']);
+      const div = TFT.data.divergence, cat = TFT.data.catalog, fam = TFT.data.families, aug = TFT.data.augments;
+
+      const pairs = div.pairs || [];
+      const byR = div.counts.pairs_by_region || {};
+      const statBy = new Map((div.counts.region_stats || []).map(r => [r.region, r]));
+      const regions = (div.counts.regions || []).slice().sort((a, b) => b.total_boards - a.total_boards);
+      const badge = document.getElementById('region-badge');
+      if (badge) badge.textContent = '分地区 ' + regions.length + ' 个';
+      document.getElementById('region-body').innerHTML = regions.map(r => {
+        const st = statBy.get(r.region) || {};
+        const tag = st.excluded_region ? '<span class="flag anomaly">整体排除 · 样本塌缩</span>'
+          : (st.low_sample_region ? '<span class="flag low_sample">小样本区 · 差异需带样本阅读</span>' : '固定 platinum_plus / 72h / ranked');
+        return '<tr><td><b>' + TFT.esc(r.region) + '</b></td><td class="n">' + TFT.esc(r.comp_count) + '</td>' +
+          '<td class="n">' + TFT.esc(Number(r.total_boards).toLocaleString('zh-CN')) + '</td>' +
+          '<td class="n">' + TFT.esc(byR[r.region] || 0) + '</td>' +
+          '<td>' + tag + (st.low_sample_comps != null ? '<div class="small">低样本 ' + TFT.esc(st.low_sample_comps) + '/' + TFT.esc(r.comp_count) + '（' + TFT.esc((st.low_sample_ratio * 100).toFixed(1)) + '%）</div>' : '') + '</td></tr>';
+      }).join('');
+      document.getElementById('region-note').textContent =
+        '全站可比 Δ ' + pairs.length + ' 行；地区低样本剔除 ' + (div.counts.region_blocked_low_sample == null ? '?' : div.counts.region_blocked_low_sample) +
+        ' 条，小样本区仍保留带标记 Δ ' + (div.counts.pairs_flagged_low_sample_region == null ? '?' : div.counts.pairs_flagged_low_sample_region) +
+        ' 条，地区未匹配 ' + (div.counts.region_unmatched == null ? '?' : div.counts.region_unmatched) +
+        '，异常剔除 ' + (div.counts.region_blocked_anomaly == null ? '?' : div.counts.region_blocked_anomaly) + ' 条。';
+
+      const gr = div.gate_rules || [];
+      document.getElementById('gate-body').innerHTML = gateBaseHTML('<ol style="margin:0;padding-left:20px">' + gr.map(r => '<li>' + TFT.esc(r) + '</li>').join('') + '</ol>');
+
+      const unmapped = cat.unmapped_items || [];
+      const unmappedOcc = unmapped.reduce((a, x) => a + (x.occurrences || 0), 0);
+      const missItems = Object.values(cat.items || {}).filter(x => x.icon_status !== 'local');
+      const allVariants = fam.families.flatMap(f => f.variants || []).concat(fam.unclassified || []);
+      let unitSlots = 0, unitMiss = 0, itemSlots = 0, itemMiss = 0;
+      const missItemNames = new Set();
+      for (const v of allVariants) for (const u of v.roster || []) {
+        unitSlots++;
+        if (!TFT.unitInfo(u).ok) unitMiss++;
+        for (const it of TFT.itemSlots(u)) {
+          itemSlots++;
+          if (!it.ok) { itemMiss++; missItemNames.add(it.name || it.raw); }
+        }
+      }
+      const unc = fam.unclassified || [];
+      document.getElementById('limits-body').innerHTML =
+        '<div class="callout"><ul>' + (man.caveats || []).map(c => '<li>' + TFT.esc(c) + '</li>').join('') + '</ul></div>' +
+        '<h3>装备映射缺口</h3>' +
+        '<p class="small">' + TFT.esc(cat.counts.items.input) + ' 个装备名中 ' + TFT.esc(cat.counts.items.mapped) + ' 个可映射到 S19 目录，' +
+          TFT.esc(unmapped.length) + ' 个无法映射（棋盘引用共 ' + TFT.esc(unmappedOcc) + ' 次）。' +
+          (unmapped.length ? '前端用文字名占位，不猜、不外链。' : '全部映射，无文字占位。') +
+          '当前渲染棋盘里共 ' + TFT.esc(itemSlots) + ' 个装备槽，其中 ' + TFT.esc(itemMiss) + ' 个槽为占位（' + TFT.esc(missItemNames.size) + ' 种不同装备）。</p>' +
+        '<div class="scroll" style="box-shadow:none"><table><thead><tr><th>装备原名</th><th class="n">引用次数</th><th>来源</th><th>原因</th></tr></thead><tbody>' +
+          unmapped.map(x => '<tr><td>' + TFT.esc(x.raw) + '</td><td class="n">' + TFT.esc(x.occurrences) + '</td><td>' + TFT.esc((x.sources || []).join(' / ')) + '</td><td class="small">' + TFT.esc((x.reasons || []).join('；')) + '</td></tr>').join('') +
+        '</tbody></table></div>' +
+        '<h3>单位与图标</h3>' +
+        '<p class="small">棋子单位 ' + TFT.esc(cat.counts.units.mapped) + '/' + TFT.esc(cat.counts.units.input) + ' 已映射，目录内 ' + TFT.esc(cat.counts.catalog_units) + ' 个单位。' +
+          '当前棋盘共 ' + TFT.esc(unitSlots) + ' 个棋子槽，图标缺口 ' + TFT.esc(unitMiss) + ' 个。' +
+          '目录里有 ' + TFT.esc(missItems.length) + ' 个装备条目本地无图标（' + missItems.map(x => TFT.esc(x.name_cn || x.key)).join('、') + '），这些条目未出现在当前阵容棋盘里。</p>' +
+        '<h3>UNCLASSIFIED（' + unc.length + ' 条）</h3>' +
+        (unc.length ? '<ul>' + unc.map(u => '<li><b>' + TFT.esc(TFT.compLabelPartial(u.source_comp_name, u.name_cn, u.name_cn_partial)) + '</b> · ' + TFT.esc(TFT.sourceName(u.source)) + ' · ' + TFT.esc(u.variant_id) + ' · ' + TFT.esc((u.flags || []).join(', ') || '未分类') + '</li>').join('') + '</ul>' : '<p class="small">无</p>') +
+        '<h3>强化覆盖</h3>' +
+        '<p class="small">' + TFT.esc(aug.coverage_note || '') + ' ' + TFT.esc(aug.pending || '') + '</p>' +
+        '<h3>初版范围声明</h3>' +
+        '<ul class="small"><li>初版不发布纹章榜：19.1c 的纹章样本塌缩，绝大多数阵容达不到小样本阈值，不足以支撑可推荐的纹章结论。</li>' +
+        '<li>不做强化胜率排名：赛后接口没有「三选一」备选，只展示适合哪些强化。</li>' +
+        '<li>opgg global 快照与分地区快照不是同一时刻，global 不等于各区求和，不互推。</li></ul>';
+      window.__lazyDone = true;
+    } catch (e) {
+      const rb = document.getElementById('region-body');
+      if (rb) rb.innerHTML = '<tr><td colspan="5" class="small" style="color:var(--badge-anom-fg)">地区数据加载失败：' + TFT.esc(e.message) + '</td></tr>';
+      const lb = document.getElementById('limits-body');
+      if (lb) lb.innerHTML = '<div class="small" style="color:var(--badge-anom-fg)">映射与留空明细加载失败：' + TFT.esc(e.message) + '</div>';
+      window.__lazyDone = true;
+    }
+  }, 250);
+});
+
+</script>
+</body>
+</html>

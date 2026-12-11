@@ -1,0 +1,135 @@
+{
+  "family_id": "F021",
+  "variants": [
+    {
+      "variant_id": "F021-V01",
+      "source": "tactics",
+      "source_url": "https://tactics.tools/team-compositions",
+      "roster": [
+        {
+          "chessId": 919875,
+          "unit_key": "DA_Sett19",
+          "name": "瑟提",
+          "cost": 1,
+          "star": 2,
+          "icon": "assets/images/heros/default/919875.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919081,
+          "unit_key": "DA_Ezreal19",
+          "name": "伊泽瑞尔",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919081.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919420,
+          "unit_key": "DA_Illaoi19",
+          "name": "俄洛伊",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919420.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919236,
+          "unit_key": "DA_Lucian19",
+          "name": "卢锡安",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919236.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919075,
+          "unit_key": "DA_Nasus19",
+          "name": "内瑟斯",
+          "cost": 2,
+          "star": 2,
+          "icon": "assets/images/heros/default/919075.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919897,
+          "unit_key": "DA_KSante19",
+          "name": "奎桑提",
+          "cost": 3,
+          "star": 2,
+          "icon": "assets/images/heros/default/919897.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919202,
+          "unit_key": "DA_Jhin19",
+          "name": "烬",
+          "cost": 4,
+          "star": 1,
+          "icon": "assets/images/heros/default/919202.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919350,
+          "unit_key": "DA_Yuumi19",
+          "name": "悠米",
+          "cost": 4,
+          "star": 1,
+          "icon": "assets/images/heros/default/919350.jpg",
+          "items_resolved": []
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Encore19",
+          "name": "安可",
+          "name_en": "Encore",
+          "count": 4
+        },
+        {
+          "key": "DA_Heartsteel19",
+          "name": "心之钢",
+          "name_en": "Heartsteel",
+          "count": 3
+        },
+        {
+          "key": "DA_Frontman19",
+          "name": "主唱",
+          "name_en": "Frontman",
+          "count": 2
+        },
+        {
+          "key": "DA_Illbeats19",
+          "name": "大触打击乐",
+          "name_en": "Illbeats",
+          "count": 2
+        },
+        {
+          "key": "DA_Virtuosos19",
+          "name": "古典乐",
+          "name_en": "Classical",
+          "count": 2
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "name": "护卫",
+          "name_en": "Bodyguard",
+          "count": 2
+        },
+        {
+          "key": "DA_Jazz19",
+          "name": "爵士乐",
+          "name_en": "Jazz",
+          "count": 1
+        },
+        {
+          "key": "DA_Hitmaker19",
+          "name": "音乐制作人",
+          "name_en": "Hitmaker",
+          "count": 1
+        }
+      ],
+      "positioning": null
+    }
+  ]
+}

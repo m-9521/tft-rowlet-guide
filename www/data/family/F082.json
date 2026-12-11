@@ -1,0 +1,773 @@
+{
+  "family_id": "F082",
+  "variants": [
+    {
+      "variant_id": "F082-V01",
+      "source": "datatft",
+      "source_url": "https://www.datatft.com/comp/rank#16351",
+      "roster": [
+        {
+          "chessId": 919954,
+          "unit_key": "DA_Kobuko19",
+          "name": "可酷伯",
+          "cost": 1,
+          "star": 3,
+          "icon": "assets/images/heros/default/919954.jpg",
+          "items_resolved": [
+            {
+              "raw": "石像鬼石板甲",
+              "raw_key": "DA_GargoyleStoneplate",
+              "name_cn": "石像鬼石板甲",
+              "equipId": 581,
+              "icon": "assets/images/equips/581.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "石像鬼石板甲",
+              "raw_key": "DA_GargoyleStoneplate",
+              "name_cn": "石像鬼石板甲",
+              "equipId": 581,
+              "icon": "assets/images/equips/581.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "振奋盔甲",
+              "raw_key": "DA_SpiritVisage",
+              "name_cn": "振奋盔甲",
+              "equipId": 31012,
+              "icon": "assets/images/equips/31012.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919050,
+          "unit_key": "DA_Swain19",
+          "name": "斯维因",
+          "cost": 3,
+          "star": null,
+          "icon": "assets/images/heros/default/919050.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919086,
+          "unit_key": "DA_Garen19",
+          "name": "盖伦",
+          "cost": 4,
+          "star": null,
+          "icon": "assets/images/heros/default/919086.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919018,
+          "unit_key": "DA_Tristana19",
+          "name": "崔丝塔娜",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919018.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919117,
+          "unit_key": "DA_Lulu19",
+          "name": "璐璐",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919117.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919147,
+          "unit_key": "DA_SeraphineIndie19",
+          "name": "萨勒芬妮",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919147.jpg",
+          "items_resolved": [
+            {
+              "raw": "莫雷洛秘典",
+              "raw_key": "DA_Morellonomicon",
+              "name_cn": "莫雷洛秘典",
+              "equipId": 561,
+              "icon": "assets/images/equips/561.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "朔极之矛",
+              "raw_key": "DA_SpearOfShojin",
+              "name_cn": "朔极之矛",
+              "equipId": 525,
+              "icon": "assets/images/equips/525.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "虚空之杖",
+              "raw_key": "DA_VoidStaff",
+              "name_cn": "虚空之杖",
+              "equipId": 31008,
+              "icon": "assets/images/equips/31008.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919017,
+          "unit_key": "DA_Teemo19",
+          "name": "提莫",
+          "cost": 5,
+          "star": null,
+          "icon": "assets/images/heros/default/919017.jpg",
+          "items_resolved": [
+            {
+              "raw": "珠光护手",
+              "raw_key": "DA_JeweledGauntlet",
+              "name_cn": "珠光护手",
+              "equipId": 565,
+              "icon": "assets/images/equips/565.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "朔极之矛",
+              "raw_key": "DA_SpearOfShojin",
+              "name_cn": "朔极之矛",
+              "equipId": 525,
+              "icon": "assets/images/equips/525.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "强袭者的链枷",
+              "raw_key": "DA_StrikersFlail",
+              "name_cn": "强袭者的链枷",
+              "equipId": 617,
+              "icon": "assets/images/equips/617.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919115,
+          "unit_key": "DA_Ziggs19",
+          "name": "吉格斯",
+          "cost": 1,
+          "star": 3,
+          "icon": "assets/images/heros/default/919115.jpg",
+          "items_resolved": [
+            {
+              "raw": "鬼索的狂暴之刃",
+              "raw_key": "DA_GuinsoosRageblade",
+              "name_cn": "鬼索的狂暴之刃",
+              "equipId": 539,
+              "icon": "assets/images/equips/539.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "珠光护手",
+              "raw_key": "DA_JeweledGauntlet",
+              "name_cn": "珠光护手",
+              "equipId": 565,
+              "icon": "assets/images/equips/565.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "强袭者的链枷",
+              "raw_key": "DA_StrikersFlail",
+              "name_cn": "强袭者的链枷",
+              "equipId": 617,
+              "icon": "assets/images/equips/617.png",
+              "evidence": "confirmed"
+            }
+          ]
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_GlitterBomb19",
+          "name": "高能流行",
+          "name_en": "Hyperpop",
+          "count": 5
+        },
+        {
+          "key": "DA_Choreographer19",
+          "name": "编舞师",
+          "name_en": "Choreographer",
+          "count": 2
+        },
+        {
+          "key": "DA_Arcanist19",
+          "name": "法师",
+          "name_en": "Arcanist",
+          "count": 2
+        },
+        {
+          "key": "DA_Frontman19",
+          "name": "主唱",
+          "name_en": "Frontman",
+          "count": 2
+        },
+        {
+          "key": "DA_Seraphine19_SuperstarTrait",
+          "name": "超级巨星",
+          "name_en": "超级巨星",
+          "count": 1
+        },
+        {
+          "key": "DA_Seraphine19_IndieTrait",
+          "name": "独立音乐人",
+          "name_en": "Indie",
+          "count": 1
+        },
+        {
+          "key": "DA_Garen19_UniqueTrait",
+          "name": "合成器浪潮",
+          "name_en": "Synthwave",
+          "count": 1
+        },
+        {
+          "key": "DA_Seraphine19_RisingStarTrait",
+          "name": "明日新星",
+          "name_en": "明日新星",
+          "count": 1
+        },
+        {
+          "key": "DA_Teemo19_UniqueTrait",
+          "name": "气氛大王",
+          "name_en": "Hype Man",
+          "count": 1
+        },
+        {
+          "key": "DA_Swiftstriker19",
+          "name": "迅击鼓手",
+          "name_en": "Swiftstriker",
+          "count": 1
+        },
+        {
+          "key": "DA_DemonVision19",
+          "name": "摇滚恶魔",
+          "name_en": "Rock",
+          "count": 1
+        },
+        {
+          "key": "DA_Hitmaker19",
+          "name": "音乐制作人",
+          "name_en": "Hitmaker",
+          "count": 1
+        }
+      ],
+      "positioning": null
+    },
+    {
+      "variant_id": "F082-V02",
+      "source": "opgg",
+      "source_url": "https://op.gg/tft/meta-trends/comps",
+      "roster": [
+        {
+          "chessId": 919115,
+          "unit_key": "DA_Ziggs19",
+          "name": "吉格斯",
+          "cost": 1,
+          "star": null,
+          "icon": "assets/images/heros/default/919115.jpg",
+          "items_resolved": [
+            {
+              "raw": "Guinsoo's Rageblade",
+              "raw_key": "DA_GuinsoosRageblade",
+              "name_cn": "鬼索的狂暴之刃",
+              "equipId": 539,
+              "icon": "assets/images/equips/539.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Jeweled Gauntlet",
+              "raw_key": "DA_JeweledGauntlet",
+              "name_cn": "珠光护手",
+              "equipId": 565,
+              "icon": "assets/images/equips/565.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Striker's Flail",
+              "raw_key": "DA_StrikersFlail",
+              "name_cn": "强袭者的链枷",
+              "equipId": 617,
+              "icon": "assets/images/equips/617.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919954,
+          "unit_key": "DA_Kobuko19",
+          "name": "可酷伯",
+          "cost": 1,
+          "star": null,
+          "icon": "assets/images/heros/default/919954.jpg",
+          "items_resolved": [
+            {
+              "raw": "Gargoyle Stoneplate",
+              "raw_key": "DA_GargoyleStoneplate",
+              "name_cn": "石像鬼石板甲",
+              "equipId": 581,
+              "icon": "assets/images/equips/581.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Spirit Visage",
+              "raw_key": "DA_SpiritVisage",
+              "name_cn": "振奋盔甲",
+              "equipId": 31012,
+              "icon": "assets/images/equips/31012.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Warmog's Armor",
+              "raw_key": "DA_WarmogsArmor",
+              "name_cn": "狂徒铠甲",
+              "equipId": 597,
+              "icon": "assets/images/equips/597.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919147,
+          "unit_key": "DA_SeraphineIndie19",
+          "name": "萨勒芬妮",
+          "cost": 2,
+          "star": null,
+          "icon": "assets/images/heros/default/919147.jpg",
+          "items_resolved": [
+            {
+              "raw": "Void Staff",
+              "raw_key": "DA_VoidStaff",
+              "name_cn": "虚空之杖",
+              "equipId": 31008,
+              "icon": "assets/images/equips/31008.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Spear of Shojin",
+              "raw_key": "DA_SpearOfShojin",
+              "name_cn": "朔极之矛",
+              "equipId": 525,
+              "icon": "assets/images/equips/525.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Morellonomicon",
+              "raw_key": "DA_Morellonomicon",
+              "name_cn": "莫雷洛秘典",
+              "equipId": 561,
+              "icon": "assets/images/equips/561.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919017,
+          "unit_key": "DA_Teemo19",
+          "name": "提莫",
+          "cost": 5,
+          "star": null,
+          "icon": "assets/images/heros/default/919017.jpg",
+          "items_resolved": [
+            {
+              "raw": "Jeweled Gauntlet",
+              "raw_key": "DA_JeweledGauntlet",
+              "name_cn": "珠光护手",
+              "equipId": 565,
+              "icon": "assets/images/equips/565.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Spear of Shojin",
+              "raw_key": "DA_SpearOfShojin",
+              "name_cn": "朔极之矛",
+              "equipId": 525,
+              "icon": "assets/images/equips/525.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Striker's Flail",
+              "raw_key": "DA_StrikersFlail",
+              "name_cn": "强袭者的链枷",
+              "equipId": 617,
+              "icon": "assets/images/equips/617.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919117,
+          "unit_key": "DA_Lulu19",
+          "name": "璐璐",
+          "cost": 2,
+          "star": null,
+          "icon": "assets/images/heros/default/919117.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919018,
+          "unit_key": "DA_Tristana19",
+          "name": "崔丝塔娜",
+          "cost": 2,
+          "star": null,
+          "icon": "assets/images/heros/default/919018.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919086,
+          "unit_key": "DA_Garen19",
+          "name": "盖伦",
+          "cost": 4,
+          "star": null,
+          "icon": "assets/images/heros/default/919086.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919050,
+          "unit_key": "DA_Swain19",
+          "name": "斯维因",
+          "cost": 3,
+          "star": null,
+          "icon": "assets/images/heros/default/919050.jpg",
+          "items_resolved": []
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Arcanist19",
+          "name": "法师",
+          "name_en": "Arcanist",
+          "count": 2
+        },
+        {
+          "key": "DA_Choreographer19",
+          "name": "编舞师",
+          "name_en": "Choreographer",
+          "count": 2
+        },
+        {
+          "key": "DA_Frontman19",
+          "name": "主唱",
+          "name_en": "Frontman",
+          "count": 2
+        },
+        {
+          "key": "DA_Garen19_UniqueTrait",
+          "name": "合成器浪潮",
+          "name_en": "Synthwave",
+          "count": 1
+        },
+        {
+          "key": "DA_GlitterBomb19",
+          "name": "高能流行",
+          "name_en": "Hyperpop",
+          "count": 5
+        },
+        {
+          "key": "DA_Seraphine19_IndieTrait",
+          "name": "独立音乐人",
+          "name_en": "Indie",
+          "count": 1
+        },
+        {
+          "key": "DA_Teemo19_UniqueTrait",
+          "name": "气氛大王",
+          "name_en": "Hype Man",
+          "count": 1
+        }
+      ],
+      "positioning": null
+    },
+    {
+      "variant_id": "F082-V03",
+      "source": "tftlabs",
+      "source_url": "https://www.tftlabs.cc/en",
+      "roster": [
+        {
+          "chessId": 919115,
+          "unit_key": "DA_Ziggs19",
+          "name": "吉格斯",
+          "cost": 1,
+          "star": 3,
+          "icon": "assets/images/heros/default/919115.jpg",
+          "items_resolved": [
+            {
+              "raw": "Guinsoo's Rageblade",
+              "raw_key": "TFT_Item_GuinsoosRageblade",
+              "name_cn": "鬼索的狂暴之刃",
+              "equipId": 539,
+              "icon": "assets/images/equips/539.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Jeweled Gauntlet",
+              "raw_key": "TFT_Item_JeweledGauntlet",
+              "name_cn": "珠光护手",
+              "equipId": 565,
+              "icon": "assets/images/equips/565.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Power Gauntlet",
+              "raw_key": "TFT_Item_PowerGauntlet",
+              "name_cn": "强袭者的链枷",
+              "equipId": 617,
+              "icon": "assets/images/equips/617.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919954,
+          "unit_key": "DA_Kobuko19",
+          "name": "可酷伯",
+          "cost": 1,
+          "star": 3,
+          "icon": "assets/images/heros/default/919954.jpg",
+          "items_resolved": [
+            {
+              "raw": "Gargoyle Stoneplate",
+              "raw_key": "TFT_Item_GargoyleStoneplate",
+              "name_cn": "石像鬼石板甲",
+              "equipId": 581,
+              "icon": "assets/images/equips/581.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Gargoyle Stoneplate",
+              "raw_key": "TFT_Item_GargoyleStoneplate",
+              "name_cn": "石像鬼石板甲",
+              "equipId": 581,
+              "icon": "assets/images/equips/581.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Warmog's Armor",
+              "raw_key": "TFT_Item_WarmogsArmor",
+              "name_cn": "狂徒铠甲",
+              "equipId": 597,
+              "icon": "assets/images/equips/597.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919147,
+          "unit_key": "DA_SeraphineIndie19",
+          "name": "萨勒芬妮",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919147.jpg",
+          "items_resolved": [
+            {
+              "raw": "Statikk Shiv",
+              "raw_key": "TFT_Item_StatikkShiv",
+              "name_cn": "虚空之杖",
+              "equipId": 31008,
+              "icon": "assets/images/equips/31008.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Morellonomicon",
+              "raw_key": "TFT_Item_Morellonomicon",
+              "name_cn": "莫雷洛秘典",
+              "equipId": 561,
+              "icon": "assets/images/equips/561.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919117,
+          "unit_key": "DA_Lulu19",
+          "name": "璐璐",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919117.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919018,
+          "unit_key": "DA_Tristana19",
+          "name": "崔丝塔娜",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919018.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919017,
+          "unit_key": "DA_Teemo19",
+          "name": "提莫",
+          "cost": 5,
+          "star": 2,
+          "icon": "assets/images/heros/default/919017.jpg",
+          "items_resolved": [
+            {
+              "raw": "Spear of Shojin",
+              "raw_key": "TFT_Item_SpearOfShojin",
+              "name_cn": "朔极之矛",
+              "equipId": 525,
+              "icon": "assets/images/equips/525.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Jeweled Gauntlet",
+              "raw_key": "TFT_Item_JeweledGauntlet",
+              "name_cn": "珠光护手",
+              "equipId": 565,
+              "icon": "assets/images/equips/565.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Power Gauntlet",
+              "raw_key": "TFT_Item_PowerGauntlet",
+              "name_cn": "强袭者的链枷",
+              "equipId": 617,
+              "icon": "assets/images/equips/617.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919086,
+          "unit_key": "DA_Garen19",
+          "name": "盖伦",
+          "cost": 4,
+          "star": 2,
+          "icon": "assets/images/heros/default/919086.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919050,
+          "unit_key": "DA_Swain19",
+          "name": "斯维因",
+          "cost": 3,
+          "star": 2,
+          "icon": "assets/images/heros/default/919050.jpg",
+          "items_resolved": []
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_GlitterBomb19",
+          "name": "高能流行",
+          "name_en": "Hyperpop",
+          "count": 5
+        },
+        {
+          "key": "DA_Arcanist19",
+          "name": "法师",
+          "name_en": "Arcanist",
+          "count": 2
+        },
+        {
+          "key": "DA_Frontman19",
+          "name": "主唱",
+          "name_en": "Frontman",
+          "count": 2
+        },
+        {
+          "key": "DA_Choreographer19",
+          "name": "编舞师",
+          "name_en": "Choreographer",
+          "count": 2
+        },
+        {
+          "key": "DA_Swiftstriker19",
+          "name": "迅击鼓手",
+          "name_en": "Swiftstriker",
+          "count": 1
+        },
+        {
+          "key": "DA_Seraphine19_IndieTrait",
+          "name": "独立音乐人",
+          "name_en": "Indie",
+          "count": 1
+        },
+        {
+          "key": "DA_Hitmaker19",
+          "name": "音乐制作人",
+          "name_en": "Hitmaker",
+          "count": 1
+        },
+        {
+          "key": "DA_Teemo19_UniqueTrait",
+          "name": "气氛大王",
+          "name_en": "Hype Man",
+          "count": 1
+        }
+      ],
+      "positioning": {
+        "basis": "tftlabs_board_hex",
+        "units": [
+          {
+            "unit_key": "DA_Ziggs19",
+            "chessId": 919115,
+            "hex": {
+              "row": 0,
+              "col": 0
+            }
+          },
+          {
+            "unit_key": "DA_Kobuko19",
+            "chessId": 919954,
+            "hex": {
+              "row": 3,
+              "col": 3
+            }
+          },
+          {
+            "unit_key": "DA_SeraphineIndie19",
+            "chessId": 919147,
+            "hex": {
+              "row": 0,
+              "col": 1
+            }
+          },
+          {
+            "unit_key": "DA_Lulu19",
+            "chessId": 919117,
+            "hex": {
+              "row": 0,
+              "col": 3
+            }
+          },
+          {
+            "unit_key": "DA_Tristana19",
+            "chessId": 919018,
+            "hex": {
+              "row": 0,
+              "col": 6
+            }
+          },
+          {
+            "unit_key": "DA_Teemo19",
+            "chessId": 919017,
+            "hex": {
+              "row": 0,
+              "col": 2
+            }
+          },
+          {
+            "unit_key": "DA_Garen19",
+            "chessId": 919086,
+            "hex": {
+              "row": 1,
+              "col": 4
+            }
+          },
+          {
+            "unit_key": "DA_Swain19",
+            "chessId": 919050,
+            "hex": {
+              "row": 2,
+              "col": 3
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

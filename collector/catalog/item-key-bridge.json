@@ -1,0 +1,6720 @@
+{
+  "source": "collector raw decrypted desktop data: equips16.5 / equips16 / equips18 / equips11 (key + equipId + name); equipId cross-set stable; S19 fields resolved from equips19",
+  "note": "Static deliverable bridge. lib marks the source season library; key is exact. Build reads this file, not .scratch.",
+  "libs": [
+    "equips16.5",
+    "equips16",
+    "equips18",
+    "equips11"
+  ],
+  "count": 562,
+  "items": [
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_BFSword",
+      "equipId": 501,
+      "name": "暴风之剑",
+      "enName": "BF Sword",
+      "s19_key": "DA_Component_BFSword",
+      "s19_name": "暴风大剑",
+      "s19_us": [
+        "B.F. Sword",
+        "bfs"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_RecurveBow",
+      "equipId": 502,
+      "name": "反曲之弓",
+      "enName": "Recurve Bow",
+      "s19_key": "DA_Component_RecurveBow",
+      "s19_name": "反曲之弓",
+      "s19_us": [
+        "Recurve Bow",
+        "rb"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_NeedlesslyLargeRod",
+      "equipId": 503,
+      "name": "无用大棒",
+      "enName": "Needlessly Large Rod",
+      "s19_key": "DA_Component_NeedlesslyLargeRod",
+      "s19_name": "无用大棒",
+      "s19_us": [
+        "Needlessly Large Rod",
+        "nlr"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_TearOfTheGoddess",
+      "equipId": 504,
+      "name": "女神之泪",
+      "enName": "Tear Of The Goddess",
+      "s19_key": "DA_Component_TearOfTheGoddess",
+      "s19_name": "女神之泪",
+      "s19_us": [
+        "Tear Of The Goddess",
+        "totg"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_ChainVest",
+      "equipId": 505,
+      "name": "锁子甲",
+      "enName": "Chain Vest",
+      "s19_key": "DA_Component_ChainVest",
+      "s19_name": "锁子甲",
+      "s19_us": [
+        "Chain Vest",
+        "cv"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_NegatronCloak",
+      "equipId": 506,
+      "name": "负极斗篷",
+      "enName": "Negatron Cloak",
+      "s19_key": "DA_Component_NegatronCloak",
+      "s19_name": "负极斗篷",
+      "s19_us": [
+        "Negatron Cloak",
+        "nc"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_GiantsBelt",
+      "equipId": 507,
+      "name": "巨人腰带",
+      "enName": "Giants Belt",
+      "s19_key": "DA_Component_GiantsBelt",
+      "s19_name": "巨人腰带",
+      "s19_us": [
+        "Giant's Belt",
+        "gb"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Spatula",
+      "equipId": 508,
+      "name": "金铲铲",
+      "enName": "Spatula",
+      "s19_key": "DA_Component_Spatula",
+      "s19_name": "金铲铲",
+      "s19_us": [
+        "Spatula"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_SparringGloves",
+      "equipId": 509,
+      "name": "拳套",
+      "enName": "Sparring Gloves",
+      "s19_key": "DA_Component_SparringGloves",
+      "s19_name": "拳套",
+      "s19_us": [
+        "Sparring Gloves",
+        "sg"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Deathblade",
+      "equipId": 519,
+      "name": "死亡之刃",
+      "enName": "Deathblade",
+      "s19_key": "DA_Deathblade",
+      "s19_name": "死亡之刃",
+      "s19_us": [
+        "Deathblade"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_MadredsBloodrazor",
+      "equipId": 521,
+      "name": "巨人杀手",
+      "enName": "Madreds Bloodrazor",
+      "s19_key": "DA_GiantSlayer",
+      "s19_name": "巨人杀手",
+      "s19_us": [
+        "Giant Slayer",
+        "gs"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_SpearOfShojin",
+      "equipId": 525,
+      "name": "朔极之矛",
+      "enName": "Spear Of Shojin",
+      "s19_key": "DA_SpearOfShojin",
+      "s19_name": "朔极之矛",
+      "s19_us": [
+        "Spear of Shojin",
+        "sos"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Bloodthirster",
+      "equipId": 529,
+      "name": "饮血剑",
+      "enName": "Bloodthirster",
+      "s19_key": "DA_Bloodthirster",
+      "s19_name": "饮血剑",
+      "s19_us": [
+        "Bloodthirster"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_InfinityEdge",
+      "equipId": 535,
+      "name": "无尽之刃",
+      "enName": "Infinity Edge",
+      "s19_key": "DA_InfinityEdge",
+      "s19_name": "无尽之刃",
+      "s19_us": [
+        "Infinity Edge",
+        "ie"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_GuinsoosRageblade",
+      "equipId": 539,
+      "name": "鬼索的狂暴之刃",
+      "enName": "Guinsoos Rageblade",
+      "s19_key": "DA_GuinsoosRageblade",
+      "s19_name": "鬼索的狂暴之刃",
+      "s19_us": [
+        "Guinsoo's Rageblade",
+        "gr"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_LastWhisper",
+      "equipId": 551,
+      "name": "最后的轻语",
+      "enName": "Last Whisper",
+      "s19_key": "DA_LastWhisper",
+      "s19_name": "最后的轻语",
+      "s19_us": [
+        "Last Whisper",
+        "lw"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_RabadonsDeathcap",
+      "equipId": 553,
+      "name": "灭世者的死亡之帽",
+      "enName": "Rabadons Deathcap",
+      "s19_key": "DA_RabadonsDeathcap",
+      "s19_name": "灭世者的死亡之帽",
+      "s19_us": [
+        "Rabadon's Deathcap",
+        "rd"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_ArchangelsStaff",
+      "equipId": 555,
+      "name": "大天使之杖",
+      "enName": "Archangels Staff",
+      "s19_key": "DA_ArchangelsStaff",
+      "s19_name": "大天使之杖",
+      "s19_us": [
+        "Archangel's Staff",
+        "as"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Morellonomicon",
+      "equipId": 561,
+      "name": "莫雷洛秘典",
+      "enName": "Morellonomicon",
+      "s19_key": "DA_Morellonomicon",
+      "s19_name": "莫雷洛秘典",
+      "s19_us": [
+        "Morellonomicon"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_JeweledGauntlet",
+      "equipId": 565,
+      "name": "珠光护手",
+      "enName": "Jeweled Gauntlet",
+      "s19_key": "DA_JeweledGauntlet",
+      "s19_name": "珠光护手",
+      "s19_us": [
+        "Jeweled Gauntlet",
+        "jg"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_BlueBuff",
+      "equipId": 567,
+      "name": "蓝霸符",
+      "enName": "Blue Buff",
+      "s19_key": "DA_BlueBuff",
+      "s19_name": "蓝霸符",
+      "s19_us": [
+        "Blue Buff",
+        "bb"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_UnstableConcoction",
+      "equipId": 577,
+      "name": "正义之手",
+      "enName": "Unstable Concoction",
+      "s19_key": "DA_HandOfJustice",
+      "s19_name": "正义之手",
+      "s19_us": [
+        "Hand Of Justice",
+        "hoj"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_BrambleVest",
+      "equipId": 579,
+      "name": "棘刺背心",
+      "enName": "Bramble Vest",
+      "s19_key": "DA_BrambleVest",
+      "s19_name": "棘刺背心",
+      "s19_us": [
+        "Bramble Vest",
+        "bv"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_GargoyleStoneplate",
+      "equipId": 581,
+      "name": "石像鬼石板甲",
+      "enName": "Gargoyle Stoneplate",
+      "s19_key": "DA_GargoyleStoneplate",
+      "s19_name": "石像鬼石板甲",
+      "s19_us": [
+        "Gargoyle Stoneplate",
+        "gs"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_RedBuff",
+      "equipId": 583,
+      "name": "日炎斗篷",
+      "enName": "Red Buff",
+      "s19_key": "DA_SunfireCape",
+      "s19_name": "日炎斗篷",
+      "s19_us": [
+        "Sunfire Cape",
+        "sc"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Quicksilver",
+      "equipId": 595,
+      "name": "水银",
+      "enName": "Quicksilver",
+      "s19_key": "DA_Quicksilver",
+      "s19_name": "水银",
+      "s19_us": [
+        "Quicksilver"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_WarmogsArmor",
+      "equipId": 597,
+      "name": "狂徒铠甲",
+      "enName": "Warmogs Armor",
+      "s19_key": "DA_WarmogsArmor",
+      "s19_name": "狂徒铠甲",
+      "s19_us": [
+        "Warmog's Armor",
+        "wa"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_ThiefsGloves",
+      "equipId": 607,
+      "name": "窃贼手套",
+      "enName": "Thiefs Gloves",
+      "s19_key": "DA_ThiefsGloves",
+      "s19_name": "窃贼手套",
+      "s19_us": [
+        "Thief's Gloves",
+        "tg"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_ForceOfNature",
+      "equipId": 608,
+      "name": "金铲铲冠冕",
+      "enName": "Force Of Nature",
+      "s19_key": "DA_TacticiansCrown",
+      "s19_name": "金铲铲冠冕",
+      "s19_us": [
+        "Tacticians Crown",
+        "tc"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_DragonsClaw",
+      "equipId": 609,
+      "name": "巨龙之爪",
+      "enName": "Dragons Claw",
+      "s19_key": "DA_DragonsClaw",
+      "s19_name": "巨龙之爪",
+      "s19_us": [
+        "Dragon's Claw",
+        "dc"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_HextechGunblade",
+      "equipId": 610,
+      "name": "海克斯科技枪刃",
+      "enName": "Hextech Gunblade",
+      "s19_key": "DA_HextechGunblade",
+      "s19_name": "海克斯科技枪刃",
+      "s19_us": [
+        "Hextech Gunblade",
+        "hg"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_IonicSpark",
+      "equipId": 611,
+      "name": "离子火花",
+      "enName": "Ionic Spark",
+      "s19_key": "DA_IonicSpark",
+      "s19_name": "离子火花",
+      "s19_us": [
+        "Ionic Spark",
+        "is"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_TitansResolve",
+      "equipId": 613,
+      "name": "泰坦的坚决",
+      "enName": "Titans Resolve",
+      "s19_key": "DA_TitansResolve",
+      "s19_name": "泰坦的坚决",
+      "s19_us": [
+        "Titan's Resolve",
+        "tr"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_GuardianAngel",
+      "equipId": 615,
+      "name": "夜之锋刃",
+      "enName": "Guardian Angel",
+      "s19_key": "DA_EdgeOfNight",
+      "s19_name": "夜之锋刃",
+      "s19_us": [
+        "Edge of Night",
+        "eon"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_FrozenHeart",
+      "equipId": 616,
+      "name": "圣盾使的誓约",
+      "enName": "Frozen Heart",
+      "s19_key": "DA_ProtectorsVow",
+      "s19_name": "圣盾使的誓约",
+      "s19_us": [
+        "Protector's Vow",
+        "pv"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_PowerGauntlet",
+      "equipId": 617,
+      "name": "强袭者的链枷",
+      "enName": "Power Gauntlet",
+      "s19_key": "DA_StrikersFlail",
+      "s19_name": "强袭者的链枷",
+      "s19_us": [
+        "Striker's Flail",
+        "sf"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_SteraksGage",
+      "equipId": 618,
+      "name": "斯特拉克的挑战护手",
+      "enName": "Steraks Gage",
+      "s19_key": "DA_SteraksGage",
+      "s19_name": "斯特拉克的挑战护手",
+      "s19_us": [
+        "Sterak's Gage",
+        "sg"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Leviathan",
+      "equipId": 619,
+      "name": "纳什之牙",
+      "enName": "Leviathan",
+      "s19_key": "DA_NashorsTooth",
+      "s19_name": "纳什之牙",
+      "s19_us": [
+        "Nashor's Tooth",
+        "nt"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Crownguard",
+      "equipId": 620,
+      "name": "冕卫",
+      "enName": "Crownguard",
+      "s19_key": "DA_Crownguard",
+      "s19_name": "冕卫",
+      "s19_us": [
+        "Crownguard"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_AdaptiveHelm",
+      "equipId": 621,
+      "name": "适应性头盔",
+      "enName": "Adaptive Helm",
+      "s19_key": "DA_AdaptiveHelm",
+      "s19_name": "适应性头盔",
+      "s19_us": [
+        "Adaptive Helm",
+        "ah"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_SpectralGauntlet",
+      "equipId": 623,
+      "name": "薄暮法袍",
+      "enName": "Spectral Gauntlet",
+      "s19_key": "DA_Evenshroud",
+      "s19_name": "薄暮法袍",
+      "s19_us": [
+        "Evenshroud"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_RapidFireCannon",
+      "equipId": 624,
+      "name": "红霸符",
+      "enName": "Rapid Fire Cannon",
+      "s19_key": "DA_RedBuff",
+      "s19_name": "红霸符",
+      "s19_us": [
+        "Red Buff",
+        "rb"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_NightHarvester",
+      "equipId": 625,
+      "name": "坚定之心",
+      "enName": "Night Harvester",
+      "s19_key": "DA_SteadfastHeart",
+      "s19_name": "坚定之心",
+      "s19_us": [
+        "Steadfast Heart",
+        "sh"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_DeathbladeRadiant",
+      "equipId": 1519,
+      "name": "光明版死亡之刃",
+      "enName": "TFT5 Item Deathblade Radiant",
+      "s19_key": "DA_DeathbladeRadiant",
+      "s19_name": "光明版死亡之刃",
+      "s19_us": [
+        "Radiant Deathblade",
+        "rd"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_GiantSlayerRadiant",
+      "equipId": 1521,
+      "name": "光明版巨人杀手",
+      "enName": "TFT5 Item Giant Slayer Radiant",
+      "s19_key": "DA_GiantSlayer_Radiant",
+      "s19_name": "光明版巨人杀手",
+      "s19_us": [
+        "Radiant Giant Slayer",
+        "rgs"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_HextechGunbladeRadiant",
+      "equipId": 1523,
+      "name": "光明版海克斯科技枪刃",
+      "enName": "TFT5 Item Hextech Gunblade Radiant",
+      "s19_key": "DA_HextechGunbladeRadiant",
+      "s19_name": "光明版海克斯科技枪刃",
+      "s19_us": [
+        "Radiant Hextech Gunblade",
+        "rhg"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_SpearOfShojinRadiant",
+      "equipId": 1525,
+      "name": "光明版朔极之矛",
+      "enName": "TFT5 Item Spear Of Shojin Radiant",
+      "s19_key": "DA_SpearOfShojinRadiant",
+      "s19_name": "光明版朔极之矛",
+      "s19_us": [
+        "Radiant Spear of Shojin",
+        "rsos"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_GuardianAngelRadiant",
+      "equipId": 1527,
+      "name": "光明版夜之锋刃",
+      "enName": "TFT5 Item Guardian Angel Radiant",
+      "s19_key": "DA_EdgeOfNightRadiant",
+      "s19_name": "光明版夜之锋刃",
+      "s19_us": [
+        "Radiant Edge of Night",
+        "reon"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_BloodthirsterRadiant",
+      "equipId": 1529,
+      "name": "光明版饮血剑",
+      "enName": "TFT5 Item Bloodthirster Radiant",
+      "s19_key": "DA_BloodthirsterRadiant",
+      "s19_name": "光明版饮血剑",
+      "s19_us": [
+        "Radiant Bloodthirster",
+        "rb"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_InfinityEdgeRadiant",
+      "equipId": 1535,
+      "name": "光明版无尽之刃",
+      "enName": "TFT5 Item Infinity Edge Radiant",
+      "s19_key": "DA_InfinityEdgeRadiant",
+      "s19_name": "光明版无尽之刃",
+      "s19_us": [
+        "Radiant Infinity Edge",
+        "rie"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_GuinsoosRagebladeRadiant",
+      "equipId": 1539,
+      "name": "光明版鬼索的狂暴之刃",
+      "enName": "TFT5 Item Guinsoos Rageblade Radiant",
+      "s19_key": "DA_GuinsoosRagebladeRadiant",
+      "s19_name": "光明版鬼索的狂暴之刃",
+      "s19_us": [
+        "Radiant Guinsoo's Rageblade",
+        "rgr"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_TitansResolveRadiant",
+      "equipId": 1543,
+      "name": "光明版泰坦的坚决",
+      "enName": "TFT5 Item Titans Resolve Radiant",
+      "s19_key": "DA_TitansResolve_Radiant",
+      "s19_name": "光明版泰坦的坚决",
+      "s19_us": [
+        "Radiant Titan's Resolve",
+        "rtr"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_LastWhisperRadiant",
+      "equipId": 1551,
+      "name": "光明版最后的轻语",
+      "enName": "TFT5 Item Last Whisper Radiant",
+      "s19_key": "DA_LastWhisperRadiant",
+      "s19_name": "光明版最后的轻语",
+      "s19_us": [
+        "Radiant Last Whisper",
+        "rlw"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_RabadonsDeathcapRadiant",
+      "equipId": 1553,
+      "name": "光明版灭世者的死亡之帽",
+      "enName": "TFT5 Item Rabadons Deathcap Radiant",
+      "s19_key": "DA_RabadonsDeathcap_Radiant",
+      "s19_name": "光明版灭世者的死亡之帽",
+      "s19_us": [
+        "Radiant Rabadon's Deathcap",
+        "rrd"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_ArchangelsStaffRadiant",
+      "equipId": 1555,
+      "name": "光明版大天使之杖",
+      "enName": "TFT5 Item Archangels Staff Radiant",
+      "s19_key": "DA_ArchangelsStaffRadiant",
+      "s19_name": "光明版大天使之杖",
+      "s19_us": [
+        "Radiant Archangel's Staff",
+        "ras"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_IonicSparkRadiant",
+      "equipId": 1559,
+      "name": "光明版离子火花",
+      "enName": "TFT5 Item Ionic Spark Radiant",
+      "s19_key": "DA_IonicSparkRadiant",
+      "s19_name": "光明版离子火花",
+      "s19_us": [
+        "Radiant Ionic Spark",
+        "ris"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_MorellonomiconRadiant",
+      "equipId": 1561,
+      "name": "光明版莫雷洛秘典",
+      "enName": "TFT5 Item Morellonomicon Radiant",
+      "s19_key": "DA_MorellonomiconRadiant",
+      "s19_name": "光明版莫雷洛秘典",
+      "s19_us": [
+        "Radiant Morellonomicon",
+        "rm"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_JeweledGauntletRadiant",
+      "equipId": 1565,
+      "name": "光明版珠光护手",
+      "enName": "TFT5 Item Jeweled Gauntlet Radiant",
+      "s19_key": "DA_JeweledGauntletRadiant",
+      "s19_name": "光明版珠光护手",
+      "s19_us": [
+        "Radiant Jeweled Gauntlet",
+        "rjg"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_BlueBuffRadiant",
+      "equipId": 1567,
+      "name": "光明版蓝霸符",
+      "enName": "TFT5 Item Blue Buff Radiant",
+      "s19_key": "DA_BlueBuffRadiant",
+      "s19_name": "光明版蓝霸符",
+      "s19_us": [
+        "Radiant Blue Buff",
+        "rbb"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_HandOfJusticeRadiant",
+      "equipId": 1577,
+      "name": "光明版正义之手",
+      "enName": "TFT5 Item Hand Of Justice Radiant",
+      "s19_key": "DA_HandOfJusticeRadiant",
+      "s19_name": "光明版正义之手",
+      "s19_us": [
+        "Radiant Hand of Justice",
+        "rhoj"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_BrambleVestRadiant",
+      "equipId": 1579,
+      "name": "光明版棘刺背心",
+      "enName": "TFT5 Item Bramble Vest Radiant",
+      "s19_key": "DA_BrambleVestRadiant",
+      "s19_name": "光明版棘刺背心",
+      "s19_us": [
+        "Radiant Bramble Vest",
+        "rbv"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_GargoyleStoneplateRadiant",
+      "equipId": 1581,
+      "name": "光明版石像鬼石板甲",
+      "enName": "TFT5 Item Gargoyle Stoneplate Radiant",
+      "s19_key": "DA_GargoyleStoneplate_Radiant",
+      "s19_name": "光明版石像鬼石板甲",
+      "s19_us": [
+        "Radiant Gargoyle Stoneplate",
+        "rgs"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_SunfireCapeRadiant",
+      "equipId": 1583,
+      "name": "光明版日炎斗篷",
+      "enName": "TFT5 Item Sunfire Cape Radiant",
+      "s19_key": "DA_SunfireCape_Radiant",
+      "s19_name": "光明版日炎斗篷",
+      "s19_us": [
+        "Radiant Sunfire Cape",
+        "rsc"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_QuicksilverRadiant",
+      "equipId": 1595,
+      "name": "光明版水银",
+      "enName": "TFT5 Item Quicksilver Radiant",
+      "s19_key": "DA_QuicksilverRadiant",
+      "s19_name": "光明版水银",
+      "s19_us": [
+        "Radiant Quicksilver",
+        "rq"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_WarmogsArmorRadiant",
+      "equipId": 1597,
+      "name": "光明版狂徒铠甲",
+      "enName": "TFT5 Item Warmogs Armor Radiant",
+      "s19_key": "DA_WarmogsArmorRadiant",
+      "s19_name": "光明版狂徒铠甲",
+      "s19_us": [
+        "Radiant Warmog's Armor",
+        "rwa"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_ThiefsGlovesRadiant",
+      "equipId": 1607,
+      "name": "光明版窃贼手套",
+      "enName": "TFT5 Item Thiefs Gloves Radiant",
+      "s19_key": "DA_ThiefsGlovesRadiant",
+      "s19_name": "光明版窃贼手套",
+      "s19_us": [
+        "Radiant Thief's Gloves",
+        "rtg"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_FrozenHeartRadiant",
+      "equipId": 1616,
+      "name": "光明版圣盾使的誓约",
+      "enName": "TFT5 Item Frozen Heart Radiant",
+      "s19_key": "DA_ProtectorsVowRadiant",
+      "s19_name": "光明版圣盾使的誓约",
+      "s19_us": [
+        "Radiant Protector's Vow",
+        "rpv"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_TrapClawRadiant",
+      "equipId": 1617,
+      "name": "光明版强袭者的链枷",
+      "enName": "TFT5 Item Trap Claw Radiant",
+      "s19_key": "DA_StrikersFlailRadiant",
+      "s19_name": "光明版强袭者的链枷",
+      "s19_us": [
+        "Radiant Striker's Flail",
+        "rsf"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_SteraksGageRadiant",
+      "equipId": 1618,
+      "name": "光明版斯特拉克的挑战护手",
+      "enName": "TFT5 Item Steraks Gage Radiant",
+      "s19_key": "DA_SteraksGageRadiant",
+      "s19_name": "光明版斯特拉克的挑战护手",
+      "s19_us": [
+        "Radiant Sterak's Gage",
+        "rsg"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_LeviathanRadiant",
+      "equipId": 1619,
+      "name": "光明版纳什之牙",
+      "enName": "TFT5 Item Leviathan Radiant",
+      "s19_key": "DA_NashorsToothRadiant",
+      "s19_name": "光明版纳什之牙",
+      "s19_us": [
+        "Radiant Nashor's Tooth",
+        "rnt"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_CrownguardRadiant",
+      "equipId": 1620,
+      "name": "光明版冕卫",
+      "enName": "TFT5 Item Crownguard Radiant",
+      "s19_key": "DA_CrownguardRadiant",
+      "s19_name": "棱彩版冕卫",
+      "s19_us": [
+        "Prismatic Crownguard",
+        "pc"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_AdaptiveHelmRadiant",
+      "equipId": 1621,
+      "name": "光明版适应性头盔",
+      "enName": "TFT5 Item Adaptive Helm Radiant",
+      "s19_key": "DA_AdaptiveHelm_Radiant",
+      "s19_name": "光明版适应性头盔",
+      "s19_us": [
+        "Radiant Adaptive Helm",
+        "rah"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_SpectralGauntletRadiant",
+      "equipId": 1623,
+      "name": "光明版薄暮法袍",
+      "enName": "TFT5 Item Spectral Gauntlet Radiant",
+      "s19_key": "DA_EvenshroudRadiant",
+      "s19_name": "光明版薄暮法袍",
+      "s19_us": [
+        "Radiant Evenshroud",
+        "re"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_RapidFirecannonRadiant",
+      "equipId": 1624,
+      "name": "光明版红霸符",
+      "enName": "TFT5 Item Rapid Firecannon Radiant",
+      "s19_key": "DA_RedBuffRadiant",
+      "s19_name": "光明版红霸符",
+      "s19_us": [
+        "Radiant Red Buff",
+        "rrb"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_NightHarvesterRadiant",
+      "equipId": 1625,
+      "name": "光明版坚定之心",
+      "enName": "TFT5 Item Night Harvester Radiant",
+      "s19_key": "DA_SteadfastHeartRadiant",
+      "s19_name": "光明版坚定之心",
+      "s19_us": [
+        "Radiant Steadfast Heart",
+        "rsh"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_LongshotEmblemItem",
+      "equipId": 2290,
+      "name": "狙神纹章",
+      "enName": "TFT16 Item Longshot Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_RapidfireEmblemItem",
+      "equipId": 2291,
+      "name": "迅击战士纹章",
+      "enName": "TFT16 Item Rapidfire Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_IxtalEmblemItem",
+      "equipId": 2292,
+      "name": "以绪塔尔纹章",
+      "enName": "TFT16 Item Ixtal Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_VoidEmblemItem",
+      "equipId": 2293,
+      "name": "虚空纹章",
+      "enName": "TFT16 Item Void Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_InvokerEmblemItem",
+      "equipId": 2294,
+      "name": "神谕者纹章",
+      "enName": "TFT16 Item Invoker Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_NoxusEmblemItem",
+      "equipId": 2295,
+      "name": "诺克萨斯纹章",
+      "enName": "TFT16 Item Noxus Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_SorcererEmblemItem",
+      "equipId": 2296,
+      "name": "法师纹章",
+      "enName": "TFT16 Item Sorcerer Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_YordleEmblemItem",
+      "equipId": 2297,
+      "name": "约德尔人纹章",
+      "enName": "TFT16 Item Yordle Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_DemaciaEmblemItem",
+      "equipId": 2298,
+      "name": "德玛西亚纹章",
+      "enName": "TFT16 Item Demacia Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_MagusEmblemItem",
+      "equipId": 2299,
+      "name": "耀光使纹章",
+      "enName": "TFT16 Item Magus Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_PiltoverEmblemItem",
+      "equipId": 2300,
+      "name": "皮尔特沃夫纹章",
+      "enName": "TFT16 Item Piltover Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_ZaunEmblemItem",
+      "equipId": 2301,
+      "name": "祖安纹章",
+      "enName": "TFT16 Item Zaun Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_BrawlerEmblemItem",
+      "equipId": 2302,
+      "name": "斗士纹章",
+      "enName": "TFT16 Item Brawler Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_VanquisherEmblemItem",
+      "equipId": 2303,
+      "name": "征服者纹章",
+      "enName": "TFT16 Item Vanquisher Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_FreljordEmblemItem",
+      "equipId": 2304,
+      "name": "弗雷尔卓德纹章",
+      "enName": "TFT16 Item Freljord Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_GunslingerEmblemItem",
+      "equipId": 2305,
+      "name": "枪手纹章",
+      "enName": "TFT16 Item Gunslinger Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_BilgewaterEmblemItem",
+      "equipId": 2306,
+      "name": "比尔吉沃特纹章",
+      "enName": "TFT16 Item Bilgewater Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_SlayerEmblemItem",
+      "equipId": 2308,
+      "name": "裁决战士纹章",
+      "enName": "TFT16 Item Slayer Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_JuggernautEmblemItem",
+      "equipId": 2309,
+      "name": "主宰纹章",
+      "enName": "TFT16 Item Juggernaut Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_WardenEmblemItem",
+      "equipId": 2310,
+      "name": "神盾使纹章",
+      "enName": "TFT16 Item Warden Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_DefenderEmblemItem",
+      "equipId": 2311,
+      "name": "护卫纹章",
+      "enName": "TFT16 Item Defender Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_IoniaEmblemItem",
+      "equipId": 2312,
+      "name": "艾欧尼亚纹章",
+      "enName": "TFT16 Item Ionia Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT4_Item_OrnnDeathsDefiance",
+      "equipId": 20002,
+      "name": "死亡之蔑",
+      "enName": "TFT4 Item Ornn Deaths Defiance",
+      "s19_key": "DA_Artifact_DeathsDefiance",
+      "s19_name": "死亡蔑视",
+      "s19_us": [
+        "Death's Defiance",
+        "dd"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "JCC16_Item_6058",
+      "equipId": 20003,
+      "name": "魔蕴",
+      "enName": "JCC16 Item 6058",
+      "s19_key": "DA_Artifact_Manazane",
+      "s19_name": "魔蕴",
+      "s19_us": [
+        "Manazane"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT4_Item_OrnnInfinityForce",
+      "equipId": 20004,
+      "name": "三相之力",
+      "enName": "TFT4 Item Ornn Infinity Force",
+      "s19_key": "DA_Artifact_InfinityForce",
+      "s19_name": "三相之力",
+      "s19_us": [
+        "Infinity Force",
+        "if"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT4_Item_OrnnTheCollector",
+      "equipId": 20009,
+      "name": "金币收集者",
+      "enName": "TFT4 Item Ornn The Collector",
+      "s19_key": "DA_Artifact_GoldCollector",
+      "s19_name": "金币收集者",
+      "s19_us": [
+        "Gold Collector",
+        "gc"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT4_Item_OrnnZhonyasParadox",
+      "equipId": 20010,
+      "name": "中娅悖论",
+      "enName": "TFT4 Item Ornn Zhonyas Paradox",
+      "s19_key": "DA_Artifact_ZhonyasParadox",
+      "s19_name": "中娅悖论",
+      "s19_us": [
+        "Zhonya's Paradox",
+        "zp"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT9_Item_OrnnHullbreaker",
+      "equipId": 20011,
+      "name": "碎舰者",
+      "enName": "TFT9 Item Ornn Hullbreaker",
+      "s19_key": "DA_Artifact_Hullcrusher",
+      "s19_name": "碎舰者",
+      "s19_us": [
+        "Hullcrusher"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT9_Item_OrnnHorizonFocus",
+      "equipId": 20014,
+      "name": "狙击手的专注",
+      "enName": "TFT9 Item Ornn Horizon Focus",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT7_Item_ShimmerscaleMogulsMail",
+      "equipId": 20017,
+      "name": "大亨之铠",
+      "enName": "TFT7 Item Shimmerscale Moguls Mail",
+      "s19_key": "DA_Artifact_MogulsMail",
+      "s19_name": "大亨之铠",
+      "s19_us": [
+        "Mogul's Mail",
+        "mm"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Artifact_Dawncore",
+      "equipId": 20044,
+      "name": "黎明核心",
+      "enName": "Artifact Dawncore",
+      "s19_key": "DA_Artifact_Dawncore",
+      "s19_name": "黎明核心",
+      "s19_us": [
+        "Dawncore"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT7_Item_ShimmerscaleGamblersBlade",
+      "equipId": 20101,
+      "name": "投机者之刃",
+      "enName": "TFT7 Item Shimmerscale Gamblers Blade",
+      "s19_key": "DA_Artifact_GamblersBlade",
+      "s19_name": "投机者之刃",
+      "s19_us": [
+        "Gambler's Blade",
+        "gb"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Artifact_TalismanOfAscension",
+      "equipId": 30002,
+      "name": "飞升护符",
+      "enName": "Artifact Talisman Of Ascension",
+      "s19_key": "DA_Item_Artifact_TalismanOfAscension",
+      "s19_name": "飞升护符",
+      "s19_us": [
+        "Talisman of Ascension",
+        "toa"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Artifact_Fishbones",
+      "equipId": 30004,
+      "name": "鱼骨头",
+      "enName": "Artifact Fishbones",
+      "s19_key": "DA_Artifact_Fishbones",
+      "s19_name": "鱼骨头",
+      "s19_us": [
+        "Fishbones"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Artifact_HorizonFocus",
+      "equipId": 30006,
+      "name": "视界专注",
+      "enName": "Artifact Horizon Focus",
+      "s19_key": "DA_Artifact_HorizonFocus",
+      "s19_name": "视界专注",
+      "s19_us": [
+        "Horizon Focus",
+        "hf"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Artifact_Mittens",
+      "equipId": 30007,
+      "name": "连指手套",
+      "enName": "Artifact Mittens",
+      "s19_key": "DA_Artifact_Mittens",
+      "s19_name": "连指手套",
+      "s19_us": [
+        "Mittens"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Artifact_RapidFirecannon",
+      "equipId": 30009,
+      "name": "疾射火炮",
+      "enName": "Artifact Rapid Firecannon",
+      "s19_key": "DA_Artifact_RapidFireCannon",
+      "s19_name": "疾射火炮",
+      "s19_us": [
+        "Rapid Firecannon",
+        "rf"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Artifact_LudensTempest",
+      "equipId": 30011,
+      "name": "卢登的激荡",
+      "enName": "Artifact Ludens Tempest",
+      "s19_key": "DA_Artifact_LudensTempest",
+      "s19_name": "卢登的激荡",
+      "s19_us": [
+        "Luden's Tempest",
+        "lt"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Artifact_SilvermereDawn",
+      "equipId": 30012,
+      "name": "密银黎明",
+      "enName": "Artifact Silvermere Dawn",
+      "s19_key": "DA_Artifact_SilvermereDawn",
+      "s19_name": "密银黎明",
+      "s19_us": [
+        "Silvermere Dawn",
+        "sd"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Artifact_ProwlersClaw",
+      "equipId": 30013,
+      "name": "暗行者之爪",
+      "enName": "Artifact Prowlers Claw",
+      "s19_key": "TFT_Item_Artifact_ProwlersClaw",
+      "s19_name": "暗行者之爪",
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Artifact_BlightingJewel",
+      "equipId": 30016,
+      "name": "枯萎珠宝",
+      "enName": "Artifact Blighting Jewel",
+      "s19_key": "DA_Artifact_BlightingJewel",
+      "s19_name": "枯萎珠宝",
+      "s19_us": [
+        "Blighting Jewel",
+        "bj"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Artifact_WitsEnd",
+      "equipId": 30017,
+      "name": "智慧末刃",
+      "enName": "Artifact Wits End",
+      "s19_key": "DA_Artifact_WitsEnd",
+      "s19_name": "智慧末刃",
+      "s19_us": [
+        "Wit's End",
+        "we"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "JCC16_Item_6076",
+      "equipId": 30018,
+      "name": "禁忌雕像",
+      "enName": "JCC16 Item 6076",
+      "s19_key": "DA_Artifact_ForbiddenIdol",
+      "s19_name": "禁忌雕像",
+      "s19_us": [
+        "Forbidden Idol",
+        "fi"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Artifact_LichBane",
+      "equipId": 30019,
+      "name": "巫妖之祸",
+      "enName": "Artifact Lich Bane",
+      "s19_key": "DA_Artifact_LichBane",
+      "s19_name": "巫妖之祸",
+      "s19_us": [
+        "Lich Bane",
+        "lb"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Artifact_LightshieldCrest",
+      "equipId": 30020,
+      "name": "光盾徽章",
+      "enName": "Artifact Lightshield Crest",
+      "s19_key": "DA_Artifact_LightshieldCrest",
+      "s19_name": "光盾徽章",
+      "s19_us": [
+        "Lightshield Crest",
+        "lc"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Artifact_SeekersArmguard",
+      "equipId": 30021,
+      "name": "探索者的护臂",
+      "enName": "Artifact Seekers Armguard",
+      "s19_key": "DA_Artifact_SeekersArmguard",
+      "s19_name": "探索者的护臂",
+      "s19_us": [
+        "Seeker's Armguard",
+        "sa"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_DragonsClawRadiant",
+      "equipId": 30044,
+      "name": "光明版巨龙之爪",
+      "enName": "TFT5 Item Dragons Claw Radiant",
+      "s19_key": "DA_DragonsClawRadiant",
+      "s19_name": "光明版巨龙之爪",
+      "s19_us": [
+        "Radiant Dragon's Claw",
+        "rdc"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_FryingPan",
+      "equipId": 31000,
+      "name": "金锅锅",
+      "enName": "Frying Pan",
+      "s19_key": "DA_Component_FryingPan",
+      "s19_name": "金锅锅",
+      "s19_us": [
+        "Frying Pan",
+        "fp"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_TacticiansScepter",
+      "equipId": 31002,
+      "name": "金锅锅冠冕",
+      "enName": "Tacticians Scepter",
+      "s19_key": "DA_TacticiansShield",
+      "s19_name": "金锅锅冠冕",
+      "s19_us": [
+        "Tacticians Shield",
+        "ts"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_TacticiansRing",
+      "equipId": 31003,
+      "name": "金锅铲冠冕",
+      "enName": "Tacticians Ring",
+      "s19_key": "DA_TacticiansCape",
+      "s19_name": "金锅铲冠冕",
+      "s19_us": [
+        "Tactician's Cape",
+        "tc"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Artifact_NavoriFlickerblades",
+      "equipId": 31004,
+      "name": "烁刃",
+      "enName": "Artifact Navori Flickerblades",
+      "s19_key": "DA_Artifact_NavoriFlickerblade",
+      "s19_name": "纳沃利烁刃",
+      "s19_us": [
+        "Flickerblades"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Artifact_StatikkShiv",
+      "equipId": 31005,
+      "name": "斯塔缇克电刃",
+      "enName": "Artifact Statikk Shiv",
+      "s19_key": "DA_Artifact_StatikkShiv",
+      "s19_name": "斯塔缇克电刃",
+      "s19_us": [
+        "Statikk Shiv",
+        "ss"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Artifact_TitanicHydra",
+      "equipId": 31006,
+      "name": "巨型九头蛇",
+      "enName": "Artifact Titanic Hydra",
+      "s19_key": "DA_Artifact_TitanicHydra",
+      "s19_name": "巨型九头蛇",
+      "s19_us": [
+        "Titanic Hydra",
+        "th"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Artifact_TheIndomitable",
+      "equipId": 31007,
+      "name": "顽强不屈",
+      "enName": "Artifact The Indomitable",
+      "s19_key": "DA_Artifact_TheIndomitable",
+      "s19_name": "顽强不屈",
+      "s19_us": [
+        "The Indomitable",
+        "ti"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_StatikkShiv",
+      "equipId": 31008,
+      "name": "虚空之杖",
+      "enName": "Statikk Shiv",
+      "s19_key": "DA_VoidStaff",
+      "s19_name": "虚空之杖",
+      "s19_us": [
+        "Void Staff",
+        "vs"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_StatikkShivRadiant",
+      "equipId": 31009,
+      "name": "光明版虚空之杖",
+      "enName": "TFT5 Item Statikk Shiv Radiant",
+      "s19_key": "DA_VoidStaffRadiant",
+      "s19_name": "光明版虚空之杖",
+      "s19_us": [
+        "Radiant Void Staff",
+        "rvs"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_RunaansHurricane",
+      "equipId": 31010,
+      "name": "海妖之怒",
+      "enName": "Runaans Hurricane",
+      "s19_key": "DA_KrakensFury",
+      "s19_name": "海妖之怒",
+      "s19_us": [
+        "Kraken's Fury",
+        "kf"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_RunaansHurricaneRadiant",
+      "equipId": 31011,
+      "name": "光明版海妖之怒",
+      "enName": "TFT5 Item Runaans Hurricane Radiant",
+      "s19_key": "DA_KrakensFury_Radiant",
+      "s19_name": "光明版海妖之怒",
+      "s19_us": [
+        "Radiant Kraken's Fury",
+        "rkf"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Redemption",
+      "equipId": 31012,
+      "name": "振奋盔甲",
+      "enName": "Redemption",
+      "s19_key": "DA_SpiritVisage",
+      "s19_name": "振奋盔甲",
+      "s19_us": [
+        "Spirit Visage",
+        "sv"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT5_Item_RedemptionRadiant",
+      "equipId": 31013,
+      "name": "光明版振奋盔甲",
+      "enName": "TFT5 Item Redemption Radiant",
+      "s19_key": "DA_SpiritVisage_Radiant",
+      "s19_name": "光明版振奋盔甲",
+      "s19_us": [
+        "Radiant Spirit Visage",
+        "rsv"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Consumable_RecommendedArmory",
+      "equipId": 32311,
+      "name": "幸运装备宝箱",
+      "enName": "Consumable Recommended Armory",
+      "s19_key": "DA_LuckyItemChest",
+      "s19_name": "幸运装备宝箱",
+      "s19_us": [
+        "Lucky Item Chest",
+        "lic"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Consumable_RecommendedArmoryRadiant",
+      "equipId": 32312,
+      "name": "光明版幸运装备宝箱",
+      "enName": "Consumable Recommended Armory Radiant",
+      "s19_key": "TFT_Consumable_RecommendedArmoryRadiant",
+      "s19_name": "光明版幸运装备宝箱",
+      "s19_us": [
+        "Radiant Lucky Item Chest",
+        "rlic"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT9_Item_CrownOfDemacia",
+      "equipId": 32313,
+      "name": "德玛西亚王冠",
+      "enName": "TFT9 Item Crown Of Demacia",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT14_Consumable_Salvager",
+      "equipId": 32314,
+      "name": "打捞术",
+      "enName": "TFT14 Consumable Salvager",
+      "s19_key": "DA_SalvagerUpgrade18",
+      "s19_name": "打捞术",
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_TheDarkinBow",
+      "equipId": 32341,
+      "name": "暗裔之弓",
+      "enName": "TFT16 The Darkin Bow",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_TheDarkinScythe",
+      "equipId": 32342,
+      "name": "暗裔之镰",
+      "enName": "TFT16 The Darkin Scythe",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_TheDarkinAegis",
+      "equipId": 32343,
+      "name": "暗裔之盾",
+      "enName": "TFT16 The Darkin Aegis",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_TheDarkinStaff",
+      "equipId": 32344,
+      "name": "暗裔之杖",
+      "enName": "TFT16 The Darkin Staff",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Artifact_VoidGauntlet",
+      "equipId": 32345,
+      "name": "虚空护手",
+      "enName": "Artifact Void Gauntlet",
+      "s19_key": "DA_Artifact_VoidGauntlet",
+      "s19_name": "虚空护手",
+      "s19_us": [
+        "Void Gauntlet",
+        "vg"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Artifact_AegisOfDawn",
+      "equipId": 32346,
+      "name": "黎明圣盾",
+      "enName": "Artifact Aegis Of Dawn",
+      "s19_key": "DA_Artifact_AegisOfDawn",
+      "s19_name": "黎明圣盾",
+      "s19_us": [
+        "Aegis of Dawn",
+        "aod"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Artifact_HellfireHatchet",
+      "equipId": 32347,
+      "name": "恶火小斧",
+      "enName": "Artifact Hellfire Hatchet",
+      "s19_key": "DA_Artifact_HellfireHatchet",
+      "s19_name": "恶火小斧",
+      "s19_us": [
+        "Hellfire Hatchet",
+        "hh"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Artifact_AegisOfDusk",
+      "equipId": 32349,
+      "name": "黄昏圣盾",
+      "enName": "Artifact Aegis Of Dusk",
+      "s19_key": "DA_Artifact_AegisOfDusk",
+      "s19_name": "黄昏圣盾",
+      "s19_us": [
+        "Aegis of Dusk",
+        "aod"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Artifact_CappaJuice",
+      "equipId": 32350,
+      "name": "帽子饮品",
+      "enName": "Artifact Cappa Juice",
+      "s19_key": "DA_Artifact_CappaJuice",
+      "s19_name": "帽子饮品",
+      "s19_us": [
+        "Cappa Juice",
+        "cj"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT_Item_Artifact_EternalPact",
+      "equipId": 32351,
+      "name": "永恒契约",
+      "enName": "Artifact Eternal Pact",
+      "s19_key": "DA_Artifact_EternalPact",
+      "s19_name": "永恒契约",
+      "s19_us": [
+        "Eternal Pact",
+        "ep"
+      ]
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_Piltover_OverclockedCapacitors",
+      "equipId": 32352,
+      "name": "超频电容器",
+      "enName": "TFT16 Item Piltover Overclocked Capacitors",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_Piltover_KineticBarrier",
+      "equipId": 32353,
+      "name": "动能屏障",
+      "enName": "TFT16 Item Piltover Kinetic Barrier",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_Piltover_EMP",
+      "equipId": 32354,
+      "name": "电磁脉冲",
+      "enName": "TFT16 Item Piltover EMP",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_Piltover_MagnetronCoil",
+      "equipId": 32355,
+      "name": "磁控线圈",
+      "enName": "TFT16 Item Piltover Magnetron Coil",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_Piltover_TunedOscillator",
+      "equipId": 32356,
+      "name": "调谐振荡器",
+      "enName": "TFT16 Item Piltover Tuned Oscillator",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_Piltover_Upgrade",
+      "equipId": 32357,
+      "name": "升级！",
+      "enName": "TFT16 Item Piltover Upgrade",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_Piltover_MiningDrill",
+      "equipId": 32358,
+      "name": "采矿钻机",
+      "enName": "TFT16 Item Piltover Mining Drill",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_Piltover_90CaliberNets",
+      "equipId": 32359,
+      "name": "90口径绳网",
+      "enName": "TFT16 Item Piltover 90 Caliber Nets",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_Piltover_AccelerationGate",
+      "equipId": 32361,
+      "name": "加速之门",
+      "enName": "TFT16 Item Piltover Acceleration Gate",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_Piltover_ElectricalOverload",
+      "equipId": 32362,
+      "name": "电流过载",
+      "enName": "TFT16 Item Piltover Electrical Overload",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_Piltover_GigantificationRay",
+      "equipId": 32363,
+      "name": "巨大化射线",
+      "enName": "TFT16 Item Piltover Gigantification Ray",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_Piltover_SuperiorLifeform",
+      "equipId": 32365,
+      "name": "高级生命体",
+      "enName": "TFT16 Item Piltover Superior Lifeform",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_Piltover_ArmorNullifier",
+      "equipId": 32366,
+      "name": "护甲消除器",
+      "enName": "TFT16 Item Piltover Armor Nullifier",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_Piltover_ContinuumCogs",
+      "equipId": 32367,
+      "name": "连续齿轮",
+      "enName": "TFT16 Item Piltover Continuum Cogs",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_Piltover_BlastShield",
+      "equipId": 32368,
+      "name": "爆裂护盾",
+      "enName": "TFT16 Item Piltover Blast Shield",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_Piltover_EchoEngine",
+      "equipId": 32369,
+      "name": "回声引擎",
+      "enName": "TFT16 Item Piltover Echo Engine",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_Piltover_MicroRockets",
+      "equipId": 32371,
+      "name": "微型导弹",
+      "enName": "TFT16 Item Piltover Micro Rockets",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_Bilgewater_PileOCitrus",
+      "equipId": 32372,
+      "name": "成堆柑橘",
+      "enName": "TFT16 Item Bilgewater Pile O Citrus",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_Bilgewater_BlackmarketExplosives",
+      "equipId": 32374,
+      "name": "黑市炸药",
+      "enName": "TFT16 Item Bilgewater Blackmarket Explosives",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_Bilgewater_CaptainsBrew",
+      "equipId": 32376,
+      "name": "船长的酿造品",
+      "enName": "TFT16 Item Bilgewater Captains Brew",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_Bilgewater_DeadmansDagger",
+      "equipId": 32377,
+      "name": "亡者的短剑",
+      "enName": "TFT16 Item Bilgewater Deadmans Dagger",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_Bilgewater_FirstMatesFlintlock",
+      "equipId": 32379,
+      "name": "大副的燧发枪",
+      "enName": "TFT16 Item Bilgewater First Mates Flintlock",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_Bilgewater_FreebootersFrock",
+      "equipId": 32380,
+      "name": "酒吧指虎",
+      "enName": "TFT16 Item Bilgewater Freebooters Frock",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_Bilgewater_BilgeratCutlass",
+      "equipId": 32381,
+      "name": "残酷弯刀",
+      "enName": "TFT16 Item Bilgewater Bilgerat Cutlass",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Consumable_Void_RoyalHusk",
+      "equipId": 32382,
+      "name": "皇室外壳",
+      "enName": "TFT16 Consumable Void Royal Husk",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Consumable_Void_SpitterSpines",
+      "equipId": 32383,
+      "name": "喷吐棘刺",
+      "enName": "TFT16 Consumable Void Spitter Spines",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Consumable_Void_IronCarapace",
+      "equipId": 32384,
+      "name": "坚铁甲壳",
+      "enName": "TFT16 Consumable Void Iron Carapace",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Consumable_Void_PredatorInstincts",
+      "equipId": 32385,
+      "name": "掠食本能",
+      "enName": "TFT16 Consumable Void Predator Instincts",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Consumable_Void_LeechingNucleus",
+      "equipId": 32386,
+      "name": "榨血核体",
+      "enName": "TFT16 Consumable Void Leeching Nucleus",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Consumable_Void_AdrenalineModules",
+      "equipId": 32387,
+      "name": "肾上腺素模块",
+      "enName": "TFT16 Consumable Void Adrenaline Modules",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_Item_Bilgewater_LuckyEyepatch",
+      "equipId": 32389,
+      "name": "幸运达布隆金币",
+      "enName": "TFT16 Item Bilgewater Lucky Eyepatch",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_JCC_Key_demacia_blue",
+      "equipId": 32520,
+      "name": "德玛西亚秩序钥匙",
+      "enName": "TFT16 JCC Key demacia blue",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_JCC_Key_demacia_gold",
+      "equipId": 32521,
+      "name": "德玛西亚科技钥匙",
+      "enName": "TFT16 JCC Key demacia gold",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_JCC_Key_yordle_blue",
+      "equipId": 32522,
+      "name": "约德尔人秩序钥匙",
+      "enName": "TFT16 JCC Key yordle blue",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_JCC_Key_yordle_gold",
+      "equipId": 32523,
+      "name": "约德尔人科技钥匙",
+      "enName": "TFT16 JCC Key yordle gold",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_JCC_Key_bilgewater_blue",
+      "equipId": 32524,
+      "name": "比尔吉沃特秩序钥匙",
+      "enName": "TFT16 JCC Key bilgewater blue",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_JCC_Key_bilgewater_gold",
+      "equipId": 32525,
+      "name": "比尔吉沃特科技钥匙",
+      "enName": "TFT16 JCC Key bilgewater gold",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_JCC_Key_freljord_blue",
+      "equipId": 32526,
+      "name": "弗雷尔卓德秩序钥匙",
+      "enName": "TFT16 JCC Key freljord blue",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_JCC_Key_freljord_gold",
+      "equipId": 32527,
+      "name": "弗雷尔卓德科技钥匙",
+      "enName": "TFT16 JCC Key freljord gold",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_JCC_Key_ionia_blue",
+      "equipId": 32528,
+      "name": "艾欧尼亚秩序钥匙",
+      "enName": "TFT16 JCC Key ionia blue",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_JCC_Key_ionia_gold",
+      "equipId": 32529,
+      "name": "艾欧尼亚科技钥匙",
+      "enName": "TFT16 JCC Key ionia gold",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_JCC_Key_ixtal_blue",
+      "equipId": 32530,
+      "name": "以绪塔尔秩序钥匙",
+      "enName": "TFT16 JCC Key ixtal blue",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_JCC_Key_ixtal_gold",
+      "equipId": 32531,
+      "name": "以绪塔尔科技钥匙",
+      "enName": "TFT16 JCC Key ixtal gold",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_JCC_Key_noxus_blue",
+      "equipId": 32532,
+      "name": "诺克萨斯秩序钥匙",
+      "enName": "TFT16 JCC Key noxus blue",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_JCC_Key_noxus_gold",
+      "equipId": 32533,
+      "name": "诺克萨斯科技钥匙",
+      "enName": "TFT16 JCC Key noxus gold",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_JCC_Key_piltover_blue",
+      "equipId": 32534,
+      "name": "皮尔特沃夫秩序钥匙",
+      "enName": "TFT16 JCC Key piltover blue",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_JCC_Key_piltover_gold",
+      "equipId": 32535,
+      "name": "皮尔特沃夫科技钥匙",
+      "enName": "TFT16 JCC Key piltover gold",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_JCC_Key_shadow_isles_blue",
+      "equipId": 32536,
+      "name": "暗影岛秩序钥匙",
+      "enName": "TFT16 JCC Key shadow isles blue",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_JCC_Key_shadow_isles_gold",
+      "equipId": 32537,
+      "name": "暗影岛科技钥匙",
+      "enName": "TFT16 JCC Key shadow isles gold",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_JCC_Key_targon_blue",
+      "equipId": 32538,
+      "name": "巨神峰秩序钥匙",
+      "enName": "TFT16 JCC Key targon blue",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_JCC_Key_targon_gold",
+      "equipId": 32539,
+      "name": "巨神峰科技钥匙",
+      "enName": "TFT16 JCC Key targon gold",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_JCC_Key_void_blue",
+      "equipId": 32540,
+      "name": "虚空秩序钥匙",
+      "enName": "TFT16 JCC Key void blue",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_JCC_Key_void_gold",
+      "equipId": 32541,
+      "name": "虚空科技钥匙",
+      "enName": "TFT16 JCC Key void gold",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_JCC_Key_zaun_blue",
+      "equipId": 32542,
+      "name": "祖安秩序钥匙",
+      "enName": "TFT16 JCC Key zaun blue",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "TFT16_JCC_Key_zaun_gold",
+      "equipId": 32543,
+      "name": "祖安科技钥匙",
+      "enName": "TFT16 JCC Key zaun gold",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "JCC16_Item_9457",
+      "equipId": 32547,
+      "name": "暗裔灵风",
+      "enName": "JCC16 Item 9457",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "JCC16_Item_9458",
+      "equipId": 32548,
+      "name": "暗裔蓝霸符",
+      "enName": "JCC16 Item 9458",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "JCC16_Item_9460",
+      "equipId": 32549,
+      "name": "暗裔海妖之怒",
+      "enName": "JCC16 Item 9460",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "JCC16_Item_9461",
+      "equipId": 32550,
+      "name": "暗裔鬼索的狂暴之刃",
+      "enName": "JCC16 Item 9461",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "JCC16_Item_41626",
+      "equipId": 32551,
+      "name": "时光守护者纹章",
+      "enName": "JCC16 Item 41626",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "JCC16_Item_41627",
+      "equipId": 32552,
+      "name": "山隐之焰纹章",
+      "enName": "JCC16 Item 41627",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16.5",
+      "key": "JCC16_Item_41629",
+      "equipId": 32553,
+      "name": "河流之王纹章",
+      "enName": "JCC16 Item 41629",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_BFSword",
+      "equipId": 501,
+      "name": "暴风之剑",
+      "enName": "BF Sword",
+      "s19_key": "DA_Component_BFSword",
+      "s19_name": "暴风大剑",
+      "s19_us": [
+        "B.F. Sword",
+        "bfs"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_RecurveBow",
+      "equipId": 502,
+      "name": "反曲之弓",
+      "enName": "Recurve Bow",
+      "s19_key": "DA_Component_RecurveBow",
+      "s19_name": "反曲之弓",
+      "s19_us": [
+        "Recurve Bow",
+        "rb"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_NeedlesslyLargeRod",
+      "equipId": 503,
+      "name": "无用大棒",
+      "enName": "Needlessly Large Rod",
+      "s19_key": "DA_Component_NeedlesslyLargeRod",
+      "s19_name": "无用大棒",
+      "s19_us": [
+        "Needlessly Large Rod",
+        "nlr"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_TearOfTheGoddess",
+      "equipId": 504,
+      "name": "女神之泪",
+      "enName": "Tear Of The Goddess",
+      "s19_key": "DA_Component_TearOfTheGoddess",
+      "s19_name": "女神之泪",
+      "s19_us": [
+        "Tear Of The Goddess",
+        "totg"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_ChainVest",
+      "equipId": 505,
+      "name": "锁子甲",
+      "enName": "Chain Vest",
+      "s19_key": "DA_Component_ChainVest",
+      "s19_name": "锁子甲",
+      "s19_us": [
+        "Chain Vest",
+        "cv"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_NegatronCloak",
+      "equipId": 506,
+      "name": "负极斗篷",
+      "enName": "Negatron Cloak",
+      "s19_key": "DA_Component_NegatronCloak",
+      "s19_name": "负极斗篷",
+      "s19_us": [
+        "Negatron Cloak",
+        "nc"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_GiantsBelt",
+      "equipId": 507,
+      "name": "巨人腰带",
+      "enName": "Giants Belt",
+      "s19_key": "DA_Component_GiantsBelt",
+      "s19_name": "巨人腰带",
+      "s19_us": [
+        "Giant's Belt",
+        "gb"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Spatula",
+      "equipId": 508,
+      "name": "金铲铲",
+      "enName": "Spatula",
+      "s19_key": "DA_Component_Spatula",
+      "s19_name": "金铲铲",
+      "s19_us": [
+        "Spatula"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_SparringGloves",
+      "equipId": 509,
+      "name": "拳套",
+      "enName": "Sparring Gloves",
+      "s19_key": "DA_Component_SparringGloves",
+      "s19_name": "拳套",
+      "s19_us": [
+        "Sparring Gloves",
+        "sg"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Deathblade",
+      "equipId": 519,
+      "name": "死亡之刃",
+      "enName": "Deathblade",
+      "s19_key": "DA_Deathblade",
+      "s19_name": "死亡之刃",
+      "s19_us": [
+        "Deathblade"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_MadredsBloodrazor",
+      "equipId": 521,
+      "name": "巨人杀手",
+      "enName": "Madreds Bloodrazor",
+      "s19_key": "DA_GiantSlayer",
+      "s19_name": "巨人杀手",
+      "s19_us": [
+        "Giant Slayer",
+        "gs"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_SpearOfShojin",
+      "equipId": 525,
+      "name": "朔极之矛",
+      "enName": "Spear Of Shojin",
+      "s19_key": "DA_SpearOfShojin",
+      "s19_name": "朔极之矛",
+      "s19_us": [
+        "Spear of Shojin",
+        "sos"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Bloodthirster",
+      "equipId": 529,
+      "name": "饮血剑",
+      "enName": "Bloodthirster",
+      "s19_key": "DA_Bloodthirster",
+      "s19_name": "饮血剑",
+      "s19_us": [
+        "Bloodthirster"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_InfinityEdge",
+      "equipId": 535,
+      "name": "无尽之刃",
+      "enName": "Infinity Edge",
+      "s19_key": "DA_InfinityEdge",
+      "s19_name": "无尽之刃",
+      "s19_us": [
+        "Infinity Edge",
+        "ie"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_GuinsoosRageblade",
+      "equipId": 539,
+      "name": "鬼索的狂暴之刃",
+      "enName": "Guinsoos Rageblade",
+      "s19_key": "DA_GuinsoosRageblade",
+      "s19_name": "鬼索的狂暴之刃",
+      "s19_us": [
+        "Guinsoo's Rageblade",
+        "gr"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_LastWhisper",
+      "equipId": 551,
+      "name": "最后的轻语",
+      "enName": "Last Whisper",
+      "s19_key": "DA_LastWhisper",
+      "s19_name": "最后的轻语",
+      "s19_us": [
+        "Last Whisper",
+        "lw"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_RabadonsDeathcap",
+      "equipId": 553,
+      "name": "灭世者的死亡之帽",
+      "enName": "Rabadons Deathcap",
+      "s19_key": "DA_RabadonsDeathcap",
+      "s19_name": "灭世者的死亡之帽",
+      "s19_us": [
+        "Rabadon's Deathcap",
+        "rd"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_ArchangelsStaff",
+      "equipId": 555,
+      "name": "大天使之杖",
+      "enName": "Archangels Staff",
+      "s19_key": "DA_ArchangelsStaff",
+      "s19_name": "大天使之杖",
+      "s19_us": [
+        "Archangel's Staff",
+        "as"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Morellonomicon",
+      "equipId": 561,
+      "name": "莫雷洛秘典",
+      "enName": "Morellonomicon",
+      "s19_key": "DA_Morellonomicon",
+      "s19_name": "莫雷洛秘典",
+      "s19_us": [
+        "Morellonomicon"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_JeweledGauntlet",
+      "equipId": 565,
+      "name": "珠光护手",
+      "enName": "Jeweled Gauntlet",
+      "s19_key": "DA_JeweledGauntlet",
+      "s19_name": "珠光护手",
+      "s19_us": [
+        "Jeweled Gauntlet",
+        "jg"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_BlueBuff",
+      "equipId": 567,
+      "name": "蓝霸符",
+      "enName": "Blue Buff",
+      "s19_key": "DA_BlueBuff",
+      "s19_name": "蓝霸符",
+      "s19_us": [
+        "Blue Buff",
+        "bb"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_UnstableConcoction",
+      "equipId": 577,
+      "name": "正义之手",
+      "enName": "Unstable Concoction",
+      "s19_key": "DA_HandOfJustice",
+      "s19_name": "正义之手",
+      "s19_us": [
+        "Hand Of Justice",
+        "hoj"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_BrambleVest",
+      "equipId": 579,
+      "name": "棘刺背心",
+      "enName": "Bramble Vest",
+      "s19_key": "DA_BrambleVest",
+      "s19_name": "棘刺背心",
+      "s19_us": [
+        "Bramble Vest",
+        "bv"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_GargoyleStoneplate",
+      "equipId": 581,
+      "name": "石像鬼石板甲",
+      "enName": "Gargoyle Stoneplate",
+      "s19_key": "DA_GargoyleStoneplate",
+      "s19_name": "石像鬼石板甲",
+      "s19_us": [
+        "Gargoyle Stoneplate",
+        "gs"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_RedBuff",
+      "equipId": 583,
+      "name": "日炎斗篷",
+      "enName": "Red Buff",
+      "s19_key": "DA_SunfireCape",
+      "s19_name": "日炎斗篷",
+      "s19_us": [
+        "Sunfire Cape",
+        "sc"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Quicksilver",
+      "equipId": 595,
+      "name": "水银",
+      "enName": "Quicksilver",
+      "s19_key": "DA_Quicksilver",
+      "s19_name": "水银",
+      "s19_us": [
+        "Quicksilver"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_WarmogsArmor",
+      "equipId": 597,
+      "name": "狂徒铠甲",
+      "enName": "Warmogs Armor",
+      "s19_key": "DA_WarmogsArmor",
+      "s19_name": "狂徒铠甲",
+      "s19_us": [
+        "Warmog's Armor",
+        "wa"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_ThiefsGloves",
+      "equipId": 607,
+      "name": "窃贼手套",
+      "enName": "Thiefs Gloves",
+      "s19_key": "DA_ThiefsGloves",
+      "s19_name": "窃贼手套",
+      "s19_us": [
+        "Thief's Gloves",
+        "tg"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_ForceOfNature",
+      "equipId": 608,
+      "name": "金铲铲冠冕",
+      "enName": "Force Of Nature",
+      "s19_key": "DA_TacticiansCrown",
+      "s19_name": "金铲铲冠冕",
+      "s19_us": [
+        "Tacticians Crown",
+        "tc"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_DragonsClaw",
+      "equipId": 609,
+      "name": "巨龙之爪",
+      "enName": "Dragons Claw",
+      "s19_key": "DA_DragonsClaw",
+      "s19_name": "巨龙之爪",
+      "s19_us": [
+        "Dragon's Claw",
+        "dc"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_HextechGunblade",
+      "equipId": 610,
+      "name": "海克斯科技枪刃",
+      "enName": "Hextech Gunblade",
+      "s19_key": "DA_HextechGunblade",
+      "s19_name": "海克斯科技枪刃",
+      "s19_us": [
+        "Hextech Gunblade",
+        "hg"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_IonicSpark",
+      "equipId": 611,
+      "name": "离子火花",
+      "enName": "Ionic Spark",
+      "s19_key": "DA_IonicSpark",
+      "s19_name": "离子火花",
+      "s19_us": [
+        "Ionic Spark",
+        "is"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_TitansResolve",
+      "equipId": 613,
+      "name": "泰坦的坚决",
+      "enName": "Titans Resolve",
+      "s19_key": "DA_TitansResolve",
+      "s19_name": "泰坦的坚决",
+      "s19_us": [
+        "Titan's Resolve",
+        "tr"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_GuardianAngel",
+      "equipId": 615,
+      "name": "夜之锋刃",
+      "enName": "Guardian Angel",
+      "s19_key": "DA_EdgeOfNight",
+      "s19_name": "夜之锋刃",
+      "s19_us": [
+        "Edge of Night",
+        "eon"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_FrozenHeart",
+      "equipId": 616,
+      "name": "圣盾使的誓约",
+      "enName": "Frozen Heart",
+      "s19_key": "DA_ProtectorsVow",
+      "s19_name": "圣盾使的誓约",
+      "s19_us": [
+        "Protector's Vow",
+        "pv"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_PowerGauntlet",
+      "equipId": 617,
+      "name": "强袭者的链枷",
+      "enName": "Power Gauntlet",
+      "s19_key": "DA_StrikersFlail",
+      "s19_name": "强袭者的链枷",
+      "s19_us": [
+        "Striker's Flail",
+        "sf"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_SteraksGage",
+      "equipId": 618,
+      "name": "斯特拉克的挑战护手",
+      "enName": "Steraks Gage",
+      "s19_key": "DA_SteraksGage",
+      "s19_name": "斯特拉克的挑战护手",
+      "s19_us": [
+        "Sterak's Gage",
+        "sg"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Leviathan",
+      "equipId": 619,
+      "name": "纳什之牙",
+      "enName": "Leviathan",
+      "s19_key": "DA_NashorsTooth",
+      "s19_name": "纳什之牙",
+      "s19_us": [
+        "Nashor's Tooth",
+        "nt"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Crownguard",
+      "equipId": 620,
+      "name": "冕卫",
+      "enName": "Crownguard",
+      "s19_key": "DA_Crownguard",
+      "s19_name": "冕卫",
+      "s19_us": [
+        "Crownguard"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_AdaptiveHelm",
+      "equipId": 621,
+      "name": "适应性头盔",
+      "enName": "Adaptive Helm",
+      "s19_key": "DA_AdaptiveHelm",
+      "s19_name": "适应性头盔",
+      "s19_us": [
+        "Adaptive Helm",
+        "ah"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_SpectralGauntlet",
+      "equipId": 623,
+      "name": "薄暮法袍",
+      "enName": "Spectral Gauntlet",
+      "s19_key": "DA_Evenshroud",
+      "s19_name": "薄暮法袍",
+      "s19_us": [
+        "Evenshroud"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_RapidFireCannon",
+      "equipId": 624,
+      "name": "红霸符",
+      "enName": "Rapid Fire Cannon",
+      "s19_key": "DA_RedBuff",
+      "s19_name": "红霸符",
+      "s19_us": [
+        "Red Buff",
+        "rb"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_NightHarvester",
+      "equipId": 625,
+      "name": "坚定之心",
+      "enName": "Night Harvester",
+      "s19_key": "DA_SteadfastHeart",
+      "s19_name": "坚定之心",
+      "s19_us": [
+        "Steadfast Heart",
+        "sh"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_DeathbladeRadiant",
+      "equipId": 1519,
+      "name": "光明版死亡之刃",
+      "enName": "TFT5 Item Deathblade Radiant",
+      "s19_key": "DA_DeathbladeRadiant",
+      "s19_name": "光明版死亡之刃",
+      "s19_us": [
+        "Radiant Deathblade",
+        "rd"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_GiantSlayerRadiant",
+      "equipId": 1521,
+      "name": "光明版巨人杀手",
+      "enName": "TFT5 Item Giant Slayer Radiant",
+      "s19_key": "DA_GiantSlayer_Radiant",
+      "s19_name": "光明版巨人杀手",
+      "s19_us": [
+        "Radiant Giant Slayer",
+        "rgs"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_HextechGunbladeRadiant",
+      "equipId": 1523,
+      "name": "光明版海克斯科技枪刃",
+      "enName": "TFT5 Item Hextech Gunblade Radiant",
+      "s19_key": "DA_HextechGunbladeRadiant",
+      "s19_name": "光明版海克斯科技枪刃",
+      "s19_us": [
+        "Radiant Hextech Gunblade",
+        "rhg"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_SpearOfShojinRadiant",
+      "equipId": 1525,
+      "name": "光明版朔极之矛",
+      "enName": "TFT5 Item Spear Of Shojin Radiant",
+      "s19_key": "DA_SpearOfShojinRadiant",
+      "s19_name": "光明版朔极之矛",
+      "s19_us": [
+        "Radiant Spear of Shojin",
+        "rsos"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_GuardianAngelRadiant",
+      "equipId": 1527,
+      "name": "光明版夜之锋刃",
+      "enName": "TFT5 Item Guardian Angel Radiant",
+      "s19_key": "DA_EdgeOfNightRadiant",
+      "s19_name": "光明版夜之锋刃",
+      "s19_us": [
+        "Radiant Edge of Night",
+        "reon"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_BloodthirsterRadiant",
+      "equipId": 1529,
+      "name": "光明版饮血剑",
+      "enName": "TFT5 Item Bloodthirster Radiant",
+      "s19_key": "DA_BloodthirsterRadiant",
+      "s19_name": "光明版饮血剑",
+      "s19_us": [
+        "Radiant Bloodthirster",
+        "rb"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_InfinityEdgeRadiant",
+      "equipId": 1535,
+      "name": "光明版无尽之刃",
+      "enName": "TFT5 Item Infinity Edge Radiant",
+      "s19_key": "DA_InfinityEdgeRadiant",
+      "s19_name": "光明版无尽之刃",
+      "s19_us": [
+        "Radiant Infinity Edge",
+        "rie"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_GuinsoosRagebladeRadiant",
+      "equipId": 1539,
+      "name": "光明版鬼索的狂暴之刃",
+      "enName": "TFT5 Item Guinsoos Rageblade Radiant",
+      "s19_key": "DA_GuinsoosRagebladeRadiant",
+      "s19_name": "光明版鬼索的狂暴之刃",
+      "s19_us": [
+        "Radiant Guinsoo's Rageblade",
+        "rgr"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_TitansResolveRadiant",
+      "equipId": 1543,
+      "name": "光明版泰坦的坚决",
+      "enName": "TFT5 Item Titans Resolve Radiant",
+      "s19_key": "DA_TitansResolve_Radiant",
+      "s19_name": "光明版泰坦的坚决",
+      "s19_us": [
+        "Radiant Titan's Resolve",
+        "rtr"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_LastWhisperRadiant",
+      "equipId": 1551,
+      "name": "光明版最后的轻语",
+      "enName": "TFT5 Item Last Whisper Radiant",
+      "s19_key": "DA_LastWhisperRadiant",
+      "s19_name": "光明版最后的轻语",
+      "s19_us": [
+        "Radiant Last Whisper",
+        "rlw"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_RabadonsDeathcapRadiant",
+      "equipId": 1553,
+      "name": "光明版灭世者的死亡之帽",
+      "enName": "TFT5 Item Rabadons Deathcap Radiant",
+      "s19_key": "DA_RabadonsDeathcap_Radiant",
+      "s19_name": "光明版灭世者的死亡之帽",
+      "s19_us": [
+        "Radiant Rabadon's Deathcap",
+        "rrd"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_ArchangelsStaffRadiant",
+      "equipId": 1555,
+      "name": "光明版大天使之杖",
+      "enName": "TFT5 Item Archangels Staff Radiant",
+      "s19_key": "DA_ArchangelsStaffRadiant",
+      "s19_name": "光明版大天使之杖",
+      "s19_us": [
+        "Radiant Archangel's Staff",
+        "ras"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_IonicSparkRadiant",
+      "equipId": 1559,
+      "name": "光明版离子火花",
+      "enName": "TFT5 Item Ionic Spark Radiant",
+      "s19_key": "DA_IonicSparkRadiant",
+      "s19_name": "光明版离子火花",
+      "s19_us": [
+        "Radiant Ionic Spark",
+        "ris"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_MorellonomiconRadiant",
+      "equipId": 1561,
+      "name": "光明版莫雷洛秘典",
+      "enName": "TFT5 Item Morellonomicon Radiant",
+      "s19_key": "DA_MorellonomiconRadiant",
+      "s19_name": "光明版莫雷洛秘典",
+      "s19_us": [
+        "Radiant Morellonomicon",
+        "rm"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_JeweledGauntletRadiant",
+      "equipId": 1565,
+      "name": "光明版珠光护手",
+      "enName": "TFT5 Item Jeweled Gauntlet Radiant",
+      "s19_key": "DA_JeweledGauntletRadiant",
+      "s19_name": "光明版珠光护手",
+      "s19_us": [
+        "Radiant Jeweled Gauntlet",
+        "rjg"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_BlueBuffRadiant",
+      "equipId": 1567,
+      "name": "光明版蓝霸符",
+      "enName": "TFT5 Item Blue Buff Radiant",
+      "s19_key": "DA_BlueBuffRadiant",
+      "s19_name": "光明版蓝霸符",
+      "s19_us": [
+        "Radiant Blue Buff",
+        "rbb"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_HandOfJusticeRadiant",
+      "equipId": 1577,
+      "name": "光明版正义之手",
+      "enName": "TFT5 Item Hand Of Justice Radiant",
+      "s19_key": "DA_HandOfJusticeRadiant",
+      "s19_name": "光明版正义之手",
+      "s19_us": [
+        "Radiant Hand of Justice",
+        "rhoj"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_BrambleVestRadiant",
+      "equipId": 1579,
+      "name": "光明版棘刺背心",
+      "enName": "TFT5 Item Bramble Vest Radiant",
+      "s19_key": "DA_BrambleVestRadiant",
+      "s19_name": "光明版棘刺背心",
+      "s19_us": [
+        "Radiant Bramble Vest",
+        "rbv"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_GargoyleStoneplateRadiant",
+      "equipId": 1581,
+      "name": "光明版石像鬼石板甲",
+      "enName": "TFT5 Item Gargoyle Stoneplate Radiant",
+      "s19_key": "DA_GargoyleStoneplate_Radiant",
+      "s19_name": "光明版石像鬼石板甲",
+      "s19_us": [
+        "Radiant Gargoyle Stoneplate",
+        "rgs"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_SunfireCapeRadiant",
+      "equipId": 1583,
+      "name": "光明版日炎斗篷",
+      "enName": "TFT5 Item Sunfire Cape Radiant",
+      "s19_key": "DA_SunfireCape_Radiant",
+      "s19_name": "光明版日炎斗篷",
+      "s19_us": [
+        "Radiant Sunfire Cape",
+        "rsc"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_QuicksilverRadiant",
+      "equipId": 1595,
+      "name": "光明版水银",
+      "enName": "TFT5 Item Quicksilver Radiant",
+      "s19_key": "DA_QuicksilverRadiant",
+      "s19_name": "光明版水银",
+      "s19_us": [
+        "Radiant Quicksilver",
+        "rq"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_WarmogsArmorRadiant",
+      "equipId": 1597,
+      "name": "光明版狂徒铠甲",
+      "enName": "TFT5 Item Warmogs Armor Radiant",
+      "s19_key": "DA_WarmogsArmorRadiant",
+      "s19_name": "光明版狂徒铠甲",
+      "s19_us": [
+        "Radiant Warmog's Armor",
+        "rwa"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_ThiefsGlovesRadiant",
+      "equipId": 1607,
+      "name": "光明版窃贼手套",
+      "enName": "TFT5 Item Thiefs Gloves Radiant",
+      "s19_key": "DA_ThiefsGlovesRadiant",
+      "s19_name": "光明版窃贼手套",
+      "s19_us": [
+        "Radiant Thief's Gloves",
+        "rtg"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_FrozenHeartRadiant",
+      "equipId": 1616,
+      "name": "光明版圣盾使的誓约",
+      "enName": "TFT5 Item Frozen Heart Radiant",
+      "s19_key": "DA_ProtectorsVowRadiant",
+      "s19_name": "光明版圣盾使的誓约",
+      "s19_us": [
+        "Radiant Protector's Vow",
+        "rpv"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_TrapClawRadiant",
+      "equipId": 1617,
+      "name": "光明版强袭者的链枷",
+      "enName": "TFT5 Item Trap Claw Radiant",
+      "s19_key": "DA_StrikersFlailRadiant",
+      "s19_name": "光明版强袭者的链枷",
+      "s19_us": [
+        "Radiant Striker's Flail",
+        "rsf"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_SteraksGageRadiant",
+      "equipId": 1618,
+      "name": "光明版斯特拉克的挑战护手",
+      "enName": "TFT5 Item Steraks Gage Radiant",
+      "s19_key": "DA_SteraksGageRadiant",
+      "s19_name": "光明版斯特拉克的挑战护手",
+      "s19_us": [
+        "Radiant Sterak's Gage",
+        "rsg"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_LeviathanRadiant",
+      "equipId": 1619,
+      "name": "光明版纳什之牙",
+      "enName": "TFT5 Item Leviathan Radiant",
+      "s19_key": "DA_NashorsToothRadiant",
+      "s19_name": "光明版纳什之牙",
+      "s19_us": [
+        "Radiant Nashor's Tooth",
+        "rnt"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_CrownguardRadiant",
+      "equipId": 1620,
+      "name": "光明版冕卫",
+      "enName": "TFT5 Item Crownguard Radiant",
+      "s19_key": "DA_CrownguardRadiant",
+      "s19_name": "棱彩版冕卫",
+      "s19_us": [
+        "Prismatic Crownguard",
+        "pc"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_AdaptiveHelmRadiant",
+      "equipId": 1621,
+      "name": "光明版适应性头盔",
+      "enName": "TFT5 Item Adaptive Helm Radiant",
+      "s19_key": "DA_AdaptiveHelm_Radiant",
+      "s19_name": "光明版适应性头盔",
+      "s19_us": [
+        "Radiant Adaptive Helm",
+        "rah"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_SpectralGauntletRadiant",
+      "equipId": 1623,
+      "name": "光明版薄暮法袍",
+      "enName": "TFT5 Item Spectral Gauntlet Radiant",
+      "s19_key": "DA_EvenshroudRadiant",
+      "s19_name": "光明版薄暮法袍",
+      "s19_us": [
+        "Radiant Evenshroud",
+        "re"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_RapidFirecannonRadiant",
+      "equipId": 1624,
+      "name": "光明版红霸符",
+      "enName": "TFT5 Item Rapid Firecannon Radiant",
+      "s19_key": "DA_RedBuffRadiant",
+      "s19_name": "光明版红霸符",
+      "s19_us": [
+        "Radiant Red Buff",
+        "rrb"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_NightHarvesterRadiant",
+      "equipId": 1625,
+      "name": "光明版坚定之心",
+      "enName": "TFT5 Item Night Harvester Radiant",
+      "s19_key": "DA_SteadfastHeartRadiant",
+      "s19_name": "光明版坚定之心",
+      "s19_us": [
+        "Radiant Steadfast Heart",
+        "rsh"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_LongshotEmblemItem",
+      "equipId": 2290,
+      "name": "狙神纹章",
+      "enName": "TFT16 Item Longshot Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_RapidfireEmblemItem",
+      "equipId": 2291,
+      "name": "迅击战士纹章",
+      "enName": "TFT16 Item Rapidfire Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_IxtalEmblemItem",
+      "equipId": 2292,
+      "name": "以绪塔尔纹章",
+      "enName": "TFT16 Item Ixtal Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_VoidEmblemItem",
+      "equipId": 2293,
+      "name": "虚空纹章",
+      "enName": "TFT16 Item Void Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_InvokerEmblemItem",
+      "equipId": 2294,
+      "name": "神谕者纹章",
+      "enName": "TFT16 Item Invoker Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_NoxusEmblemItem",
+      "equipId": 2295,
+      "name": "诺克萨斯纹章",
+      "enName": "TFT16 Item Noxus Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_SorcererEmblemItem",
+      "equipId": 2296,
+      "name": "法师纹章",
+      "enName": "TFT16 Item Sorcerer Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_YordleEmblemItem",
+      "equipId": 2297,
+      "name": "约德尔人纹章",
+      "enName": "TFT16 Item Yordle Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_DemaciaEmblemItem",
+      "equipId": 2298,
+      "name": "德玛西亚纹章",
+      "enName": "TFT16 Item Demacia Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_MagusEmblemItem",
+      "equipId": 2299,
+      "name": "耀光使纹章",
+      "enName": "TFT16 Item Magus Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_PiltoverEmblemItem",
+      "equipId": 2300,
+      "name": "皮尔特沃夫纹章",
+      "enName": "TFT16 Item Piltover Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_ZaunEmblemItem",
+      "equipId": 2301,
+      "name": "祖安纹章",
+      "enName": "TFT16 Item Zaun Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_BrawlerEmblemItem",
+      "equipId": 2302,
+      "name": "斗士纹章",
+      "enName": "TFT16 Item Brawler Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_VanquisherEmblemItem",
+      "equipId": 2303,
+      "name": "征服者纹章",
+      "enName": "TFT16 Item Vanquisher Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_FreljordEmblemItem",
+      "equipId": 2304,
+      "name": "弗雷尔卓德纹章",
+      "enName": "TFT16 Item Freljord Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_GunslingerEmblemItem",
+      "equipId": 2305,
+      "name": "枪手纹章",
+      "enName": "TFT16 Item Gunslinger Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_BilgewaterEmblemItem",
+      "equipId": 2306,
+      "name": "比尔吉沃特纹章",
+      "enName": "TFT16 Item Bilgewater Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_SlayerEmblemItem",
+      "equipId": 2308,
+      "name": "裁决战士纹章",
+      "enName": "TFT16 Item Slayer Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_JuggernautEmblemItem",
+      "equipId": 2309,
+      "name": "主宰纹章",
+      "enName": "TFT16 Item Juggernaut Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_WardenEmblemItem",
+      "equipId": 2310,
+      "name": "神盾使纹章",
+      "enName": "TFT16 Item Warden Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_DefenderEmblemItem",
+      "equipId": 2311,
+      "name": "护卫纹章",
+      "enName": "TFT16 Item Defender Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_IoniaEmblemItem",
+      "equipId": 2312,
+      "name": "艾欧尼亚纹章",
+      "enName": "TFT16 Item Ionia Emblem Item",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT4_Item_OrnnDeathsDefiance",
+      "equipId": 20002,
+      "name": "死亡之蔑",
+      "enName": "TFT4 Item Ornn Deaths Defiance",
+      "s19_key": "DA_Artifact_DeathsDefiance",
+      "s19_name": "死亡蔑视",
+      "s19_us": [
+        "Death's Defiance",
+        "dd"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT4_Item_OrnnInfinityForce",
+      "equipId": 20004,
+      "name": "三相之力",
+      "enName": "TFT4 Item Ornn Infinity Force",
+      "s19_key": "DA_Artifact_InfinityForce",
+      "s19_name": "三相之力",
+      "s19_us": [
+        "Infinity Force",
+        "if"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT4_Item_OrnnTheCollector",
+      "equipId": 20009,
+      "name": "金币收集者",
+      "enName": "TFT4 Item Ornn The Collector",
+      "s19_key": "DA_Artifact_GoldCollector",
+      "s19_name": "金币收集者",
+      "s19_us": [
+        "Gold Collector",
+        "gc"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT4_Item_OrnnZhonyasParadox",
+      "equipId": 20010,
+      "name": "中娅悖论",
+      "enName": "TFT4 Item Ornn Zhonyas Paradox",
+      "s19_key": "DA_Artifact_ZhonyasParadox",
+      "s19_name": "中娅悖论",
+      "s19_us": [
+        "Zhonya's Paradox",
+        "zp"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT9_Item_OrnnHullbreaker",
+      "equipId": 20011,
+      "name": "碎舰者",
+      "enName": "TFT9 Item Ornn Hullbreaker",
+      "s19_key": "DA_Artifact_Hullcrusher",
+      "s19_name": "碎舰者",
+      "s19_us": [
+        "Hullcrusher"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT9_Item_OrnnHorizonFocus",
+      "equipId": 20014,
+      "name": "狙击手的专注",
+      "enName": "TFT9 Item Ornn Horizon Focus",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT7_Item_ShimmerscaleMogulsMail",
+      "equipId": 20017,
+      "name": "大亨之铠",
+      "enName": "TFT7 Item Shimmerscale Moguls Mail",
+      "s19_key": "DA_Artifact_MogulsMail",
+      "s19_name": "大亨之铠",
+      "s19_us": [
+        "Mogul's Mail",
+        "mm"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Artifact_Dawncore",
+      "equipId": 20044,
+      "name": "黎明核心",
+      "enName": "Artifact Dawncore",
+      "s19_key": "DA_Artifact_Dawncore",
+      "s19_name": "黎明核心",
+      "s19_us": [
+        "Dawncore"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT7_Item_ShimmerscaleGamblersBlade",
+      "equipId": 20101,
+      "name": "投机者之刃",
+      "enName": "TFT7 Item Shimmerscale Gamblers Blade",
+      "s19_key": "DA_Artifact_GamblersBlade",
+      "s19_name": "投机者之刃",
+      "s19_us": [
+        "Gambler's Blade",
+        "gb"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Artifact_TalismanOfAscension",
+      "equipId": 30002,
+      "name": "飞升护符",
+      "enName": "Artifact Talisman Of Ascension",
+      "s19_key": "DA_Item_Artifact_TalismanOfAscension",
+      "s19_name": "飞升护符",
+      "s19_us": [
+        "Talisman of Ascension",
+        "toa"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Artifact_Fishbones",
+      "equipId": 30004,
+      "name": "鱼骨头",
+      "enName": "Artifact Fishbones",
+      "s19_key": "DA_Artifact_Fishbones",
+      "s19_name": "鱼骨头",
+      "s19_us": [
+        "Fishbones"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Artifact_HorizonFocus",
+      "equipId": 30006,
+      "name": "视界专注",
+      "enName": "Artifact Horizon Focus",
+      "s19_key": "DA_Artifact_HorizonFocus",
+      "s19_name": "视界专注",
+      "s19_us": [
+        "Horizon Focus",
+        "hf"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Artifact_Mittens",
+      "equipId": 30007,
+      "name": "连指手套",
+      "enName": "Artifact Mittens",
+      "s19_key": "DA_Artifact_Mittens",
+      "s19_name": "连指手套",
+      "s19_us": [
+        "Mittens"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Artifact_RapidFirecannon",
+      "equipId": 30009,
+      "name": "疾射火炮",
+      "enName": "Artifact Rapid Firecannon",
+      "s19_key": "DA_Artifact_RapidFireCannon",
+      "s19_name": "疾射火炮",
+      "s19_us": [
+        "Rapid Firecannon",
+        "rf"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Artifact_LudensTempest",
+      "equipId": 30011,
+      "name": "卢登的激荡",
+      "enName": "Artifact Ludens Tempest",
+      "s19_key": "DA_Artifact_LudensTempest",
+      "s19_name": "卢登的激荡",
+      "s19_us": [
+        "Luden's Tempest",
+        "lt"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Artifact_SilvermereDawn",
+      "equipId": 30012,
+      "name": "密银黎明",
+      "enName": "Artifact Silvermere Dawn",
+      "s19_key": "DA_Artifact_SilvermereDawn",
+      "s19_name": "密银黎明",
+      "s19_us": [
+        "Silvermere Dawn",
+        "sd"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Artifact_ProwlersClaw",
+      "equipId": 30013,
+      "name": "暗行者之爪",
+      "enName": "Artifact Prowlers Claw",
+      "s19_key": "TFT_Item_Artifact_ProwlersClaw",
+      "s19_name": "暗行者之爪",
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Artifact_BlightingJewel",
+      "equipId": 30016,
+      "name": "枯萎珠宝",
+      "enName": "Artifact Blighting Jewel",
+      "s19_key": "DA_Artifact_BlightingJewel",
+      "s19_name": "枯萎珠宝",
+      "s19_us": [
+        "Blighting Jewel",
+        "bj"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Artifact_WitsEnd",
+      "equipId": 30017,
+      "name": "智慧末刃",
+      "enName": "Artifact Wits End",
+      "s19_key": "DA_Artifact_WitsEnd",
+      "s19_name": "智慧末刃",
+      "s19_us": [
+        "Wit's End",
+        "we"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Artifact_LichBane",
+      "equipId": 30019,
+      "name": "巫妖之祸",
+      "enName": "Artifact Lich Bane",
+      "s19_key": "DA_Artifact_LichBane",
+      "s19_name": "巫妖之祸",
+      "s19_us": [
+        "Lich Bane",
+        "lb"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Artifact_LightshieldCrest",
+      "equipId": 30020,
+      "name": "光盾徽章",
+      "enName": "Artifact Lightshield Crest",
+      "s19_key": "DA_Artifact_LightshieldCrest",
+      "s19_name": "光盾徽章",
+      "s19_us": [
+        "Lightshield Crest",
+        "lc"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Artifact_SeekersArmguard",
+      "equipId": 30021,
+      "name": "探索者的护臂",
+      "enName": "Artifact Seekers Armguard",
+      "s19_key": "DA_Artifact_SeekersArmguard",
+      "s19_name": "探索者的护臂",
+      "s19_us": [
+        "Seeker's Armguard",
+        "sa"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_DragonsClawRadiant",
+      "equipId": 30044,
+      "name": "光明版巨龙之爪",
+      "enName": "TFT5 Item Dragons Claw Radiant",
+      "s19_key": "DA_DragonsClawRadiant",
+      "s19_name": "光明版巨龙之爪",
+      "s19_us": [
+        "Radiant Dragon's Claw",
+        "rdc"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_FryingPan",
+      "equipId": 31000,
+      "name": "金锅锅",
+      "enName": "Frying Pan",
+      "s19_key": "DA_Component_FryingPan",
+      "s19_name": "金锅锅",
+      "s19_us": [
+        "Frying Pan",
+        "fp"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_TacticiansScepter",
+      "equipId": 31002,
+      "name": "金锅锅冠冕",
+      "enName": "Tacticians Scepter",
+      "s19_key": "DA_TacticiansShield",
+      "s19_name": "金锅锅冠冕",
+      "s19_us": [
+        "Tacticians Shield",
+        "ts"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_TacticiansRing",
+      "equipId": 31003,
+      "name": "金锅铲冠冕",
+      "enName": "Tacticians Ring",
+      "s19_key": "DA_TacticiansCape",
+      "s19_name": "金锅铲冠冕",
+      "s19_us": [
+        "Tactician's Cape",
+        "tc"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Artifact_NavoriFlickerblades",
+      "equipId": 31004,
+      "name": "烁刃",
+      "enName": "Artifact Navori Flickerblades",
+      "s19_key": "DA_Artifact_NavoriFlickerblade",
+      "s19_name": "纳沃利烁刃",
+      "s19_us": [
+        "Flickerblades"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Artifact_StatikkShiv",
+      "equipId": 31005,
+      "name": "斯塔缇克电刃",
+      "enName": "Artifact Statikk Shiv",
+      "s19_key": "DA_Artifact_StatikkShiv",
+      "s19_name": "斯塔缇克电刃",
+      "s19_us": [
+        "Statikk Shiv",
+        "ss"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Artifact_TitanicHydra",
+      "equipId": 31006,
+      "name": "巨型九头蛇",
+      "enName": "Artifact Titanic Hydra",
+      "s19_key": "DA_Artifact_TitanicHydra",
+      "s19_name": "巨型九头蛇",
+      "s19_us": [
+        "Titanic Hydra",
+        "th"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Artifact_TheIndomitable",
+      "equipId": 31007,
+      "name": "顽强不屈",
+      "enName": "Artifact The Indomitable",
+      "s19_key": "DA_Artifact_TheIndomitable",
+      "s19_name": "顽强不屈",
+      "s19_us": [
+        "The Indomitable",
+        "ti"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_StatikkShiv",
+      "equipId": 31008,
+      "name": "虚空之杖",
+      "enName": "Statikk Shiv",
+      "s19_key": "DA_VoidStaff",
+      "s19_name": "虚空之杖",
+      "s19_us": [
+        "Void Staff",
+        "vs"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_StatikkShivRadiant",
+      "equipId": 31009,
+      "name": "光明版虚空之杖",
+      "enName": "TFT5 Item Statikk Shiv Radiant",
+      "s19_key": "DA_VoidStaffRadiant",
+      "s19_name": "光明版虚空之杖",
+      "s19_us": [
+        "Radiant Void Staff",
+        "rvs"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_RunaansHurricane",
+      "equipId": 31010,
+      "name": "海妖之怒",
+      "enName": "Runaans Hurricane",
+      "s19_key": "DA_KrakensFury",
+      "s19_name": "海妖之怒",
+      "s19_us": [
+        "Kraken's Fury",
+        "kf"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_RunaansHurricaneRadiant",
+      "equipId": 31011,
+      "name": "光明版海妖之怒",
+      "enName": "TFT5 Item Runaans Hurricane Radiant",
+      "s19_key": "DA_KrakensFury_Radiant",
+      "s19_name": "光明版海妖之怒",
+      "s19_us": [
+        "Radiant Kraken's Fury",
+        "rkf"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Redemption",
+      "equipId": 31012,
+      "name": "振奋盔甲",
+      "enName": "Redemption",
+      "s19_key": "DA_SpiritVisage",
+      "s19_name": "振奋盔甲",
+      "s19_us": [
+        "Spirit Visage",
+        "sv"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT5_Item_RedemptionRadiant",
+      "equipId": 31013,
+      "name": "光明版振奋盔甲",
+      "enName": "TFT5 Item Redemption Radiant",
+      "s19_key": "DA_SpiritVisage_Radiant",
+      "s19_name": "光明版振奋盔甲",
+      "s19_us": [
+        "Radiant Spirit Visage",
+        "rsv"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Consumable_RecommendedArmory",
+      "equipId": 32311,
+      "name": "幸运装备宝箱",
+      "enName": "Consumable Recommended Armory",
+      "s19_key": "DA_LuckyItemChest",
+      "s19_name": "幸运装备宝箱",
+      "s19_us": [
+        "Lucky Item Chest",
+        "lic"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Consumable_RecommendedArmoryRadiant",
+      "equipId": 32312,
+      "name": "光明版幸运装备宝箱",
+      "enName": "Consumable Recommended Armory Radiant",
+      "s19_key": "TFT_Consumable_RecommendedArmoryRadiant",
+      "s19_name": "光明版幸运装备宝箱",
+      "s19_us": [
+        "Radiant Lucky Item Chest",
+        "rlic"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT9_Item_CrownOfDemacia",
+      "equipId": 32313,
+      "name": "德玛西亚王冠",
+      "enName": "TFT9 Item Crown Of Demacia",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT14_Consumable_Salvager",
+      "equipId": 32314,
+      "name": "打捞术",
+      "enName": "TFT14 Consumable Salvager",
+      "s19_key": "DA_SalvagerUpgrade18",
+      "s19_name": "打捞术",
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_TheDarkinBow",
+      "equipId": 32341,
+      "name": "暗裔之弓",
+      "enName": "TFT16 The Darkin Bow",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_TheDarkinScythe",
+      "equipId": 32342,
+      "name": "暗裔之镰",
+      "enName": "TFT16 The Darkin Scythe",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_TheDarkinAegis",
+      "equipId": 32343,
+      "name": "暗裔之盾",
+      "enName": "TFT16 The Darkin Aegis",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_TheDarkinStaff",
+      "equipId": 32344,
+      "name": "暗裔之杖",
+      "enName": "TFT16 The Darkin Staff",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Artifact_VoidGauntlet",
+      "equipId": 32345,
+      "name": "虚空护手",
+      "enName": "Artifact Void Gauntlet",
+      "s19_key": "DA_Artifact_VoidGauntlet",
+      "s19_name": "虚空护手",
+      "s19_us": [
+        "Void Gauntlet",
+        "vg"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Artifact_AegisOfDawn",
+      "equipId": 32346,
+      "name": "黎明圣盾",
+      "enName": "Artifact Aegis Of Dawn",
+      "s19_key": "DA_Artifact_AegisOfDawn",
+      "s19_name": "黎明圣盾",
+      "s19_us": [
+        "Aegis of Dawn",
+        "aod"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Artifact_HellfireHatchet",
+      "equipId": 32347,
+      "name": "恶火小斧",
+      "enName": "Artifact Hellfire Hatchet",
+      "s19_key": "DA_Artifact_HellfireHatchet",
+      "s19_name": "恶火小斧",
+      "s19_us": [
+        "Hellfire Hatchet",
+        "hh"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Artifact_AegisOfDusk",
+      "equipId": 32349,
+      "name": "黄昏圣盾",
+      "enName": "Artifact Aegis Of Dusk",
+      "s19_key": "DA_Artifact_AegisOfDusk",
+      "s19_name": "黄昏圣盾",
+      "s19_us": [
+        "Aegis of Dusk",
+        "aod"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Artifact_CappaJuice",
+      "equipId": 32350,
+      "name": "帽子饮品",
+      "enName": "Artifact Cappa Juice",
+      "s19_key": "DA_Artifact_CappaJuice",
+      "s19_name": "帽子饮品",
+      "s19_us": [
+        "Cappa Juice",
+        "cj"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT_Item_Artifact_EternalPact",
+      "equipId": 32351,
+      "name": "永恒契约",
+      "enName": "Artifact Eternal Pact",
+      "s19_key": "DA_Artifact_EternalPact",
+      "s19_name": "永恒契约",
+      "s19_us": [
+        "Eternal Pact",
+        "ep"
+      ]
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_Piltover_OverclockedCapacitors",
+      "equipId": 32352,
+      "name": "超频电容器",
+      "enName": "TFT16 Item Piltover Overclocked Capacitors",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_Piltover_KineticBarrier",
+      "equipId": 32353,
+      "name": "动能屏障",
+      "enName": "TFT16 Item Piltover Kinetic Barrier",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_Piltover_EMP",
+      "equipId": 32354,
+      "name": "电磁脉冲",
+      "enName": "TFT16 Item Piltover EMP",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_Piltover_MagnetronCoil",
+      "equipId": 32355,
+      "name": "磁控线圈",
+      "enName": "TFT16 Item Piltover Magnetron Coil",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_Piltover_TunedOscillator",
+      "equipId": 32356,
+      "name": "调谐振荡器",
+      "enName": "TFT16 Item Piltover Tuned Oscillator",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_Piltover_Upgrade",
+      "equipId": 32357,
+      "name": "升级！",
+      "enName": "TFT16 Item Piltover Upgrade",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_Piltover_MiningDrill",
+      "equipId": 32358,
+      "name": "采矿钻机",
+      "enName": "TFT16 Item Piltover Mining Drill",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_Piltover_90CaliberNets",
+      "equipId": 32359,
+      "name": "90口径绳网",
+      "enName": "TFT16 Item Piltover 90 Caliber Nets",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_Piltover_AccelerationGate",
+      "equipId": 32361,
+      "name": "加速之门",
+      "enName": "TFT16 Item Piltover Acceleration Gate",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_Piltover_ElectricalOverload",
+      "equipId": 32362,
+      "name": "电流过载",
+      "enName": "TFT16 Item Piltover Electrical Overload",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_Piltover_GigantificationRay",
+      "equipId": 32363,
+      "name": "巨大化射线",
+      "enName": "TFT16 Item Piltover Gigantification Ray",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_Piltover_SuperiorLifeform",
+      "equipId": 32365,
+      "name": "高级生命体",
+      "enName": "TFT16 Item Piltover Superior Lifeform",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_Piltover_ArmorNullifier",
+      "equipId": 32366,
+      "name": "护甲消除器",
+      "enName": "TFT16 Item Piltover Armor Nullifier",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_Piltover_ContinuumCogs",
+      "equipId": 32367,
+      "name": "连续齿轮",
+      "enName": "TFT16 Item Piltover Continuum Cogs",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_Piltover_BlastShield",
+      "equipId": 32368,
+      "name": "爆裂护盾",
+      "enName": "TFT16 Item Piltover Blast Shield",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_Piltover_EchoEngine",
+      "equipId": 32369,
+      "name": "回声引擎",
+      "enName": "TFT16 Item Piltover Echo Engine",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_Piltover_MicroRockets",
+      "equipId": 32371,
+      "name": "微型导弹",
+      "enName": "TFT16 Item Piltover Micro Rockets",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_Bilgewater_PileOCitrus",
+      "equipId": 32372,
+      "name": "成堆柑橘",
+      "enName": "TFT16 Item Bilgewater Pile O Citrus",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_Bilgewater_BlackmarketExplosives",
+      "equipId": 32374,
+      "name": "黑市炸药",
+      "enName": "TFT16 Item Bilgewater Blackmarket Explosives",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_Bilgewater_CaptainsBrew",
+      "equipId": 32376,
+      "name": "船长的酿造品",
+      "enName": "TFT16 Item Bilgewater Captains Brew",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_Bilgewater_DeadmansDagger",
+      "equipId": 32377,
+      "name": "亡者的短剑",
+      "enName": "TFT16 Item Bilgewater Deadmans Dagger",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_Bilgewater_FirstMatesFlintlock",
+      "equipId": 32379,
+      "name": "大副的燧发枪",
+      "enName": "TFT16 Item Bilgewater First Mates Flintlock",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_Bilgewater_FreebootersFrock",
+      "equipId": 32380,
+      "name": "酒吧指虎",
+      "enName": "TFT16 Item Bilgewater Freebooters Frock",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_Bilgewater_BilgeratCutlass",
+      "equipId": 32381,
+      "name": "残酷弯刀",
+      "enName": "TFT16 Item Bilgewater Bilgerat Cutlass",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Consumable_Void_RoyalHusk",
+      "equipId": 32382,
+      "name": "皇室外壳",
+      "enName": "TFT16 Consumable Void Royal Husk",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Consumable_Void_SpitterSpines",
+      "equipId": 32383,
+      "name": "喷吐棘刺",
+      "enName": "TFT16 Consumable Void Spitter Spines",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Consumable_Void_IronCarapace",
+      "equipId": 32384,
+      "name": "坚铁甲壳",
+      "enName": "TFT16 Consumable Void Iron Carapace",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Consumable_Void_PredatorInstincts",
+      "equipId": 32385,
+      "name": "掠食本能",
+      "enName": "TFT16 Consumable Void Predator Instincts",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Consumable_Void_LeechingNucleus",
+      "equipId": 32386,
+      "name": "榨血核体",
+      "enName": "TFT16 Consumable Void Leeching Nucleus",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Consumable_Void_AdrenalineModules",
+      "equipId": 32387,
+      "name": "肾上腺素模块",
+      "enName": "TFT16 Consumable Void Adrenaline Modules",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips16",
+      "key": "TFT16_Item_Bilgewater_LuckyEyepatch",
+      "equipId": 32389,
+      "name": "幸运达布隆金币",
+      "enName": "TFT16 Item Bilgewater Lucky Eyepatch",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Component_BFSword",
+      "equipId": 501,
+      "name": "暴风大剑",
+      "enName": "Component BF Sword",
+      "s19_key": "DA_Component_BFSword",
+      "s19_name": "暴风大剑",
+      "s19_us": [
+        "B.F. Sword",
+        "bfs"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Component_RecurveBow",
+      "equipId": 502,
+      "name": "反曲之弓",
+      "enName": "Component Recurve Bow",
+      "s19_key": "DA_Component_RecurveBow",
+      "s19_name": "反曲之弓",
+      "s19_us": [
+        "Recurve Bow",
+        "rb"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Component_NeedlesslyLargeRod",
+      "equipId": 503,
+      "name": "无用大棒",
+      "enName": "Component Needlessly Large Rod",
+      "s19_key": "DA_Component_NeedlesslyLargeRod",
+      "s19_name": "无用大棒",
+      "s19_us": [
+        "Needlessly Large Rod",
+        "nlr"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Component_TearOfTheGoddess",
+      "equipId": 504,
+      "name": "女神之泪",
+      "enName": "Component Tear Of The Goddess",
+      "s19_key": "DA_Component_TearOfTheGoddess",
+      "s19_name": "女神之泪",
+      "s19_us": [
+        "Tear Of The Goddess",
+        "totg"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Component_ChainVest",
+      "equipId": 505,
+      "name": "锁子甲",
+      "enName": "Component Chain Vest",
+      "s19_key": "DA_Component_ChainVest",
+      "s19_name": "锁子甲",
+      "s19_us": [
+        "Chain Vest",
+        "cv"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Component_NegatronCloak",
+      "equipId": 506,
+      "name": "负极斗篷",
+      "enName": "Component Negatron Cloak",
+      "s19_key": "DA_Component_NegatronCloak",
+      "s19_name": "负极斗篷",
+      "s19_us": [
+        "Negatron Cloak",
+        "nc"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Component_GiantsBelt",
+      "equipId": 507,
+      "name": "巨人腰带",
+      "enName": "Component Giants Belt",
+      "s19_key": "DA_Component_GiantsBelt",
+      "s19_name": "巨人腰带",
+      "s19_us": [
+        "Giant's Belt",
+        "gb"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Component_Spatula",
+      "equipId": 508,
+      "name": "金铲铲",
+      "enName": "Component Spatula",
+      "s19_key": "DA_Component_Spatula",
+      "s19_name": "金铲铲",
+      "s19_us": [
+        "Spatula"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Component_SparringGloves",
+      "equipId": 509,
+      "name": "拳套",
+      "enName": "Component Sparring Gloves",
+      "s19_key": "DA_Component_SparringGloves",
+      "s19_name": "拳套",
+      "s19_us": [
+        "Sparring Gloves",
+        "sg"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Deathblade",
+      "equipId": 519,
+      "name": "死亡之刃",
+      "enName": "Deathblade",
+      "s19_key": "DA_Deathblade",
+      "s19_name": "死亡之刃",
+      "s19_us": [
+        "Deathblade"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_GiantSlayer",
+      "equipId": 521,
+      "name": "巨人杀手",
+      "enName": "Giant Slayer",
+      "s19_key": "DA_GiantSlayer",
+      "s19_name": "巨人杀手",
+      "s19_us": [
+        "Giant Slayer",
+        "gs"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_SpearOfShojin",
+      "equipId": 525,
+      "name": "朔极之矛",
+      "enName": "Spear Of Shojin",
+      "s19_key": "DA_SpearOfShojin",
+      "s19_name": "朔极之矛",
+      "s19_us": [
+        "Spear of Shojin",
+        "sos"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Bloodthirster",
+      "equipId": 529,
+      "name": "饮血剑",
+      "enName": "Bloodthirster",
+      "s19_key": "DA_Bloodthirster",
+      "s19_name": "饮血剑",
+      "s19_us": [
+        "Bloodthirster"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_InfinityEdge",
+      "equipId": 535,
+      "name": "无尽之刃",
+      "enName": "Infinity Edge",
+      "s19_key": "DA_InfinityEdge",
+      "s19_name": "无尽之刃",
+      "s19_us": [
+        "Infinity Edge",
+        "ie"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_GuinsoosRageblade",
+      "equipId": 539,
+      "name": "鬼索的狂暴之刃",
+      "enName": "Guinsoos Rageblade",
+      "s19_key": "DA_GuinsoosRageblade",
+      "s19_name": "鬼索的狂暴之刃",
+      "s19_us": [
+        "Guinsoo's Rageblade",
+        "gr"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_LastWhisper",
+      "equipId": 551,
+      "name": "最后的轻语",
+      "enName": "Last Whisper",
+      "s19_key": "DA_LastWhisper",
+      "s19_name": "最后的轻语",
+      "s19_us": [
+        "Last Whisper",
+        "lw"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_RabadonsDeathcap",
+      "equipId": 553,
+      "name": "灭世者的死亡之帽",
+      "enName": "Rabadons Deathcap",
+      "s19_key": "DA_RabadonsDeathcap",
+      "s19_name": "灭世者的死亡之帽",
+      "s19_us": [
+        "Rabadon's Deathcap",
+        "rd"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_ArchangelsStaff",
+      "equipId": 555,
+      "name": "大天使之杖",
+      "enName": "Archangels Staff",
+      "s19_key": "DA_ArchangelsStaff",
+      "s19_name": "大天使之杖",
+      "s19_us": [
+        "Archangel's Staff",
+        "as"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Morellonomicon",
+      "equipId": 561,
+      "name": "莫雷洛秘典",
+      "enName": "Morellonomicon",
+      "s19_key": "DA_Morellonomicon",
+      "s19_name": "莫雷洛秘典",
+      "s19_us": [
+        "Morellonomicon"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_JeweledGauntlet",
+      "equipId": 565,
+      "name": "珠光护手",
+      "enName": "Jeweled Gauntlet",
+      "s19_key": "DA_JeweledGauntlet",
+      "s19_name": "珠光护手",
+      "s19_us": [
+        "Jeweled Gauntlet",
+        "jg"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_BlueBuff",
+      "equipId": 567,
+      "name": "蓝霸符",
+      "enName": "Blue Buff",
+      "s19_key": "DA_BlueBuff",
+      "s19_name": "蓝霸符",
+      "s19_us": [
+        "Blue Buff",
+        "bb"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_HandOfJustice",
+      "equipId": 577,
+      "name": "正义之手",
+      "enName": "Hand Of Justice",
+      "s19_key": "DA_HandOfJustice",
+      "s19_name": "正义之手",
+      "s19_us": [
+        "Hand Of Justice",
+        "hoj"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_BrambleVest",
+      "equipId": 579,
+      "name": "棘刺背心",
+      "enName": "Bramble Vest",
+      "s19_key": "DA_BrambleVest",
+      "s19_name": "棘刺背心",
+      "s19_us": [
+        "Bramble Vest",
+        "bv"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_GargoyleStoneplate",
+      "equipId": 581,
+      "name": "石像鬼石板甲",
+      "enName": "Gargoyle Stoneplate",
+      "s19_key": "DA_GargoyleStoneplate",
+      "s19_name": "石像鬼石板甲",
+      "s19_us": [
+        "Gargoyle Stoneplate",
+        "gs"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_SunfireCape",
+      "equipId": 583,
+      "name": "日炎斗篷",
+      "enName": "Sunfire Cape",
+      "s19_key": "DA_SunfireCape",
+      "s19_name": "日炎斗篷",
+      "s19_us": [
+        "Sunfire Cape",
+        "sc"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Quicksilver",
+      "equipId": 595,
+      "name": "水银",
+      "enName": "Quicksilver",
+      "s19_key": "DA_Quicksilver",
+      "s19_name": "水银",
+      "s19_us": [
+        "Quicksilver"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_WarmogsArmor",
+      "equipId": 597,
+      "name": "狂徒铠甲",
+      "enName": "Warmogs Armor",
+      "s19_key": "DA_WarmogsArmor",
+      "s19_name": "狂徒铠甲",
+      "s19_us": [
+        "Warmog's Armor",
+        "wa"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_ThiefsGloves",
+      "equipId": 607,
+      "name": "窃贼手套",
+      "enName": "Thiefs Gloves",
+      "s19_key": "DA_ThiefsGloves",
+      "s19_name": "窃贼手套",
+      "s19_us": [
+        "Thief's Gloves",
+        "tg"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_TacticiansCrown",
+      "equipId": 608,
+      "name": "金铲铲冠冕",
+      "enName": "Tacticians Crown",
+      "s19_key": "DA_TacticiansCrown",
+      "s19_name": "金铲铲冠冕",
+      "s19_us": [
+        "Tacticians Crown",
+        "tc"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_DragonsClaw",
+      "equipId": 609,
+      "name": "巨龙之爪",
+      "enName": "Dragons Claw",
+      "s19_key": "DA_DragonsClaw",
+      "s19_name": "巨龙之爪",
+      "s19_us": [
+        "Dragon's Claw",
+        "dc"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_HextechGunblade",
+      "equipId": 610,
+      "name": "海克斯科技枪刃",
+      "enName": "Hextech Gunblade",
+      "s19_key": "DA_HextechGunblade",
+      "s19_name": "海克斯科技枪刃",
+      "s19_us": [
+        "Hextech Gunblade",
+        "hg"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_IonicSpark",
+      "equipId": 611,
+      "name": "离子火花",
+      "enName": "Ionic Spark",
+      "s19_key": "DA_IonicSpark",
+      "s19_name": "离子火花",
+      "s19_us": [
+        "Ionic Spark",
+        "is"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_TitansResolve",
+      "equipId": 613,
+      "name": "泰坦的坚决",
+      "enName": "Titans Resolve",
+      "s19_key": "DA_TitansResolve",
+      "s19_name": "泰坦的坚决",
+      "s19_us": [
+        "Titan's Resolve",
+        "tr"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_EdgeOfNight",
+      "equipId": 615,
+      "name": "夜之锋刃",
+      "enName": "Edge Of Night",
+      "s19_key": "DA_EdgeOfNight",
+      "s19_name": "夜之锋刃",
+      "s19_us": [
+        "Edge of Night",
+        "eon"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_ProtectorsVow",
+      "equipId": 616,
+      "name": "圣盾使的誓约",
+      "enName": "Protectors Vow",
+      "s19_key": "DA_ProtectorsVow",
+      "s19_name": "圣盾使的誓约",
+      "s19_us": [
+        "Protector's Vow",
+        "pv"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_StrikersFlail",
+      "equipId": 617,
+      "name": "强袭者的链枷",
+      "enName": "Strikers Flail",
+      "s19_key": "DA_StrikersFlail",
+      "s19_name": "强袭者的链枷",
+      "s19_us": [
+        "Striker's Flail",
+        "sf"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_SteraksGage",
+      "equipId": 618,
+      "name": "斯特拉克的挑战护手",
+      "enName": "Steraks Gage",
+      "s19_key": "DA_SteraksGage",
+      "s19_name": "斯特拉克的挑战护手",
+      "s19_us": [
+        "Sterak's Gage",
+        "sg"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_NashorsTooth",
+      "equipId": 619,
+      "name": "纳什之牙",
+      "enName": "Nashors Tooth",
+      "s19_key": "DA_NashorsTooth",
+      "s19_name": "纳什之牙",
+      "s19_us": [
+        "Nashor's Tooth",
+        "nt"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Crownguard",
+      "equipId": 620,
+      "name": "冕卫",
+      "enName": "Crownguard",
+      "s19_key": "DA_Crownguard",
+      "s19_name": "冕卫",
+      "s19_us": [
+        "Crownguard"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_AdaptiveHelm",
+      "equipId": 621,
+      "name": "适应性头盔",
+      "enName": "Adaptive Helm",
+      "s19_key": "DA_AdaptiveHelm",
+      "s19_name": "适应性头盔",
+      "s19_us": [
+        "Adaptive Helm",
+        "ah"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Evenshroud",
+      "equipId": 623,
+      "name": "薄暮法袍",
+      "enName": "Evenshroud",
+      "s19_key": "DA_Evenshroud",
+      "s19_name": "薄暮法袍",
+      "s19_us": [
+        "Evenshroud"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_RedBuff",
+      "equipId": 624,
+      "name": "红霸符",
+      "enName": "Red Buff",
+      "s19_key": "DA_RedBuff",
+      "s19_name": "红霸符",
+      "s19_us": [
+        "Red Buff",
+        "rb"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_SteadfastHeart",
+      "equipId": 625,
+      "name": "坚定之心",
+      "enName": "Steadfast Heart",
+      "s19_key": "DA_SteadfastHeart",
+      "s19_name": "坚定之心",
+      "s19_us": [
+        "Steadfast Heart",
+        "sh"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_DeathbladeRadiant",
+      "equipId": 1519,
+      "name": "光明版死亡之刃",
+      "enName": "Deathblade Radiant",
+      "s19_key": "DA_DeathbladeRadiant",
+      "s19_name": "光明版死亡之刃",
+      "s19_us": [
+        "Radiant Deathblade",
+        "rd"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_GiantSlayer_Radiant",
+      "equipId": 1521,
+      "name": "光明版巨人杀手",
+      "enName": "Giant Slayer Radiant",
+      "s19_key": "DA_GiantSlayer_Radiant",
+      "s19_name": "光明版巨人杀手",
+      "s19_us": [
+        "Radiant Giant Slayer",
+        "rgs"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_HextechGunbladeRadiant",
+      "equipId": 1523,
+      "name": "光明版海克斯科技枪刃",
+      "enName": "Hextech Gunblade Radiant",
+      "s19_key": "DA_HextechGunbladeRadiant",
+      "s19_name": "光明版海克斯科技枪刃",
+      "s19_us": [
+        "Radiant Hextech Gunblade",
+        "rhg"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_SpearOfShojinRadiant",
+      "equipId": 1525,
+      "name": "光明版朔极之矛",
+      "enName": "Spear Of Shojin Radiant",
+      "s19_key": "DA_SpearOfShojinRadiant",
+      "s19_name": "光明版朔极之矛",
+      "s19_us": [
+        "Radiant Spear of Shojin",
+        "rsos"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_EdgeOfNightRadiant",
+      "equipId": 1527,
+      "name": "光明版夜之锋刃",
+      "enName": "Edge Of Night Radiant",
+      "s19_key": "DA_EdgeOfNightRadiant",
+      "s19_name": "光明版夜之锋刃",
+      "s19_us": [
+        "Radiant Edge of Night",
+        "reon"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_BloodthirsterRadiant",
+      "equipId": 1529,
+      "name": "光明版饮血剑",
+      "enName": "Bloodthirster Radiant",
+      "s19_key": "DA_BloodthirsterRadiant",
+      "s19_name": "光明版饮血剑",
+      "s19_us": [
+        "Radiant Bloodthirster",
+        "rb"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_InfinityEdgeRadiant",
+      "equipId": 1535,
+      "name": "光明版无尽之刃",
+      "enName": "Infinity Edge Radiant",
+      "s19_key": "DA_InfinityEdgeRadiant",
+      "s19_name": "光明版无尽之刃",
+      "s19_us": [
+        "Radiant Infinity Edge",
+        "rie"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_GuinsoosRagebladeRadiant",
+      "equipId": 1539,
+      "name": "光明版鬼索的狂暴之刃",
+      "enName": "Guinsoos Rageblade Radiant",
+      "s19_key": "DA_GuinsoosRagebladeRadiant",
+      "s19_name": "光明版鬼索的狂暴之刃",
+      "s19_us": [
+        "Radiant Guinsoo's Rageblade",
+        "rgr"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_TitansResolve_Radiant",
+      "equipId": 1543,
+      "name": "光明版泰坦的坚决",
+      "enName": "Titans Resolve Radiant",
+      "s19_key": "DA_TitansResolve_Radiant",
+      "s19_name": "光明版泰坦的坚决",
+      "s19_us": [
+        "Radiant Titan's Resolve",
+        "rtr"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_LastWhisperRadiant",
+      "equipId": 1551,
+      "name": "光明版最后的轻语",
+      "enName": "Last Whisper Radiant",
+      "s19_key": "DA_LastWhisperRadiant",
+      "s19_name": "光明版最后的轻语",
+      "s19_us": [
+        "Radiant Last Whisper",
+        "rlw"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_RabadonsDeathcap_Radiant",
+      "equipId": 1553,
+      "name": "光明版灭世者的死亡之帽",
+      "enName": "Rabadons Deathcap Radiant",
+      "s19_key": "DA_RabadonsDeathcap_Radiant",
+      "s19_name": "光明版灭世者的死亡之帽",
+      "s19_us": [
+        "Radiant Rabadon's Deathcap",
+        "rrd"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_ArchangelsStaffRadiant",
+      "equipId": 1555,
+      "name": "光明版大天使之杖",
+      "enName": "Archangels Staff Radiant",
+      "s19_key": "DA_ArchangelsStaffRadiant",
+      "s19_name": "光明版大天使之杖",
+      "s19_us": [
+        "Radiant Archangel's Staff",
+        "ras"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_IonicSparkRadiant",
+      "equipId": 1559,
+      "name": "光明版离子火花",
+      "enName": "Ionic Spark Radiant",
+      "s19_key": "DA_IonicSparkRadiant",
+      "s19_name": "光明版离子火花",
+      "s19_us": [
+        "Radiant Ionic Spark",
+        "ris"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_MorellonomiconRadiant",
+      "equipId": 1561,
+      "name": "光明版莫雷洛秘典",
+      "enName": "Morellonomicon Radiant",
+      "s19_key": "DA_MorellonomiconRadiant",
+      "s19_name": "光明版莫雷洛秘典",
+      "s19_us": [
+        "Radiant Morellonomicon",
+        "rm"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_JeweledGauntletRadiant",
+      "equipId": 1565,
+      "name": "光明版珠光护手",
+      "enName": "Jeweled Gauntlet Radiant",
+      "s19_key": "DA_JeweledGauntletRadiant",
+      "s19_name": "光明版珠光护手",
+      "s19_us": [
+        "Radiant Jeweled Gauntlet",
+        "rjg"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_BlueBuffRadiant",
+      "equipId": 1567,
+      "name": "光明版蓝霸符",
+      "enName": "Blue Buff Radiant",
+      "s19_key": "DA_BlueBuffRadiant",
+      "s19_name": "光明版蓝霸符",
+      "s19_us": [
+        "Radiant Blue Buff",
+        "rbb"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_HandOfJusticeRadiant",
+      "equipId": 1577,
+      "name": "光明版正义之手",
+      "enName": "Hand Of Justice Radiant",
+      "s19_key": "DA_HandOfJusticeRadiant",
+      "s19_name": "光明版正义之手",
+      "s19_us": [
+        "Radiant Hand of Justice",
+        "rhoj"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_BrambleVestRadiant",
+      "equipId": 1579,
+      "name": "光明版棘刺背心",
+      "enName": "Bramble Vest Radiant",
+      "s19_key": "DA_BrambleVestRadiant",
+      "s19_name": "光明版棘刺背心",
+      "s19_us": [
+        "Radiant Bramble Vest",
+        "rbv"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_GargoyleStoneplate_Radiant",
+      "equipId": 1581,
+      "name": "光明版石像鬼石板甲",
+      "enName": "Gargoyle Stoneplate Radiant",
+      "s19_key": "DA_GargoyleStoneplate_Radiant",
+      "s19_name": "光明版石像鬼石板甲",
+      "s19_us": [
+        "Radiant Gargoyle Stoneplate",
+        "rgs"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_SunfireCape_Radiant",
+      "equipId": 1583,
+      "name": "光明版日炎斗篷",
+      "enName": "Sunfire Cape Radiant",
+      "s19_key": "DA_SunfireCape_Radiant",
+      "s19_name": "光明版日炎斗篷",
+      "s19_us": [
+        "Radiant Sunfire Cape",
+        "rsc"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_QuicksilverRadiant",
+      "equipId": 1595,
+      "name": "光明版水银",
+      "enName": "Quicksilver Radiant",
+      "s19_key": "DA_QuicksilverRadiant",
+      "s19_name": "光明版水银",
+      "s19_us": [
+        "Radiant Quicksilver",
+        "rq"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_WarmogsArmorRadiant",
+      "equipId": 1597,
+      "name": "光明版狂徒铠甲",
+      "enName": "Warmogs Armor Radiant",
+      "s19_key": "DA_WarmogsArmorRadiant",
+      "s19_name": "光明版狂徒铠甲",
+      "s19_us": [
+        "Radiant Warmog's Armor",
+        "rwa"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_ThiefsGlovesRadiant",
+      "equipId": 1607,
+      "name": "光明版窃贼手套",
+      "enName": "Thiefs Gloves Radiant",
+      "s19_key": "DA_ThiefsGlovesRadiant",
+      "s19_name": "光明版窃贼手套",
+      "s19_us": [
+        "Radiant Thief's Gloves",
+        "rtg"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_ProtectorsVowRadiant",
+      "equipId": 1616,
+      "name": "光明版圣盾使的誓约",
+      "enName": "Protectors Vow Radiant",
+      "s19_key": "DA_ProtectorsVowRadiant",
+      "s19_name": "光明版圣盾使的誓约",
+      "s19_us": [
+        "Radiant Protector's Vow",
+        "rpv"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_StrikersFlailRadiant",
+      "equipId": 1617,
+      "name": "光明版强袭者的链枷",
+      "enName": "Strikers Flail Radiant",
+      "s19_key": "DA_StrikersFlailRadiant",
+      "s19_name": "光明版强袭者的链枷",
+      "s19_us": [
+        "Radiant Striker's Flail",
+        "rsf"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_SteraksGageRadiant",
+      "equipId": 1618,
+      "name": "光明版斯特拉克的挑战护手",
+      "enName": "Steraks Gage Radiant",
+      "s19_key": "DA_SteraksGageRadiant",
+      "s19_name": "光明版斯特拉克的挑战护手",
+      "s19_us": [
+        "Radiant Sterak's Gage",
+        "rsg"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_NashorsToothRadiant",
+      "equipId": 1619,
+      "name": "光明版纳什之牙",
+      "enName": "Nashors Tooth Radiant",
+      "s19_key": "DA_NashorsToothRadiant",
+      "s19_name": "光明版纳什之牙",
+      "s19_us": [
+        "Radiant Nashor's Tooth",
+        "rnt"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_CrownguardRadiant",
+      "equipId": 1620,
+      "name": "光明版冕卫",
+      "enName": "Crownguard Radiant",
+      "s19_key": "DA_CrownguardRadiant",
+      "s19_name": "棱彩版冕卫",
+      "s19_us": [
+        "Prismatic Crownguard",
+        "pc"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_AdaptiveHelm_Radiant",
+      "equipId": 1621,
+      "name": "光明版适应性头盔",
+      "enName": "Adaptive Helm Radiant",
+      "s19_key": "DA_AdaptiveHelm_Radiant",
+      "s19_name": "光明版适应性头盔",
+      "s19_us": [
+        "Radiant Adaptive Helm",
+        "rah"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_EvenshroudRadiant",
+      "equipId": 1623,
+      "name": "光明版薄暮法袍",
+      "enName": "Evenshroud Radiant",
+      "s19_key": "DA_EvenshroudRadiant",
+      "s19_name": "光明版薄暮法袍",
+      "s19_us": [
+        "Radiant Evenshroud",
+        "re"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_RedBuffRadiant",
+      "equipId": 1624,
+      "name": "光明版红霸符",
+      "enName": "Red Buff Radiant",
+      "s19_key": "DA_RedBuffRadiant",
+      "s19_name": "光明版红霸符",
+      "s19_us": [
+        "Radiant Red Buff",
+        "rrb"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_SteadfastHeartRadiant",
+      "equipId": 1625,
+      "name": "光明版坚定之心",
+      "enName": "Steadfast Heart Radiant",
+      "s19_key": "DA_SteadfastHeartRadiant",
+      "s19_name": "光明版坚定之心",
+      "s19_us": [
+        "Radiant Steadfast Heart",
+        "rsh"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Artifact_DeathsDefiance",
+      "equipId": 20002,
+      "name": "死亡蔑视",
+      "enName": "Artifact Deaths Defiance",
+      "s19_key": "DA_Artifact_DeathsDefiance",
+      "s19_name": "死亡蔑视",
+      "s19_us": [
+        "Death's Defiance",
+        "dd"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Artifact_Manazane",
+      "equipId": 20003,
+      "name": "魔蕴",
+      "enName": "Artifact Manazane",
+      "s19_key": "DA_Artifact_Manazane",
+      "s19_name": "魔蕴",
+      "s19_us": [
+        "Manazane"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Artifact_InfinityForce",
+      "equipId": 20004,
+      "name": "三相之力",
+      "enName": "Artifact Infinity Force",
+      "s19_key": "DA_Artifact_InfinityForce",
+      "s19_name": "三相之力",
+      "s19_us": [
+        "Infinity Force",
+        "if"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Artifact_GoldCollector",
+      "equipId": 20009,
+      "name": "金币收集者",
+      "enName": "Artifact Gold Collector",
+      "s19_key": "DA_Artifact_GoldCollector",
+      "s19_name": "金币收集者",
+      "s19_us": [
+        "Gold Collector",
+        "gc"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Artifact_ZhonyasParadox",
+      "equipId": 20010,
+      "name": "中娅悖论",
+      "enName": "Artifact Zhonyas Paradox",
+      "s19_key": "DA_Artifact_ZhonyasParadox",
+      "s19_name": "中娅悖论",
+      "s19_us": [
+        "Zhonya's Paradox",
+        "zp"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Artifact_Hullcrusher",
+      "equipId": 20011,
+      "name": "碎舰者",
+      "enName": "Artifact Hullcrusher",
+      "s19_key": "DA_Artifact_Hullcrusher",
+      "s19_name": "碎舰者",
+      "s19_us": [
+        "Hullcrusher"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Artifact_MogulsMail",
+      "equipId": 20017,
+      "name": "大亨之铠",
+      "enName": "Artifact Moguls Mail",
+      "s19_key": "DA_Artifact_MogulsMail",
+      "s19_name": "大亨之铠",
+      "s19_us": [
+        "Mogul's Mail",
+        "mm"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Artifact_Dawncore",
+      "equipId": 20044,
+      "name": "黎明核心",
+      "enName": "Artifact Dawncore",
+      "s19_key": "DA_Artifact_Dawncore",
+      "s19_name": "黎明核心",
+      "s19_us": [
+        "Dawncore"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Artifact_GamblersBlade",
+      "equipId": 20101,
+      "name": "投机者之刃",
+      "enName": "Artifact Gamblers Blade",
+      "s19_key": "DA_Artifact_GamblersBlade",
+      "s19_name": "投机者之刃",
+      "s19_us": [
+        "Gambler's Blade",
+        "gb"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Item_Artifact_TalismanOfAscension",
+      "equipId": 30002,
+      "name": "飞升护符",
+      "enName": "Artifact Talisman Of Ascension",
+      "s19_key": "DA_Item_Artifact_TalismanOfAscension",
+      "s19_name": "飞升护符",
+      "s19_us": [
+        "Talisman of Ascension",
+        "toa"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Artifact_Fishbones",
+      "equipId": 30004,
+      "name": "鱼骨头",
+      "enName": "Artifact Fishbones",
+      "s19_key": "DA_Artifact_Fishbones",
+      "s19_name": "鱼骨头",
+      "s19_us": [
+        "Fishbones"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Artifact_HorizonFocus",
+      "equipId": 30006,
+      "name": "视界专注",
+      "enName": "Artifact Horizon Focus",
+      "s19_key": "DA_Artifact_HorizonFocus",
+      "s19_name": "视界专注",
+      "s19_us": [
+        "Horizon Focus",
+        "hf"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Artifact_Mittens",
+      "equipId": 30007,
+      "name": "连指手套",
+      "enName": "Artifact Mittens",
+      "s19_key": "DA_Artifact_Mittens",
+      "s19_name": "连指手套",
+      "s19_us": [
+        "Mittens"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Artifact_RapidFireCannon",
+      "equipId": 30009,
+      "name": "疾射火炮",
+      "enName": "Artifact Rapid Fire Cannon",
+      "s19_key": "DA_Artifact_RapidFireCannon",
+      "s19_name": "疾射火炮",
+      "s19_us": [
+        "Rapid Firecannon",
+        "rf"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Artifact_LudensTempest",
+      "equipId": 30011,
+      "name": "卢登的激荡",
+      "enName": "Artifact Ludens Tempest",
+      "s19_key": "DA_Artifact_LudensTempest",
+      "s19_name": "卢登的激荡",
+      "s19_us": [
+        "Luden's Tempest",
+        "lt"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Artifact_SilvermereDawn",
+      "equipId": 30012,
+      "name": "密银黎明",
+      "enName": "Artifact Silvermere Dawn",
+      "s19_key": "DA_Artifact_SilvermereDawn",
+      "s19_name": "密银黎明",
+      "s19_us": [
+        "Silvermere Dawn",
+        "sd"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "TFT_Item_Artifact_ProwlersClaw",
+      "equipId": 30013,
+      "name": "暗行者之爪",
+      "enName": "Artifact Prowlers Claw",
+      "s19_key": "TFT_Item_Artifact_ProwlersClaw",
+      "s19_name": "暗行者之爪",
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Artifact_BlightingJewel",
+      "equipId": 30016,
+      "name": "枯萎珠宝",
+      "enName": "Artifact Blighting Jewel",
+      "s19_key": "DA_Artifact_BlightingJewel",
+      "s19_name": "枯萎珠宝",
+      "s19_us": [
+        "Blighting Jewel",
+        "bj"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Artifact_WitsEnd",
+      "equipId": 30017,
+      "name": "智慧末刃",
+      "enName": "Artifact Wits End",
+      "s19_key": "DA_Artifact_WitsEnd",
+      "s19_name": "智慧末刃",
+      "s19_us": [
+        "Wit's End",
+        "we"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Artifact_ForbiddenIdol",
+      "equipId": 30018,
+      "name": "禁忌雕像",
+      "enName": "Artifact Forbidden Idol",
+      "s19_key": "DA_Artifact_ForbiddenIdol",
+      "s19_name": "禁忌雕像",
+      "s19_us": [
+        "Forbidden Idol",
+        "fi"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Artifact_LichBane",
+      "equipId": 30019,
+      "name": "巫妖之祸",
+      "enName": "Artifact Lich Bane",
+      "s19_key": "DA_Artifact_LichBane",
+      "s19_name": "巫妖之祸",
+      "s19_us": [
+        "Lich Bane",
+        "lb"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Artifact_LightshieldCrest",
+      "equipId": 30020,
+      "name": "光盾徽章",
+      "enName": "Artifact Lightshield Crest",
+      "s19_key": "DA_Artifact_LightshieldCrest",
+      "s19_name": "光盾徽章",
+      "s19_us": [
+        "Lightshield Crest",
+        "lc"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Artifact_SeekersArmguard",
+      "equipId": 30021,
+      "name": "探索者的护臂",
+      "enName": "Artifact Seekers Armguard",
+      "s19_key": "DA_Artifact_SeekersArmguard",
+      "s19_name": "探索者的护臂",
+      "s19_us": [
+        "Seeker's Armguard",
+        "sa"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_DragonsClawRadiant",
+      "equipId": 30044,
+      "name": "光明版巨龙之爪",
+      "enName": "Dragons Claw Radiant",
+      "s19_key": "DA_DragonsClawRadiant",
+      "s19_name": "光明版巨龙之爪",
+      "s19_us": [
+        "Radiant Dragon's Claw",
+        "rdc"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Component_FryingPan",
+      "equipId": 31000,
+      "name": "金锅锅",
+      "enName": "Component Frying Pan",
+      "s19_key": "DA_Component_FryingPan",
+      "s19_name": "金锅锅",
+      "s19_us": [
+        "Frying Pan",
+        "fp"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_TacticiansShield",
+      "equipId": 31002,
+      "name": "金锅锅冠冕",
+      "enName": "Tacticians Shield",
+      "s19_key": "DA_TacticiansShield",
+      "s19_name": "金锅锅冠冕",
+      "s19_us": [
+        "Tacticians Shield",
+        "ts"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_TacticiansCape",
+      "equipId": 31003,
+      "name": "金锅铲冠冕",
+      "enName": "Tacticians Cape",
+      "s19_key": "DA_TacticiansCape",
+      "s19_name": "金锅铲冠冕",
+      "s19_us": [
+        "Tactician's Cape",
+        "tc"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Artifact_NavoriFlickerblade",
+      "equipId": 31004,
+      "name": "纳沃利烁刃",
+      "enName": "Artifact Navori Flickerblade",
+      "s19_key": "DA_Artifact_NavoriFlickerblade",
+      "s19_name": "纳沃利烁刃",
+      "s19_us": [
+        "Flickerblades"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Artifact_StatikkShiv",
+      "equipId": 31005,
+      "name": "斯塔缇克电刃",
+      "enName": "Artifact Statikk Shiv",
+      "s19_key": "DA_Artifact_StatikkShiv",
+      "s19_name": "斯塔缇克电刃",
+      "s19_us": [
+        "Statikk Shiv",
+        "ss"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Artifact_TitanicHydra",
+      "equipId": 31006,
+      "name": "巨型九头蛇",
+      "enName": "Artifact Titanic Hydra",
+      "s19_key": "DA_Artifact_TitanicHydra",
+      "s19_name": "巨型九头蛇",
+      "s19_us": [
+        "Titanic Hydra",
+        "th"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Artifact_TheIndomitable",
+      "equipId": 31007,
+      "name": "顽强不屈",
+      "enName": "Artifact The Indomitable",
+      "s19_key": "DA_Artifact_TheIndomitable",
+      "s19_name": "顽强不屈",
+      "s19_us": [
+        "The Indomitable",
+        "ti"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_VoidStaff",
+      "equipId": 31008,
+      "name": "虚空之杖",
+      "enName": "Void Staff",
+      "s19_key": "DA_VoidStaff",
+      "s19_name": "虚空之杖",
+      "s19_us": [
+        "Void Staff",
+        "vs"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_VoidStaffRadiant",
+      "equipId": 31009,
+      "name": "光明版虚空之杖",
+      "enName": "Void Staff Radiant",
+      "s19_key": "DA_VoidStaffRadiant",
+      "s19_name": "光明版虚空之杖",
+      "s19_us": [
+        "Radiant Void Staff",
+        "rvs"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_KrakensFury",
+      "equipId": 31010,
+      "name": "海妖之怒",
+      "enName": "Krakens Fury",
+      "s19_key": "DA_KrakensFury",
+      "s19_name": "海妖之怒",
+      "s19_us": [
+        "Kraken's Fury",
+        "kf"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_KrakensFury_Radiant",
+      "equipId": 31011,
+      "name": "光明版海妖之怒",
+      "enName": "Krakens Fury Radiant",
+      "s19_key": "DA_KrakensFury_Radiant",
+      "s19_name": "光明版海妖之怒",
+      "s19_us": [
+        "Radiant Kraken's Fury",
+        "rkf"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_SpiritVisage",
+      "equipId": 31012,
+      "name": "振奋盔甲",
+      "enName": "Spirit Visage",
+      "s19_key": "DA_SpiritVisage",
+      "s19_name": "振奋盔甲",
+      "s19_us": [
+        "Spirit Visage",
+        "sv"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_SpiritVisage_Radiant",
+      "equipId": 31013,
+      "name": "光明版振奋盔甲",
+      "enName": "Spirit Visage Radiant",
+      "s19_key": "DA_SpiritVisage_Radiant",
+      "s19_name": "光明版振奋盔甲",
+      "s19_us": [
+        "Radiant Spirit Visage",
+        "rsv"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_LuckyItemChest",
+      "equipId": 32311,
+      "name": "幸运装备宝箱",
+      "enName": "Lucky Item Chest",
+      "s19_key": "DA_LuckyItemChest",
+      "s19_name": "幸运装备宝箱",
+      "s19_us": [
+        "Lucky Item Chest",
+        "lic"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "TFT_Consumable_RecommendedArmoryRadiant",
+      "equipId": 32312,
+      "name": "光明版幸运装备宝箱",
+      "enName": "Consumable Recommended Armory Radiant",
+      "s19_key": "TFT_Consumable_RecommendedArmoryRadiant",
+      "s19_name": "光明版幸运装备宝箱",
+      "s19_us": [
+        "Radiant Lucky Item Chest",
+        "rlic"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_SalvagerUpgrade18",
+      "equipId": 32314,
+      "name": "打捞术",
+      "enName": "Salvager Upgrade18",
+      "s19_key": "DA_SalvagerUpgrade18",
+      "s19_name": "打捞术",
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Artifact_VoidGauntlet",
+      "equipId": 32345,
+      "name": "虚空护手",
+      "enName": "Artifact Void Gauntlet",
+      "s19_key": "DA_Artifact_VoidGauntlet",
+      "s19_name": "虚空护手",
+      "s19_us": [
+        "Void Gauntlet",
+        "vg"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Artifact_AegisOfDawn",
+      "equipId": 32346,
+      "name": "黎明圣盾",
+      "enName": "Artifact Aegis Of Dawn",
+      "s19_key": "DA_Artifact_AegisOfDawn",
+      "s19_name": "黎明圣盾",
+      "s19_us": [
+        "Aegis of Dawn",
+        "aod"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Artifact_HellfireHatchet",
+      "equipId": 32347,
+      "name": "恶火小斧",
+      "enName": "Artifact Hellfire Hatchet",
+      "s19_key": "DA_Artifact_HellfireHatchet",
+      "s19_name": "恶火小斧",
+      "s19_us": [
+        "Hellfire Hatchet",
+        "hh"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Artifact_AegisOfDusk",
+      "equipId": 32349,
+      "name": "黄昏圣盾",
+      "enName": "Artifact Aegis Of Dusk",
+      "s19_key": "DA_Artifact_AegisOfDusk",
+      "s19_name": "黄昏圣盾",
+      "s19_us": [
+        "Aegis of Dusk",
+        "aod"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Artifact_EternalPact",
+      "equipId": 32351,
+      "name": "永恒契约",
+      "enName": "Artifact Eternal Pact",
+      "s19_key": "DA_Artifact_EternalPact",
+      "s19_name": "永恒契约",
+      "s19_us": [
+        "Eternal Pact",
+        "ep"
+      ]
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_Riftbeast18_Selector",
+      "equipId": 32544,
+      "name": "阿尔法印记",
+      "enName": "Riftbeast18 Selector",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_CUSTOM_1",
+      "equipId": 32545,
+      "name": "毛绒绒大朋友",
+      "enName": "CUSTOM 1",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_CUSTOM_2",
+      "equipId": 32546,
+      "name": "毛绒绒大朋友",
+      "enName": "CUSTOM 2",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_18_EmblemBlossom",
+      "equipId": 33019,
+      "name": "灵魂莲华纹章",
+      "enName": "18 Emblem Blossom",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_18_EmblemLunar",
+      "equipId": 33020,
+      "name": "月蚀骑士纹章",
+      "enName": "18 Emblem Lunar",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_18_EmblemSprykin",
+      "equipId": 33021,
+      "name": "约德尔人和朋友纹章",
+      "enName": "18 Emblem Sprykin",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_18_EmblemFae",
+      "equipId": 33022,
+      "name": "花仙子纹章",
+      "enName": "18 Emblem Fae",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_18_EmblemInferno",
+      "equipId": 33023,
+      "name": "地狱火纹章",
+      "enName": "18 Emblem Inferno",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_18_EmblemElderwood",
+      "equipId": 33024,
+      "name": "永恒之森纹章",
+      "enName": "18 Emblem Elderwood",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_18_EmblemBlackthorn",
+      "equipId": 33025,
+      "name": "黑荆棘纹章",
+      "enName": "18 Emblem Blackthorn",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_18_EmblemPrimal",
+      "equipId": 33026,
+      "name": "野兽之灵纹章",
+      "enName": "18 Emblem Primal",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_18_EmblemExecutioner",
+      "equipId": 33027,
+      "name": "裁决使纹章",
+      "enName": "18 Emblem Executioner",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_18_EmblemBrawler",
+      "equipId": 33028,
+      "name": "斗士纹章",
+      "enName": "18 Emblem Brawler",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_18_EmblemInvoker",
+      "equipId": 33029,
+      "name": "神谕纹章",
+      "enName": "18 Emblem Invoker",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_18_EmblemRapidfire",
+      "equipId": 33030,
+      "name": "迅捷射手纹章",
+      "enName": "18 Emblem Rapidfire",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_18_EmblemSpellweaver",
+      "equipId": 33031,
+      "name": "法师纹章",
+      "enName": "18 Emblem Spellweaver",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_18_EmblemVanguard",
+      "equipId": 33032,
+      "name": "重装战士纹章",
+      "enName": "18 Emblem Vanguard",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_18_EmblemHunter",
+      "equipId": 33033,
+      "name": "猎人纹章",
+      "enName": "18 Emblem Hunter",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_18_EmblemSlayer",
+      "equipId": 33034,
+      "name": "狂战士纹章",
+      "enName": "18 Emblem Slayer",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_18_EmblemCoven",
+      "equipId": 33035,
+      "name": "魔女纹章",
+      "enName": "18 Emblem Coven",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_18_EmblemFloraFatalis",
+      "equipId": 33036,
+      "name": "绝命花妖纹章",
+      "enName": "18 Emblem Flora Fatalis",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_PhantomEmblem18",
+      "equipId": 33037,
+      "name": "幻影纹章",
+      "enName": "Phantom Emblem18",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_18_EmblemDefender",
+      "equipId": 33038,
+      "name": "护卫纹章",
+      "enName": "18 Emblem Defender",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_18_EmblemJuggernaut",
+      "equipId": 33039,
+      "name": "主宰纹章",
+      "enName": "18 Emblem Juggernaut",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_HealthPotion18",
+      "equipId": 33044,
+      "name": "生命药水",
+      "enName": "Health Potion18",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_BlastPotion18_Radiant",
+      "equipId": 33046,
+      "name": "光明版爆炸药水",
+      "enName": "Blast Potion18 Radiant",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_18_EmblemFloraFatalisAugment",
+      "equipId": 33047,
+      "name": "绝命花妖纹章",
+      "enName": "18 Emblem Flora Fatalis Augment",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_ManaPotion18_Radiant",
+      "equipId": 33051,
+      "name": "光明版法力药水",
+      "enName": "Mana Potion18 Radiant",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_BlastPotion18",
+      "equipId": 33053,
+      "name": "爆炸药水",
+      "enName": "Blast Potion18",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_HealthPotion18_Radiant",
+      "equipId": 33054,
+      "name": "光明版生命药水",
+      "enName": "Health Potion18 Radiant",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips18",
+      "key": "DA_ManaPotion18",
+      "equipId": 33055,
+      "name": "法力药水",
+      "enName": "Mana Potion18",
+      "s19_key": null,
+      "s19_name": null,
+      "s19_us": null
+    },
+    {
+      "lib": "equips11",
+      "key": "DA_Component_BFSword",
+      "equipId": 501,
+      "name": "暴风大剑",
+      "enName": "Component BF Sword",
+      "s19_key": "DA_Component_BFSword",
+      "s19_name": "暴风大剑",
+      "s19_us": [
+        "B.F. Sword",
+        "bfs"
+      ]
+    },
+    {
+      "lib": "equips11",
+      "key": "DA_Component_RecurveBow",
+      "equipId": 502,
+      "name": "反曲之弓",
+      "enName": "Component Recurve Bow",
+      "s19_key": "DA_Component_RecurveBow",
+      "s19_name": "反曲之弓",
+      "s19_us": [
+        "Recurve Bow",
+        "rb"
+      ]
+    },
+    {
+      "lib": "equips11",
+      "key": "DA_Component_NeedlesslyLargeRod",
+      "equipId": 503,
+      "name": "无用大棒",
+      "enName": "Component Needlessly Large Rod",
+      "s19_key": "DA_Component_NeedlesslyLargeRod",
+      "s19_name": "无用大棒",
+      "s19_us": [
+        "Needlessly Large Rod",
+        "nlr"
+      ]
+    },
+    {
+      "lib": "equips11",
+      "key": "DA_Component_TearOfTheGoddess",
+      "equipId": 504,
+      "name": "女神之泪",
+      "enName": "Component Tear Of The Goddess",
+      "s19_key": "DA_Component_TearOfTheGoddess",
+      "s19_name": "女神之泪",
+      "s19_us": [
+        "Tear Of The Goddess",
+        "totg"
+      ]
+    },
+    {
+      "lib": "equips11",
+      "key": "DA_Component_ChainVest",
+      "equipId": 505,
+      "name": "锁子甲",
+      "enName": "Component Chain Vest",
+      "s19_key": "DA_Component_ChainVest",
+      "s19_name": "锁子甲",
+      "s19_us": [
+        "Chain Vest",
+        "cv"
+      ]
+    },
+    {
+      "lib": "equips11",
+      "key": "DA_Component_NegatronCloak",
+      "equipId": 506,
+      "name": "负极斗篷",
+      "enName": "Component Negatron Cloak",
+      "s19_key": "DA_Component_NegatronCloak",
+      "s19_name": "负极斗篷",
+      "s19_us": [
+        "Negatron Cloak",
+        "nc"
+      ]
+    },
+    {
+      "lib": "equips11",
+      "key": "DA_Component_GiantsBelt",
+      "equipId": 507,
+      "name": "巨人腰带",
+      "enName": "Component Giants Belt",
+      "s19_key": "DA_Component_GiantsBelt",
+      "s19_name": "巨人腰带",
+      "s19_us": [
+        "Giant's Belt",
+        "gb"
+      ]
+    },
+    {
+      "lib": "equips11",
+      "key": "DA_Component_Spatula",
+      "equipId": 508,
+      "name": "金铲铲",
+      "enName": "Component Spatula",
+      "s19_key": "DA_Component_Spatula",
+      "s19_name": "金铲铲",
+      "s19_us": [
+        "Spatula"
+      ]
+    },
+    {
+      "lib": "equips11",
+      "key": "DA_Component_SparringGloves",
+      "equipId": 509,
+      "name": "拳套",
+      "enName": "Component Sparring Gloves",
+      "s19_key": "DA_Component_SparringGloves",
+      "s19_name": "拳套",
+      "s19_us": [
+        "Sparring Gloves",
+        "sg"
+      ]
+    },
+    {
+      "lib": "equips11",
+      "key": "DA_Artifact_Dawncore",
+      "equipId": 20044,
+      "name": "黎明核心",
+      "enName": "Artifact Dawncore",
+      "s19_key": "DA_Artifact_Dawncore",
+      "s19_name": "黎明核心",
+      "s19_us": [
+        "Dawncore"
+      ]
+    },
+    {
+      "lib": "equips11",
+      "key": "DA_Component_FryingPan",
+      "equipId": 31000,
+      "name": "金锅锅",
+      "enName": "Component Frying Pan",
+      "s19_key": "DA_Component_FryingPan",
+      "s19_name": "金锅锅",
+      "s19_us": [
+        "Frying Pan",
+        "fp"
+      ]
+    },
+    {
+      "lib": "equips11",
+      "key": "DA_TacticiansShield",
+      "equipId": 31002,
+      "name": "金锅锅冠冕",
+      "enName": "Tacticians Shield",
+      "s19_key": "DA_TacticiansShield",
+      "s19_name": "金锅锅冠冕",
+      "s19_us": [
+        "Tacticians Shield",
+        "ts"
+      ]
+    },
+    {
+      "lib": "equips11",
+      "key": "DA_TacticiansCape",
+      "equipId": 31003,
+      "name": "金锅铲冠冕",
+      "enName": "Tacticians Cape",
+      "s19_key": "DA_TacticiansCape",
+      "s19_name": "金锅铲冠冕",
+      "s19_us": [
+        "Tactician's Cape",
+        "tc"
+      ]
+    },
+    {
+      "lib": "equips11",
+      "key": "DA_Artifact_NavoriFlickerblade",
+      "equipId": 31004,
+      "name": "纳沃利烁刃",
+      "enName": "Artifact Navori Flickerblade",
+      "s19_key": "DA_Artifact_NavoriFlickerblade",
+      "s19_name": "纳沃利烁刃",
+      "s19_us": [
+        "Flickerblades"
+      ]
+    },
+    {
+      "lib": "equips11",
+      "key": "DA_Artifact_StatikkShiv",
+      "equipId": 31005,
+      "name": "斯塔缇克电刃",
+      "enName": "Artifact Statikk Shiv",
+      "s19_key": "DA_Artifact_StatikkShiv",
+      "s19_name": "斯塔缇克电刃",
+      "s19_us": [
+        "Statikk Shiv",
+        "ss"
+      ]
+    },
+    {
+      "lib": "equips11",
+      "key": "DA_Artifact_TitanicHydra",
+      "equipId": 31006,
+      "name": "巨型九头蛇",
+      "enName": "Artifact Titanic Hydra",
+      "s19_key": "DA_Artifact_TitanicHydra",
+      "s19_name": "巨型九头蛇",
+      "s19_us": [
+        "Titanic Hydra",
+        "th"
+      ]
+    },
+    {
+      "lib": "equips11",
+      "key": "DA_Artifact_TheIndomitable",
+      "equipId": 31007,
+      "name": "顽强不屈",
+      "enName": "Artifact The Indomitable",
+      "s19_key": "DA_Artifact_TheIndomitable",
+      "s19_name": "顽强不屈",
+      "s19_us": [
+        "The Indomitable",
+        "ti"
+      ]
+    },
+    {
+      "lib": "equips11",
+      "key": "DA_Artifact_VoidGauntlet",
+      "equipId": 32345,
+      "name": "虚空护手",
+      "enName": "Artifact Void Gauntlet",
+      "s19_key": "DA_Artifact_VoidGauntlet",
+      "s19_name": "虚空护手",
+      "s19_us": [
+        "Void Gauntlet",
+        "vg"
+      ]
+    },
+    {
+      "lib": "equips11",
+      "key": "DA_Artifact_AegisOfDawn",
+      "equipId": 32346,
+      "name": "黎明圣盾",
+      "enName": "Artifact Aegis Of Dawn",
+      "s19_key": "DA_Artifact_AegisOfDawn",
+      "s19_name": "黎明圣盾",
+      "s19_us": [
+        "Aegis of Dawn",
+        "aod"
+      ]
+    },
+    {
+      "lib": "equips11",
+      "key": "DA_Artifact_HellfireHatchet",
+      "equipId": 32347,
+      "name": "恶火小斧",
+      "enName": "Artifact Hellfire Hatchet",
+      "s19_key": "DA_Artifact_HellfireHatchet",
+      "s19_name": "恶火小斧",
+      "s19_us": [
+        "Hellfire Hatchet",
+        "hh"
+      ]
+    },
+    {
+      "lib": "equips11",
+      "key": "DA_Artifact_AegisOfDusk",
+      "equipId": 32349,
+      "name": "黄昏圣盾",
+      "enName": "Artifact Aegis Of Dusk",
+      "s19_key": "DA_Artifact_AegisOfDusk",
+      "s19_name": "黄昏圣盾",
+      "s19_us": [
+        "Aegis of Dusk",
+        "aod"
+      ]
+    },
+    {
+      "lib": "equips11",
+      "key": "DA_Artifact_EternalPact",
+      "equipId": 32351,
+      "name": "永恒契约",
+      "enName": "Artifact Eternal Pact",
+      "s19_key": "DA_Artifact_EternalPact",
+      "s19_name": "永恒契约",
+      "s19_us": [
+        "Eternal Pact",
+        "ep"
+      ]
+    }
+  ]
+}

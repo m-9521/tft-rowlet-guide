@@ -1,0 +1,2186 @@
+{
+ "generated_at": "2026-12-10T17:45:00+08:00",
+ "coverage_note": "tftlabs: 51/51 comps have 3 priority rows; class = source row label (돈→经济 / 아이템→装备 / 전투→战力), stage = augment offered in exactly one round (rounds len==1) else null; basis=curated; names from tftlabs own augment dict (326 keys). 8 legacy augment keys (…tft_set6) have no display name in the dict and fall back to raw key (25 occurrences). tactics: comps API augmentSingles/aug1s/aug2s/aug3s are empty for 39/39 groups — nothing collected. opgg: meta-trends comps expose no augment field; the Challenger-picks page carries TFT Labs augment content but cannot be aligned to OP.GG own comp clusters. No source publishes augment win rates here; nothing is ranked by performance.",
+ "items": [
+  {
+   "source": "tftlabs",
+   "source_comp_id": "comp-7vdskq",
+   "source_comp_name": "잭스 리롤",
+   "augments": [
+    {
+     "name": "판도라의 대기석",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "약간 신비한 주사위",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "영웅 꾸러미++",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "4-2",
+     "basis": "curated"
+    },
+    {
+     "name": "S19_portableforge2.tft_set6",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "S19_cybernetic-uplink-ii.tft_set6_stage2",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "기다림의 미학 II",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "2-1",
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "comp-eic3kw",
+   "source_comp_name": "바드 리롤",
+   "augments": [
+    {
+     "name": "챔피언 배달+",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "3-2",
+     "basis": "curated"
+    },
+    {
+     "name": "새로고침의 날",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "이거나 들어봐",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "3단계 군단",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "고독한 방패",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "지팡이 제작자 II",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "4-2",
+     "basis": "curated"
+    },
+    {
+     "name": "영웅 꾸러미++",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "4-2",
+     "basis": "curated"
+    },
+    {
+     "name": "자본 이익 II",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "프리즘 티켓",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "재즈 머리띠",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "comp-stmsmv",
+   "source_comp_name": "하트스틸",
+   "augments": [
+    {
+     "name": "고단수 I",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "위대한 솔로",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "경호대 훈련",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "S19_cybernetic2.tft_set6",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "HEARTSTEEL 머리띠",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "HEARTSTEEL 왕관",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "고단수 III",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "comp-7ip3f4",
+   "source_comp_name": "로크 오로라",
+   "augments": [
+    {
+     "name": "빠른 연승 및 연패",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "은수저",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "돈독+",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "3-2",
+     "basis": "curated"
+    },
+    {
+     "name": "검 제작자 II",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "4-2",
+     "basis": "curated"
+    },
+    {
+     "name": "지팡이 제작자 II",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "4-2",
+     "basis": "curated"
+    },
+    {
+     "name": "복제",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "약속된 보호",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "파묻힌 보물 III",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "돈 폭풍",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "4-2",
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "comp-zcw0zc",
+   "source_comp_name": "드븐 비에고",
+   "augments": [
+    {
+     "name": "길을 내라",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "검 제작자",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "4-2",
+     "basis": "curated"
+    },
+    {
+     "name": "챔피언 배달+",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "3-2",
+     "basis": "curated"
+    },
+    {
+     "name": "S19_cybernetic2.tft_set6",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "영웅 꾸러미++",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "4-2",
+     "basis": "curated"
+    },
+    {
+     "name": "3단계 군단",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "S19_radiantrelic-iii.tft_set6_stage2",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "넘치는 대검",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "comp-g52ht7",
+   "source_comp_name": "레넥톤 영증",
+   "augments": [
+    {
+     "name": "끈끈한 우정",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "안전 요원 근무 중",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "영웅 꾸러미+",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "3-2",
+     "basis": "curated"
+    },
+    {
+     "name": "S19_portableforge2.tft_set6",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "S19_radiantrelic-iii.tft_set6_stage2",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "경품 추첨+",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "3-2",
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "comp-lpbgoe",
+   "source_comp_name": "재즈 징크스",
+   "augments": [
+    {
+     "name": "원거리 딜러 수습생",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "3-2",
+     "basis": "curated"
+    },
+    {
+     "name": "서사적 새로고침",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "3-2",
+     "basis": "curated"
+    },
+    {
+     "name": "어수선한 마음",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "반짝이는 것들",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "판도라의 아이템 III",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "거래 중심지",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "4-2",
+     "basis": "curated"
+    },
+    {
+     "name": "파묻힌 보물 III",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "2-1",
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "comp-jai3i0",
+   "source_comp_name": "신동 말자하",
+   "augments": [
+    {
+     "name": "끈끈한 우정",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "판도라의 대기석",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "새로고침의 날",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "영웅 꾸러미+",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "3-2",
+     "basis": "curated"
+    },
+    {
+     "name": "힘의 성배",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "끈질긴 연구",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "지팡이 제작자 II",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "4-2",
+     "basis": "curated"
+    },
+    {
+     "name": "더욱 치명적인 모자",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "넘치는 지팡이",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "남작의 소굴",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "comp-0bla4t",
+   "source_comp_name": "4전쟁 그브",
+   "augments": [
+    {
+     "name": "돈독",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "끈질긴 연구",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "slayer-reroll",
+   "source_comp_name": "학살자 비에고",
+   "augments": [
+    {
+     "name": "검 제작자",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "4-2",
+     "basis": "curated"
+    },
+    {
+     "name": "길을 내라",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "영웅 꾸러미++",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "4-2",
+     "basis": "curated"
+    },
+    {
+     "name": "S19_cybernetic2.tft_set6",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "고독한 방패",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "넘치는 대검",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "jazz-kayle",
+   "source_comp_name": "재즈 케일",
+   "augments": [
+    {
+     "name": "가지 뻗기",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "미래 집중",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "재빠른 더블 킬",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "지팡이 제작자 II",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "4-2",
+     "basis": "curated"
+    },
+    {
+     "name": "끈질긴 연구",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "돈독+",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "3-2",
+     "basis": "curated"
+    },
+    {
+     "name": "생일 선물",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "전략가의 주방",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "특성 나무",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "특성 나무+",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "3-2",
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "comp-au5lli",
+   "source_comp_name": "드븐 카이사",
+   "augments": [
+    {
+     "name": "원거리 딜러 수습생",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "3-2",
+     "basis": "curated"
+    },
+    {
+     "name": "판도라의 대기석",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "영웅 꾸러미++",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "4-2",
+     "basis": "curated"
+    },
+    {
+     "name": "S19_cybernetic2.tft_set6",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "자본 이익 II",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "영혼 각성",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "남작의 소굴",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "comp-vlqhv9",
+   "source_comp_name": "카이사 이블린",
+   "augments": [
+    {
+     "name": "판도라의 대기석",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "예비 활",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "끈끈한 우정",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "영웅 꾸러미+",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "3-2",
+     "basis": "curated"
+    },
+    {
+     "name": "3단계 군단",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "반짝이는 것들",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "넘치는 지팡이",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "치명적인 칼날",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "2-1",
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "kda-ahri",
+   "source_comp_name": "K/DA 아리",
+   "augments": [
+    {
+     "name": "미래 집중",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "빠른 연승 및 연패",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "돈독",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "끈질긴 연구",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "서사적 새로고침",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "3-2",
+     "basis": "curated"
+    },
+    {
+     "name": "고단수 II",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "흥청망청",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "고단수 III",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "comp-rbn1jb",
+   "source_comp_name": "7펜타킬 케일",
+   "augments": [
+    {
+     "name": "가지 뻗기",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "월드 투어",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "경호대 훈련",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "뻗어가는 뿌리",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "폭풍의 결집",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "고단수 II",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "남작의 소굴",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "펜타킬 왕관",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "고단수 III",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "ionic-spark-jinx",
+   "source_comp_name": "Ionic 징크스",
+   "augments": [
+    {
+     "name": "은수저",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "하늘을 수놓는 불꽃",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "돈독",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "끈질긴 연구",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "파묻힌 보물 III",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "조합 아이템 퀘스트",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "2-1",
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "comp-7cidzb",
+   "source_comp_name": "앙코르 리롤",
+   "augments": [
+    {
+     "name": "판도라의 대기석",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "길을 내라",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "끈끈한 우정",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "탐사",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "계산된 패배",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "소규모 팀",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "영웅 꾸러미++",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "4-2",
+     "basis": "curated"
+    },
+    {
+     "name": "S19_cybernetic2.tft_set6",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "S19_radiantrelic-iii.tft_set6_stage2",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "comp-d52wqy",
+   "source_comp_name": "Gu Feng 자야",
+   "augments": [
+    {
+     "name": "미래 집중",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "부스터 팩+",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "3-2",
+     "basis": "curated"
+    },
+    {
+     "name": "예상된 예상 밖의 결과",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "불멸의 영웅",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "3-2",
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "comp-em91kr",
+   "source_comp_name": "세트 영증",
+   "augments": [
+    {
+     "name": "펀치라인",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "연결 불가",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "원거리 딜러 수습생",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "3-2",
+     "basis": "curated"
+    },
+    {
+     "name": "가지 뻗기+",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "3-2",
+     "basis": "curated"
+    },
+    {
+     "name": "위대한 솔로",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "U.R.F",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "S19_cybernetic2.tft_set6",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "이 몸 등장",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "고단수 III",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "HEARTSTEEL 머리띠",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "comp-69tcjd",
+   "source_comp_name": "6전쟁기계",
+   "augments": [
+    {
+     "name": "불완전한 초월",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "흐르는 눈물",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "경호대 훈련",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "S19_electrocharge-ii.tft_set6_stage2",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "지팡이 제작자 II",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "4-2",
+     "basis": "curated"
+    },
+    {
+     "name": "초월",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "남작의 소굴",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "더욱 치명적인 모자",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "2-1",
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "renata-reroll",
+   "source_comp_name": "레나타 리롤",
+   "augments": [
+    {
+     "name": "끈끈한 우정",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "수호자의 친구",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "영웅 꾸러미",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "고위천사의 지팡이",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "특별 맞춤 설정",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "무장한 관대함",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "남작의 소굴",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "기다림의 미학 II",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "2-1",
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "kennen-hero",
+   "source_comp_name": "케넨 영증",
+   "augments": [
+    {
+     "name": "짜릿한 사나이",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "연결 불가",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "불완전한 초월",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "판도라의 아이템 II+",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "3-2",
+     "basis": "curated"
+    },
+    {
+     "name": "S19_cybernetic-uplink-ii.tft_set6_stage2",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "초월",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "미학의 기다림",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "3-2",
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "comp-i9grn5",
+   "source_comp_name": "릴리아 영증",
+   "augments": [
+    {
+     "name": "춤추고 뛰놀기",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "2-1",
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "comp-ng0ull",
+   "source_comp_name": "엘리스 영증",
+   "augments": [
+    {
+     "name": "물린 자국",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "연결 불가",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "단체 포옹 I",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "마법사 수습생",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "3-2",
+     "basis": "curated"
+    },
+    {
+     "name": "구원의 영혼",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "절정 II",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "S19_cybernetic-uplink-ii.tft_set6_stage2",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "고단수 III",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "lucian-reroll",
+   "source_comp_name": "루시안 리롤",
+   "augments": [
+    {
+     "name": "수호자의 친구",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "새로고침의 날",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "영웅 꾸러미+",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "3-2",
+     "basis": "curated"
+    },
+    {
+     "name": "S19_cybernetic2.tft_set6",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "검 제작자 II",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "4-2",
+     "basis": "curated"
+    },
+    {
+     "name": "특별 맞춤 설정",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "기다림의 미학 II",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "넘치는 대검",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "comp-qf8fca",
+   "source_comp_name": "올라프 영증",
+   "augments": [
+    {
+     "name": "도끼 크레센도",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "연결 불가",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "원거리 딜러 수습생",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "3-2",
+     "basis": "curated"
+    },
+    {
+     "name": "S19_portableforge2.tft_set6",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "초월",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "반짝이는 것들+",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "3-2",
+     "basis": "curated"
+    },
+    {
+     "name": "검 제작자 II",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "4-2",
+     "basis": "curated"
+    },
+    {
+     "name": "남작의 소굴",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "annie-hero",
+   "source_comp_name": "애니 영증",
+   "augments": [
+    {
+     "name": "Tibbers! I Can't See the Stage",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "comp-l2j4iy",
+   "source_comp_name": "안무가 아리",
+   "augments": [
+    {
+     "name": "흐르는 눈물",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "지팡이 제작자 I",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "4-2",
+     "basis": "curated"
+    },
+    {
+     "name": "서사적 새로고침",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "3-2",
+     "basis": "curated"
+    },
+    {
+     "name": "지팡이 제작자 II",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "4-2",
+     "basis": "curated"
+    },
+    {
+     "name": "유리 대포 II",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "어수선한 마음",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "거래 중심지",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "4-2",
+     "basis": "curated"
+    },
+    {
+     "name": "넘치는 지팡이",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "edm-jerry",
+   "source_comp_name": "EDM 제리 벨류",
+   "augments": [
+    {
+     "name": "후반 전문가",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "3-2",
+     "basis": "curated"
+    },
+    {
+     "name": "빠른 연승 및 연패",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "생일 모임",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "후반 성장",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "검 제작자 II",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "4-2",
+     "basis": "curated"
+    },
+    {
+     "name": "시간 건너뛰기",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "치트 코드 II",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "S19_levelup3.tft_set6",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "생일 선물",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "2-1",
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "comp-89g28u",
+   "source_comp_name": "재즈 진",
+   "augments": [
+    {
+     "name": "길을 내라",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "검 제작자",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "4-2",
+     "basis": "curated"
+    },
+    {
+     "name": "원거리 딜러 수습생",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "3-2",
+     "basis": "curated"
+    },
+    {
+     "name": "불멸로 남을 무대",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "서사적 새로고침",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "3-2",
+     "basis": "curated"
+    },
+    {
+     "name": "끈질긴 연구",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "반짝이는 것들",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "치명적인 칼날",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "넘치는 대검",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "comp-4ekm82",
+   "source_comp_name": "재주꾼 베인",
+   "augments": [
+    {
+     "name": "원거리 딜러 수습생",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "3-2",
+     "basis": "curated"
+    },
+    {
+     "name": "불완전한 초월",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "화력 집중",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "경호대 훈련",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "S19_cybernetic2.tft_set6",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "초월",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "약속된 보호",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "S19_portableforge2.tft_set6",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "진형 유지",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "남작의 소굴",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "hyper-pop-reroll",
+   "source_comp_name": "하이퍼팝 세라핀",
+   "augments": [
+    {
+     "name": "연결 불가",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "국왕시해자",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "참는 자에게 복을",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "단일 조합 사수",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "조기 교육",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "힘의 성배",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "재빠른 더블 킬",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "빛비늘 정수",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "2-1",
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "kda-rerol",
+   "source_comp_name": "K/DA 리롤",
+   "augments": [
+    {
+     "name": "가지 뻗기",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "판도라의 대기석",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "S19_trade2.tft_set6",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "지팡이 제작자 II",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "4-2",
+     "basis": "curated"
+    },
+    {
+     "name": "힘의 성배",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "조기 교육",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "단일 조합 사수",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "K/DA 머리띠",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "더욱 치명적인 모자",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "2-1",
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "comp-guy418",
+   "source_comp_name": "소나 벨류",
+   "augments": [
+    {
+     "name": "후반 전문가",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "3-2",
+     "basis": "curated"
+    },
+    {
+     "name": "부스터 팩++",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "4-2",
+     "basis": "curated"
+    },
+    {
+     "name": "S19_levelup3.tft_set6",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "돈 폭풍",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "4-2",
+     "basis": "curated"
+    },
+    {
+     "name": "생일 선물",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "투자+",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "3-2",
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "comp-0lv2zw",
+   "source_comp_name": "키아나 리롤",
+   "augments": [
+    {
+     "name": "길을 내라",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "검 제작자",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "4-2",
+     "basis": "curated"
+    },
+    {
+     "name": "S19_portableforge2.tft_set6",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "반짝이는 것들",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "치명적인 칼날",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "넘치는 대검",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "남작의 소굴",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "파묻힌 보물 III",
+     "name_cn": "",
+     "class": "战力",
+     "stage": "2-1",
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "comp-h4gyk0",
+   "source_comp_name": "애쉬 룰루 리롤",
+   "augments": [
+    {
+     "name": "판도라의 대기석",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "원거리 딜러 수습생",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "3-2",
+     "basis": "curated"
+    },
+    {
+     "name": "S19_pandora1.tft_set6",
+     "name_cn": "",
+     "class": "装备",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "마법사 수습생",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "3-2",
+     "basis": "curated"
+    },
+    {
+     "name": "계산된 패배",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "영웅 꾸러미+",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "3-2",
+     "basis": "curated"
+    },
+    {
+     "name": "S19_radiantrelic-iii.tft_set6_stage2",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    }
+   ]
+  },
+  {
+   "source": "tftlabs",
+   "source_comp_id": "beach-pop-rock",
+   "source_comp_name": "비치팝 유미",
+   "augments": [
+    {
+     "name": "미래 집중",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "검 제작자",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "4-2",
+     "basis": "curated"
+    },
+    {
+     "name": "약간 신비한 주사위",
+     "name_cn": "",
+     "class": "装备",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "돈독",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "2-1",
+     "basis": "curated"
+    },
+    {
+     "name": "U.R.F",
+     "name_cn": "",
+     "class": "经济",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "지팡이 제작자 II",
+     "name_cn": "",
+     "class": "经济",
+     "stage": "4-2",
+     "basis": "curated"
+    },
+    {
+     "name": "우르프의 꾸러미",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    },
+    {
+     "name": "비치 팝 머리띠",
+     "name_cn": "",
+     "class": "战力",
+     "stage": null,
+     "basis": "curated"
+    }
+   ]
+  }
+ ],
+ "failed": [
+  {
+   "source": "tactics",
+   "reason": "api.tft.tools comps groups 39/39 have empty augmentSingles/aug1s/aug2s/aug3s; no augment UI on comp cards"
+  },
+  {
+   "source": "opgg",
+   "reason": "meta-trends comps carry no augment data; challenger-picks augment priority belongs to TFT Labs decks, not alignable to OP.GG comp clusters"
+  }
+ ]
+}

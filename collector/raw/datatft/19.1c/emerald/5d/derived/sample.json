@@ -1,0 +1,1028 @@
+{
+  "16346": {
+    "comp_id": "16346",
+    "title": "狂斧渐强音 奥拉夫",
+    "entries": [
+      {
+        "entry_hero_id": "919002",
+        "entry_hero_key": "DA_Olaf19",
+        "base_count": 674,
+        "base_place": 4.4214,
+        "builds": 158
+      },
+      {
+        "entry_hero_id": "919001",
+        "entry_hero_key": "DA_Annie19",
+        "base_count": 674,
+        "base_place": 4.4214,
+        "builds": 115
+      },
+      {
+        "entry_hero_id": "919150",
+        "entry_hero_key": "DA_Gnar19",
+        "base_count": 54,
+        "base_place": 5.1852,
+        "builds": 5
+      }
+    ]
+  },
+  "16347": {
+    "comp_id": "16347",
+    "title": "爆梗重拳瑟提",
+    "entries": [
+      {
+        "entry_hero_id": "919875",
+        "entry_hero_key": "DA_Sett19",
+        "base_count": 105,
+        "base_place": 4.8095,
+        "builds": 67
+      },
+      {
+        "entry_hero_id": "919141",
+        "entry_hero_key": "DA_Kayn19",
+        "base_count": 105,
+        "base_place": 4.8095,
+        "builds": 38
+      },
+      {
+        "entry_hero_id": "919060",
+        "entry_hero_key": "DA_Elise19",
+        "base_count": 105,
+        "base_place": 4.8095,
+        "builds": 20
+      }
+    ]
+  },
+  "16348": {
+    "comp_id": "16348",
+    "title": "莉莉娅强化",
+    "entries": [
+      {
+        "entry_hero_id": "919079",
+        "entry_hero_key": "DA_Gragas19",
+        "base_count": 2548,
+        "base_place": 5.2009,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919518",
+        "entry_hero_key": "DA_Neeko19",
+        "base_count": 2548,
+        "base_place": 5.2009,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919876",
+        "entry_hero_key": "DA_Lillia19",
+        "base_count": 2548,
+        "base_place": 5.2009,
+        "builds": 200
+      }
+    ]
+  },
+  "16349": {
+    "comp_id": "16349",
+    "title": "伊莉丝强化",
+    "entries": [
+      {
+        "entry_hero_id": "919060",
+        "entry_hero_key": "DA_Elise19",
+        "base_count": 54,
+        "base_place": 4.8519,
+        "builds": 45
+      },
+      {
+        "entry_hero_id": "919420",
+        "entry_hero_key": "DA_Illaoi19",
+        "base_count": 15,
+        "base_place": 4.8667,
+        "builds": 5
+      },
+      {
+        "entry_hero_id": "919887",
+        "entry_hero_key": "DA_Gwen19",
+        "base_count": 2,
+        "base_place": 4.5,
+        "builds": 2
+      }
+    ]
+  },
+  "16350": {
+    "comp_id": "16350",
+    "title": "凯南强化",
+    "entries": [
+      {
+        "entry_hero_id": "919085",
+        "entry_hero_key": "DA_Kennen19",
+        "base_count": 1333,
+        "base_place": 4.1718,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919075",
+        "entry_hero_key": "DA_Nasus19",
+        "base_count": 1333,
+        "base_place": 4.1718,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919024",
+        "entry_hero_key": "DA_Jax19",
+        "base_count": 1333,
+        "base_place": 4.1718,
+        "builds": 200
+      }
+    ]
+  },
+  "16351": {
+    "comp_id": "16351",
+    "title": "高能流行吉格斯",
+    "entries": [
+      {
+        "entry_hero_id": "919115",
+        "entry_hero_key": "DA_Ziggs19",
+        "base_count": 9857,
+        "base_place": 4.287,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919954",
+        "entry_hero_key": "DA_Kobuko19",
+        "base_count": 9857,
+        "base_place": 4.287,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919017",
+        "entry_hero_key": "DA_Teemo19",
+        "base_count": 8591,
+        "base_place": 3.8368,
+        "builds": 194
+      }
+    ]
+  },
+  "16352": {
+    "comp_id": "16352",
+    "title": "kda妮蔻",
+    "entries": [
+      {
+        "entry_hero_id": "919079",
+        "entry_hero_key": "DA_Gragas19",
+        "base_count": 6808,
+        "base_place": 3.9145,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919518",
+        "entry_hero_key": "DA_Neeko19",
+        "base_count": 6808,
+        "base_place": 3.9145,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919147",
+        "entry_hero_key": "DA_SeraphineIndie19",
+        "base_count": 6808,
+        "base_place": 3.9145,
+        "builds": 200
+      }
+    ]
+  },
+  "16353": {
+    "comp_id": "16353",
+    "title": "赌卡特琳娜",
+    "entries": [
+      {
+        "entry_hero_id": "919055",
+        "entry_hero_key": "DA_Katarina19",
+        "base_count": 106,
+        "base_place": 4.934,
+        "builds": 74
+      },
+      {
+        "entry_hero_id": "919141",
+        "entry_hero_key": "DA_Kayn19",
+        "base_count": 106,
+        "base_place": 4.934,
+        "builds": 48
+      },
+      {
+        "entry_hero_id": "919075",
+        "entry_hero_key": "DA_Nasus19",
+        "base_count": 106,
+        "base_place": 4.934,
+        "builds": 17
+      }
+    ]
+  },
+  "16355": {
+    "comp_id": "16355",
+    "title": "雷克顿专属强化",
+    "entries": [
+      {
+        "entry_hero_id": "919058",
+        "entry_hero_key": "DA_Renekton19",
+        "base_count": 2654,
+        "base_place": 4.4167,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919050",
+        "entry_hero_key": "DA_Swain19",
+        "base_count": 218,
+        "base_place": 4.9266,
+        "builds": 35
+      },
+      {
+        "entry_hero_id": "919022",
+        "entry_hero_key": "DA_Ashe19",
+        "base_count": 2654,
+        "base_place": 4.4167,
+        "builds": 200
+      }
+    ]
+  },
+  "16356": {
+    "comp_id": "16356",
+    "title": "安妮专属强化",
+    "entries": [
+      {
+        "entry_hero_id": "919001",
+        "entry_hero_key": "DA_Annie19",
+        "base_count": 596,
+        "base_place": 4.2987,
+        "builds": 175
+      },
+      {
+        "entry_hero_id": "919986",
+        "entry_hero_key": "DA_Tibbers19",
+        "base_count": 596,
+        "base_place": 4.2987,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919887",
+        "entry_hero_key": "DA_Gwen19",
+        "base_count": 558,
+        "base_place": 4.2581,
+        "builds": 160
+      }
+    ]
+  },
+  "16360": {
+    "comp_id": "16360",
+    "title": "爵士专属卢锡安",
+    "entries": [
+      {
+        "entry_hero_id": "919236",
+        "entry_hero_key": "DA_Lucian19",
+        "base_count": 41,
+        "base_place": 5.1707,
+        "builds": 36
+      },
+      {
+        "entry_hero_id": "919003",
+        "entry_hero_key": "DA_Galio19",
+        "base_count": 41,
+        "base_place": 5.1707,
+        "builds": 34
+      },
+      {
+        "entry_hero_id": "919432",
+        "entry_hero_key": "DA_Bard19",
+        "base_count": 41,
+        "base_place": 5.1707,
+        "builds": 18
+      }
+    ]
+  },
+  "16362": {
+    "comp_id": "16362",
+    "title": "艾克玛尔扎哈",
+    "entries": [
+      {
+        "entry_hero_id": "919090",
+        "entry_hero_key": "DA_Malzahar19",
+        "base_count": 4533,
+        "base_place": 4.4659,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919245",
+        "entry_hero_key": "DA_Ekko19",
+        "base_count": 4533,
+        "base_place": 4.4659,
+        "builds": 145
+      },
+      {
+        "entry_hero_id": "919955",
+        "entry_hero_key": "DA_Alune19",
+        "base_count": 4533,
+        "base_place": 4.4659,
+        "builds": 197
+      }
+    ]
+  },
+  "16363": {
+    "comp_id": "16363",
+    "title": "赌卡莎伊芙琳",
+    "entries": [
+      {
+        "entry_hero_id": "919079",
+        "entry_hero_key": "DA_Gragas19",
+        "base_count": 407,
+        "base_place": 4.3808,
+        "builds": 122
+      },
+      {
+        "entry_hero_id": "919145",
+        "entry_hero_key": "DA_Kaisa19",
+        "base_count": 407,
+        "base_place": 4.3808,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919028",
+        "entry_hero_key": "DA_Evelynn19",
+        "base_count": 407,
+        "base_place": 4.3808,
+        "builds": 156
+      }
+    ]
+  },
+  "16365": {
+    "comp_id": "16365",
+    "title": "四射德莱文",
+    "entries": [
+      {
+        "entry_hero_id": "919119",
+        "entry_hero_key": "DA_Draven19",
+        "base_count": 789,
+        "base_place": 3.8542,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919201",
+        "entry_hero_key": "DA_Braum19",
+        "base_count": 789,
+        "base_place": 3.8542,
+        "builds": 199
+      },
+      {
+        "entry_hero_id": "919145",
+        "entry_hero_key": "DA_Kaisa19",
+        "base_count": 789,
+        "base_place": 3.8542,
+        "builds": 200
+      }
+    ]
+  },
+  "16366": {
+    "comp_id": "16366",
+    "title": "舞者佛耶戈阿木木",
+    "entries": [
+      {
+        "entry_hero_id": "919234",
+        "entry_hero_key": "DA_Viego19",
+        "base_count": 5331,
+        "base_place": 4.2649,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919032",
+        "entry_hero_key": "DA_Amumu19",
+        "base_count": 5331,
+        "base_place": 4.2649,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919233",
+        "entry_hero_key": "DA_Briar19",
+        "base_count": 5331,
+        "base_place": 4.2649,
+        "builds": 200
+      }
+    ]
+  },
+  "16367": {
+    "comp_id": "16367",
+    "title": "国风霞",
+    "entries": [
+      {
+        "entry_hero_id": "919498",
+        "entry_hero_key": "DA_Xayah19",
+        "base_count": 7158,
+        "base_place": 4.3501,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919062",
+        "entry_hero_key": "DA_Wukong19",
+        "base_count": 7158,
+        "base_place": 4.3501,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919040",
+        "entry_hero_key": "DA_Janna19",
+        "base_count": 5900,
+        "base_place": 4.1775,
+        "builds": 197
+      }
+    ]
+  },
+  "16370": {
+    "comp_id": "16370",
+    "title": "心之钢厄斐琉斯",
+    "entries": [
+      {
+        "entry_hero_id": "919089",
+        "entry_hero_key": "DA_Leona19",
+        "base_count": 3679,
+        "base_place": 4.3727,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919523",
+        "entry_hero_key": "DA_Aphelios19",
+        "base_count": 3679,
+        "base_place": 4.3727,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919955",
+        "entry_hero_key": "DA_Alune19",
+        "base_count": 3679,
+        "base_place": 4.3727,
+        "builds": 186
+      }
+    ]
+  },
+  "16371": {
+    "comp_id": "16371",
+    "title": "主宰格雷福斯",
+    "entries": [
+      {
+        "entry_hero_id": "919154",
+        "entry_hero_key": "DA_Zac19",
+        "base_count": 25116,
+        "base_place": 4.0559,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919104",
+        "entry_hero_key": "DA_Graves19",
+        "base_count": 25116,
+        "base_place": 4.0559,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919067",
+        "entry_hero_key": "DA_Vayne19",
+        "base_count": 25116,
+        "base_place": 4.0559,
+        "builds": 200
+      }
+    ]
+  },
+  "16372": {
+    "comp_id": "16372",
+    "title": "古典乐 烬",
+    "entries": [
+      {
+        "entry_hero_id": "919202",
+        "entry_hero_key": "DA_Jhin19",
+        "base_count": 34076,
+        "base_place": 4.1657,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919412",
+        "entry_hero_key": "DA_Thresh19",
+        "base_count": 34076,
+        "base_place": 4.1657,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919008",
+        "entry_hero_key": "DA_Vladimir19",
+        "base_count": 33831,
+        "base_place": 4.1549,
+        "builds": 200
+      }
+    ]
+  },
+  "16373": {
+    "comp_id": "16373",
+    "title": "真实伤害 亚索",
+    "entries": [
+      {
+        "entry_hero_id": "919157",
+        "entry_hero_key": "DA_Yasuo19",
+        "base_count": 616,
+        "base_place": 4.7386,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919089",
+        "entry_hero_key": "DA_Leona19",
+        "base_count": 616,
+        "base_place": 4.7386,
+        "builds": 139
+      },
+      {
+        "entry_hero_id": "919953",
+        "entry_hero_key": "DA_Akali_TrueDamage19",
+        "base_count": 475,
+        "base_place": 4.2526,
+        "builds": 200
+      }
+    ]
+  },
+  "16377": {
+    "comp_id": "16377",
+    "title": "爵士乐泽丽",
+    "entries": [
+      {
+        "entry_hero_id": "919221",
+        "entry_hero_key": "DA_Zeri19",
+        "base_count": 9045,
+        "base_place": 3.5185,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919036",
+        "entry_hero_key": "DA_DrMundo19",
+        "base_count": 6982,
+        "base_place": 3.4361,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919020",
+        "entry_hero_key": "DA_Nunu19",
+        "base_count": 6307,
+        "base_place": 3.3824,
+        "builds": 150
+      }
+    ]
+  },
+  "16396": {
+    "comp_id": "16396",
+    "title": "7离子火花金克丝",
+    "entries": [
+      {
+        "entry_hero_id": "919222",
+        "entry_hero_key": "DA_Jinx19",
+        "base_count": 6803,
+        "base_place": 4.4251,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919102",
+        "entry_hero_key": "DA_Shyvana19",
+        "base_count": 6803,
+        "base_place": 4.4251,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919887",
+        "entry_hero_key": "DA_Gwen19",
+        "base_count": 6803,
+        "base_place": 4.4251,
+        "builds": 197
+      }
+    ]
+  },
+  "16397": {
+    "comp_id": "16397",
+    "title": "7五杀凯尔",
+    "entries": [
+      {
+        "entry_hero_id": "919010",
+        "entry_hero_key": "DA_Kayle19",
+        "base_count": 5432,
+        "base_place": 4.2382,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919083",
+        "entry_hero_key": "DA_Yorick19",
+        "base_count": 5432,
+        "base_place": 4.2382,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919082",
+        "entry_hero_key": "DA_Mordekaiser19",
+        "base_count": 5432,
+        "base_place": 4.2382,
+        "builds": 200
+      }
+    ]
+  },
+  "16398": {
+    "comp_id": "16398",
+    "title": "6护卫烈娜塔",
+    "entries": [
+      {
+        "entry_hero_id": "919888",
+        "entry_hero_key": "DA_RenataGlasc19",
+        "base_count": 1852,
+        "base_place": 4.3278,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919075",
+        "entry_hero_key": "DA_Nasus19",
+        "base_count": 1852,
+        "base_place": 4.3278,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919024",
+        "entry_hero_key": "DA_Jax19",
+        "base_count": 1852,
+        "base_place": 4.3278,
+        "builds": 200
+      }
+    ]
+  },
+  "16399": {
+    "comp_id": "16399",
+    "title": "4安可伊泽瑞尔",
+    "entries": [
+      {
+        "entry_hero_id": "919081",
+        "entry_hero_key": "DA_Ezreal19",
+        "base_count": 904,
+        "base_place": 4.8993,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919075",
+        "entry_hero_key": "DA_Nasus19",
+        "base_count": 904,
+        "base_place": 4.8993,
+        "builds": 191
+      },
+      {
+        "entry_hero_id": "919236",
+        "entry_hero_key": "DA_Lucian19",
+        "base_count": 875,
+        "base_place": 4.8926,
+        "builds": 200
+      }
+    ]
+  },
+  "16402": {
+    "comp_id": "16402",
+    "title": "爵士乐凯尔",
+    "entries": [
+      {
+        "entry_hero_id": "919010",
+        "entry_hero_key": "DA_Kayle19",
+        "base_count": 852,
+        "base_place": 4.5164,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919083",
+        "entry_hero_key": "DA_Yorick19",
+        "base_count": 852,
+        "base_place": 4.5164,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919800",
+        "entry_hero_key": "DA_Mel19",
+        "base_count": 812,
+        "base_place": 4.4667,
+        "builds": 200
+      }
+    ]
+  },
+  "16407": {
+    "comp_id": "16407",
+    "title": "德莱文佛耶戈",
+    "entries": [
+      {
+        "entry_hero_id": "919201",
+        "entry_hero_key": "DA_Braum19",
+        "base_count": 684,
+        "base_place": 4.3538,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919119",
+        "entry_hero_key": "DA_Draven19",
+        "base_count": 684,
+        "base_place": 4.3538,
+        "builds": 185
+      },
+      {
+        "entry_hero_id": "919234",
+        "entry_hero_key": "DA_Viego19",
+        "base_count": 684,
+        "base_place": 4.3538,
+        "builds": 200
+      }
+    ]
+  },
+  "16408": {
+    "comp_id": "16408",
+    "title": "拼多多阿狸梅尔",
+    "entries": [
+      {
+        "entry_hero_id": "919086",
+        "entry_hero_key": "DA_Garen19",
+        "base_count": 1943,
+        "base_place": 4.0396,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919103",
+        "entry_hero_key": "DA_Ahri19",
+        "base_count": 1943,
+        "base_place": 4.0396,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919800",
+        "entry_hero_key": "DA_Mel19",
+        "base_count": 1943,
+        "base_place": 4.0396,
+        "builds": 200
+      }
+    ]
+  },
+  "16409": {
+    "comp_id": "16409",
+    "title": "爵士乐猫咪金克丝",
+    "entries": [
+      {
+        "entry_hero_id": "919102",
+        "entry_hero_key": "DA_Shyvana19",
+        "base_count": 14805,
+        "base_place": 4.2386,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919350",
+        "entry_hero_key": "DA_Yuumi19",
+        "base_count": 14805,
+        "base_place": 4.2386,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919222",
+        "entry_hero_key": "DA_Jinx19",
+        "base_count": 14805,
+        "base_place": 4.2386,
+        "builds": 200
+      }
+    ]
+  },
+  "16413": {
+    "comp_id": "16413",
+    "title": "牛头阿萝拉",
+    "entries": [
+      {
+        "entry_hero_id": "919893",
+        "entry_hero_key": "DA_Aurora19",
+        "base_count": 16732,
+        "base_place": 4.0677,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919012",
+        "entry_hero_key": "DA_Alistar19",
+        "base_count": 16732,
+        "base_place": 4.0677,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919555",
+        "entry_hero_key": "DA_Pyke19",
+        "base_count": 16732,
+        "base_place": 4.0677,
+        "builds": 156
+      }
+    ]
+  },
+  "16414": {
+    "comp_id": "16414",
+    "title": "爵士乐薇恩",
+    "entries": [
+      {
+        "entry_hero_id": "919067",
+        "entry_hero_key": "DA_Vayne19",
+        "base_count": 1661,
+        "base_place": 4.1824,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919050",
+        "entry_hero_key": "DA_Swain19",
+        "base_count": 1586,
+        "base_place": 4.2144,
+        "builds": 197
+      },
+      {
+        "entry_hero_id": "919555",
+        "entry_hero_key": "DA_Pyke19",
+        "base_count": 1661,
+        "base_place": 4.1824,
+        "builds": 186
+      }
+    ]
+  },
+  "16415": {
+    "comp_id": "16415",
+    "title": "合奏十七 娑娜",
+    "entries": [
+      {
+        "entry_hero_id": "919037",
+        "entry_hero_key": "DA_Sona19",
+        "base_count": 3848,
+        "base_place": 2.9652,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919036",
+        "entry_hero_key": "DA_DrMundo19",
+        "base_count": 1815,
+        "base_place": 2.8435,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919800",
+        "entry_hero_key": "DA_Mel19",
+        "base_count": 1131,
+        "base_place": 3.092,
+        "builds": 159
+      }
+    ]
+  },
+  "16416": {
+    "comp_id": "16416",
+    "title": "冰甲专属 俄洛伊",
+    "entries": [
+      {
+        "entry_hero_id": "919420",
+        "entry_hero_key": "DA_Illaoi19",
+        "base_count": 456,
+        "base_place": 4.4189,
+        "builds": 184
+      },
+      {
+        "entry_hero_id": "919360",
+        "entry_hero_key": "DA_Samira19",
+        "base_count": 456,
+        "base_place": 4.4189,
+        "builds": 143
+      },
+      {
+        "entry_hero_id": "919246",
+        "entry_hero_key": "DA_Qiyana19",
+        "base_count": 324,
+        "base_place": 4.5648,
+        "builds": 113
+      }
+    ]
+  },
+  "16417": {
+    "comp_id": "16417",
+    "title": "寒冰露露",
+    "entries": [
+      {
+        "entry_hero_id": "919022",
+        "entry_hero_key": "DA_Ashe19",
+        "base_count": 3486,
+        "base_place": 4.9739,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919001",
+        "entry_hero_key": "DA_Annie19",
+        "base_count": 3486,
+        "base_place": 4.9739,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919117",
+        "entry_hero_key": "DA_Lulu19",
+        "base_count": 3486,
+        "base_place": 4.9739,
+        "builds": 200
+      }
+    ]
+  },
+  "16418": {
+    "comp_id": "16418",
+    "title": "阿狸 拉露恩",
+    "entries": [
+      {
+        "entry_hero_id": "919103",
+        "entry_hero_key": "DA_Ahri19",
+        "base_count": 19160,
+        "base_place": 4.0868,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919086",
+        "entry_hero_key": "DA_Garen19",
+        "base_count": 19160,
+        "base_place": 4.0868,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919955",
+        "entry_hero_key": "DA_Alune19",
+        "base_count": 19160,
+        "base_place": 4.0868,
+        "builds": 200
+      }
+    ]
+  },
+  "16422": {
+    "comp_id": "16422",
+    "title": "4主宰 薇恩",
+    "entries": [
+      {
+        "entry_hero_id": "919067",
+        "entry_hero_key": "DA_Vayne19",
+        "base_count": 3958,
+        "base_place": 4.0568,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919083",
+        "entry_hero_key": "DA_Yorick19",
+        "base_count": 3958,
+        "base_place": 4.0568,
+        "builds": 186
+      },
+      {
+        "entry_hero_id": "919119",
+        "entry_hero_key": "DA_Draven19",
+        "base_count": 3958,
+        "base_place": 4.0568,
+        "builds": 188
+      }
+    ]
+  },
+  "16423": {
+    "comp_id": "16423",
+    "title": "非主流 伊芙琳 琪亚娜",
+    "entries": [
+      {
+        "entry_hero_id": "919246",
+        "entry_hero_key": "DA_Qiyana19",
+        "base_count": 14732,
+        "base_place": 3.9795,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919028",
+        "entry_hero_key": "DA_Evelynn19",
+        "base_count": 14732,
+        "base_place": 3.9795,
+        "builds": 200
+      },
+      {
+        "entry_hero_id": "919245",
+        "entry_hero_key": "DA_Ekko19",
+        "base_count": 14732,
+        "base_place": 3.9795,
+        "builds": 189
+      }
+    ]
+  },
+  "16424": {
+    "comp_id": "16424",
+    "title": "贾克斯 璐璐",
+    "entries": [
+      {
+        "entry_hero_id": "919024",
+        "entry_hero_key": "DA_Jax19",
+        "base_count": 8,
+        "base_place": 5,
+        "builds": 6
+      },
+      {
+        "entry_hero_id": "919075",
+        "entry_hero_key": "DA_Nasus19",
+        "base_count": 8,
+        "base_place": 5,
+        "builds": 6
+      },
+      {
+        "entry_hero_id": "919117",
+        "entry_hero_key": "DA_Lulu19",
+        "base_count": 8,
+        "base_place": 5,
+        "builds": 1
+      }
+    ]
+  }
+}

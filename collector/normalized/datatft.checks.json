@@ -1,0 +1,147 @@
+{
+  "generated_at": "2026-12-11T13:02:12.518+08:00",
+  "patch": "19.1c",
+  "data_count": 419136,
+  "observations": 38,
+  "list_rows": 38,
+  "id_set_equal": true,
+  "name_mismatches": [],
+  "spot_checks": [
+    {
+      "id": "16346",
+      "ok": true,
+      "source": {
+        "pick_raw_avg_players": 0.01,
+        "pick_converted_share": 0.125,
+        "top4": 52.4,
+        "won": 6.8,
+        "place": 4.416
+      },
+      "normalized": {
+        "avg_place": 4.42,
+        "top4_rate": 52.4,
+        "win_rate": 6.8,
+        "pick_rate": 0.125
+      }
+    },
+    {
+      "id": "16415",
+      "ok": true,
+      "source": {
+        "pick_raw_avg_players": 0.07,
+        "pick_converted_share": 0.875,
+        "top4": 73,
+        "won": 45.9,
+        "place": 2.9619
+      },
+      "normalized": {
+        "avg_place": 2.96,
+        "top4_rate": 73,
+        "win_rate": 45.9,
+        "pick_rate": 0.875
+      }
+    },
+    {
+      "id": "16424",
+      "ok": true,
+      "source": {
+        "pick_raw_avg_players": 0,
+        "pick_converted_share": 0,
+        "top4": 42.9,
+        "won": 28.6,
+        "place": 4.7143
+      },
+      "normalized": {
+        "avg_place": 4.71,
+        "top4_rate": 42.9,
+        "win_rate": 28.6,
+        "pick_rate": 0
+      }
+    }
+  ],
+  "pick_rate_evidence": {
+    "raw_unit": "average players per game (0-8)",
+    "conversion": "share_percent = raw/8*100",
+    "sum_share_percent": 50.125,
+    "games_vs_raw_ratio_median": 1.013,
+    "games_vs_raw_ratio_min": 0.777,
+    "games_vs_raw_ratio_max": 1.506,
+    "dom_evidence": "label 出场率, bare value (0.07, no %); 37/38 titles match raw playRate; top4/win show %.",
+    "evidence_files": [
+      ".scratch/tft-meta-work/a/playrate-static-evidence.txt",
+      ".scratch/tft-meta-work/a/playrate-dom.json",
+      ".scratch/tft-meta-work/a/dom-vs-raw.txt"
+    ]
+  },
+  "comparator": {
+    "rule": "pinList first -> tier desc(S5..D1) -> score desc -> place asc (no pinList in payload)",
+    "order_diff_count": 37,
+    "order_diff_ids": [
+      16415,
+      16418,
+      16377,
+      16371,
+      16408,
+      16409,
+      16413,
+      16362,
+      16352,
+      16350,
+      16355,
+      16365,
+      16367,
+      16402,
+      16423,
+      16422,
+      16414,
+      16366,
+      16396,
+      16407,
+      16398,
+      16399,
+      16416,
+      16351,
+      16424,
+      16347,
+      16346,
+      16356,
+      16363,
+      16353,
+      16348,
+      16349,
+      16360,
+      16370,
+      16397,
+      16373,
+      16417
+    ],
+    "note": "team/list returns rows in id-ascending order, not display order, so this diff is expected. Against the site /team/rank display order (2026-12-10 probe, 38 ids) the comparator reproduces 36/38; the 2 diffs are the score=0 comps 16422/16423. See .scratch/tft-meta-work/a/REPORT.md."
+  },
+  "families": 38,
+  "variants": 38,
+  "unclassified": 0,
+  "coverage_missing": [],
+  "coverage_extra": [],
+  "duplicate_assignments": [],
+  "sona_rule": {
+    "comp": "16415",
+    "conditional_direct_skipped": 5,
+    "conditional_direct_applied": 0,
+    "conditional_traits_present": [
+      {
+        "key": "DA_KDA19",
+        "name": "K/DA",
+        "count": 4
+      },
+      {
+        "key": "DA_Heartsteel19",
+        "name": "心之钢",
+        "count": 1
+      }
+    ],
+    "collab_count": 3
+  },
+  "low_sample_rows": 2,
+  "anomaly_rows": 1,
+  "unknown_equip_keys": []
+}

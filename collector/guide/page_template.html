@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f0e6">
+<!--__TITLE__-->
+<style>
+:root{
+  /* shared design tokens with editor.html */
+  --bg:#f4f0e6; --panel:#fdfbf5; --panel2:#f6f2e8; --panel3:#f1ecdf;
+  --line:#e5ddcc; --line2:#d8cfba;
+  --fg:#2b2822; --dim:#5f594a; --muted:#6d6757;
+  --accent:#0f6b58; --accent-soft:rgba(15,107,88,.10);
+  --gold:#8a6410; --teal:#0f6b58; --violet:#6d3fae;
+  --blue:#0c5f9e; --grey:#6d6757; --red:#b3261e; --amber:#8a5a00;
+  --shadow-soft:0 1px 2px rgba(88,72,42,.05),0 10px 28px rgba(88,72,42,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--fg);
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:
+    radial-gradient(1100px 520px at 15% -10%,rgba(255,252,244,.9),rgba(255,252,244,0) 60%),
+    radial-gradient(900px 420px at 92% 0%,rgba(232,224,204,.5),rgba(232,224,204,0) 55%)}
+body>*{position:relative;z-index:1}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px 90px}
+code{background:var(--panel3);color:#0b5a4c;padding:1px 6px;border-radius:4px;font-size:.9em;overflow-wrap:anywhere}
+::selection{background:var(--accent-soft)}
+
+header.hero{
+  background:linear-gradient(160deg,#faf7ef 0%,#f3eee1 55%,#efe9da 100%);
+  border-bottom:1px solid var(--line); padding:52px 20px 40px;
+}
+.hero-inner{max-width:1120px;margin:0 auto}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.badge{
+  font-size:12.5px;letter-spacing:.4px;padding:5px 12px;border-radius:999px;
+  background:rgba(15,107,88,.07);border:1px solid rgba(15,107,88,.26);color:var(--accent);
+}
+.badge.gold{background:rgba(138,100,16,.08);border-color:rgba(138,100,16,.30);color:var(--gold)}
+h1{font-size:clamp(26px,4.2vw,38px);line-height:1.3;margin:0 0 12px;font-weight:800;letter-spacing:.2px}
+h1 .accent{color:var(--gold)}
+.lede{color:var(--dim);max-width:74ch;margin:0}
+
+nav.toc{
+  position:sticky;top:0;z-index:20;background:rgba(250,247,240,.90);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);margin:0 -20px 34px;padding:11px 20px;
+  display:flex;gap:6px;flex-wrap:wrap;
+}
+nav.toc a{font-size:13.5px;color:var(--dim);padding:5px 11px;border-radius:999px;transition:background .15s,color .15s}
+nav.toc a:hover{background:var(--panel2);color:var(--fg);text-decoration:none}
+
+section{margin:52px 0 0;scroll-margin-top:64px}
+h2{font-size:22px;margin:0 0 6px;display:flex;align-items:center;gap:10px;font-weight:800}
+h2::before{content:"";width:4px;height:20px;border-radius:2px;background:var(--gold);display:inline-block}
+h3{font-size:17px;margin:30px 0 10px;color:var(--gold);font-weight:700}
+.sub{color:var(--dim);font-size:14.5px;margin:0 0 22px}
+.callout{
+  background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent);
+  border-radius:10px;padding:15px 18px;margin:18px 0;color:var(--fg);font-size:15px;
+  box-shadow:var(--shadow-soft);
+}
+.callout b{color:var(--accent)}
+.callout ul{margin:6px 0 0;padding-left:20px}
+.callout li{margin:5px 0}
+
+/* table */
+.controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:18px 0 14px}
+.chip{
+  border:1px solid var(--line);background:var(--panel);color:var(--dim);
+  padding:6px 13px;border-radius:999px;font-size:13.5px;cursor:pointer;font-family:inherit;
+  transition:background .15s,border-color .15s,color .15s;
+}
+.chip:hover{border-color:var(--accent);color:var(--fg)}
+.chip.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600}
+#q{
+  flex:1;min-width:180px;background:var(--panel);border:1px solid var(--line);border-radius:10px;
+  color:var(--fg);padding:8px 13px;font-size:14px;font-family:inherit;outline:none;
+}
+#q::placeholder{color:var(--muted)}
+#q:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel);box-shadow:var(--shadow-soft)}
+table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:1000px}
+th{
+  background:var(--panel2);color:var(--dim);font-weight:600;font-size:13px;text-align:left;
+  padding:11px 12px;white-space:nowrap;border-bottom:1px solid var(--line);cursor:pointer;user-select:none;
+}
+th:hover{color:var(--fg)}
+th.n,td.n{text-align:right;font-variant-numeric:tabular-nums}
+td{padding:11px 12px;border-bottom:1px solid rgba(229,221,204,.8);vertical-align:top}
+tbody tr:last-child td{border-bottom:none}
+.name{font-weight:600;white-space:nowrap}
+.gate{color:var(--dim);font-size:12.5px;line-height:1.6;min-width:240px}
+.tier{
+  display:inline-block;width:26px;text-align:center;font-weight:800;border-radius:6px;font-size:13px;padding:2px 0;
+}
+.T-S{background:rgba(138,100,16,.12);color:#7d5a0c;border:1px solid rgba(138,100,16,.38)}
+.T-A{background:rgba(109,63,174,.10);color:var(--violet);border:1px solid rgba(109,63,174,.34)}
+.T-B{background:rgba(12,95,158,.10);color:var(--blue);border:1px solid rgba(12,95,158,.32)}
+.T-C{background:rgba(99,96,90,.10);color:#63605a;border:1px solid rgba(99,96,90,.32)}
+.T-D{background:rgba(179,38,30,.09);color:var(--red);border:1px solid rgba(179,38,30,.30)}
+.line-tag{font-size:12.5px;color:var(--dim);white-space:nowrap}
+.hl{color:var(--accent);font-weight:600}
+.count{color:var(--dim);font-size:13px;margin-left:auto}
+
+.tag{display:inline-block;font-size:11.5px;padding:1px 8px;border-radius:999px;border:1px solid;white-space:nowrap;margin:1px 2px;line-height:1.7}
+.tag-unlock{color:var(--accent);border-color:rgba(15,107,88,.40);background:rgba(15,107,88,.08);white-space:normal}
+.tag-smeech{color:var(--amber);border-color:rgba(138,90,0,.42);background:rgba(138,90,0,.08)}
+.tag-anom{color:var(--red);border-color:rgba(179,38,30,.38);background:rgba(179,38,30,.07)}
+.tag-sample{color:var(--muted);border-color:rgba(109,103,87,.38);background:rgba(109,103,87,.08)}
+.copybtn{font-family:inherit;font-size:12px;line-height:1.4;padding:4px 9px;border-radius:7px;border:1px solid rgba(15,107,88,.40);background:var(--accent-soft);color:var(--accent);cursor:pointer;white-space:nowrap;transition:background .15s,color .15s,border-color .15s}
+.copybtn:hover{background:rgba(15,107,88,.16)}
+.copybtn.ok{background:var(--accent);color:#fff;border-color:var(--accent)}
+.copybtn.fail{background:rgba(179,38,30,.09);color:var(--red);border-color:rgba(179,38,30,.35)}
+.copybtn:disabled{color:var(--muted);border-color:var(--line2);background:var(--panel2);cursor:not-allowed}
+.marks{min-width:132px;line-height:1.9}
+
+tr.row{cursor:pointer}
+tr.row:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+a.ext{color:var(--fg);text-decoration:none;display:inline-flex;align-items:center;gap:5px}
+a.ext .arrow{color:var(--muted);font-size:11px;transition:.15s}
+tr.row:hover{background:rgba(15,107,88,.07)}
+tr.row:hover a.ext{color:var(--accent)}
+tr.row:hover .arrow{color:var(--accent);transform:translate(2px,-2px)}
+.hint{font-size:13px;color:var(--muted);margin:10px 2px 0}
+.hint b{color:var(--accent);font-weight:600}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-top:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:17px 18px;box-shadow:var(--shadow-soft)}
+.card h4{margin:0 0 8px;font-size:15.5px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:700}
+.card p{margin:0;font-size:14px;color:var(--dim);line-height:1.7}
+.card .map{margin-top:11px;font-size:13.5px;color:var(--fg);line-height:1.95;
+  border-top:1px dashed var(--line2);padding-top:10px}
+.card .map a{color:var(--accent)}
+.card .map .rk{color:var(--gold);font-weight:700;font-size:12.5px;margin-right:2px}
+
+/* flow */
+ol.flow{list-style:none;padding:0;margin:20px 0 0;counter-reset:f}
+ol.flow li{
+  counter-increment:f;position:relative;padding:14px 16px 14px 54px;background:var(--panel);
+  border:1px solid var(--line);border-radius:12px;margin-bottom:10px;font-size:14.8px;
+  box-shadow:var(--shadow-soft);
+}
+ol.flow li::before{
+  content:counter(f);position:absolute;left:15px;top:50%;transform:translateY(-50%);
+  width:26px;height:26px;border-radius:50%;background:var(--panel2);border:1px solid var(--line);
+  color:var(--gold);font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;
+}
+ol.flow li b{color:var(--gold)}
+ol.flow li code{background:var(--panel3);color:#0b5a4c;padding:1px 6px;border-radius:4px;font-size:13px}
+
+/* timeline */
+ul.tl{list-style:none;padding:0;margin:18px 0 0;border-left:2px solid var(--line2)}
+ul.tl li{position:relative;padding:0 0 20px 24px}
+ul.tl li::before{content:"";position:absolute;left:-7px;top:7px;width:11px;height:11px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 3px var(--bg)}
+ul.tl .d{font-size:12.5px;color:var(--accent);font-variant-numeric:tabular-nums;letter-spacing:.5px}
+ul.tl p{margin:3px 0 0;font-size:14.5px;color:var(--dim)}
+ul.tl p b{color:var(--fg)}
+ul.tl .risk{color:var(--red)}
+ul.tl .gain{color:var(--gold)}
+
+/* takeaways */
+ol.tk{padding-left:0;list-style:none;margin:18px 0 0;counter-reset:t}
+ol.tk li{counter-increment:t;position:relative;padding:0 0 16px 46px;font-size:15px;color:var(--dim)}
+ol.tk li::before{content:counter(t);position:absolute;left:0;top:1px;width:30px;height:30px;border-radius:8px;
+  background:var(--panel2);border:1px solid var(--line);color:var(--gold);font-weight:700;font-size:14px;
+  display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow-soft)}
+ol.tk li b{color:var(--fg)}
+
+footer{margin-top:60px;padding-top:22px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;line-height:1.9}
+
+/* companion tool */
+.tool-card{display:flex;gap:26px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px;padding:20px 22px;box-shadow:var(--shadow-soft)}
+.tool-info{flex:1 1 340px;min-width:0}
+.tool-head{font-size:16px;font-weight:700;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.tool-tag{font-size:12px;font-weight:400;color:var(--gold);background:rgba(138,100,16,.08);border:1px solid rgba(138,100,16,.30);border-radius:999px;padding:2px 10px;white-space:nowrap}
+.tool-points{margin:12px 0 0;padding-left:20px;font-size:14px;color:var(--dim);line-height:1.9}
+.tool-points li{margin:4px 0}
+.tool-points kbd{font-family:inherit;font-size:12px;background:var(--panel2);border:1px solid var(--line2);border-bottom-width:2px;border-radius:5px;padding:0 6px;color:var(--fg)}
+.tool-actions{display:flex;flex-direction:column;gap:9px;flex:1 1 240px;max-width:320px}
+.tool-btn{display:inline-flex;align-items:center;justify-content:center;background:var(--accent);color:#fff;font-weight:700;font-size:15px;padding:11px 20px;border-radius:10px;box-shadow:0 6px 16px rgba(15,107,88,.22);transition:background .15s,transform .15s}
+.tool-btn:hover{background:#0c5949;color:#fff;text-decoration:none;transform:translateY(-1px)}
+.tool-mirror{display:inline-flex;align-items:center;justify-content:center;font-size:13.5px;color:var(--accent);border:1px solid var(--line);border-radius:999px;padding:7px 14px;background:var(--panel2)}
+.tool-mirror:hover{border-color:var(--accent);text-decoration:none}
+.tool-note{font-size:12px;color:var(--muted);text-align:center;line-height:1.7}
+
+/* emblem / trait picker */
+.sig-groups{margin-top:22px}
+.sig-group{margin-bottom:26px}
+.sig-label{font-size:14px;color:var(--fg);font-weight:600;margin-bottom:10px}
+.sig-label span{color:var(--muted);font-weight:400;font-size:13px}
+.chiprow{display:flex;flex-wrap:wrap;gap:9px}
+.iconchip{
+  display:flex;align-items:center;gap:8px;background:var(--panel);border:1px solid var(--line);
+  border-radius:11px;padding:6px 12px 6px 6px;cursor:pointer;font-family:inherit;color:var(--dim);
+  font-size:13.5px;transition:background .15s,border-color .15s,color .15s,transform .15s;
+}
+.iconchip img{width:30px;height:30px;border-radius:7px;display:block;background:var(--panel2);border:1px solid rgba(60,50,20,.10)}
+.iconchip:hover{border-color:var(--accent);color:var(--fg);transform:translateY(-1px)}
+.iconchip.on{border-color:var(--accent);color:var(--accent);background:var(--accent-soft);font-weight:600}
+.iconchip.on img{box-shadow:0 0 0 2px rgba(15,107,88,.35)}
+.iconchip.noimg{padding:6px 14px}
+.iconchip.noimg::before{content:"◈";color:var(--muted);font-size:14px}
+.textchip{
+  background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:6px 14px;
+  cursor:pointer;font-family:inherit;color:var(--dim);font-size:13.5px;transition:background .15s,border-color .15s,color .15s;
+}
+.textchip:hover{border-color:var(--accent);color:var(--fg)}
+.textchip.on{border-color:var(--accent);color:var(--accent);background:var(--accent-soft);font-weight:600}
+.pick-result{margin-top:8px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;box-shadow:var(--shadow-soft)}
+.pick-empty{color:var(--muted);font-size:14px;margin:0}
+.pick-head{font-size:14px;color:var(--dim);margin:0 0 12px;line-height:1.8}
+.pick-head b{color:var(--fg)}
+.pick-row{
+  display:flex;align-items:flex-start;gap:12px;padding:12px 14px;border:1px solid var(--line);
+  border-radius:11px;margin-bottom:9px;background:var(--panel2);text-decoration:none;color:inherit;
+}
+
+.pick-row:hover{border-color:var(--accent)}
+.pick-row.best{border-color:rgba(138,100,16,.55);background:rgba(138,100,16,.06)}
+.pick-main{flex:1;min-width:0}
+.pick-name{font-weight:600;font-size:15px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.pick-flag{font-size:11.5px;padding:2px 8px;border-radius:999px;background:rgba(138,100,16,.12);color:var(--gold);border:1px solid rgba(138,100,16,.40)}
+.pick-stats{font-size:13px;color:var(--dim);margin-top:5px;font-variant-numeric:tabular-nums;line-height:1.8}
+.pick-stats b{color:var(--accent)}
+.pick-why{font-size:13px;color:var(--muted);margin-top:6px;line-height:1.6}
+.covnote{margin-top:16px;font-size:13px;color:var(--muted);line-height:1.85;border-left:3px solid var(--line2);padding-left:14px}
+.covnote b{color:var(--fg)}
+.unlabeled{color:var(--muted);font-style:normal;opacity:.9}
+.chip.sm{padding:4px 10px;font-size:12.5px}
+.mini-label{font-size:12.5px;color:var(--muted);margin-right:2px}
+.cf{font-size:11px;padding:1px 7px;border-radius:999px;border:1px solid;white-space:nowrap}
+.cf2{color:var(--accent);border-color:rgba(15,107,88,.38);background:rgba(15,107,88,.08)}
+.cf1{color:var(--muted);border-color:rgba(109,103,87,.35);background:rgba(109,103,87,.08)}
+.cf0{color:var(--red);border-color:rgba(179,38,30,.35);background:rgba(179,38,30,.07)}
+.dl{font-variant-numeric:tabular-nums;font-weight:700}
+.dl-good{color:#0d7d60}
+.dl-bad{color:var(--red)}
+.pick-row.neg{border-left:3px solid rgba(13,125,96,.55)}
+.pick-row.pos{border-left:3px solid rgba(179,38,30,.5);opacity:.96}
+.pick-flex{display:flex;align-items:flex-start;gap:14px}
+.itembox{display:flex;flex-direction:column;align-items:flex-end;gap:4px;flex-shrink:0;min-width:110px}
+.itembox .lbl{font-size:11px;color:var(--muted)}
+.itemline{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--dim)}
+.itemline img{width:22px;height:22px;border-radius:5px;background:var(--panel);border:1px solid var(--line);display:block}
+.all-emb{font-size:12px;color:var(--gold)}
+.hero-tag{font-size:11.5px;color:var(--dim);border:1px solid var(--line);border-radius:5px;padding:1px 6px;background:var(--panel2)}
+.warn-line{font-size:12.5px;color:var(--amber);margin-top:6px;line-height:1.65}
+.hidden-note{font-size:12.5px;color:var(--muted);margin-top:8px}
+td.n.rk,.rk{color:var(--muted);font-variant-numeric:tabular-nums;font-size:13px}
+.pick-name .rk{color:var(--gold);font-weight:700;font-size:13px}
+
+/* unlock */
+.smeech-card{background:#fcf7ea;border:1px solid rgba(138,90,0,.40);border-radius:12px;padding:18px 20px;margin:20px 0}
+.smeech-card h3{margin:0 0 8px;color:var(--amber);font-size:17px;display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.urule{margin-top:10px;font-size:13.5px;color:var(--amber);line-height:1.9;border-top:1px dashed rgba(138,90,0,.35);padding-top:10px}
+.steams{margin-top:10px;font-size:13.5px;line-height:2.1}
+.steams a{color:var(--accent);border-bottom:1px dotted rgba(15,107,88,.4)}
+.ugroup{margin:24px 0 0}
+.uglabel{font-size:15px;color:var(--fg);font-weight:600;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.uglabel .cnt{font-size:12.5px;color:var(--muted);font-weight:400}
+.ugrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:10px}
+.ucard{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:13px 15px;box-shadow:var(--shadow-soft)}
+.ucard.smeech{border-color:rgba(138,90,0,.5);background:#fcf7ea}
+.uc-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.uc-name{font-weight:600;font-size:15px}
+.ucost{font-size:11.5px;padding:1px 8px;border-radius:999px;background:var(--panel2);border:1px solid var(--line);color:var(--gold);white-space:nowrap}
+.uc-id{font-size:11px;color:var(--muted);margin-left:auto;font-variant-numeric:tabular-nums}
+.udesc{margin:8px 0 0;font-size:13.5px;color:var(--fg);line-height:1.7}
+.usrc{display:inline-block;margin-top:9px;font-size:11px;color:var(--muted);border:1px dashed var(--line2);border-radius:5px;padding:1px 7px}
+
+@media(max-width:640px){
+  body{font-size:15px}
+  nav.toc{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;gap:2px;padding:9px 14px}
+  nav.toc a{white-space:nowrap;padding:4px 9px;font-size:13px}
+  header.hero{padding:36px 20px 28px}
+  table{min-width:920px}
+  .pick-flex{flex-direction:column}
+  .itembox{align-items:flex-start}
+  .tool-card{flex-direction:column}
+  .tool-actions{max-width:none;width:100%}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <!--__BADGES__-->
+    <!--__H1__-->
+    <!--__LEDE__-->
+  </div>
+</header>
+
+<div class="wrap">
+
+<nav class="toc">
+  <a href="#meta">版本前提</a>
+  <a href="#list">完整榜单</a>
+  <a href="#pick">纹章筛选</a>
+  <a href="#unlock">棋子解锁</a>
+  <a href="#lines">节奏线</a>
+  <a href="#flow">定阵流程</a>
+  <a href="#tk">思路总结</a>
+  <a href="#tools">截图工具</a>
+  <a href="editor.html">阵容编辑器</a>
+  <a href="meta.html">全球共识</a>
+  <a href="diff.html">跨服差异</a>
+  <a href="sources.html">数据源</a>
+</nav>
+
+<!--__SECTION_META__-->
+
+<!--__SECTION_LIST__-->
+
+<!--__SECTION_PICK__-->
+
+<!--__SECTION_UNLOCK__-->
+
+<!--__SECTION_LINES__-->
+
+<!--__SECTION_FLOW__-->
+
+<!--__SECTION_TK__-->
+
+<section id="tools">
+  <h2>配套工具：GameShot 对局截图</h2>
+  <p class="sub">Windows 托盘小工具，对局里一键截取鼠标所在屏幕的整屏，自动按「日期 / 对局号 / 时分秒」命名存档，复盘找图不用翻相册。</p>
+  <div class="tool-card">
+    <div class="tool-info">
+      <div class="tool-head">GameShot.exe <span class="tool-tag">Windows 10 / 11 · 约 30 MB</span></div>
+      <ul class="tool-points">
+        <li><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>T</kbd>：截鼠标所在屏幕的整屏，按「日期 / 对局号 / 时分秒」存图</li>
+        <li><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>N</kbd>：开启下一局，对局号自动 +1（窗口按钮等效）</li>
+        <li>热键可在工具内自定义；启动需要管理员权限，会弹 UAC 确认</li>
+      </ul>
+    </div>
+    <div class="tool-actions">
+      <a class="tool-btn" href="https://github.com/m-9521/tft-s18-guide/releases/download/gameshot-v1.0/GameShot.exe" download="GameShot.exe">下载截图工具 GameShot.exe</a>
+      <a class="tool-mirror" href="https://gh-proxy.com/https://github.com/m-9521/tft-s18-guide/releases/download/gameshot-v1.0/GameShot.exe">镜像下载（网络受限时用）</a>
+      <span class="tool-note">Windows 专用 · 约 30 MB · 启动需管理员权限（UAC）</span>
+    </div>
+  </div>
+</section>
+
+<!--__FOOTER__-->
+
+</div>
+
+<script>
+/*__DATA_BLOCK__*/
+const byId = Object.fromEntries(DATA.map(d => [d.id, d]));
+const tb = document.getElementById('tb'), cnt = document.getElementById('count');
+const chips = [...document.querySelectorAll('#list .chip')];
+const q = document.getElementById('q');
+let sortKey = 'rank', sortAsc = true;
+
+const BASE = 'https://www.datatft.com/comp/allinone#';
+const IMG = id => 'assets/images/equips/' + id + '.png';
+// 不设 loading="lazy"：隐藏/零尺寸视口下懒加载可能永不触发。
+const imgTag = (id, cls, title) => '<img class="' + (cls || '') + '" src="' + IMG(id) + '" alt="" width="22" height="22"' +
+  (title ? ' title="' + esc(title) + '"' : '') + ' onerror="this.style.opacity=.25">';
+
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
+function fmtRate(v) { return (v === null || v === undefined || v <= 0) ? '<span class="unlabeled">-</span>' : v.toFixed(2); }
+function fmtNum(v, d) { return (v === null || v === undefined) ? '<span class="unlabeled">-</span>' : Number(v).toFixed(d); }
+
+const TIER_ORDER = ['S', 'A', 'B', 'C', 'D'];
+
+function badgeHTML(d) {
+  let out = '';
+  if (d.unlock && d.unlock.length) {
+    out += '<span class="tag tag-unlock" title="该阵容完整棋子名单中含可解锁棋子：' + esc(d.unlock.join('、')) + '（需先达成各自解锁条件）">需解锁 ' + esc(d.unlock.join('、')) + '</span>';
+  }
+  if (d.smeech) {
+    out += '<span class="tag tag-smeech" title="史密奇（919958）需解锁：9 级 + 至少 9 个非专属羁绊 + 纳什男爵(919981)人口 2">史密奇</span>';
+  }
+  if (d.lowSample) {
+    out += '<span class="tag tag-sample" title="comp 级局数 ' + d.games + ' < 50（extra.base.count），低样本，数值仅参考">小样本 ' + d.games + ' 局</span>';
+  }
+  if (d.anomaly) {
+    out += '<span class="tag tag-anom" title="' + esc(d.anomaly) + '">数据异常</span>';
+  }
+  return out;
+}
+
+function smeechLine(d) {
+  if (!d.smeech) return '';
+  return '<div class="warn-line"><b>解锁前置：</b>含史密奇（919958）——须先达成 9 级 + 至少 9 个非专属羁绊 + 纳什男爵(919981)人口 2；未解锁时该阵容不成立。</div>';
+}
+
+function activeTiers() { return chips.filter(c => c.classList.contains('on')).map(c => c.dataset.tier); }
+
+function cmp(a, b, k, asc) {
+  let x = a[k], y = b[k];
+  if (k === 'tier') {
+    const ix = TIER_ORDER.indexOf(x), iy = TIER_ORDER.indexOf(y);
+    return asc ? ix - iy : iy - ix;
+  }
+  if (k === 'name' || k === 'line' || k === 'diff') {
+    const r = String(x).localeCompare(String(y), 'zh');
+    return asc ? r : -r;
+  }
+  const nx = (x === null || x === undefined) ? null : Number(x);
+  const ny = (y === null || y === undefined) ? null : Number(y);
+  if (nx === null && ny === null) return a.rank - b.rank;
+  if (nx === null) return 1;
+  if (ny === null) return -1;
+  return asc ? nx - ny : ny - nx;
+}
+
+function codeBtnHTML(d) {
+  if (!d.code) {
+    return '<button type="button" class="copybtn" disabled title="' + esc(d.codeReason || '该阵容无可用阵容码') + '">无阵容码</button>';
+  }
+  return '<button type="button" class="copybtn" data-code="' + esc(d.code) + '" title="码按棋子顺序编码，同阵容不同来源的码可能不同；仅含棋子，不含装备/星级/站位（' + d.code.length + ' 位）：' + esc(d.code) + '">复制阵容码</button>';
+}
+
+function copyCode(btn) {
+  const code = btn.dataset.code || '';
+  if (!code) return;
+  const done = ok => {
+    clearTimeout(btn._copyT);
+    btn.classList.remove('ok', 'fail');
+    btn.classList.add(ok ? 'ok' : 'fail');
+    btn.textContent = ok ? '已复制' : '复制失败';
+    btn._copyT = setTimeout(() => {
+      btn.textContent = '复制阵容码';
+      btn.classList.remove('ok', 'fail');
+    }, 1600);
+  };
+  const fallback = () => {
+    const ta = document.createElement('textarea');
+    ta.value = code;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    ta.style.left = '-1000px';
+    document.body.appendChild(ta);
+    ta.select();
+    ta.setSelectionRange(0, code.length);
+    let ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    ta.remove();
+    done(ok);
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(code).then(() => done(true), fallback);
+  } else {
+    fallback();
+  }
+}
+
+function render() {
+  const tiers = activeTiers(), kw = q.value.trim().toLowerCase();
+  let rows = DATA.filter(d => tiers.includes(d.tier))
+    .filter(d => !kw || (d.name + ' ' + d.line + ' ' + d.openSignal + ' ' + d.diff + ' ' + (d.unlock || []).join(' ') + (d.smeech ? ' 史密奇' : '') + (d.unlock && d.unlock.length ? ' 需解锁 可解锁' : '')).toLowerCase().includes(kw));
+  rows.sort((a, b) => cmp(a, b, sortKey, sortAsc));
+  tb.innerHTML = rows.map(d => {
+    const href = BASE + d.id, label = '在新标签页打开 ' + d.name + ' 的 datatft 详情页';
+    return '<tr class="row" data-h="' + esc(href) + '" tabindex="0" role="link" aria-label="' + esc(label) + '" title="' + esc(label) + '">' +
+      '<td class="n rk">' + d.rank + '</td>' +
+      '<td><span class="tier T-' + d.tier + '">' + d.tier + '</span></td>' +
+      '<td class="name"><a class="ext" href="' + esc(href) + '" target="_blank" rel="noopener noreferrer">' + esc(d.name) + '<span class="arrow" aria-hidden="true">↗</span></a></td>' +
+      '<td class="n">' + fmtRate(d.pr) + '</td>' +
+      '<td class="n">' + (d.pr > 0 ? (d.pr / 8 * 100).toFixed(2) : '<span class="unlabeled">-</span>') + '</td>' +
+      '<td class="n">' + fmtNum(d.top4, 1) + '</td>' +
+      '<td class="n">' + fmtNum(d.wn, 1) + '</td>' +
+      '<td class="n hl">' + Number(d.pl).toFixed(2) + '</td>' +
+      '<td class="line-tag">' + esc(d.line) + '</td>' +
+      '<td class="line-tag">' + esc(d.diff) + '</td>' +
+      '<td class="gate">' + esc(d.openSignal) + '</td>' +
+      '<td class="marks">' + codeBtnHTML(d) + badgeHTML(d) + '</td>' +
+      '</tr>';
+  }).join('');
+  cnt.textContent = rows.length + ' / ' + DATA.length + ' 套';
+}
+
+// 整行可点；名称 <a> 是语义/键盘友好的链接，忽略从链接冒泡的点击，避免开两次。
+tb.addEventListener('click', e => {
+  const cb = e.target.closest('.copybtn');
+  if (cb) { e.preventDefault(); e.stopPropagation(); if (!cb.disabled) copyCode(cb); return; }
+  if (e.target.closest('a')) return;
+  const row = e.target.closest('tr.row');
+  if (row) window.open(row.dataset.h, '_blank', 'noopener');
+});
+tb.addEventListener('keydown', e => {
+  if (e.target.closest('.copybtn')) return;
+  const row = e.target.closest('tr.row');
+  if (row && (e.key === 'Enter' || e.key === ' ')) {
+    e.preventDefault();
+    window.open(row.dataset.h, '_blank', 'noopener');
+  }
+});
+
+chips.forEach(c => c.addEventListener('click', () => { c.classList.toggle('on'); render(); }));
+q.addEventListener('input', render);
+document.querySelectorAll('th[data-k]').forEach(th => th.addEventListener('click', () => {
+  const k = th.dataset.k;
+  if (sortKey === k) sortAsc = !sortAsc;
+  else { sortKey = k; sortAsc = (k === 'rank' || k === 'tier' || k === 'name' || k === 'line' || k === 'diff' || k === 'pl'); }
+  render();
+}));
+
+// ---- 纹章 / 门票羁绊 ----
+const pickBox = document.getElementById('pick-result');
+const embCount = document.getElementById('emb-count');
+let minCount = 0;
+let activeChip = null; // {kind:'emblem', id} | {kind:'trait', name}
+
+function teamInline(d) {
+  return '<span class="rk">#' + d.rank + '</span><span class="tier T-' + d.tier + '">' + d.tier + '</span> ' + esc(d.name);
+}
+
+function renderEmblem(embId) {
+  const name = EMBNAME[embId] || embId;
+  if (embId === '33076') {
+    const singles = EMB_SINGLE[embId];
+    pickBox.innerHTML = '<p class="pick-head">开局拿到 <b>' + esc(name) + '</b>（33076）→ <b>三件组合层 0 行</b>，但这不是“不适用”。</p>' +
+      '<div class="callout" style="margin:0"><b>组合层被截断，不是缺失</b>：该纹章的单件统计存在——' +
+      singles.groups + ' 组“阵容×弈子”单件记录、涉及 ' + singles.teams + ' 套阵容、单件 count 最高 ' + singles.maxCount +
+      '。extra 接口按每弈子 200 条、count 降序截断，低登场率的三件组合不会返回，因此组合层看不到它。<br>' +
+      '其余 21 个纹章在组合层有数据；本页只展示三件组合层，单件层不展开。</div>';
+    embCount.textContent = '0 / 0 条';
+    return;
+  }
+  const all = EMBROWS.filter(r => r[0] === embId);
+  const kept = all.filter(r => r[4] >= minCount).sort((a, b) => (a[5] - b[5]) || (b[4] - a[4]));
+  const reliableBest = kept.filter(r => r[4] >= 50 && r[5] < 0).sort((a, b) => (a[5] - b[5]) || (b[4] - a[4]))[0] || null;
+  const hidden = all.length - kept.length;
+  const head = '<p class="pick-head">开局拿到 <b>' + esc(name) + '</b> → 共 <b>' + all.length +
+    '</b> 条「阵容 × 纹章」最优聚合记录，当前门槛下显示 <b>' + kept.length +
+    '</b> 条，按<b>差值</b>从优到劣（差值 = 三件组合平均名次 − 基线平均名次，负数 = 名次被拉高）。' +
+    '<br><span style="color:var(--amber)">小样本行即使差值最优也不标「提升最大」；只有 count≥50 且 delta<0 的行才可能拿金框。本快照聚合层没有这样的行，所以不会出现金框。</span></p>';
+  const body = kept.length ? kept.map((r, i) => {
+    const d = byId[r[1]];
+    if (!d) return '';
+    const good = r[5] < 0;
+    const firstSmall = i === 0 && good && r[4] < 50;
+    const isReliableBest = reliableBest && r === reliableBest;
+    const small = r[4] < 50;
+    const items = (r[6] && r[6].length)
+      ? r[6].map(id => '<span class="itemline">' + imgTag(id, '', ITEMNAME[id] || id) + '<span>' + esc(ITEMNAME[id] || id) + '</span></span>').join('')
+      : '<span class="all-emb">三件全纹章</span>';
+    const note = !good
+      ? '<span class="risk" style="color:var(--red)">差值为正：该纹章在这套配装下反而拉低名次，不建议这样合。</span>'
+      : (firstSmall ? '差值最优，但 count&lt;50，样本过小，不能当结论。'
+        : (isReliableBest ? 'count≥50 的记录里提升最大的一套。' : '同样为正向提升，幅度小于上方记录。'));
+    return '<a class="pick-row ' + (good ? 'neg' : 'pos') + (isReliableBest ? ' best' : '') + '" href="' + esc(BASE + d.id) + '" target="_blank" rel="noopener noreferrer">' +
+      '<div class="pick-flex"><div class="pick-main">' +
+      '<div class="pick-name">' + teamInline(d) + (isReliableBest ? '<span class="pick-flag">' + (i === 0 ? '提升最大' : '≥50 样本最优') + '</span>' : '') + badgeHTML(d) + '</div>' +
+      '<div class="pick-stats">差值 <span class="dl ' + (good ? 'dl-good' : 'dl-bad') + '">' + (good ? '' : '+') + r[5].toFixed(2) + '</span>' +
+      ' · 组合均名 <b>' + r[3].toFixed(2) + '</b>（基线 ' + r[7].toFixed(2) + '）' +
+      ' · count <b>' + r[4] + '</b>' + (small ? ' <span class="cf cf0">小样本</span>' : '') +
+      ' · 佩戴于 <span class="hero-tag">' + esc(r[2]) + '</span></div>' +
+      '<div class="pick-why">' + note + '</div>' + smeechLine(d) + '</div>' +
+      '<div class="itembox"><span class="lbl">另两件装备</span>' + items + '</div>' +
+      '</div></a>';
+  }).join('') : '<p class="pick-empty">当前门槛下没有记录。把 count 门槛调低试试。</p>';
+  const foot = hidden ? '<p class="hidden-note">另有 <b>' + hidden + '</b> 条记录被当前 count 门槛隐藏。</p>' : '';
+  pickBox.innerHTML = head + body + foot;
+  embCount.textContent = kept.length + ' / ' + all.length + ' 条';
+}
+
+function renderTrait(name) {
+  const s = TRAITROWS.find(x => x.name === name);
+  if (!s) { pickBox.innerHTML = '<p class="pick-empty">没有匹配到阵容。</p>'; embCount.textContent = ''; return; }
+  const list = s.teams.map(([id, lv]) => ({ d: byId[id], lv })).filter(o => o.d)
+    .sort((a, b) => a.d.rank - b.d.rank);
+  embCount.textContent = '';
+  if (!list.length) { pickBox.innerHTML = '<p class="pick-empty">没有匹配到阵容。</p>'; return; }
+  const head = '<p class="pick-head">门票羁绊 <b>' + esc(name) + '</b> → @@PATCH@@ 的 conditions 里命中 <b>' + list.length +
+    '</b> 套阵，按站点榜单名次排序（层数为源字段 traitLevelText 原样）：</p>';
+  pickBox.innerHTML = head + list.map((o, i) => {
+    const d = o.d;
+    const why = i === 0
+      ? (list.length > 1 ? '同羁绊条件下站点名次最高的一套，优先看它。' : '该羁绊在此门槛下只覆盖这一套阵。')
+      : '同羁绊条件下的次选（站点名次 #' + d.rank + '）；除非前一套被抢或牌型更顺，否则不优先。';
+    return '<a class="pick-row' + (i === 0 ? ' best' : '') + '" href="' + esc(BASE + d.id) + '" target="_blank" rel="noopener noreferrer">' +
+      '<div class="pick-main">' +
+      '<div class="pick-name">' + teamInline(d) + (i === 0 ? '<span class="pick-flag">榜单首选</span>' : '') + badgeHTML(d) + '</div>' +
+      '<div class="pick-stats">均名 <b>' + Number(d.pl).toFixed(2) + '</b> · 前四 ' + fmtNum(d.top4, 1) + '% · 登顶 ' + fmtNum(d.wn, 1) +
+      '% · 出场 ' + fmtRate(d.pr) + ' · 该阵 <b>' + esc(name) + ' ' + esc(o.lv) + ' 层</b></div>' +
+      '<div class="pick-why">' + why + '</div>' + smeechLine(d) +
+      '</div></a>';
+  }).join('');
+}
+
+function renderPick() {
+  if (!activeChip) {
+    pickBox.innerHTML = '<p class="pick-empty">点上面任意一个纹章图标或门票羁绊查看结论。</p>';
+    embCount.textContent = '';
+    return;
+  }
+  if (activeChip.kind === 'emblem') renderEmblem(activeChip.id);
+  else renderTrait(activeChip.name);
+}
+
+const embIds = Object.keys(EMBNAME).sort((a, b) => {
+  if (a === '33076') return 1;
+  if (b === '33076') return -1;
+  return EMBROWS.filter(r => r[0] === b).length - EMBROWS.filter(r => r[0] === a).length;
+});
+document.getElementById('row-emblem').innerHTML = embIds.map(id =>
+  '<button class="iconchip" data-emb="' + id + '" title="' + esc(EMBNAME[id] || id) + '">' +
+  '<img src="' + IMG(id) + '" alt="" width="30" height="30" onerror="this.closest(\'.iconchip\').classList.add(\'noimg\');this.remove()">' +
+  '<span>' + esc(EMBNAME[id] || id) + '</span></button>').join('');
+
+document.getElementById('row-trait').innerHTML = TRAITROWS
+  .map(s => '<button class="textchip" data-trait="' + esc(s.name) + '">' + esc(s.name) + '</button>').join('');
+
+function clearChips() { document.querySelectorAll('#pick .iconchip, #pick .textchip').forEach(b => b.classList.remove('on')); }
+
+document.querySelectorAll('#pick .iconchip').forEach(btn => btn.addEventListener('click', () => {
+  const id = btn.dataset.emb, wasOn = btn.classList.contains('on');
+  clearChips();
+  if (wasOn) { activeChip = null; } else { btn.classList.add('on'); activeChip = { kind: 'emblem', id }; }
+  renderPick();
+}));
+document.querySelectorAll('#pick .textchip').forEach(btn => btn.addEventListener('click', () => {
+  const nm = btn.dataset.trait, wasOn = btn.classList.contains('on');
+  clearChips();
+  if (wasOn) { activeChip = null; } else { btn.classList.add('on'); activeChip = { kind: 'trait', name: nm }; }
+  renderPick();
+}));
+document.querySelectorAll('#pick .chip.sm').forEach(btn => btn.addEventListener('click', () => {
+  document.querySelectorAll('#pick .chip.sm').forEach(b => b.classList.remove('on'));
+  btn.classList.add('on');
+  minCount = parseFloat(btn.dataset.min);
+  renderPick();
+}));
+
+// ---- 史密奇阵容 ----
+document.getElementById('smeech-teams').innerHTML = (function () {
+  const list = SMEECH_TEAMS.map(id => byId[id]).filter(Boolean).sort((a, b) => a.rank - b.rank);
+  return '出现在 <b>' + list.length + '</b> 套榜单阵容：' + list.map(d =>
+    '<a href="' + esc(BASE + d.id) + '" target="_blank" rel="noopener noreferrer">#' + d.rank + ' ' + esc(d.name) + '（' + d.tier + '）</a>'
+  ).join(' · ') + '。';
+})();
+
+// ---- 解锁分组 ----
+(function () {
+  const prices = [...new Set(UNLOCK.map(u => u.price))].sort((a, b) => a - b);
+  document.getElementById('unlock-groups').innerHTML = prices.map(p => {
+    const items = UNLOCK.filter(u => u.price === p);
+    return '<div class="ugroup"><div class="uglabel">' + p + ' 费 <span class="cnt">' + items.length + ' 个</span></div><div class="ugrid">' +
+      items.map(u =>
+        '<div class="ucard' + (u.id === SMEECH_RULE.heroId ? ' smeech' : '') + '">' +
+        '<div class="uc-head"><span class="uc-name">' + esc(u.name) + '</span><span class="ucost">' + u.price + ' 费</span><span class="uc-id">chessId ' + u.id + '</span></div>' +
+        '<p class="udesc">' + esc(u.desc) + '</p>' +
+        (u.id === SMEECH_RULE.heroId
+          ? '<div class="urule">结构化规则：9 级 + 至少 9 个非专属羁绊 + 纳什男爵(919981)人口 2（desktop-shell.json）。</div>'
+          : '') +
+        '<span class="usrc">游戏基础数据原文 · datatft / Riot Games</span>' +
+        '</div>'
+      ).join('') + '</div></div>';
+  }).join('');
+})();
+
+// ---- 节奏线分组 ----
+(function () {
+  const order = ['速升8级', '4/5级追三星', '6级追三星', '7/8级追三星', '6/7级追三星'];
+  const groups = order.map(tag => ({ tag, list: DATA.filter(d => d.line === tag).sort((a, b) => a.rank - b.rank) }))
+    .filter(g => g.list.length);
+  document.getElementById('lines-grid').innerHTML = groups.map(g => {
+    const best = g.list[0];
+    const bestLabel = best.anomaly ? ('站点名次最高 #' + best.rank + '（数据异常）') : ('最优 #' + best.rank);
+    return '<div class="card"><h4>' + esc(g.tag) + ' <span class="line-tag">' + g.list.length + ' 套 · ' + bestLabel + '</span></h4>' +
+      '<p>组内按站点名次：</p><div class="map">' +
+      g.list.map(d => '<a href="' + esc(BASE + d.id) + '" target="_blank" rel="noopener noreferrer"><span class="rk">#' + d.rank + '</span>' + esc(d.name) + '（' + d.tier + '）</a> ' + badgeHTML(d) + '<br>').join('') +
+      '</div></div>';
+  }).join('');
+})();
+
+render();
+</script>
+</body>
+</html>

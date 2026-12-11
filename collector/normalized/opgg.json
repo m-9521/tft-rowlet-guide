@@ -1,0 +1,4993 @@
+[
+ {
+  "source": "opgg",
+  "source_comp_id": "c24e8c1a24b4d60060ebe6b568c87c3a",
+  "source_comp_name": "Juggernaut Ashe",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 16562,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.14,
+   "top4_rate": 58.65,
+   "win_rate": 9.65,
+   "pick_rate": 1.844
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Ashe19",
+    "name": "Ashe",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Infinity Edge",
+     "Last Whisper",
+     "Deathblade"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Annie19",
+    "name": "Annie",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Crownguard",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Lulu19",
+    "name": "Lulu",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Spear of Shojin",
+     "Archangel's Staff",
+     "Blue Buff"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Taric19",
+    "name": "Taric",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Sunfire Cape",
+     "Warmog's Armor",
+     "Gargoyle Stoneplate"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Zac19",
+    "name": "Zac",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Syndra19",
+    "name": "Syndra",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Ziggs19",
+    "name": "Ziggs",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Yorick19",
+    "name": "Yorick",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Arcanist",
+    "count": 2
+   },
+   {
+    "name": "Choreographer",
+    "count": 2
+   },
+   {
+    "name": "Hyperpop",
+    "count": 2
+   },
+   {
+    "name": "Juggernaut",
+    "count": 4
+   },
+   {
+    "name": "Beach Pop",
+    "count": 4
+   },
+   {
+    "name": "Swiftstriker",
+    "count": 2
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "6c1e36df25bbe645af06b1c4532b4e13",
+  "source_comp_name": "Classical Jhin",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 96581,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.24,
+   "top4_rate": 54.64,
+   "win_rate": 15.04,
+   "pick_rate": 10.753
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Jhin19",
+    "name": "Jhin",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Infinity Edge",
+     "Last Whisper",
+     "Deathblade"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Thresh19",
+    "name": "Thresh",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Spirit Visage",
+     "Crownguard"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Vladimir19",
+    "name": "Vladimir",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Morellonomicon",
+     "Blue Buff",
+     "Adaptive Helm"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Mel19",
+    "name": "Mel",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Morellonomicon",
+     "Void Staff",
+     "Spear of Shojin"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Galio19",
+    "name": "Galio",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_KSante19",
+    "name": "K'Sante",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Nasus19",
+    "name": "Nasus",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Lucian19",
+    "name": "Lucian",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Smeech19",
+    "name": "Smeech",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Hitmaker Emblem"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "name": "Arcanist",
+    "count": 2
+   },
+   {
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "name": "Encore",
+    "count": 2
+   },
+   {
+    "name": "Frontman",
+    "count": 2
+   },
+   {
+    "name": "Heartsteel",
+    "count": 1
+   },
+   {
+    "name": "Hitmaker",
+    "count": 2
+   },
+   {
+    "name": "Jazz",
+    "count": 3
+   },
+   {
+    "name": "R&amp;B",
+    "count": 1
+   },
+   {
+    "name": "Classical",
+    "count": 4
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "b1277196eb5690319ce209148e894b11",
+  "source_comp_name": "Swiftstriker Kayle",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 49079,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.25,
+   "top4_rate": 55.92,
+   "win_rate": 9.49,
+   "pick_rate": 5.464
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Kayle19",
+    "name": "Kayle",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Jeweled Gauntlet",
+     "Guinsoo's Rageblade",
+     "Striker's Flail"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Yorick19",
+    "name": "Yorick",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Spirit Visage",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Mel19",
+    "name": "Mel",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Void Staff",
+     "Spear of Shojin",
+     "Morellonomicon"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Locke19",
+    "name": "Locke",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Thief's Gloves",
+     "Edge of Night",
+     "Jeweled Gauntlet"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Galio19",
+    "name": "Galio",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Bard19",
+    "name": "Bard",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Swain19",
+    "name": "Swain",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Olaf19",
+    "name": "Olaf",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Smeech19",
+    "name": "Smeech",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Arcanist",
+    "count": 2
+   },
+   {
+    "name": "Rock",
+    "count": 3
+   },
+   {
+    "name": "Frontman",
+    "count": 2
+   },
+   {
+    "name": "Jazz",
+    "count": 3
+   },
+   {
+    "name": "Juggernaut",
+    "count": 2
+   },
+   {
+    "name": "Pentakill",
+    "count": 3
+   },
+   {
+    "name": "R&amp;B",
+    "count": 1
+   },
+   {
+    "name": "Swiftstriker",
+    "count": 3
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "8d121934a09360c95373c810f3a0a663",
+  "source_comp_name": "Hyperpop Ziggs",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 42191,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.31,
+   "top4_rate": 52.69,
+   "win_rate": 18.68,
+   "pick_rate": 4.697
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Ziggs19",
+    "name": "Ziggs",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Jeweled Gauntlet",
+     "Striker's Flail"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Kobuko19",
+    "name": "Kobuko",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Spirit Visage",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Seraphine19_Indie",
+    "name": "Seraphine",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Void Staff",
+     "Spear of Shojin",
+     "Morellonomicon"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Teemo19",
+    "name": "Teemo",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Jeweled Gauntlet",
+     "Spear of Shojin",
+     "Striker's Flail"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Lulu19",
+    "name": "Lulu",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Tristana19",
+    "name": "Tristana",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Garen19",
+    "name": "Garen",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Swain19",
+    "name": "Swain",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Arcanist",
+    "count": 2
+   },
+   {
+    "name": "Choreographer",
+    "count": 2
+   },
+   {
+    "name": "Frontman",
+    "count": 2
+   },
+   {
+    "name": "Synthwave",
+    "count": 1
+   },
+   {
+    "name": "Hyperpop",
+    "count": 5
+   },
+   {
+    "name": "Indie",
+    "count": 1
+   },
+   {
+    "name": "Hype Man",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "b5b937b4790ea707493a42a612d7f09a",
+  "source_comp_name": "Slayer Viego",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 15579,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.33,
+   "top4_rate": 52.64,
+   "win_rate": 11.8,
+   "pick_rate": 1.735
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Viego19",
+    "name": "Viego",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Infinity Edge",
+     "Hand Of Justice",
+     "Edge of Night"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Briar19",
+    "name": "Briar",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Titan's Resolve",
+     "Sterak's Gage",
+     "Bloodthirster"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Amumu19",
+    "name": "Amumu",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Crownguard",
+     "Spirit Visage"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Yasuo19",
+    "name": "Yasuo",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Hand Of Justice",
+     "Bloodthirster",
+     "Sterak's Gage"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Yone19",
+    "name": "Yone",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Camille19",
+    "name": "Camille",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Kayn19",
+    "name": "Kayn",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Emo",
+    "count": 1
+   },
+   {
+    "name": "Heartsteel",
+    "count": 2
+   },
+   {
+    "name": "Slayer",
+    "count": 6
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "de78d5b5bc7bbd010fdfec4a11a9f7c5",
+  "source_comp_name": "Juggernaut Vayne",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 81082,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.37,
+   "top4_rate": 53.83,
+   "win_rate": 9.25,
+   "pick_rate": 9.027
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Vayne19",
+    "name": "Vayne",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Kraken's Fury",
+     "Last Whisper"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Graves19",
+    "name": "Graves",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Sterak's Gage",
+     "Hand Of Justice",
+     "Striker's Flail"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Zac19",
+    "name": "Zac",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Spirit Visage",
+     "Crownguard"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Pyke19",
+    "name": "Pyke",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Edge of Night",
+     "Hand Of Justice",
+     "Thief's Gloves"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_TwistedFate19",
+    "name": "Twisted Fate",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Yorick19",
+    "name": "Yorick",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Gnar19",
+    "name": "Gnar",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Olaf19",
+    "name": "Olaf",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Taric19",
+    "name": "Taric",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Rock",
+    "count": 3
+   },
+   {
+    "name": "Juggernaut",
+    "count": 4
+   },
+   {
+    "name": "Beach Pop",
+    "count": 3
+   },
+   {
+    "name": "Pentakill",
+    "count": 3
+   },
+   {
+    "name": "Renegade",
+    "count": 2
+   },
+   {
+    "name": "Trickshot",
+    "count": 3
+   },
+   {
+    "name": "Tango",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "ac2db870f8153ccee2c1a33328eb8a32",
+  "source_comp_name": "Arcanist Bard",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 3502,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.38,
+   "top4_rate": 52.37,
+   "win_rate": 11.62,
+   "pick_rate": 0.39
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Bard19",
+    "name": "Bard",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Jeweled Gauntlet",
+     "Spear of Shojin",
+     "Striker's Flail"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Amumu19",
+    "name": "Amumu",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Spirit Visage",
+     "Crownguard"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Mel19",
+    "name": "Mel",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Void Staff",
+     "Morellonomicon",
+     "Spear of Shojin"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Swain19",
+    "name": "Swain",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Thief's Gloves",
+     "Spirit Visage"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Galio19",
+    "name": "Galio",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_KSante19",
+    "name": "K'Sante",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Jax19",
+    "name": "Jax",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Emo",
+    "count": 1
+   },
+   {
+    "name": "Arcanist",
+    "count": 2
+   },
+   {
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "name": "Frontman",
+    "count": 2
+   },
+   {
+    "name": "Heartsteel",
+    "count": 1
+   },
+   {
+    "name": "Jazz",
+    "count": 2
+   },
+   {
+    "name": "R&amp;B",
+    "count": 1
+   },
+   {
+    "name": "Swiftstriker",
+    "count": 2
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "4852cfb894cbd33aa7a0de965c9e15fd",
+  "source_comp_name": "Renegade Qiyana",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 31305,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.4,
+   "top4_rate": 52.35,
+   "win_rate": 11.72,
+   "pick_rate": 3.485
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Qiyana19",
+    "name": "Qiyana",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Hand Of Justice",
+     "Edge of Night",
+     "Deathblade"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Gragas19",
+    "name": "Gragas",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Evenshroud",
+     "Spirit Visage"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Evelynn19",
+    "name": "Evelynn",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Rabadon's Deathcap",
+     "Jeweled Gauntlet",
+     "Hand Of Justice"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Graves19",
+    "name": "Graves",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Hand Of Justice",
+     "Sterak's Gage",
+     "Last Whisper"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Ekko19",
+    "name": "Ekko",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_KSante19",
+    "name": "K'Sante",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Kennen19",
+    "name": "Kennen",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "name": "Heartsteel",
+    "count": 1
+   },
+   {
+    "name": "Juggernaut",
+    "count": 2
+   },
+   {
+    "name": "K/DA",
+    "count": 5
+   },
+   {
+    "name": "Renegade",
+    "count": 3
+   },
+   {
+    "name": "True Damage",
+    "count": 3
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "414a4880cd13089247dd214ccedafd71",
+  "source_comp_name": "Jazz Jinx",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 30256,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.43,
+   "top4_rate": 51.86,
+   "win_rate": 9.23,
+   "pick_rate": 3.369
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Jinx19",
+    "name": "Jinx",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Infinity Edge",
+     "Last Whisper"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Shyvana19",
+    "name": "Shyvana",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Spirit Visage",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Mel19",
+    "name": "Mel",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Morellonomicon",
+     "Void Staff",
+     "Spear of Shojin"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Yuumi19",
+    "name": "Yuumi",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Jeweled Gauntlet",
+     "Spear of Shojin",
+     "Blue Buff"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Smeech19",
+    "name": "Smeech",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Galio19",
+    "name": "Galio",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Braum19",
+    "name": "Braum",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Lucian19",
+    "name": "Lucian",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Annie19",
+    "name": "Annie",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Arcanist",
+    "count": 2
+   },
+   {
+    "name": "Encore",
+    "count": 2
+   },
+   {
+    "name": "Frontman",
+    "count": 2
+   },
+   {
+    "name": "Hitmaker",
+    "count": 2
+   },
+   {
+    "name": "Illbeats",
+    "count": 2
+   },
+   {
+    "name": "Ionic Spark",
+    "count": 3
+   },
+   {
+    "name": "Jazz",
+    "count": 3
+   },
+   {
+    "name": "Juggernaut",
+    "count": 2
+   },
+   {
+    "name": "R&amp;B",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "caa0d016b68741b15d92b77c88430ec7",
+  "source_comp_name": "Pentakill Kayle",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 23044,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.43,
+   "top4_rate": 50.67,
+   "win_rate": 10.96,
+   "pick_rate": 2.566
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Kayle19",
+    "name": "Kayle",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Jeweled Gauntlet",
+     "Void Staff"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Yorick19",
+    "name": "Yorick",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Spirit Visage",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Mordekaiser19",
+    "name": "Mordekaiser",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Edge of Night",
+     "Bloodthirster"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Locke19",
+    "name": "Locke",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Hand Of Justice",
+     "Jeweled Gauntlet"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Viego19",
+    "name": "Viego",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Swain19",
+    "name": "Swain",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Karthus19",
+    "name": "Karthus",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Gnar19",
+    "name": "Gnar",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Olaf19",
+    "name": "Olaf",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Arcanist",
+    "count": 2
+   },
+   {
+    "name": "Rock",
+    "count": 3
+   },
+   {
+    "name": "Juggernaut",
+    "count": 2
+   },
+   {
+    "name": "Pentakill",
+    "count": 7
+   },
+   {
+    "name": "Swiftstriker",
+    "count": 2
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "4a67b55fa08c4f3dadf8007cde02eb16",
+  "source_comp_name": "Arcanist Aurora",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 30605,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.44,
+   "top4_rate": 52.54,
+   "win_rate": 11.37,
+   "pick_rate": 3.407
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Aurora19",
+    "name": "Aurora",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Jeweled Gauntlet",
+     "Spear of Shojin",
+     "Striker's Flail"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Alistar19",
+    "name": "Alistar",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Protector's Vow",
+     "Gargoyle Stoneplate",
+     "Spirit Visage"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Locke19",
+    "name": "Locke",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Jeweled Gauntlet",
+     "Edge of Night",
+     "Thief's Gloves"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Mel19",
+    "name": "Mel",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Void Staff",
+     "Morellonomicon",
+     "Red Buff"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Pyke19",
+    "name": "Pyke",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Galio19",
+    "name": "Galio",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Bard19",
+    "name": "Bard",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Swain19",
+    "name": "Swain",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Country",
+    "count": 1
+   },
+   {
+    "name": "Arcanist",
+    "count": 2
+   },
+   {
+    "name": "Rock",
+    "count": 3
+   },
+   {
+    "name": "Frontman",
+    "count": 2
+   },
+   {
+    "name": "Jazz",
+    "count": 2
+   },
+   {
+    "name": "Renegade",
+    "count": 2
+   },
+   {
+    "name": "R&amp;B",
+    "count": 1
+   },
+   {
+    "name": "Swiftstriker",
+    "count": 2
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "c387c44930c6586cd02366c296a9a43c",
+  "source_comp_name": "Bodyguard Jax",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 32916,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.44,
+   "top4_rate": 50.23,
+   "win_rate": 16.55,
+   "pick_rate": 3.665
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Jax19",
+    "name": "Jax",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Titan's Resolve",
+     "Spear of Shojin",
+     "Bloodthirster"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Seraphine19_Indie",
+    "name": "Seraphine",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Morellonomicon",
+     "Void Staff",
+     "Spear of Shojin"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Nasus19",
+    "name": "Nasus",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Warmog's Armor",
+     "Spirit Visage",
+     "Gargoyle Stoneplate"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Kennen19",
+    "name": "Kennen",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Lillia19",
+    "name": "Lillia",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Leona19",
+    "name": "Leona",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_KSante19",
+    "name": "K'Sante",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Vi19",
+    "name": "Vi",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Bodyguard",
+    "count": 6
+   },
+   {
+    "name": "EDM",
+    "count": 2
+   },
+   {
+    "name": "Heartsteel",
+    "count": 1
+   },
+   {
+    "name": "K/DA",
+    "count": 3
+   },
+   {
+    "name": "Indie",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "1d68772c646265a111546b4f1b5f0b17",
+  "source_comp_name": "Choreographer Ahri",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 76242,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.45,
+   "top4_rate": 51.39,
+   "win_rate": 11.22,
+   "pick_rate": 8.489
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_19_Ahri",
+    "name": "Ahri",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Jeweled Gauntlet",
+     "Spear of Shojin",
+     "Striker's Flail"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Garen19",
+    "name": "Garen",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Sterak's Gage",
+     "Gargoyle Stoneplate",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Alune19",
+    "name": "Alune",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Morellonomicon",
+     "Void Staff",
+     "Spear of Shojin"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Leona19",
+    "name": "Leona",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Warmog's Armor",
+     "Spirit Visage"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Yone19",
+    "name": "Yone",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Malzahar19",
+    "name": "Malzahar",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Viego19",
+    "name": "Viego",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_KSante19",
+    "name": "K'Sante",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "name": "Choreographer",
+    "count": 3
+   },
+   {
+    "name": "Synthwave",
+    "count": 1
+   },
+   {
+    "name": "Heartsteel",
+    "count": 3
+   },
+   {
+    "name": "K/DA",
+    "count": 3
+   },
+   {
+    "name": "Composer",
+    "count": 1
+   },
+   {
+    "name": "Manager",
+    "count": 2
+   },
+   {
+    "name": "Slayer",
+    "count": 2
+   },
+   {
+    "name": "Prodigy",
+    "count": 2
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "919aa1704ff1b1a4e5f057039815c0b0",
+  "source_comp_name": "Juggernaut Draven",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 3757,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.46,
+   "top4_rate": 49.91,
+   "win_rate": 13.02,
+   "pick_rate": 0.418
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Draven19",
+    "name": "Draven",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Infinity Edge",
+     "Spear of Shojin",
+     "Striker's Flail"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Kaisa19",
+    "name": "Kai'Sa",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Kraken's Fury",
+     "Last Whisper"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Braum19",
+    "name": "Braum",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Spirit Visage",
+     "Crownguard"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Yorick19",
+    "name": "Yorick",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Spirit Visage",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Gragas19",
+    "name": "Gragas",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Gnar19",
+    "name": "Gnar",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Olaf19",
+    "name": "Olaf",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Illbeats",
+    "count": 2
+   },
+   {
+    "name": "Juggernaut",
+    "count": 4
+   },
+   {
+    "name": "K/DA",
+    "count": 5
+   },
+   {
+    "name": "Pentakill",
+    "count": 3
+   },
+   {
+    "name": "Trickshot",
+    "count": 3
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "a737b4ad91fd3ecb04e3d5117ac81c98",
+  "source_comp_name": "Prodigy Malzahar",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 13179,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.46,
+   "top4_rate": 49.99,
+   "win_rate": 11.94,
+   "pick_rate": 1.467
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Malzahar19",
+    "name": "Malzahar",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Jeweled Gauntlet",
+     "Striker's Flail",
+     "Rabadon's Deathcap"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Amumu19",
+    "name": "Amumu",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Spirit Visage"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Alune19",
+    "name": "Alune",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Morellonomicon",
+     "Void Staff",
+     "Spear of Shojin"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Ekko19",
+    "name": "Ekko",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Spirit Visage",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Braum19",
+    "name": "Braum",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Lux19",
+    "name": "Lux",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Neeko19",
+    "name": "Neeko",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Emo",
+    "count": 1
+   },
+   {
+    "name": "Heartsteel",
+    "count": 1
+   },
+   {
+    "name": "Juggernaut",
+    "count": 2
+   },
+   {
+    "name": "Composer",
+    "count": 1
+   },
+   {
+    "name": "Prodigy",
+    "count": 5
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "b04f58e5cc4cf2ab45a96619e8348427",
+  "source_comp_name": "Ionic Spark Jinx",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 26526,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.52,
+   "top4_rate": 47.88,
+   "win_rate": 12.57,
+   "pick_rate": 2.953
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Jinx19",
+    "name": "Jinx",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Infinity Edge",
+     "Last Whisper"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Shyvana19",
+    "name": "Shyvana",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Spirit Visage",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Gwen19",
+    "name": "Gwen",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Jeweled Gauntlet",
+     "Hand Of Justice",
+     "Rabadon's Deathcap"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_MissFortune19",
+    "name": "Miss Fortune",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Leona19",
+    "name": "Leona",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Tibbers19",
+    "name": "Tibbers",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Annie19",
+    "name": "Annie",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Aurora19",
+    "name": "Aurora",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Elise19",
+    "name": "Elise",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "name": "Frontman",
+    "count": 2
+   },
+   {
+    "name": "Melodic Heart",
+    "count": 1
+   },
+   {
+    "name": "Hitmaker",
+    "count": 2
+   },
+   {
+    "name": "Ionic Spark",
+    "count": 7
+   },
+   {
+    "name": "8-Bit",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "f690629e48181a7e1026789af3fa2755",
+  "source_comp_name": "Beach Pop Graves/Taliyah",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 16452,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.55,
+   "top4_rate": 49.78,
+   "win_rate": 9.51,
+   "pick_rate": 1.832
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Graves19",
+    "name": "Graves",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Sterak's Gage",
+     "Hand Of Justice",
+     "Edge of Night"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Taliyah19",
+    "name": "Taliyah",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Jeweled Gauntlet",
+     "Spear of Shojin",
+     "Rabadon's Deathcap"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Zac19",
+    "name": "Zac",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Warmog's Armor",
+     "Spirit Visage"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Yuumi19",
+    "name": "Yuumi",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Beach Pop Emblem",
+     "Void Staff",
+     "Morellonomicon"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Pyke19",
+    "name": "Pyke",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Renekton19",
+    "name": "Renekton",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Illaoi19",
+    "name": "Illaoi",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Zoe19",
+    "name": "Zoe",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Taric19",
+    "name": "Taric",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Encore",
+    "count": 2
+   },
+   {
+    "name": "Frontman",
+    "count": 2
+   },
+   {
+    "name": "Illbeats",
+    "count": 2
+   },
+   {
+    "name": "Juggernaut",
+    "count": 2
+   },
+   {
+    "name": "Beach Pop",
+    "count": 7
+   },
+   {
+    "name": "Renegade",
+    "count": 2
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "59d6d75bbfd40dfccc7d90f334cc2293",
+  "source_comp_name": "K/DA Seraphine",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 37008,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.62,
+   "top4_rate": 47.49,
+   "win_rate": 16.26,
+   "pick_rate": 4.12
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Seraphine19_Indie",
+    "name": "Seraphine",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Void Staff",
+     "Morellonomicon",
+     "K/DA Emblem"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Neeko19",
+    "name": "Neeko",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Jeweled Gauntlet",
+     "Spear of Shojin",
+     "Striker's Flail"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Gragas19",
+    "name": "Gragas",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Warmog's Armor",
+     "Spirit Visage"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Evelynn19",
+    "name": "Evelynn",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Jeweled Gauntlet",
+     "Spear of Shojin",
+     "Hand Of Justice"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Lillia19",
+    "name": "Lillia",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_AkaliKDA19",
+    "name": "Akali",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Leona19",
+    "name": "Leona",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Ekko19",
+    "name": "Ekko",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "name": "Juggernaut",
+    "count": 2
+   },
+   {
+    "name": "K/DA",
+    "count": 15
+   },
+   {
+    "name": "Prodigy",
+    "count": 2
+   },
+   {
+    "name": "Indie",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "027d1e525e5459666bbec1fcb7659ee8",
+  "source_comp_name": "Gu Feng Xayah",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 22551,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.67,
+   "top4_rate": 44.94,
+   "win_rate": 14.95,
+   "pick_rate": 2.511
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Xayah19",
+    "name": "Xayah",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Infinity Edge",
+     "Spear of Shojin",
+     "Last Whisper"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Wukong19",
+    "name": "Wukong",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Spirit Visage",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Janna19",
+    "name": "Janna",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Morellonomicon",
+     "Spear of Shojin",
+     "Blue Buff"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_LeeSin19",
+    "name": "Lee Sin",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Bloodthirster",
+     "Sterak's Gage",
+     "Edge of Night"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_DrMundo19",
+    "name": "Dr. Mundo",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_MissFortune19",
+    "name": "Miss Fortune",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Leona19",
+    "name": "Leona",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Alune19",
+    "name": "Alune",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_KSante19",
+    "name": "K'Sante",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "name": "Record Mogul",
+    "count": 1
+   },
+   {
+    "name": "Heartsteel",
+    "count": 2
+   },
+   {
+    "name": "Gu Feng",
+    "count": 4
+   },
+   {
+    "name": "Hitmaker",
+    "count": 2
+   },
+   {
+    "name": "Windblessed",
+    "count": 1
+   },
+   {
+    "name": "Manager",
+    "count": 3
+   },
+   {
+    "name": "8-Bit",
+    "count": 1
+   },
+   {
+    "name": "Prodigy",
+    "count": 2
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "96e10abbc223612c79aa7a33cd83ad66",
+  "source_comp_name": "Illbeats Draven",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 11445,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.69,
+   "top4_rate": 46.33,
+   "win_rate": 13.79,
+   "pick_rate": 1.274
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Draven19",
+    "name": "Draven",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Infinity Edge",
+     "Spear of Shojin",
+     "Blue Buff"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Kaisa19",
+    "name": "Kai'Sa",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Last Whisper",
+     "Kraken's Fury"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Braum19",
+    "name": "Braum",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Spirit Visage",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Vayne19",
+    "name": "Vayne",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Illaoi19",
+    "name": "Illaoi",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Swain19",
+    "name": "Swain",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Olaf19",
+    "name": "Olaf",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Rock",
+    "count": 3
+   },
+   {
+    "name": "Frontman",
+    "count": 2
+   },
+   {
+    "name": "Illbeats",
+    "count": 3
+   },
+   {
+    "name": "Juggernaut",
+    "count": 2
+   },
+   {
+    "name": "K/DA",
+    "count": 3
+   },
+   {
+    "name": "Trickshot",
+    "count": 3
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "f90eca24a7a8ae53fda71cdecba619b7",
+  "source_comp_name": "Trickshot Draven",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 2871,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.72,
+   "top4_rate": 45.38,
+   "win_rate": 11.56,
+   "pick_rate": 0.32
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Draven19",
+    "name": "Draven",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Infinity Edge",
+     "Last Whisper",
+     "Blue Buff"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Viego19",
+    "name": "Viego",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Infinity Edge",
+     "Edge of Night",
+     "Sterak's Gage"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Braum19",
+    "name": "Braum",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Crownguard",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Kaisa19",
+    "name": "Kai'Sa",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Red Buff",
+     "Last Whisper"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Yone19",
+    "name": "Yone",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Yorick19",
+    "name": "Yorick",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Gnar19",
+    "name": "Gnar",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Heartsteel",
+    "count": 1
+   },
+   {
+    "name": "Illbeats",
+    "count": 2
+   },
+   {
+    "name": "Juggernaut",
+    "count": 2
+   },
+   {
+    "name": "Slayer",
+    "count": 2
+   },
+   {
+    "name": "Pentakill",
+    "count": 3
+   },
+   {
+    "name": "Trickshot",
+    "count": 3
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "1b664ce3b420653083dfb1f172bb0ccf",
+  "source_comp_name": "Juggernaut Yuumi",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 1540,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.73,
+   "top4_rate": 46.17,
+   "win_rate": 9.55,
+   "pick_rate": 0.171
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Yuumi19",
+    "name": "Yuumi",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Archangel's Staff",
+     "Jeweled Gauntlet",
+     "Hextech Gunblade"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Zac19",
+    "name": "Zac",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Warmog's Armor",
+     "Spirit Visage"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Taliyah19",
+    "name": "Taliyah",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Void Staff",
+     "Spear of Shojin",
+     "Morellonomicon"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Yorick19",
+    "name": "Yorick",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Warmog's Armor",
+     "Thief's Gloves"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Braum19",
+    "name": "Braum",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Annie19",
+    "name": "Annie",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Taric19",
+    "name": "Taric",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Vi19",
+    "name": "Vi",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Mel19",
+    "name": "Mel",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Arcanist",
+    "count": 2
+   },
+   {
+    "name": "Encore",
+    "count": 2
+   },
+   {
+    "name": "Illbeats",
+    "count": 2
+   },
+   {
+    "name": "Juggernaut",
+    "count": 6
+   },
+   {
+    "name": "Beach Pop",
+    "count": 3
+   },
+   {
+    "name": "R&amp;B",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "63e57b432816076e5c2bba33e9ee0ddb",
+  "source_comp_name": "Juggernaut Graves/Kayle",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 2963,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.73,
+   "top4_rate": 46.37,
+   "win_rate": 7.83,
+   "pick_rate": 0.33
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Graves19",
+    "name": "Graves",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Swiftstriker Emblem",
+     "Hand Of Justice",
+     "Edge of Night"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Kayle19",
+    "name": "Kayle",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Red Buff",
+     "Jeweled Gauntlet"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Zac19",
+    "name": "Zac",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Spirit Visage",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Pyke19",
+    "name": "Pyke",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Edge of Night",
+     "Thief's Gloves",
+     "Hand Of Justice"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Locke19",
+    "name": "Locke",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Yorick19",
+    "name": "Yorick",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Olaf19",
+    "name": "Olaf",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Taric19",
+    "name": "Taric",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Rock",
+    "count": 3
+   },
+   {
+    "name": "Juggernaut",
+    "count": 4
+   },
+   {
+    "name": "Beach Pop",
+    "count": 3
+   },
+   {
+    "name": "Pentakill",
+    "count": 3
+   },
+   {
+    "name": "Renegade",
+    "count": 2
+   },
+   {
+    "name": "Swiftstriker",
+    "count": 3
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "12b145c77e5276779899a34ff9e5a46a",
+  "source_comp_name": "K/DA Draven/Kai'Sa",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 2713,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.75,
+   "top4_rate": 44.93,
+   "win_rate": 10.87,
+   "pick_rate": 0.302
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Draven19",
+    "name": "Draven",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Infinity Edge",
+     "Spear of Shojin",
+     "Blue Buff"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Kaisa19",
+    "name": "Kai'Sa",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Last Whisper",
+     "Kraken's Fury"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Braum19",
+    "name": "Braum",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Crownguard",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Leona19",
+    "name": "Leona",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Spirit Visage",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Gragas19",
+    "name": "Gragas",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Samira19",
+    "name": "Samira",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Lillia19",
+    "name": "Lillia",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "name": "Illbeats",
+    "count": 2
+   },
+   {
+    "name": "Juggernaut",
+    "count": 2
+   },
+   {
+    "name": "K/DA",
+    "count": 7
+   },
+   {
+    "name": "Trickshot",
+    "count": 3
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "c9133f18dcdbc568bfbe56a3b54f23ea",
+  "source_comp_name": "Juggernaut Karthus",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 2901,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.81,
+   "top4_rate": 44.43,
+   "win_rate": 7.27,
+   "pick_rate": 0.323
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Karthus19",
+    "name": "Karthus",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Jeweled Gauntlet",
+     "Spear of Shojin",
+     "Rabadon's Deathcap"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Seraphine19_Indie",
+    "name": "Seraphine",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Void Staff",
+     "Morellonomicon",
+     "Spear of Shojin"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Annie19",
+    "name": "Annie",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Warmog's Armor",
+     "Crownguard"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Gragas19",
+    "name": "Gragas",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Warmog's Armor",
+     "Spirit Visage"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Taric19",
+    "name": "Taric",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Yorick19",
+    "name": "Yorick",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Zac19",
+    "name": "Zac",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Olaf19",
+    "name": "Olaf",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Arcanist",
+    "count": 2
+   },
+   {
+    "name": "Juggernaut",
+    "count": 6
+   },
+   {
+    "name": "K/DA",
+    "count": 3
+   },
+   {
+    "name": "Pentakill",
+    "count": 3
+   },
+   {
+    "name": "Indie",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "f188d3980e8d85e6295d2a02ddd524d3",
+  "source_comp_name": "Prodigy Malzahar",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 1724,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.81,
+   "top4_rate": 44.37,
+   "win_rate": 11.72,
+   "pick_rate": 0.192
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Malzahar19",
+    "name": "Malzahar",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Jeweled Gauntlet",
+     "Striker's Flail",
+     "Hextech Gunblade"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Amumu19",
+    "name": "Amumu",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Spirit Visage"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Alune19",
+    "name": "Alune",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Morellonomicon",
+     "Void Staff",
+     "Red Buff"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Ekko19",
+    "name": "Ekko",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Spirit Visage",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Lux19",
+    "name": "Lux",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Braum19",
+    "name": "Braum",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Neeko19",
+    "name": "Neeko",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Emo",
+    "count": 1
+   },
+   {
+    "name": "Heartsteel",
+    "count": 1
+   },
+   {
+    "name": "Juggernaut",
+    "count": 2
+   },
+   {
+    "name": "Composer",
+    "count": 1
+   },
+   {
+    "name": "Prodigy",
+    "count": 5
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "ad07e5c7e2df505badc363190d2493a3",
+  "source_comp_name": "Swiftstriker Zeri",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 38915,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.83,
+   "top4_rate": 41.98,
+   "win_rate": 15.84,
+   "pick_rate": 4.333
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Zeri19",
+    "name": "Zeri",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Spear of Shojin",
+     "Infinity Edge",
+     "Last Whisper"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_DrMundo19",
+    "name": "Dr. Mundo",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Warmog's Armor",
+     "Spirit Visage"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Nunu19",
+    "name": "Nunu & Willump",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Morellonomicon",
+     "Adaptive Helm",
+     "Ionic Spark"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Vi19",
+    "name": "Vi",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Bloodthirster",
+     "Sterak's Gage",
+     "Titan's Resolve"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Leona19",
+    "name": "Leona",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Galio19",
+    "name": "Galio",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Bard19",
+    "name": "Bard",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Jax19",
+    "name": "Jax",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Gragas19",
+    "name": "Gragas",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "name": "Record Mogul",
+    "count": 1
+   },
+   {
+    "name": "EDM",
+    "count": 2
+   },
+   {
+    "name": "Frontman",
+    "count": 2
+   },
+   {
+    "name": "Jazz",
+    "count": 2
+   },
+   {
+    "name": "Juggernaut",
+    "count": 2
+   },
+   {
+    "name": "K/DA",
+    "count": 3
+   },
+   {
+    "name": "Manager",
+    "count": 2
+   },
+   {
+    "name": "Disco",
+    "count": 1
+   },
+   {
+    "name": "Swiftstriker",
+    "count": 3
+   },
+   {
+    "name": "Goth",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "d93a5257c6dc762414b349baeae2f815",
+  "source_comp_name": "Jazz Zeri",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 2899,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.83,
+   "top4_rate": 42.19,
+   "win_rate": 13.59,
+   "pick_rate": 0.323
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Zeri19",
+    "name": "Zeri",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Spear of Shojin",
+     "Infinity Edge",
+     "Last Whisper"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Rell19",
+    "name": "Rell",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Warmog's Armor",
+     "Crownguard"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Vladimir19",
+    "name": "Vladimir",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Morellonomicon",
+     "Jeweled Gauntlet",
+     "Blue Buff"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Smeech19",
+    "name": "Smeech",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Bloodthirster",
+     "Sterak's Gage",
+     "Titan's Resolve"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Galio19",
+    "name": "Galio",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Bard19",
+    "name": "Bard",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Swain19",
+    "name": "Swain",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_KSante19",
+    "name": "K'Sante",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Nasus19",
+    "name": "Nasus",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Arcanist",
+    "count": 2
+   },
+   {
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "name": "Frontman",
+    "count": 2
+   },
+   {
+    "name": "Heartsteel",
+    "count": 1
+   },
+   {
+    "name": "Jazz",
+    "count": 3
+   },
+   {
+    "name": "Beat Master",
+    "count": 1
+   },
+   {
+    "name": "R&amp;B",
+    "count": 1
+   },
+   {
+    "name": "Swiftstriker",
+    "count": 2
+   },
+   {
+    "name": "Classical",
+    "count": 2
+   },
+   {
+    "name": "Goth",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "f50d961342179a49bea8783ef3421853",
+  "source_comp_name": "Renegade Graves",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 2024,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.87,
+   "top4_rate": 43.18,
+   "win_rate": 9.24,
+   "pick_rate": 0.225
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Graves19",
+    "name": "Graves",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Hand Of Justice",
+     "Sterak's Gage",
+     "Last Whisper"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Aurora19",
+    "name": "Aurora",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Spear of Shojin",
+     "Morellonomicon",
+     "Rabadon's Deathcap"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Zac19",
+    "name": "Zac",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Crownguard",
+     "Spirit Visage"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Pyke19",
+    "name": "Pyke",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Edge of Night",
+     "Hand Of Justice",
+     "Bloodthirster"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Yorick19",
+    "name": "Yorick",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Evelynn19",
+    "name": "Evelynn",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Taric19",
+    "name": "Taric",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Vi19",
+    "name": "Vi",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Samira19",
+    "name": "Samira",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Juggernaut",
+    "count": 4
+   },
+   {
+    "name": "Beach Pop",
+    "count": 3
+   },
+   {
+    "name": "Renegade",
+    "count": 5
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "ad574cf568f28ab4445c3dec73ed0ebe",
+  "source_comp_name": "Encore Ezreal",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 2450,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.88,
+   "top4_rate": 42.53,
+   "win_rate": 4.57,
+   "pick_rate": 0.273
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Ezreal19",
+    "name": "Ezreal",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Infinity Edge",
+     "Blue Buff",
+     "Striker's Flail"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Lucian19",
+    "name": "Lucian",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Last Whisper",
+     "Spear of Shojin",
+     "Red Buff"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Nasus19",
+    "name": "Nasus",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Crownguard",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_KSante19",
+    "name": "K'Sante",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Crownguard",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Yuumi19",
+    "name": "Yuumi",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Jhin19",
+    "name": "Jhin",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Galio19",
+    "name": "Galio",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Sett19",
+    "name": "Sett",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "name": "Encore",
+    "count": 4
+   },
+   {
+    "name": "Frontman",
+    "count": 2
+   },
+   {
+    "name": "Heartsteel",
+    "count": 3
+   },
+   {
+    "name": "Jazz",
+    "count": 2
+   },
+   {
+    "name": "Classical",
+    "count": 2
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "f32059dab456296879b636d6b4e65c11",
+  "source_comp_name": "True Damage Senna",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 8440,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.9,
+   "top4_rate": 41.45,
+   "win_rate": 10.4,
+   "pick_rate": 0.94
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Senna19",
+    "name": "Senna",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Spear of Shojin",
+     "Infinity Edge",
+     "Last Whisper"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Amumu19",
+    "name": "Amumu",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Crownguard",
+     "Spirit Visage"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Akali_TrueDamage19",
+    "name": "Akali",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Morellonomicon",
+     "Jeweled Gauntlet",
+     "Edge of Night"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Yasuo19",
+    "name": "Yasuo",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Sterak's Gage",
+     "Hand Of Justice",
+     "Bloodthirster"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Yone19",
+    "name": "Yone",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Ekko19",
+    "name": "Ekko",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Kennen19",
+    "name": "Kennen",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Xayah19",
+    "name": "Xayah",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Freestyle",
+    "count": 1
+   },
+   {
+    "name": "Emo",
+    "count": 1
+   },
+   {
+    "name": "Heartsteel",
+    "count": 1
+   },
+   {
+    "name": "Hitmaker",
+    "count": 2
+   },
+   {
+    "name": "Slayer",
+    "count": 2
+   },
+   {
+    "name": "True Damage",
+    "count": 5
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "1fc384a846adfbc1ac88954be19353e1",
+  "source_comp_name": "Arcanist Vayne",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 4514,
+  "ci": null,
+  "metrics": {
+   "avg_place": 4.94,
+   "top4_rate": 40.41,
+   "win_rate": 10.15,
+   "pick_rate": 0.503
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Vayne19",
+    "name": "Vayne",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Infinity Edge",
+     "Last Whisper"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Rell19",
+    "name": "Rell",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Spirit Visage",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Pyke19",
+    "name": "Pyke",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Edge of Night",
+     "Sterak's Gage",
+     "Thief's Gloves"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Vladimir19",
+    "name": "Vladimir",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Morellonomicon",
+     "Blue Buff",
+     "Spear of Shojin"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Smeech19",
+    "name": "Smeech",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Yone19",
+    "name": "Yone",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Galio19",
+    "name": "Galio",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Swain19",
+    "name": "Swain",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Samira19",
+    "name": "Samira",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Arcanist",
+    "count": 2
+   },
+   {
+    "name": "Rock",
+    "count": 3
+   },
+   {
+    "name": "Frontman",
+    "count": 2
+   },
+   {
+    "name": "Heartsteel",
+    "count": 1
+   },
+   {
+    "name": "Jazz",
+    "count": 2
+   },
+   {
+    "name": "Slayer",
+    "count": 2
+   },
+   {
+    "name": "Beat Master",
+    "count": 1
+   },
+   {
+    "name": "Renegade",
+    "count": 2
+   },
+   {
+    "name": "R&amp;B",
+    "count": 1
+   },
+   {
+    "name": "Trickshot",
+    "count": 2
+   },
+   {
+    "name": "Classical",
+    "count": 2
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "f34afcc3b9101e5768edc13b5e04694f",
+  "source_comp_name": "Heartsteel Aphelios/Alune",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 12314,
+  "ci": null,
+  "metrics": {
+   "avg_place": 5.03,
+   "top4_rate": 39.04,
+   "win_rate": 6.7,
+   "pick_rate": 1.371
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Aphelios19",
+    "name": "Aphelios",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Infinity Edge",
+     "Last Whisper"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Alune19",
+    "name": "Alune",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Morellonomicon",
+     "Spear of Shojin",
+     "Jeweled Gauntlet"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Yone19",
+    "name": "Yone",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Bloodthirster",
+     "Edge of Night",
+     "Hand Of Justice"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Leona19",
+    "name": "Leona",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Spirit Visage",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_DrMundo19",
+    "name": "Dr. Mundo",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_KSante19",
+    "name": "K'Sante",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Ezreal19",
+    "name": "Ezreal",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Sett19",
+    "name": "Sett",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Kayn19",
+    "name": "Kayn",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "name": "Record Mogul",
+    "count": 1
+   },
+   {
+    "name": "Heartsteel",
+    "count": 7
+   },
+   {
+    "name": "Manager",
+    "count": 3
+   },
+   {
+    "name": "Slayer",
+    "count": 2
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "78c9505013dbf509f02860a7d69f2e99",
+  "source_comp_name": "Encore Xayah",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 1588,
+  "ci": null,
+  "metrics": {
+   "avg_place": 5.04,
+   "top4_rate": 39.74,
+   "win_rate": 8.19,
+   "pick_rate": 0.177
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Xayah19",
+    "name": "Xayah",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Spear of Shojin",
+     "Infinity Edge",
+     "Last Whisper"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Yuumi19",
+    "name": "Yuumi",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Morellonomicon",
+     "Spear of Shojin",
+     "Void Staff"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Wukong19",
+    "name": "Wukong",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Warmog's Armor",
+     "Spirit Visage"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Rell19",
+    "name": "Rell",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Yone19",
+    "name": "Yone",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Galio19",
+    "name": "Galio",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Lucian19",
+    "name": "Lucian",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Illaoi19",
+    "name": "Illaoi",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Smeech19",
+    "name": "Smeech",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Encore",
+    "count": 2
+   },
+   {
+    "name": "Frontman",
+    "count": 2
+   },
+   {
+    "name": "Heartsteel",
+    "count": 1
+   },
+   {
+    "name": "Gu Feng",
+    "count": 2
+   },
+   {
+    "name": "Hitmaker",
+    "count": 2
+   },
+   {
+    "name": "Illbeats",
+    "count": 2
+   },
+   {
+    "name": "Jazz",
+    "count": 3
+   },
+   {
+    "name": "Slayer",
+    "count": 2
+   },
+   {
+    "name": "Beat Master",
+    "count": 1
+   },
+   {
+    "name": "R&amp;B",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "94ad807aa0f2d21a4b8b18d72e0ceb82",
+  "source_comp_name": "Trickshot Samira",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 2358,
+  "ci": null,
+  "metrics": {
+   "avg_place": 5.37,
+   "top4_rate": 33.8,
+   "win_rate": 6.45,
+   "pick_rate": 0.263
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_Samira19",
+    "name": "Samira",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Last Whisper",
+     "Spear of Shojin",
+     "Infinity Edge"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Illaoi19",
+    "name": "Illaoi",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Spirit Visage",
+     "Crownguard"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Qiyana19",
+    "name": "Qiyana",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Hand Of Justice",
+     "Edge of Night",
+     "Bloodthirster"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Thresh19",
+    "name": "Thresh",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Sunfire Cape",
+     "Spirit Visage",
+     "Gargoyle Stoneplate"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Vayne19",
+    "name": "Vayne",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Draven19",
+    "name": "Draven",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Swain19",
+    "name": "Swain",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Frontman",
+    "count": 3
+   },
+   {
+    "name": "Illbeats",
+    "count": 2
+   },
+   {
+    "name": "Renegade",
+    "count": 2
+   },
+   {
+    "name": "Trickshot",
+    "count": 3
+   },
+   {
+    "name": "Classical",
+    "count": 2
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ },
+ {
+  "source": "opgg",
+  "source_comp_id": "0f1a2ac5de7ce8a82a2b8cdbe22ac310",
+  "source_comp_name": "K/DA Ahri",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1c",
+  "patch_family": "19.1",
+  "region": "global",
+  "tier": "platinum_plus",
+  "cohort": null,
+  "queue": "ranked",
+  "window": "72h",
+  "sample_size": 2436,
+  "ci": null,
+  "metrics": {
+   "avg_place": 5.42,
+   "top4_rate": 31.44,
+   "win_rate": 5.21,
+   "pick_rate": 0.271
+  },
+  "pick_rate_basis": "percent_of_boards = games/898174*100 (display Pick rate is players-per-lobby = pick*8/100)",
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DA_19_Ahri",
+    "name": "Ahri",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Jeweled Gauntlet",
+     "Spear of Shojin",
+     "Void Staff"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Evelynn19",
+    "name": "Evelynn",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Jeweled Gauntlet",
+     "Hand Of Justice",
+     "Spear of Shojin"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Leona19",
+    "name": "Leona",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Warmog's Armor",
+     "Spirit Visage"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_AkaliKDA19",
+    "name": "Akali",
+    "cost": null,
+    "star": null,
+    "items": [
+     "Edge of Night",
+     "Infinity Edge",
+     "Hand Of Justice"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Neeko19",
+    "name": "Neeko",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Lillia19",
+    "name": "Lillia",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Gragas19",
+    "name": "Gragas",
+    "cost": null,
+    "star": null,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DA_Kaisa19",
+    "name": "Kai'Sa",
+    "cost": null,
+    "star": null,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "name": "K/DA",
+    "count": 15
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T08:48:26.297Z",
+  "source_url": "https://op.gg/tft/meta-trends/comps",
+  "flags": []
+ }
+]

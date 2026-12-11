@@ -1,0 +1,295 @@
+{
+  "family_id": "F029",
+  "variants": [
+    {
+      "variant_id": "F029-V01",
+      "source": "tftlabs",
+      "source_url": "https://www.tftlabs.cc/en",
+      "roster": [
+        {
+          "chessId": 919020,
+          "unit_key": "DA_Nunu19",
+          "name": "努努和威朗普",
+          "cost": 5,
+          "star": 2,
+          "icon": "assets/images/heros/default/919020.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919102,
+          "unit_key": "DA_Shyvana19",
+          "name": "希瓦娜",
+          "cost": 4,
+          "star": 2,
+          "icon": "assets/images/heros/default/919102.jpg",
+          "items_resolved": [
+            {
+              "raw": "Warmog's Armor",
+              "raw_key": "TFT_Item_WarmogsArmor",
+              "name_cn": "狂徒铠甲",
+              "equipId": 597,
+              "icon": "assets/images/equips/597.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Crownguard",
+              "raw_key": "TFT_Item_Crownguard",
+              "name_cn": "冕卫",
+              "equipId": 620,
+              "icon": "assets/images/equips/620.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Redemption",
+              "raw_key": "TFT_Item_Redemption",
+              "name_cn": "振奋盔甲",
+              "equipId": 31012,
+              "icon": "assets/images/equips/31012.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919222,
+          "unit_key": "DA_Jinx19",
+          "name": "金克丝",
+          "cost": 4,
+          "star": 2,
+          "icon": "assets/images/heros/default/919222.jpg",
+          "items_resolved": [
+            {
+              "raw": "Guinsoo's Rageblade",
+              "raw_key": "TFT_Item_GuinsoosRageblade",
+              "name_cn": "鬼索的狂暴之刃",
+              "equipId": 539,
+              "icon": "assets/images/equips/539.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Runaans Hurricane",
+              "raw_key": "TFT_Item_RunaansHurricane",
+              "name_cn": "海妖之怒",
+              "equipId": 31010,
+              "icon": "assets/images/equips/31010.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Runaans Hurricane",
+              "raw_key": "TFT_Item_RunaansHurricane",
+              "name_cn": "海妖之怒",
+              "equipId": 31010,
+              "icon": "assets/images/equips/31010.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919498,
+          "unit_key": "DA_Xayah19",
+          "name": "霞",
+          "cost": 4,
+          "star": 2,
+          "icon": "assets/images/heros/default/919498.jpg",
+          "items_resolved": [
+            {
+              "raw": "Last Whisper",
+              "raw_key": "TFT_Item_LastWhisper",
+              "name_cn": "最后的轻语",
+              "equipId": 551,
+              "icon": "assets/images/equips/551.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Infinity Edge",
+              "raw_key": "TFT_Item_InfinityEdge",
+              "name_cn": "无尽之刃",
+              "equipId": 535,
+              "icon": "assets/images/equips/535.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Spear of Shojin",
+              "raw_key": "TFT_Item_SpearOfShojin",
+              "name_cn": "朔极之矛",
+              "equipId": 525,
+              "icon": "assets/images/equips/525.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919021,
+          "unit_key": "DA_MissFortune19",
+          "name": "厄运小姐",
+          "cost": 5,
+          "star": 2,
+          "icon": "assets/images/heros/default/919021.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919236,
+          "unit_key": "DA_Lucian19",
+          "name": "卢锡安",
+          "cost": 2,
+          "star": 2,
+          "icon": "assets/images/heros/default/919236.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919003,
+          "unit_key": "DA_Galio19",
+          "name": "加里奥",
+          "cost": 3,
+          "star": 2,
+          "icon": "assets/images/heros/default/919003.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919062,
+          "unit_key": "DA_Wukong19",
+          "name": "孙悟空",
+          "cost": 4,
+          "star": 2,
+          "icon": "assets/images/heros/default/919062.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919060,
+          "unit_key": "DA_Elise19",
+          "name": "伊莉丝",
+          "cost": 1,
+          "star": 2,
+          "icon": "assets/images/heros/default/919060.jpg",
+          "items_resolved": []
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Frontman19",
+          "name": "主唱",
+          "name_en": "Frontman",
+          "count": 4
+        },
+        {
+          "key": "DA_Hitmaker19",
+          "name": "音乐制作人",
+          "name_en": "Hitmaker",
+          "count": 4
+        },
+        {
+          "key": "DA_IonicSpark19",
+          "name": "离子火花",
+          "name_en": "Ionic Spark",
+          "count": 3
+        },
+        {
+          "key": "DA_Heavenscale19",
+          "name": "国风",
+          "name_en": "Gu Feng",
+          "count": 2
+        },
+        {
+          "key": "DA_Jazz19",
+          "name": "爵士乐",
+          "name_en": "Jazz",
+          "count": 2
+        },
+        {
+          "key": "DA_Nunu19_UniqueTrait",
+          "name": "迪斯科",
+          "name_en": "Disco",
+          "count": 1
+        },
+        {
+          "key": "DA_MissFortune19_UniqueTrait",
+          "name": "8比特音乐",
+          "name_en": "8-Bit",
+          "count": 1
+        },
+        {
+          "key": "DA_Encore19",
+          "name": "安可",
+          "name_en": "Encore",
+          "count": 1
+        }
+      ],
+      "positioning": {
+        "basis": "tftlabs_board_hex",
+        "units": [
+          {
+            "unit_key": "DA_Nunu19",
+            "chessId": 919020,
+            "hex": {
+              "row": 3,
+              "col": 3
+            }
+          },
+          {
+            "unit_key": "DA_Shyvana19",
+            "chessId": 919102,
+            "hex": {
+              "row": 3,
+              "col": 4
+            }
+          },
+          {
+            "unit_key": "DA_Jinx19",
+            "chessId": 919222,
+            "hex": {
+              "row": 0,
+              "col": 6
+            }
+          },
+          {
+            "unit_key": "DA_Xayah19",
+            "chessId": 919498,
+            "hex": {
+              "row": 0,
+              "col": 4
+            }
+          },
+          {
+            "unit_key": "DA_MissFortune19",
+            "chessId": 919021,
+            "hex": {
+              "row": 0,
+              "col": 0
+            }
+          },
+          {
+            "unit_key": "DA_Lucian19",
+            "chessId": 919236,
+            "hex": {
+              "row": 0,
+              "col": 2
+            }
+          },
+          {
+            "unit_key": "DA_Galio19",
+            "chessId": 919003,
+            "hex": {
+              "row": 3,
+              "col": 2
+            }
+          },
+          {
+            "unit_key": "DA_Wukong19",
+            "chessId": 919062,
+            "hex": {
+              "row": 3,
+              "col": 0
+            }
+          },
+          {
+            "unit_key": "DA_Elise19",
+            "chessId": 919060,
+            "hex": {
+              "row": 3,
+              "col": 1
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

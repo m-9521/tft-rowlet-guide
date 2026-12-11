@@ -1,0 +1,1134 @@
+{
+  "source": "datatft",
+  "files": {
+    "list": {
+      "url": "https://api.datatft.com/team/list",
+      "body": {
+        "version": "19.1c",
+        "season": "19",
+        "tier": "emerald",
+        "time": 5
+      },
+      "fetched_at": "2026-12-10T16:54:50.263+08:00",
+      "http": 200,
+      "bytes": 32930,
+      "count": 419136,
+      "rows": 38
+    },
+    "strategy:16346": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16346
+      },
+      "fetched_at": "2026-12-10T16:54:50.948+08:00",
+      "http": 200,
+      "bytes": 2604,
+      "update_time": "2026-12-08T01:24:57",
+      "tips": 0
+    },
+    "strategy:16347": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16347
+      },
+      "fetched_at": "2026-12-10T16:54:51.577+08:00",
+      "http": 200,
+      "bytes": 2853,
+      "update_time": "2026-12-08T01:23:39",
+      "tips": 0
+    },
+    "strategy:16348": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16348
+      },
+      "fetched_at": "2026-12-10T16:54:53.468+08:00",
+      "http": 200,
+      "bytes": 2587,
+      "update_time": "2026-12-08T01:37:06",
+      "tips": 0
+    },
+    "strategy:16349": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16349
+      },
+      "fetched_at": "2026-12-10T16:54:54.393+08:00",
+      "http": 200,
+      "bytes": 2516,
+      "update_time": "2026-12-08T01:37:51",
+      "tips": 0
+    },
+    "strategy:16350": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16350
+      },
+      "fetched_at": "2026-12-10T16:54:55.074+08:00",
+      "http": 200,
+      "bytes": 2312,
+      "update_time": "2026-12-08T00:53:38",
+      "tips": 0
+    },
+    "strategy:16351": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16351
+      },
+      "fetched_at": "2026-12-10T16:54:55.728+08:00",
+      "http": 200,
+      "bytes": 2421,
+      "update_time": "2026-12-08T01:20:41",
+      "tips": 0
+    },
+    "strategy:16352": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16352
+      },
+      "fetched_at": "2026-12-10T16:54:56.451+08:00",
+      "http": 200,
+      "bytes": 4932,
+      "update_time": "2026-12-07T18:45:44",
+      "tips": 3
+    },
+    "strategy:16353": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16353
+      },
+      "fetched_at": "2026-12-10T16:54:57.288+08:00",
+      "http": 200,
+      "bytes": 2708,
+      "update_time": "2026-12-08T01:53:45",
+      "tips": 0
+    },
+    "strategy:16355": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16355
+      },
+      "fetched_at": "2026-12-10T16:54:57.979+08:00",
+      "http": 200,
+      "bytes": 2881,
+      "update_time": "2026-12-08T00:54:23",
+      "tips": 0
+    },
+    "strategy:16356": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16356
+      },
+      "fetched_at": "2026-12-10T16:54:59.617+08:00",
+      "http": 200,
+      "bytes": 2346,
+      "update_time": "2026-12-08T01:30:47",
+      "tips": 0
+    },
+    "strategy:16360": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16360
+      },
+      "fetched_at": "2026-12-10T16:55:00.321+08:00",
+      "http": 200,
+      "bytes": 2624,
+      "update_time": "2026-12-08T01:39:06",
+      "tips": 0
+    },
+    "strategy:16362": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16362
+      },
+      "fetched_at": "2026-12-10T16:55:00.978+08:00",
+      "http": 200,
+      "bytes": 2754,
+      "update_time": "2026-12-08T00:47:28",
+      "tips": 0
+    },
+    "strategy:16363": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16363
+      },
+      "fetched_at": "2026-12-10T16:55:01.567+08:00",
+      "http": 200,
+      "bytes": 2673,
+      "update_time": "2026-12-08T01:33:25",
+      "tips": 0
+    },
+    "strategy:16365": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16365
+      },
+      "fetched_at": "2026-12-10T16:55:02.188+08:00",
+      "http": 200,
+      "bytes": 2857,
+      "update_time": "2026-12-08T00:56:32",
+      "tips": 0
+    },
+    "strategy:16366": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16366
+      },
+      "fetched_at": "2026-12-10T16:55:02.774+08:00",
+      "http": 200,
+      "bytes": 2391,
+      "update_time": "2026-12-10T05:00:07",
+      "tips": 0
+    },
+    "strategy:16367": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16367
+      },
+      "fetched_at": "2026-12-10T16:55:03.421+08:00",
+      "http": 200,
+      "bytes": 2624,
+      "update_time": "2026-12-10T16:08:45",
+      "tips": 0
+    },
+    "strategy:16370": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16370
+      },
+      "fetched_at": "2026-12-10T16:55:04.018+08:00",
+      "http": 200,
+      "bytes": 2809,
+      "update_time": "2026-12-08T01:42:26",
+      "tips": 0
+    },
+    "strategy:16371": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16371
+      },
+      "fetched_at": "2026-12-10T16:55:04.845+08:00",
+      "http": 200,
+      "bytes": 2760,
+      "update_time": "2026-12-08T00:40:20",
+      "tips": 0
+    },
+    "strategy:16372": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16372
+      },
+      "fetched_at": "2026-12-10T16:55:05.497+08:00",
+      "http": 200,
+      "bytes": 2743,
+      "update_time": "2026-12-08T21:09:32",
+      "tips": 0
+    },
+    "strategy:16373": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16373
+      },
+      "fetched_at": "2026-12-10T16:55:06.145+08:00",
+      "http": 200,
+      "bytes": 3045,
+      "update_time": "2026-12-08T01:56:21",
+      "tips": 0
+    },
+    "strategy:16377": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16377
+      },
+      "fetched_at": "2026-12-10T16:55:06.831+08:00",
+      "http": 200,
+      "bytes": 2393,
+      "update_time": "2026-12-08T20:43:04",
+      "tips": 0
+    },
+    "strategy:16396": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16396
+      },
+      "fetched_at": "2026-12-10T16:55:07.529+08:00",
+      "http": 200,
+      "bytes": 2694,
+      "update_time": "2026-12-08T01:10:38",
+      "tips": 0
+    },
+    "strategy:16397": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16397
+      },
+      "fetched_at": "2026-12-10T16:55:08.209+08:00",
+      "http": 200,
+      "bytes": 2706,
+      "update_time": "2026-12-08T01:43:54",
+      "tips": 0
+    },
+    "strategy:16398": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16398
+      },
+      "fetched_at": "2026-12-10T16:55:08.833+08:00",
+      "http": 200,
+      "bytes": 2474,
+      "update_time": "2026-12-08T01:14:09",
+      "tips": 0
+    },
+    "strategy:16399": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16399
+      },
+      "fetched_at": "2026-12-10T16:55:09.509+08:00",
+      "http": 200,
+      "bytes": 2898,
+      "update_time": "2026-12-08T21:15:46",
+      "tips": 0
+    },
+    "strategy:16402": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16402
+      },
+      "fetched_at": "2026-12-10T16:55:10.153+08:00",
+      "http": 200,
+      "bytes": 3046,
+      "update_time": "2026-12-08T14:54:48",
+      "tips": 0
+    },
+    "strategy:16407": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16407
+      },
+      "fetched_at": "2026-12-10T16:55:10.758+08:00",
+      "http": 200,
+      "bytes": 2975,
+      "update_time": "2026-12-08T01:13:03",
+      "tips": 0
+    },
+    "strategy:16408": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16408
+      },
+      "fetched_at": "2026-12-10T16:55:11.414+08:00",
+      "http": 200,
+      "bytes": 4299,
+      "update_time": "2026-12-07T18:43:14",
+      "tips": 2
+    },
+    "strategy:16409": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16409
+      },
+      "fetched_at": "2026-12-10T16:55:12.070+08:00",
+      "http": 200,
+      "bytes": 2941,
+      "update_time": "2026-12-08T00:42:03",
+      "tips": 0
+    },
+    "strategy:16413": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16413
+      },
+      "fetched_at": "2026-12-10T16:55:12.757+08:00",
+      "http": 200,
+      "bytes": 2597,
+      "update_time": "2026-12-08T00:44:23",
+      "tips": 0
+    },
+    "strategy:16414": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16414
+      },
+      "fetched_at": "2026-12-10T16:55:13.405+08:00",
+      "http": 200,
+      "bytes": 3408,
+      "update_time": "2026-12-08T00:59:45",
+      "tips": 0
+    },
+    "strategy:16415": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16415
+      },
+      "fetched_at": "2026-12-10T16:55:14.047+08:00",
+      "http": 200,
+      "bytes": 2492,
+      "update_time": "2026-12-08T00:35:13",
+      "tips": 0
+    },
+    "strategy:16416": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16416
+      },
+      "fetched_at": "2026-12-10T16:55:14.657+08:00",
+      "http": 200,
+      "bytes": 3184,
+      "update_time": "2026-12-08T01:18:40",
+      "tips": 0
+    },
+    "strategy:16417": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16417
+      },
+      "fetched_at": "2026-12-10T16:55:15.326+08:00",
+      "http": 200,
+      "bytes": 2592,
+      "update_time": "2026-12-08T03:28:00",
+      "tips": 0
+    },
+    "strategy:16418": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16418
+      },
+      "fetched_at": "2026-12-10T16:55:15.996+08:00",
+      "http": 200,
+      "bytes": 4847,
+      "update_time": "2026-12-08T00:38:27",
+      "tips": 2
+    },
+    "strategy:16422": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16422
+      },
+      "fetched_at": "2026-12-10T16:55:16.684+08:00",
+      "http": 200,
+      "bytes": 3238,
+      "update_time": "2026-12-08T00:58:43",
+      "tips": 0
+    },
+    "strategy:16423": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16423
+      },
+      "fetched_at": "2026-12-10T16:55:17.279+08:00",
+      "http": 200,
+      "bytes": 3047,
+      "update_time": "2026-12-09T21:09:17",
+      "tips": 0
+    },
+    "strategy:16424": {
+      "url": "https://api.datatft.com/team/strategy",
+      "body": {
+        "id": 16424
+      },
+      "fetched_at": "2026-12-10T16:55:17.915+08:00",
+      "http": 200,
+      "bytes": 3053,
+      "update_time": "2026-12-09T02:42:40",
+      "tips": 0
+    },
+    "extra:16346": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16346
+      },
+      "fetched_at": "2026-12-10T16:55:18.555+08:00",
+      "http": 200,
+      "bytes": 51858,
+      "explorer_entries": 3,
+      "equip_builds": [
+        158,
+        115,
+        5
+      ]
+    },
+    "extra:16347": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16347
+      },
+      "fetched_at": "2026-12-10T16:55:19.334+08:00",
+      "http": 200,
+      "bytes": 25918,
+      "explorer_entries": 3,
+      "equip_builds": [
+        67,
+        38,
+        20
+      ]
+    },
+    "extra:16348": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16348
+      },
+      "fetched_at": "2026-12-10T16:55:20.086+08:00",
+      "http": 200,
+      "bytes": 110163,
+      "explorer_entries": 3,
+      "equip_builds": [
+        200,
+        200,
+        200
+      ]
+    },
+    "extra:16349": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16349
+      },
+      "fetched_at": "2026-12-10T16:55:20.779+08:00",
+      "http": 200,
+      "bytes": 12615,
+      "explorer_entries": 3,
+      "equip_builds": [
+        45,
+        5,
+        2
+      ]
+    },
+    "extra:16350": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16350
+      },
+      "fetched_at": "2026-12-10T16:55:21.506+08:00",
+      "http": 200,
+      "bytes": 109152,
+      "explorer_entries": 3,
+      "equip_builds": [
+        200,
+        200,
+        200
+      ]
+    },
+    "extra:16351": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16351
+      },
+      "fetched_at": "2026-12-10T16:55:22.166+08:00",
+      "http": 200,
+      "bytes": 123003,
+      "explorer_entries": 3,
+      "equip_builds": [
+        200,
+        200,
+        194
+      ]
+    },
+    "extra:16352": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16352
+      },
+      "fetched_at": "2026-12-10T16:55:22.867+08:00",
+      "http": 200,
+      "bytes": 114385,
+      "explorer_entries": 3,
+      "equip_builds": [
+        200,
+        200,
+        200
+      ]
+    },
+    "extra:16353": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16353
+      },
+      "fetched_at": "2026-12-10T16:55:23.579+08:00",
+      "http": 200,
+      "bytes": 27910,
+      "explorer_entries": 3,
+      "equip_builds": [
+        74,
+        48,
+        17
+      ]
+    },
+    "extra:16355": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16355
+      },
+      "fetched_at": "2026-12-10T16:55:24.216+08:00",
+      "http": 200,
+      "bytes": 81518,
+      "explorer_entries": 3,
+      "equip_builds": [
+        200,
+        35,
+        200
+      ]
+    },
+    "extra:16356": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16356
+      },
+      "fetched_at": "2026-12-10T16:55:24.870+08:00",
+      "http": 200,
+      "bytes": 90789,
+      "explorer_entries": 3,
+      "equip_builds": [
+        175,
+        200,
+        160
+      ]
+    },
+    "extra:16360": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16360
+      },
+      "fetched_at": "2026-12-10T16:55:25.493+08:00",
+      "http": 200,
+      "bytes": 19371,
+      "explorer_entries": 3,
+      "equip_builds": [
+        36,
+        34,
+        18
+      ]
+    },
+    "extra:16362": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16362
+      },
+      "fetched_at": "2026-12-10T16:55:26.233+08:00",
+      "http": 200,
+      "bytes": 111881,
+      "explorer_entries": 3,
+      "equip_builds": [
+        200,
+        145,
+        197
+      ]
+    },
+    "extra:16363": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16363
+      },
+      "fetched_at": "2026-12-10T16:55:26.864+08:00",
+      "http": 200,
+      "bytes": 84123,
+      "explorer_entries": 3,
+      "equip_builds": [
+        122,
+        200,
+        156
+      ]
+    },
+    "extra:16365": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16365
+      },
+      "fetched_at": "2026-12-10T16:55:27.564+08:00",
+      "http": 200,
+      "bytes": 106718,
+      "explorer_entries": 3,
+      "equip_builds": [
+        200,
+        199,
+        200
+      ]
+    },
+    "extra:16366": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16366
+      },
+      "fetched_at": "2026-12-10T16:55:28.244+08:00",
+      "http": 200,
+      "bytes": 110926,
+      "explorer_entries": 3,
+      "equip_builds": [
+        200,
+        200,
+        200
+      ]
+    },
+    "extra:16367": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16367
+      },
+      "fetched_at": "2026-12-10T16:55:28.914+08:00",
+      "http": 200,
+      "bytes": 111788,
+      "explorer_entries": 3,
+      "equip_builds": [
+        200,
+        200,
+        197
+      ]
+    },
+    "extra:16370": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16370
+      },
+      "fetched_at": "2026-12-10T16:55:29.521+08:00",
+      "http": 200,
+      "bytes": 106138,
+      "explorer_entries": 3,
+      "equip_builds": [
+        200,
+        200,
+        186
+      ]
+    },
+    "extra:16371": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16371
+      },
+      "fetched_at": "2026-12-10T16:55:30.255+08:00",
+      "http": 200,
+      "bytes": 125067,
+      "explorer_entries": 3,
+      "equip_builds": [
+        200,
+        200,
+        200
+      ]
+    },
+    "extra:16372": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16372
+      },
+      "fetched_at": "2026-12-10T16:55:30.962+08:00",
+      "http": 200,
+      "bytes": 116643,
+      "explorer_entries": 3,
+      "equip_builds": [
+        200,
+        200,
+        200
+      ]
+    },
+    "extra:16373": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16373
+      },
+      "fetched_at": "2026-12-10T16:55:32.938+08:00",
+      "http": 200,
+      "bytes": 98521,
+      "explorer_entries": 3,
+      "equip_builds": [
+        200,
+        139,
+        200
+      ]
+    },
+    "extra:16377": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16377
+      },
+      "fetched_at": "2026-12-10T16:55:33.574+08:00",
+      "http": 200,
+      "bytes": 116140,
+      "explorer_entries": 3,
+      "equip_builds": [
+        200,
+        200,
+        150
+      ]
+    },
+    "extra:16396": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16396
+      },
+      "fetched_at": "2026-12-10T16:55:34.216+08:00",
+      "http": 200,
+      "bytes": 110529,
+      "explorer_entries": 3,
+      "equip_builds": [
+        200,
+        200,
+        197
+      ]
+    },
+    "extra:16397": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16397
+      },
+      "fetched_at": "2026-12-10T16:55:34.930+08:00",
+      "http": 200,
+      "bytes": 115878,
+      "explorer_entries": 3,
+      "equip_builds": [
+        200,
+        200,
+        200
+      ]
+    },
+    "extra:16398": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16398
+      },
+      "fetched_at": "2026-12-10T16:55:35.580+08:00",
+      "http": 200,
+      "bytes": 109800,
+      "explorer_entries": 3,
+      "equip_builds": [
+        200,
+        200,
+        200
+      ]
+    },
+    "extra:16399": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16399
+      },
+      "fetched_at": "2026-12-10T16:55:36.249+08:00",
+      "http": 200,
+      "bytes": 97397,
+      "explorer_entries": 3,
+      "equip_builds": [
+        200,
+        191,
+        200
+      ]
+    },
+    "extra:16402": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16402
+      },
+      "fetched_at": "2026-12-10T16:55:38.238+08:00",
+      "http": 200,
+      "bytes": 101898,
+      "explorer_entries": 3,
+      "equip_builds": [
+        200,
+        200,
+        200
+      ]
+    },
+    "extra:16407": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16407
+      },
+      "fetched_at": "2026-12-10T16:55:38.930+08:00",
+      "http": 200,
+      "bytes": 98012,
+      "explorer_entries": 3,
+      "equip_builds": [
+        200,
+        185,
+        200
+      ]
+    },
+    "extra:16408": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16408
+      },
+      "fetched_at": "2026-12-10T16:55:39.622+08:00",
+      "http": 200,
+      "bytes": 108550,
+      "explorer_entries": 3,
+      "equip_builds": [
+        200,
+        200,
+        200
+      ]
+    },
+    "extra:16409": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16409
+      },
+      "fetched_at": "2026-12-10T16:55:40.261+08:00",
+      "http": 200,
+      "bytes": 112637,
+      "explorer_entries": 3,
+      "equip_builds": [
+        200,
+        200,
+        200
+      ]
+    },
+    "extra:16413": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16413
+      },
+      "fetched_at": "2026-12-10T16:55:40.886+08:00",
+      "http": 200,
+      "bytes": 107236,
+      "explorer_entries": 3,
+      "equip_builds": [
+        200,
+        200,
+        156
+      ]
+    },
+    "extra:16414": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16414
+      },
+      "fetched_at": "2026-12-10T16:55:41.493+08:00",
+      "http": 200,
+      "bytes": 102466,
+      "explorer_entries": 3,
+      "equip_builds": [
+        200,
+        197,
+        186
+      ]
+    },
+    "extra:16415": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16415
+      },
+      "fetched_at": "2026-12-10T16:55:42.954+08:00",
+      "http": 200,
+      "bytes": 100273,
+      "explorer_entries": 3,
+      "equip_builds": [
+        200,
+        200,
+        159
+      ]
+    },
+    "extra:16416": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16416
+      },
+      "fetched_at": "2026-12-10T16:55:43.684+08:00",
+      "http": 200,
+      "bytes": 79255,
+      "explorer_entries": 3,
+      "equip_builds": [
+        184,
+        143,
+        113
+      ]
+    },
+    "extra:16417": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16417
+      },
+      "fetched_at": "2026-12-10T16:55:44.325+08:00",
+      "http": 200,
+      "bytes": 105332,
+      "explorer_entries": 3,
+      "equip_builds": [
+        200,
+        200,
+        200
+      ]
+    },
+    "extra:16418": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16418
+      },
+      "fetched_at": "2026-12-10T16:55:44.922+08:00",
+      "http": 200,
+      "bytes": 114472,
+      "explorer_entries": 3,
+      "equip_builds": [
+        200,
+        200,
+        200
+      ]
+    },
+    "extra:16422": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16422
+      },
+      "fetched_at": "2026-12-10T16:55:45.713+08:00",
+      "http": 200,
+      "bytes": 102246,
+      "explorer_entries": 3,
+      "equip_builds": [
+        200,
+        186,
+        188
+      ]
+    },
+    "extra:16423": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16423
+      },
+      "fetched_at": "2026-12-10T16:55:46.335+08:00",
+      "http": 200,
+      "bytes": 114427,
+      "explorer_entries": 3,
+      "equip_builds": [
+        200,
+        200,
+        189
+      ]
+    },
+    "extra:16424": {
+      "url": "https://api.datatft.com/team/strategy/extra",
+      "body": {
+        "id": 16424
+      },
+      "fetched_at": "2026-12-10T16:55:46.948+08:00",
+      "http": 200,
+      "bytes": 4788,
+      "explorer_entries": 3,
+      "equip_builds": [
+        6,
+        6,
+        1
+      ]
+    },
+    "rank_probe": {
+      "file": "raw/datatft/_probes/rank-19.1c-20261211.json",
+      "reused": true,
+      "version": "19.1c",
+      "update_time": "2026-12-11T05:37:11",
+      "rows": 38
+    }
+  },
+  "version": "19.1c",
+  "season": "19",
+  "tier": "emerald",
+  "window": "5d",
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "request_bodies": {
+    "list": {
+      "version": "19.1c",
+      "season": "19",
+      "tier": "emerald",
+      "time": 5
+    },
+    "rank": {
+      "season": 19
+    },
+    "strategy": {
+      "id": "<comp id, number>"
+    },
+    "extra": {
+      "id": "<comp id, number>"
+    }
+  },
+  "detection": {
+    "detected_at": "2026-12-11T13:02:11.246+08:00",
+    "steps": {
+      "home": {
+        "ok": true,
+        "bytes": 18906
+      },
+      "index": {
+        "asset": "assets/index-DNlvhEJw.js",
+        "ok": true,
+        "bytes": 90676
+      },
+      "bootstrap": {
+        "asset": "assets/bootstrap-CLAGs-pd.js",
+        "ok": true,
+        "version_options": [
+          "19.1c",
+          "19.1b",
+          "19.1",
+          "18.7"
+        ]
+      },
+      "load_data": {
+        "asset": "assets/loadData-DLWLN5ln.js",
+        "ok": true,
+        "h5_file": "h5-data-cn-19-SWcfXLAk.json"
+      }
+    },
+    "version_options": [
+      "19.1c",
+      "19.1b",
+      "19.1",
+      "18.7"
+    ],
+    "version": "19.1c",
+    "h5_file": "h5-data-cn-19-SWcfXLAk.json"
+  },
+  "h5_file": "h5-data-cn-19-SWcfXLAk.json",
+  "h5_bytes": 435462,
+  "data_count": 419136,
+  "comp_count": 38,
+  "run": {
+    "finished_at": "2026-12-11T13:02:12.520+08:00",
+    "stats": {
+      "api_requests": 0,
+      "api_failures": 0,
+      "static_requests": 5,
+      "reused": {
+        "list": true,
+        "strategy": 38,
+        "extra": 38,
+        "rank": 1
+      },
+      "fetched": {
+        "list": 0,
+        "strategy": 0,
+        "extra": 0,
+        "rank": 0
+      },
+      "blocked": false
+    },
+    "observations": 38,
+    "families": 38,
+    "unclassified": 0,
+    "emblem": {
+      "comps_covered": 38,
+      "entries": 114,
+      "builds_total": 19024,
+      "builds_with_emblem": 1922,
+      "entries_at_200": 70,
+      "max_builds_per_entry": 200,
+      "alias_unit_keys": {
+        "DA_Seraphine19_Indie": 91,
+        "DA_19_Ahri": 45
+      },
+      "other_items_dist": {
+        "0": 9,
+        "1": 102,
+        "2": 1811,
+        "3": 17102
+      },
+      "builds_by_emblem_count": {
+        "1": 1811,
+        "2": 102,
+        "3": 9
+      },
+      "base_fallback_rows": 77,
+      "no_base_rows": 0,
+      "detail_rows": 1922,
+      "aggregate_rows": 365,
+      "delta_positive_rows": 717,
+      "count_lt_50_rows": 1862,
+      "truncation_note": "equipBuilds capped at 200 per unit, sorted by count desc: API result is the obtainable subset, not the page display set. Missing emblem != not applicable.",
+      "base_semantics": "19.1c: explorer base is comp-level games (same count for every entry of a comp; e.g. 16346 base.count=674 ~= playRate/8*data.count). The 19.1b cache base (54,202/35,318/...) was a looser/different filter and is not comparable. The endpoint has no version/tier/time parameters (a probe with all three returned identical numbers). base.count drives the low_sample gate but is NOT promoted to observation.sample_size.",
+      "other_items_note": "other_items_dist = non-emblem items among the 3 slots (0 = all three are emblems).",
+      "sample_file": "derived/sample.json"
+    }
+  }
+}

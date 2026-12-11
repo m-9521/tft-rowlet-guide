@@ -1,0 +1,1945 @@
+[
+  {
+    "chessId": 919060,
+    "key": "DA_Elise19",
+    "tftCode": "3fd",
+    "name": "伊莉丝",
+    "cost": 1,
+    "traits": [
+      {
+        "key": "DA_IonicSpark19",
+        "name": "离子火花",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Frontman19",
+        "name": "主唱",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919142,
+    "key": "DA_Zoe19",
+    "tftCode": "445",
+    "name": "佐伊",
+    "cost": 1,
+    "traits": [
+      {
+        "key": "DA_OceanSong19",
+        "name": "海之歌",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Arcanist19",
+        "name": "法师",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919085,
+    "key": "DA_Kennen19",
+    "tftCode": "40f",
+    "name": "凯南",
+    "cost": 1,
+    "traits": [
+      {
+        "key": "DA_TrueDamage19",
+        "name": "真实伤害",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Bodyguard19",
+        "name": "护卫",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919141,
+    "key": "DA_Kayn19",
+    "tftCode": "40e",
+    "name": "凯隐",
+    "cost": 1,
+    "traits": [
+      {
+        "key": "DA_Heartsteel19",
+        "name": "心之钢",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Mosher19",
+        "name": "舞者",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919055,
+    "key": "DA_Katarina19",
+    "tftCode": "40c",
+    "name": "卡特琳娜",
+    "cost": 1,
+    "traits": [
+      {
+        "key": "DA_Virtuosos19",
+        "name": "古典乐",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Mosher19",
+        "name": "舞者",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919954,
+    "key": "DA_Kobuko19",
+    "tftCode": "410",
+    "name": "可酷伯",
+    "cost": 1,
+    "traits": [
+      {
+        "key": "DA_GlitterBomb19",
+        "name": "高能流行",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Frontman19",
+        "name": "主唱",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": "2星【吉格斯】携带着1件装备。"
+  },
+  {
+    "chessId": 919115,
+    "key": "DA_Ziggs19",
+    "tftCode": "444",
+    "name": "吉格斯",
+    "cost": 1,
+    "traits": [
+      {
+        "key": "DA_GlitterBomb19",
+        "name": "高能流行",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Arcanist19",
+        "name": "法师",
+        "kind": "job"
+      },
+      {
+        "key": "DA_Swiftstriker19",
+        "name": "迅击鼓手",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919044,
+    "key": "DA_Taric19",
+    "tftCode": "430",
+    "name": "塔里克",
+    "cost": 1,
+    "traits": [
+      {
+        "key": "DA_OceanSong19",
+        "name": "海之歌",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Juggernaut19",
+        "name": "主宰",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919002,
+    "key": "DA_Olaf19",
+    "tftCode": "447",
+    "name": "奥拉夫",
+    "cost": 1,
+    "traits": [
+      {
+        "key": "DA_Pentakill19",
+        "name": "五杀乐队",
+        "kind": "race"
+      },
+      {
+        "key": "DA_DemonVision19",
+        "name": "摇滚恶魔",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Juggernaut19",
+        "name": "主宰",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919518,
+    "key": "DA_Neeko19",
+    "tftCode": "41c",
+    "name": "妮蔻",
+    "cost": 1,
+    "traits": [
+      {
+        "key": "DA_KDA19",
+        "name": "K/DA",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Encore19",
+        "name": "安可",
+        "kind": "job"
+      },
+      {
+        "key": "DA_Prodigy19",
+        "name": "天才",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919875,
+    "key": "DA_Sett19",
+    "tftCode": "428",
+    "name": "瑟提",
+    "cost": 1,
+    "traits": [
+      {
+        "key": "DA_Heartsteel19",
+        "name": "心之钢",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Frontman19",
+        "name": "主唱",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919150,
+    "key": "DA_Gnar19",
+    "tftCode": "402",
+    "name": "纳尔",
+    "cost": 1,
+    "traits": [
+      {
+        "key": "DA_Pentakill19",
+        "name": "五杀乐队",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Trickshot19",
+        "name": "花式射手",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919804,
+    "key": "DA_Yunara19",
+    "tftCode": "440",
+    "name": "芸阿娜",
+    "cost": 1,
+    "traits": [
+      {
+        "key": "DA_IonicSpark19",
+        "name": "离子火花",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Swiftstriker19",
+        "name": "迅击鼓手",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919876,
+    "key": "DA_Lillia19",
+    "tftCode": "413",
+    "name": "莉莉娅",
+    "cost": 1,
+    "traits": [
+      {
+        "key": "DA_KDA19",
+        "name": "K/DA",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Bodyguard19",
+        "name": "护卫",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919110,
+    "key": "DA_Varus19",
+    "tftCode": "436",
+    "name": "韦鲁斯",
+    "cost": 1,
+    "traits": [
+      {
+        "key": "DA_DemonVision19",
+        "name": "摇滚恶魔",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Encore19",
+        "name": "安可",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919081,
+    "key": "DA_Ezreal19",
+    "tftCode": "3ff",
+    "name": "伊泽瑞尔",
+    "cost": 2,
+    "traits": [
+      {
+        "key": "DA_Heartsteel19",
+        "name": "心之钢",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Encore19",
+        "name": "安可",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919420,
+    "key": "DA_Illaoi19",
+    "tftCode": "405",
+    "name": "俄洛伊",
+    "cost": 2,
+    "traits": [
+      {
+        "key": "DA_Illbeats19",
+        "name": "大触打击乐",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Frontman19",
+        "name": "主唱",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919075,
+    "key": "DA_Nasus19",
+    "tftCode": "44a",
+    "name": "内瑟斯",
+    "cost": 2,
+    "traits": [
+      {
+        "key": "DA_Virtuosos19",
+        "name": "古典乐",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Bodyguard19",
+        "name": "护卫",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919030,
+    "key": "DA_Karthus19",
+    "tftCode": "40b",
+    "name": "卡尔萨斯",
+    "cost": 2,
+    "traits": [
+      {
+        "key": "DA_Pentakill19",
+        "name": "五杀乐队",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Arcanist19",
+        "name": "法师",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919164,
+    "key": "DA_Camille19",
+    "tftCode": "3f8",
+    "name": "卡蜜尔",
+    "cost": 2,
+    "traits": [
+      {
+        "key": "DA_DemonVision19",
+        "name": "摇滚恶魔",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Mosher19",
+        "name": "舞者",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919236,
+    "key": "DA_Lucian19",
+    "tftCode": "415",
+    "name": "卢锡安",
+    "cost": 2,
+    "traits": [
+      {
+        "key": "DA_Jazz19",
+        "name": "爵士乐",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Hitmaker19",
+        "name": "音乐制作人",
+        "kind": "job"
+      },
+      {
+        "key": "DA_Encore19",
+        "name": "安可",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919079,
+    "key": "DA_Gragas19",
+    "tftCode": "403",
+    "name": "古拉加斯",
+    "cost": 2,
+    "traits": [
+      {
+        "key": "DA_KDA19",
+        "name": "K/DA",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Juggernaut19",
+        "name": "主宰",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919246,
+    "key": "DA_Qiyana19",
+    "tftCode": "421",
+    "name": "奇亚娜",
+    "cost": 2,
+    "traits": [
+      {
+        "key": "DA_TrueDamage19",
+        "name": "真实伤害",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Renegade19",
+        "name": "非主流",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919001,
+    "key": "DA_Annie19",
+    "tftCode": "3f0",
+    "name": "安妮",
+    "cost": 2,
+    "traits": [
+      {
+        "key": "DA_IonicSpark19",
+        "name": "离子火花",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Arcanist19",
+        "name": "法师",
+        "kind": "job"
+      },
+      {
+        "key": "DA_Juggernaut19",
+        "name": "主宰",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919018,
+    "key": "DA_Tristana19",
+    "tftCode": "434",
+    "name": "崔丝塔娜",
+    "cost": 2,
+    "traits": [
+      {
+        "key": "DA_GlitterBomb19",
+        "name": "高能流行",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Hitmaker19",
+        "name": "音乐制作人",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": "在激活【高能流行】的情况下达成5次击杀。"
+  },
+  {
+    "chessId": 919099,
+    "key": "DA_Lux19",
+    "tftCode": "417",
+    "name": "拉克丝",
+    "cost": 2,
+    "traits": [
+      {
+        "key": "DA_IonicSpark19",
+        "name": "离子火花",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Prodigy19",
+        "name": "天才",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919888,
+    "key": "DA_RenataGlasc19",
+    "tftCode": "423",
+    "name": "烈娜塔·戈拉斯克",
+    "cost": 2,
+    "traits": [
+      {
+        "key": "DA_Virtuosos19",
+        "name": "古典乐",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Choreographer19",
+        "name": "编舞师",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919117,
+    "key": "DA_Lulu19",
+    "tftCode": "416",
+    "name": "璐璐",
+    "cost": 2,
+    "traits": [
+      {
+        "key": "DA_GlitterBomb19",
+        "name": "高能流行",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Choreographer19",
+        "name": "编舞师",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": "使你的【高能流行】弈子在该羁绊激活时施放10次技能。"
+  },
+  {
+    "chessId": 919022,
+    "key": "DA_Ashe19",
+    "tftCode": "3f2",
+    "name": "艾希",
+    "cost": 2,
+    "traits": [
+      {
+        "key": "DA_OceanSong19",
+        "name": "海之歌",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Swiftstriker19",
+        "name": "迅击鼓手",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": "1个【海之歌】弈子携带着2件装备。"
+  },
+  {
+    "chessId": 919360,
+    "key": "DA_Samira19",
+    "tftCode": "425",
+    "name": "莎弥拉",
+    "cost": 2,
+    "traits": [
+      {
+        "key": "DA_Virtuosos19",
+        "name": "古典乐",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Trickshot19",
+        "name": "花式射手",
+        "kind": "job"
+      },
+      {
+        "key": "DA_Renegade19",
+        "name": "非主流",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": "2件装备配备在1个【古典乐】、【非主流】或【花式射手】弈子身上。"
+  },
+  {
+    "chessId": 919147,
+    "key": "DA_SeraphineIndie19",
+    "tftCode": "427",
+    "name": "萨勒芬妮",
+    "cost": 2,
+    "traits": [
+      {
+        "key": "DA_Seraphine19_IndieTrait",
+        "name": "独立音乐人",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Seraphine19_SuperstarTrait",
+        "name": "超级巨星",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Seraphine19_RisingStarTrait",
+        "name": "明日新星",
+        "kind": "race"
+      }
+    ],
+    "unlockDesc": "在第2阶段选秀前刷新4次。"
+  },
+  {
+    "chessId": 919024,
+    "key": "DA_Jax19",
+    "tftCode": "407",
+    "name": "贾克斯",
+    "cost": 2,
+    "traits": [
+      {
+        "key": "DA_EDM19",
+        "name": "电子舞曲",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Bodyguard19",
+        "name": "护卫",
+        "kind": "job"
+      },
+      {
+        "key": "DA_Swiftstriker19",
+        "name": "迅击鼓手",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919058,
+    "key": "DA_Renekton19",
+    "tftCode": "424",
+    "name": "雷克顿",
+    "cost": 2,
+    "traits": [
+      {
+        "key": "DA_OceanSong19",
+        "name": "海之歌",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Frontman19",
+        "name": "主唱",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919028,
+    "key": "DA_Evelynn19",
+    "tftCode": "3fe",
+    "name": "伊芙琳",
+    "cost": 3,
+    "traits": [
+      {
+        "key": "DA_KDA19",
+        "name": "K/DA",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Renegade19",
+        "name": "非主流",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": "3个不同的【K/DA】或【非主流】弈子。"
+  },
+  {
+    "chessId": 919234,
+    "key": "DA_Viego19",
+    "tftCode": "439",
+    "name": "佛耶戈",
+    "cost": 3,
+    "traits": [
+      {
+        "key": "DA_Pentakill19",
+        "name": "五杀乐队",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Choreographer19",
+        "name": "编舞师",
+        "kind": "job"
+      },
+      {
+        "key": "DA_Mosher19",
+        "name": "舞者",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919003,
+    "key": "DA_Galio19",
+    "tftCode": "400",
+    "name": "加里奥",
+    "cost": 3,
+    "traits": [
+      {
+        "key": "DA_Jazz19",
+        "name": "爵士乐",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Frontman19",
+        "name": "主唱",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919145,
+    "key": "DA_Kaisa19",
+    "tftCode": "40a",
+    "name": "卡莎",
+    "cost": 3,
+    "traits": [
+      {
+        "key": "DA_KDA19",
+        "name": "K/DA",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Trickshot19",
+        "name": "花式射手",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919897,
+    "key": "DA_KSante19",
+    "tftCode": "411",
+    "name": "奎桑提",
+    "cost": 3,
+    "traits": [
+      {
+        "key": "DA_Heartsteel19",
+        "name": "心之钢",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Bodyguard19",
+        "name": "护卫",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919432,
+    "key": "DA_Bard19",
+    "tftCode": "3f4",
+    "name": "巴德",
+    "cost": 3,
+    "traits": [
+      {
+        "key": "DA_Jazz19",
+        "name": "爵士乐",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Swiftstriker19",
+        "name": "迅击鼓手",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919201,
+    "key": "DA_Braum19",
+    "tftCode": "3f6",
+    "name": "布隆",
+    "cost": 3,
+    "traits": [
+      {
+        "key": "DA_Illbeats19",
+        "name": "大触打击乐",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Juggernaut19",
+        "name": "主宰",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919119,
+    "key": "DA_Draven19",
+    "tftCode": "3fa",
+    "name": "德莱文",
+    "cost": 3,
+    "traits": [
+      {
+        "key": "DA_Illbeats19",
+        "name": "大触打击乐",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Trickshot19",
+        "name": "花式射手",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919986,
+    "key": "DA_Tibbers19",
+    "tftCode": "433",
+    "name": "提伯斯",
+    "cost": 3,
+    "traits": [
+      {
+        "key": "DA_IonicSpark19",
+        "name": "离子火花",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Bodyguard19",
+        "name": "护卫",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": "2星【安妮】携带着1件装备。"
+  },
+  {
+    "chessId": 919050,
+    "key": "DA_Swain19",
+    "tftCode": "42d",
+    "name": "斯维因",
+    "cost": 3,
+    "traits": [
+      {
+        "key": "DA_DemonVision19",
+        "name": "摇滚恶魔",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Arcanist19",
+        "name": "法师",
+        "kind": "job"
+      },
+      {
+        "key": "DA_Frontman19",
+        "name": "主唱",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919090,
+    "key": "DA_Malzahar19",
+    "tftCode": "418",
+    "name": "玛尔扎哈",
+    "cost": 3,
+    "traits": [
+      {
+        "key": "DA_Malzahar19_UniqueTrait",
+        "name": "作曲家",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Prodigy19",
+        "name": "天才",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919245,
+    "key": "DA_Ekko19",
+    "tftCode": "3fc",
+    "name": "艾克",
+    "cost": 3,
+    "traits": [
+      {
+        "key": "DA_TrueDamage19",
+        "name": "真实伤害",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Juggernaut19",
+        "name": "主宰",
+        "kind": "job"
+      },
+      {
+        "key": "DA_Prodigy19",
+        "name": "天才",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919233,
+    "key": "DA_Briar19",
+    "tftCode": "3f7",
+    "name": "贝蕾亚",
+    "cost": 3,
+    "traits": [
+      {
+        "key": "DA_IonicSpark19",
+        "name": "离子火花",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Mosher19",
+        "name": "舞者",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919235,
+    "key": "DA_Senna19",
+    "tftCode": "426",
+    "name": "赛娜",
+    "cost": 3,
+    "traits": [
+      {
+        "key": "DA_TrueDamage19",
+        "name": "真实伤害",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Hitmaker19",
+        "name": "音乐制作人",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919134,
+    "key": "DA_Syndra19",
+    "tftCode": "42e",
+    "name": "辛德拉",
+    "cost": 3,
+    "traits": [
+      {
+        "key": "DA_OceanSong19",
+        "name": "海之歌",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Choreographer19",
+        "name": "编舞师",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919032,
+    "key": "DA_Amumu19",
+    "tftCode": "3ef",
+    "name": "阿木木",
+    "cost": 3,
+    "traits": [
+      {
+        "key": "DA_Amumu19_UniqueTrait",
+        "name": "EMO",
+        "kind": "race"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919157,
+    "key": "DA_Yasuo19",
+    "tftCode": "43d",
+    "name": "亚索",
+    "cost": 4,
+    "traits": [
+      {
+        "key": "DA_TrueDamage19",
+        "name": "真实伤害",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Mosher19",
+        "name": "舞者",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": "达到7级后，不同的【真实伤害】或【舞者】弈子的星级总和达到6星。"
+  },
+  {
+    "chessId": 919010,
+    "key": "DA_Kayle19",
+    "tftCode": "40d",
+    "name": "凯尔",
+    "cost": 4,
+    "traits": [
+      {
+        "key": "DA_Pentakill19",
+        "name": "五杀乐队",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Swiftstriker19",
+        "name": "迅击鼓手",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": "达到7级后，4个不同的【五杀乐队】或【迅击鼓手】弈子。"
+  },
+  {
+    "chessId": 919062,
+    "key": "DA_Wukong19",
+    "tftCode": "43b",
+    "name": "孙悟空",
+    "cost": 4,
+    "traits": [
+      {
+        "key": "DA_Heavenscale19",
+        "name": "国风",
+        "kind": "race"
+      }
+    ],
+    "unlockDesc": "在登场了【霞】的状态下，友军们造成25000伤害。"
+  },
+  {
+    "chessId": 919102,
+    "key": "DA_Shyvana19",
+    "tftCode": "429",
+    "name": "希瓦娜",
+    "cost": 4,
+    "traits": [
+      {
+        "key": "DA_IonicSpark19",
+        "name": "离子火花",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Frontman19",
+        "name": "主唱",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919350,
+    "key": "DA_Yuumi19",
+    "tftCode": "441",
+    "name": "悠米",
+    "cost": 4,
+    "traits": [
+      {
+        "key": "DA_Illbeats19",
+        "name": "大触打击乐",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Encore19",
+        "name": "安可",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919154,
+    "key": "DA_Zac19",
+    "tftCode": "442",
+    "name": "扎克",
+    "cost": 4,
+    "traits": [
+      {
+        "key": "DA_OceanSong19",
+        "name": "海之歌",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Juggernaut19",
+        "name": "主宰",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": "达到7级后，5个不同的【海之歌】或【主宰】弈子。"
+  },
+  {
+    "chessId": 919955,
+    "key": "DA_Alune19",
+    "tftCode": "3ee",
+    "name": "拉露恩",
+    "cost": 4,
+    "traits": [
+      {
+        "key": "DA_Heartsteel19",
+        "name": "心之钢",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Manager19",
+        "name": "经纪人",
+        "kind": "job"
+      },
+      {
+        "key": "DA_Prodigy19",
+        "name": "天才",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": "达到7级后，4个不同的【心之钢】或【天才】弈子。"
+  },
+  {
+    "chessId": 919104,
+    "key": "DA_Graves19",
+    "tftCode": "449",
+    "name": "格雷福斯",
+    "cost": 4,
+    "traits": [
+      {
+        "key": "DA_OceanSong19",
+        "name": "海之歌",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Renegade19",
+        "name": "非主流",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919800,
+    "key": "DA_Mel19",
+    "tftCode": "419",
+    "name": "梅尔",
+    "cost": 4,
+    "traits": [
+      {
+        "key": "DA_RnB19",
+        "name": "R&B",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Arcanist19",
+        "name": "法师",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919777,
+    "key": "DA_Yone19",
+    "tftCode": "43e",
+    "name": "永恩",
+    "cost": 4,
+    "traits": [
+      {
+        "key": "DA_Heartsteel19",
+        "name": "心之钢",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Mosher19",
+        "name": "舞者",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919805,
+    "key": "DA_Locke19",
+    "tftCode": "414",
+    "name": "洛克",
+    "cost": 4,
+    "traits": [
+      {
+        "key": "DA_DemonVision19",
+        "name": "摇滚恶魔",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Swiftstriker19",
+        "name": "迅击鼓手",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919202,
+    "key": "DA_Jhin19",
+    "tftCode": "408",
+    "name": "烬",
+    "cost": 4,
+    "traits": [
+      {
+        "key": "DA_Virtuosos19",
+        "name": "古典乐",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Encore19",
+        "name": "安可",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919086,
+    "key": "DA_Garen19",
+    "tftCode": "401",
+    "name": "盖伦",
+    "cost": 4,
+    "traits": [
+      {
+        "key": "DA_Garen19_UniqueTrait",
+        "name": "合成器浪潮",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Choreographer19",
+        "name": "编舞师",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919083,
+    "key": "DA_Yorick19",
+    "tftCode": "43f",
+    "name": "约里克",
+    "cost": 4,
+    "traits": [
+      {
+        "key": "DA_Pentakill19",
+        "name": "五杀乐队",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Juggernaut19",
+        "name": "主宰",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919089,
+    "key": "DA_Leona19",
+    "tftCode": "412",
+    "name": "蕾欧娜",
+    "cost": 4,
+    "traits": [
+      {
+        "key": "DA_KDA19",
+        "name": "K/DA",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Manager19",
+        "name": "经纪人",
+        "kind": "job"
+      },
+      {
+        "key": "DA_Bodyguard19",
+        "name": "护卫",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919067,
+    "key": "DA_Vayne19",
+    "tftCode": "437",
+    "name": "薇恩",
+    "cost": 4,
+    "traits": [
+      {
+        "key": "DA_DemonVision19",
+        "name": "摇滚恶魔",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Trickshot19",
+        "name": "花式射手",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": "达到7级后，不同的【摇滚恶魔】或【花式射手】弈子的星级总和达到5星。"
+  },
+  {
+    "chessId": 919222,
+    "key": "DA_Jinx19",
+    "tftCode": "409",
+    "name": "金克丝",
+    "cost": 4,
+    "traits": [
+      {
+        "key": "DA_IonicSpark19",
+        "name": "离子火花",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Hitmaker19",
+        "name": "音乐制作人",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": "达到7级后，3件装备配备在1个【离子火花】或【音乐制作人】弈子身上。"
+  },
+  {
+    "chessId": 919412,
+    "key": "DA_Thresh19",
+    "tftCode": "432",
+    "name": "锤石",
+    "cost": 4,
+    "traits": [
+      {
+        "key": "DA_Virtuosos19",
+        "name": "古典乐",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Frontman19",
+        "name": "主唱",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": "敌人因【古典乐】而【沉醉】275秒。"
+  },
+  {
+    "chessId": 919012,
+    "key": "DA_Alistar19",
+    "tftCode": "3ed",
+    "name": "阿利斯塔",
+    "cost": 4,
+    "traits": [
+      {
+        "key": "DA_Alistar19_UniqueTrait",
+        "name": "乡村音乐",
+        "kind": "race"
+      }
+    ],
+    "unlockDesc": "达到7级后，1件【锁子甲】配备给1个术师或射手弈子。"
+  },
+  {
+    "chessId": 919103,
+    "key": "DA_Ahri19",
+    "tftCode": "3e9",
+    "name": "阿狸",
+    "cost": 4,
+    "traits": [
+      {
+        "key": "DA_KDA19",
+        "name": "K/DA",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Choreographer19",
+        "name": "编舞师",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919893,
+    "key": "DA_Aurora19",
+    "tftCode": "3f3",
+    "name": "阿萝拉",
+    "cost": 4,
+    "traits": [
+      {
+        "key": "DA_IonicSpark19",
+        "name": "离子火花",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Renegade19",
+        "name": "非主流",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919498,
+    "key": "DA_Xayah19",
+    "tftCode": "43c",
+    "name": "霞",
+    "cost": 4,
+    "traits": [
+      {
+        "key": "DA_Heavenscale19",
+        "name": "国风",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Hitmaker19",
+        "name": "音乐制作人",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919020,
+    "key": "DA_Nunu19",
+    "tftCode": "41e",
+    "name": "努努和威朗普",
+    "cost": 5,
+    "traits": [
+      {
+        "key": "DA_Nunu19_UniqueTrait",
+        "name": "迪斯科",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Frontman19",
+        "name": "主唱",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919523,
+    "key": "DA_Aphelios19",
+    "tftCode": "3f1",
+    "name": "厄斐琉斯",
+    "cost": 5,
+    "traits": [
+      {
+        "key": "DA_Heartsteel19",
+        "name": "心之钢",
+        "kind": "race"
+      }
+    ],
+    "unlockDesc": "达到8级后，上阵2星【拉露恩】或【永恩】。"
+  },
+  {
+    "chessId": 919021,
+    "key": "DA_MissFortune19",
+    "tftCode": "41a",
+    "name": "厄运小姐",
+    "cost": 5,
+    "traits": [
+      {
+        "key": "DA_MissFortune19_UniqueTrait",
+        "name": "8比特音乐",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Hitmaker19",
+        "name": "音乐制作人",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919163,
+    "key": "DA_Taliyah19",
+    "tftCode": "42f",
+    "name": "塔莉垭",
+    "cost": 5,
+    "traits": [
+      {
+        "key": "DA_OceanSong19",
+        "name": "海之歌",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Encore19",
+        "name": "安可",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": "战斗开始时，5种不同费用的弈子各有至少1名位于【海之歌】格子上。"
+  },
+  {
+    "chessId": 919076,
+    "key": "DA_Nidalee19",
+    "tftCode": "41d",
+    "name": "奈德丽",
+    "cost": 5,
+    "traits": [
+      {
+        "key": "DA_Nidalee19_UniqueTrait",
+        "name": "马里亚奇",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Choreographer19",
+        "name": "编舞师",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919004,
+    "key": "DA_TwistedFate19",
+    "tftCode": "435",
+    "name": "崔斯特",
+    "cost": 5,
+    "traits": [
+      {
+        "key": "DA_TwistedFate19_UniqueTrait",
+        "name": "探戈",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Trickshot19",
+        "name": "花式射手",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919008,
+    "key": "DA_Vladimir19",
+    "tftCode": "43a",
+    "name": "弗拉基米尔",
+    "cost": 5,
+    "traits": [
+      {
+        "key": "DA_Virtuosos19",
+        "name": "古典乐",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Arcanist19",
+        "name": "法师",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": "达到8级后，仅1个弈子处在战场的前两排。"
+  },
+  {
+    "chessId": 919017,
+    "key": "DA_Teemo19",
+    "tftCode": "431",
+    "name": "提莫",
+    "cost": 5,
+    "traits": [
+      {
+        "key": "DA_GlitterBomb19",
+        "name": "高能流行",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Teemo19_UniqueTrait",
+        "name": "气氛大王",
+        "kind": "race"
+      }
+    ],
+    "unlockDesc": "通过【高能流行】收集900点【热度】。"
+  },
+  {
+    "chessId": 919064,
+    "key": "DA_LeeSin19",
+    "tftCode": "44f",
+    "name": "李青",
+    "cost": 5,
+    "traits": [
+      {
+        "key": "DA_Heavenscale19",
+        "name": "国风",
+        "kind": "race"
+      }
+    ],
+    "unlockDesc": "在登场了【霞】的状态下造成40玩家伤害。"
+  },
+  {
+    "chessId": 919887,
+    "key": "DA_Gwen19",
+    "tftCode": "404",
+    "name": "格温",
+    "cost": 5,
+    "traits": [
+      {
+        "key": "DA_IonicSpark19",
+        "name": "离子火花",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Gwen19_UniqueTrait",
+        "name": "灵罗吉他",
+        "kind": "race"
+      }
+    ],
+    "unlockDesc": "【离子火花粉丝】热情应援250次。"
+  },
+  {
+    "chessId": 919221,
+    "key": "DA_Zeri19",
+    "tftCode": "443",
+    "name": "泽丽",
+    "cost": 5,
+    "traits": [
+      {
+        "key": "DA_Zeri19_UniqueTrait",
+        "name": "哥特",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Swiftstriker19",
+        "name": "迅击鼓手",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919555,
+    "key": "DA_Pyke19",
+    "tftCode": "420",
+    "name": "派克",
+    "cost": 5,
+    "traits": [
+      {
+        "key": "DA_DemonVision19",
+        "name": "摇滚恶魔",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Renegade19",
+        "name": "非主流",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": "达到7级后，战斗结束时拥有85或更多金币。"
+  },
+  {
+    "chessId": 919526,
+    "key": "DA_Rell19",
+    "tftCode": "422",
+    "name": "芮尔",
+    "cost": 5,
+    "traits": [
+      {
+        "key": "DA_RnB19",
+        "name": "R&B",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Rell19_UniqueTrait",
+        "name": "节奏大师",
+        "kind": "race"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919082,
+    "key": "DA_Mordekaiser19",
+    "tftCode": "44b",
+    "name": "莫德凯撒",
+    "cost": 5,
+    "traits": [
+      {
+        "key": "DA_Pentakill19",
+        "name": "五杀乐队",
+        "kind": "race"
+      }
+    ],
+    "unlockDesc": "不同的【五杀乐队】弈子的星级总和达到9星。"
+  },
+  {
+    "chessId": 919036,
+    "key": "DA_DrMundo19",
+    "tftCode": "3fb",
+    "name": "蒙多医生",
+    "cost": 5,
+    "traits": [
+      {
+        "key": "DA_DrMundo19_UniqueTrait",
+        "name": "唱片大亨",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Manager19",
+        "name": "经纪人",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919254,
+    "key": "DA_Vi19",
+    "tftCode": "438",
+    "name": "蔚",
+    "cost": 5,
+    "traits": [
+      {
+        "key": "DA_EDM19",
+        "name": "电子舞曲",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Juggernaut19",
+        "name": "主宰",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": null
+  },
+  {
+    "chessId": 919040,
+    "key": "DA_Janna19",
+    "tftCode": "406",
+    "name": "迦娜",
+    "cost": 5,
+    "traits": [
+      {
+        "key": "DA_Heavenscale19",
+        "name": "国风",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Janna19_UniqueTrait",
+        "name": "乐风仙子",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Prodigy19",
+        "name": "天才",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": "在登场了【霞】的状态下赚取25利息。"
+  },
+  {
+    "chessId": 919952,
+    "key": "DA_AkaliKDA19",
+    "tftCode": "3ec",
+    "name": "阿卡丽",
+    "cost": 5,
+    "traits": [
+      {
+        "key": "DA_KDA19",
+        "name": "K/DA",
+        "kind": "race"
+      }
+    ],
+    "unlockDesc": "尚未解锁阿卡丽（真实伤害）时，不同的【K/DA】弈子的总星级达到12星。"
+  },
+  {
+    "chessId": 919953,
+    "key": "DA_Akali_TrueDamage19",
+    "tftCode": "3ea",
+    "name": "阿卡丽",
+    "cost": 5,
+    "traits": [
+      {
+        "key": "DA_TrueDamage19",
+        "name": "真实伤害",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Akali_TrueDamage19_UniqueTrait",
+        "name": "说唱女王",
+        "kind": "race"
+      }
+    ],
+    "unlockDesc": "尚未解锁阿卡丽（K/DA）时，通过【真实伤害】获得320点【珠光贵气】。"
+  },
+  {
+    "chessId": 919958,
+    "key": "DA_Smeech19",
+    "tftCode": "42a",
+    "name": "史密奇",
+    "cost": 7,
+    "traits": [
+      {
+        "key": "DA_Jazz19",
+        "name": "爵士乐",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Mosher19",
+        "name": "舞者",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": "达到9级后，激活至少9个非专属羁绊。",
+    "structuredUnlock": {
+      "level": 9,
+      "traitCount": 9,
+      "population": {
+        "919981": 2
+      },
+      "source": "desktop-shell.json gameData.seasonRules[\"19\"].unlock"
+    }
+  },
+  {
+    "chessId": 919497,
+    "key": "DA_Rakan19",
+    "tftCode": "448",
+    "name": "洛",
+    "cost": 7,
+    "traits": [
+      {
+        "key": "DA_Rakan19_UniqueTrait",
+        "name": "幻翎BOYS",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Choreographer19",
+        "name": "编舞师",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": "达到8级后，连续获胜4场，并连续落败3场。"
+  },
+  {
+    "chessId": 919981,
+    "key": "DA_BaronNashor19",
+    "tftCode": "3f5",
+    "name": "纳什男爵",
+    "cost": 7,
+    "traits": [
+      {
+        "key": "DA_BaronNashor19_UniqueTrait",
+        "name": "一只怪乐团",
+        "kind": "race"
+      }
+    ],
+    "unlockDesc": "集齐男爵乐团的5名成员，并使用你最强大的那个【玛尔扎哈】造成60000伤害。"
+  },
+  {
+    "chessId": 919037,
+    "key": "DA_Sona19",
+    "tftCode": "42c",
+    "name": "娑娜",
+    "cost": 7,
+    "traits": [
+      {
+        "key": "DA_IonicSpark19",
+        "name": "离子火花",
+        "kind": "race"
+      },
+      {
+        "key": "DA_TrueDamage19",
+        "name": "真实伤害",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Heartsteel19",
+        "name": "心之钢",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Pentakill19",
+        "name": "五杀乐队",
+        "kind": "race"
+      },
+      {
+        "key": "DA_KDA19",
+        "name": "K/DA",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Sona19_UniqueTrait",
+        "name": "音乐总监",
+        "kind": "race"
+      },
+      {
+        "key": "DA_Collab19",
+        "name": "合奏",
+        "kind": "job"
+      }
+    ],
+    "unlockDesc": "达到10级后，【合奏】弈子在玩家对战期间【灵光一闪】20次。"
+  }
+]

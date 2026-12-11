@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f0e6">
+<title>全球共识榜 · 家族 → 变体 · 云顶之弈 S19 数据聚合</title>
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">云顶之弈 <b>S19</b> 数据聚合站<span class="sub">全球共识 · 跨服差异 · 证据链</span></div>
+  <nav class="topnav" aria-label="主导航">
+    <a href="index.html">攻略首页</a>
+    <a href="editor.html">阵容编辑器</a>
+    <a href="meta.html" class="on" aria-current="page">全球共识</a>
+    <a href="diff.html">跨服差异</a>
+    <a href="sources.html">数据源</a>
+  </nav>
+</header>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="badges" id="hero-badges"></div>
+    <h1>全球共识榜 <span class="accent">家族 → 变体</span></h1>
+    <p class="lede">把 DataTFT（国服）、Tactics.tools、OP.GG 三个统计源按源内百分位合成一张共识榜；每行可展开全部变体，看完整棋盘、源口径、样本与适配强化。TFT Labs 不做统计，它的策展棋盘只补进变体树。</p>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="callout" id="division-note"></div>
+
+  <section id="ranking">
+    <h2><span class="no">01</span>共识榜</h2>
+    <p class="sub">排名来自三源百分位的加权中位数，分歧度是各源百分位的最大差。默认不显示小样本与异常行；两个开关只影响下方黄色区块，不改变榜单本身。点击任意家族行展开全部变体，变体按样本量降序（不公开的排后）。</p>
+    <div class="callout" id="recon"></div>
+    <div class="controls">
+      <label class="toggle"><input type="checkbox" id="show-low"> 显示小样本变体（<span id="low-n">0</span> 条）</label>
+      <label class="toggle"><input type="checkbox" id="show-anom"> 显示异常变体（<span id="anom-n">0</span> 条）</label>
+      <span class="count" id="rank-count"></span>
+    </div>
+    <div class="code-note-line" id="code-note"></div>
+    <div class="scroll">
+      <table id="rank-table" aria-label="共识榜">
+        <thead><tr>
+          <th class="n">#</th>
+          <th>家族</th>
+          <th class="n">共识分</th>
+          <th>分歧度</th>
+          <th class="c">源数</th>
+          <th class="n">datatft</th>
+          <th class="n">tactics</th>
+          <th class="n">opgg</th>
+          <th>口径注</th>
+          <th>标记</th>
+          <th class="c">变体</th>
+        </tr></thead>
+        <tbody id="rank-body"></tbody>
+      </table>
+    </div>
+    <div id="excluded-low" hidden></div>
+    <div id="excluded-anom" hidden></div>
+  </section>
+
+  <section id="unranked">
+    <h2><span class="no">02</span>未达共识榜的家族</h2>
+    <p class="sub">共识榜之外的家族分三类，互斥且合计对得上 82：<b>仅小样本</b>（该家族所有变体都被小样本闸门剔除）、<b>仅异常</b>（唯一变体命中异常规则）、<b>纯策展无率值</b>（只有 tftlabs 棋盘，没有可排名指标）。当前 <span id="unranked-counts">0 / 0 / 0</span>。这里保留全部变体，不丢数据，也不硬合并。</p>
+    <div id="unranked-list"></div>
+  </section>
+
+  <section id="unclassified">
+    <h2><span class="no">03</span>UNCLASSIFIED 桶</h2>
+    <p class="sub">无法确定主 C 或对不上任何家族的观测单独放这里，绝不硬合并。原因由数据里的 flags 与源字段如实展示。</p>
+    <div id="unclassified-list"></div>
+  </section>
+
+  <section id="how">
+    <h2><span class="no">04</span>这张榜怎么读</h2>
+    <div class="panel pad" id="how-body"></div>
+  </section>
+</div>
+
+<footer class="site">
+  <div class="foot-inner" id="foot-meta"></div>
+  <div class="foot-inner" style="margin-top:10px">
+    <b>站内互链</b>：<a href="index.html">攻略首页</a> · <a href="editor.html">阵容编辑器</a> · <a href="diff.html">跨服客观差异</a> · <a href="sources.html">数据源与证据链</a>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+<script>
+TFT.boot(['manifest', 'consensus'], async function (D) {
+  const man = D.manifest, cons = D.consensus;
+  await TFT.tryLoad('families-index');
+  if (!TFT.data['families-index']) await TFT.tryLoad('families');
+  const fam = TFT.familyData();
+  const srcOrder = ['datatft', 'tactics', 'opgg', 'tftlabs'];
+  const famById = new Map((fam.families || []).map(f => [f.family_id, f]));
+  const rankedIds = new Set(cons.ranking.map(r => r.family_id));
+
+  /* ---------- hero ---------- */
+  const patches = srcOrder.filter(s => man.sources[s]).map(s => TFT.sourceName(s) + ' ' + man.sources[s].patch);
+  const snaps = srcOrder.filter(s => man.sources[s]).map(s => man.sources[s].snapshot_at).sort();
+  document.getElementById('hero-badges').innerHTML =
+    '<span class="badge gold">赛季 S19</span>' +
+    '<span class="badge gold">' + TFT.esc(patches.join(' · ')) + '</span>' +
+    '<span class="badge">快照 ' + TFT.esc(TFT.fmtTime(snaps[snaps.length - 1])) + '</span>' +
+    '<span class="badge">共识源 ' + TFT.esc((man.gates.consensus_sources || []).length) + ' + 策展源 ' + TFT.esc(Object.keys(man.gates.excluded_sources || {}).length) + '</span>' +
+    '<span class="badge">观测 ' + TFT.esc(man.counts.observations) + ' · 家族 ' + TFT.esc(man.counts.families) + ' · 变体 ' + TFT.esc(man.counts.variants) + '</span>';
+
+  document.getElementById('division-note').innerHTML =
+    '<ul>' +
+    '<li><b>分工</b>：共识榜只收 ' + TFT.esc((man.gates.consensus_sources || []).map(s => TFT.sourceName(s)).join(' / ')) + '；TFT Labs 是策展源（只有棋盘与字母梯度，没有率值），<b>不进共识榜</b>，但它的 ' + TFT.esc(man.sources.tftlabs.comp_count) + ' 套棋盘全部进变体树。</li>' +
+    '<li><b>版本</b>：' + TFT.esc(patches.join(' · ')) + '。patch 号不同但 patch_family 相同时放行，并打「patch 不同」标记、写出两边补丁。</li>' +
+    '<li><b>百分位</b>：同一源同一口径内按平均名次升序取百分位（0–100，越高越好）；共识分是各源百分位的加权中位数，不是原始数值的平均。</li>' +
+    '<li><b>口径不同</b>：三个源各自的段位、时间窗、地区都不同，所以本页不直接比较原始胜率，只比较「在各自源内排在什么位置」。逐源口径见 <a href="sources.html">数据源页</a>。</li>' +
+    '</ul>';
+
+  const rec = (cons.counts && cons.counts.reconciliation) || null;
+  document.getElementById('recon').innerHTML = rec
+    ? '<b>家族对账</b>：' + TFT.esc(rec.families_total) + ' 家族 = ' + TFT.esc(rec.ranked) + ' 在榜 + ' +
+      TFT.esc(rec.low_sample_only) + ' 仅小样本 + ' + TFT.esc(rec.anomaly_only) + ' 仅异常 + ' +
+      TFT.esc(rec.curated_only_no_metrics) + ' 纯策展无率值 + ' + TFT.esc(rec.unaccounted) + ' 未 accounted。' +
+      '<div class="small" style="margin-top:4px">前四类互斥；小样本/异常的排除明细是<b>变体级</b>，可能包含已经在榜的家族，不能当成「N 个家族不上榜」。</div>'
+    : '<b>家族对账</b>：登记待补（consensus.counts.reconciliation 未提供）。';
+
+  /* ---------- helpers ---------- */
+  const sortedVariants = list => list.slice().sort((a, b) => {
+    const sa = a.sample_size == null ? -1 : a.sample_size;
+    const sb = b.sample_size == null ? -1 : b.sample_size;
+    if (sb !== sa) return sb - sa;
+    return 0;
+  });
+
+  function caliberHTML(v) {
+    const items = [
+      ['region', v.region], ['tier', v.tier], ['window', v.window], ['patch', v.patch],
+      ['cohort', v.cohort], ['queue', v.queue]
+    ];
+    return '<div class="v-caliber">' + items.map(([k, val]) =>
+      '<span class="cal">' + k + ' <b>' + TFT.esc(val == null ? '未提供' : val) + '</b></span>').join('') + '</div>';
+  }
+
+  function metricsHTML(v) {
+    const m = v.metrics || {};
+    const one = (k, cls) => {
+      const val = m[k];
+      return '<div class="metric ' + (val == null ? 'null' : '') + '"><div class="k">' + TFT.metricName[k] + ' <span class="mono">' + TFT.metricShort[k] + '</span></div><div class="v">' + TFT.esc(TFT.metricText(k, val)) + '</div></div>';
+    };
+    const stars = (v.roster || []).every(u => u.star == null) ? '源未提供星级' : '星级已按源显示';
+    return '<div class="metrics">' + one('avg_place') + one('top4_rate') + one('win_rate') + one('pick_rate') + '</div>' +
+      '<div class="small" style="margin-top:6px">样本：<b>' + TFT.esc(TFT.sample(v.sample_size)) + '</b> · ' + TFT.esc(stars) + '</div>';
+  }
+
+  function variantCard(f, v, extraClass) {
+    const miss = TFT.missingItemNames(v);
+    const missHTML = miss.length ? '<div class="small" style="margin-top:6px;color:var(--badge-anom-fg)">图标缺失：' + miss.map(n => TFT.esc(n) + '（' + TFT.esc(TFT.itemInfo(n).reason) + '）').join('；') + '</div>' : '';
+    const curated = v.curated_tier ? '<span class="flag curated" title="tftlabs 人工字母梯度，不是段位">策展梯度 ' + TFT.esc(v.curated_tier) + '（非段位）</span>' : '';
+    const flags = (v.flags || []).map(x => TFT.flagHTML(x, v)).join('');
+    const traitHTML = (v.traits || []).length ? '<div class="traits">' + v.traits.map(t => '<span class="trait">' + TFT.esc(t.name || t.key) + ' <b>' + TFT.esc(t.count) + '</b></span>').join('') + '</div>' : '';
+    return '<article class="variant-card ' + (extraClass || '') + (v.curated_tier ? ' curated' : '') + '" data-variant-id="' + TFT.esc(v.variant_id) + '">' +
+      '<header class="v-head">' + TFT.sourceTag(v.source) +
+        '<span class="v-name">' + TFT.esc(TFT.compLabel(v.source_comp_name, v.name_cn)) + '</span>' +
+        '<span class="v-id">' + TFT.esc(v.variant_id) + '</span>' + curated + flags +
+      '</header>' +
+      '<div class="v-body"><div>' + caliberHTML(v) + TFT.boardHTML(v.roster) +
+        '<div class="small" style="margin-top:4px">站位：' + ((v.positioning && v.positioning.units && v.positioning.units.length) ? '源提供六边形坐标（basis=' + TFT.esc(v.positioning.basis || '未标注') + '，row/col 见数据）；棋盘格按源顺序展示，不推断缺失源。' : '该源未提供六边形坐标，棋子按源棋盘顺序展示，不做推断。') + '</div>' + traitHTML + TFT.augmentsHTML(f.family_id, v.variant_id) + missHTML + '</div>' +
+      '<div>' + metricsHTML(v) + TFT.codeRowHTML(v) +
+        (v.source_url ? '<a class="v-link" href="' + TFT.esc(v.source_url) + '" target="_blank" rel="noopener noreferrer">源详情页 ↗</a>' : '<div class="small" style="margin-top:8px">源未提供详情页链接</div>') +
+        '<div class="small" style="margin-top:6px">快照 ' + TFT.esc(TFT.fmtTime(v.snapshot_at)) + '</div>' +
+      '</div></div></article>';
+  }
+
+  function familyDetails(f) {
+    const vs = sortedVariants(f.variants || []);
+    return '<div class="detail-wrap"><div class="small" style="margin-bottom:8px">' + TFT.esc(f.display_name) + ' · ' + vs.length + ' 个变体（按样本量降序，不公开排后；全部展示，不丢变体）</div>' +
+      '<div class="variant-list">' + vs.map(v => variantCard(f, v)).join('') + '</div></div>';
+  }
+
+  /* ---------- ranking ---------- */
+  const tbody = document.getElementById('rank-body');
+  const rows = [];
+  cons.ranking.forEach(r => {
+    const f = famById.get(r.family_id);
+    const n = f ? (f.variants || []).length : 0;
+    const pct = k => r.percentile_by_source[k] == null ? '—' : TFT.num(r.percentile_by_source[k], 1);
+    const div = r.n_sources > 1
+      ? TFT.num(r.divergence, 1) + '<div class="small">' + TFT.esc(r.divergence_min_source) + ' ' + TFT.num(r.percentile_by_source[r.divergence_min_source], 1) + ' → ' + TFT.esc(r.divergence_max_source) + ' ' + TFT.num(r.percentile_by_source[r.divergence_max_source], 1) + '</div>'
+      : '<span class="small">0 · 单源</span>';
+    const flagHTML = (r.flags || []).map(x => TFT.flagHTML(x, r)).join('');
+    const patchLine = r.flags && r.flags.includes('patch_mismatch')
+      ? '<div class="small">patch：' + Object.entries(r.patches_by_source || {}).map(([s, p]) => TFT.esc(s) + ' ' + TFT.esc(p)).join(' · ') + '</div>' : '';
+    rows.push('<tr class="fam-row" id="f-' + TFT.esc(r.family_id) + '" data-fid="' + TFT.esc(r.family_id) + '" tabindex="0" role="button" aria-expanded="false">' +
+      '<td class="rank">' + TFT.esc(r.rank) + '</td>' +
+      '<td><span class="famname">' + TFT.esc(r.display_name) + '</span><div class="small">' + TFT.esc(r.family_id) + '</div></td>' +
+      '<td class="n"><b>' + TFT.num(r.consensus_score, 1) + '</b></td>' +
+      '<td>' + div + '</td>' +
+      '<td class="c">' + TFT.esc(r.n_sources) + '</td>' +
+      '<td class="n">' + pct('datatft') + '</td>' +
+      '<td class="n">' + pct('tactics') + '</td>' +
+      '<td class="n">' + pct('opgg') + '</td>' +
+      '<td><span class="small" title="' + TFT.esc(r.caliber_note) + '">' + TFT.esc(r.caliber_note) + '</span></td>' +
+      '<td>' + flagHTML + patchLine + '</td>' +
+      '<td class="c"><span class="expander"><span class="tri">▶</span>' + n + ' 个</span></td>' +
+    '</tr>' +
+    '<tr class="detail-row" data-fid="' + TFT.esc(r.family_id) + '" hidden><td colspan="11"><div class="detail-wrap" data-detail="' + TFT.esc(r.family_id) + '"></div></td></tr>');
+  });
+  tbody.innerHTML = rows.join('');
+  document.getElementById('rank-count').textContent = '共识榜 ' + cons.ranking.length + ' 行 / 共 ' + ((fam.counts || {}).families || man.counts.families) + ' 家族';
+
+  tbody.addEventListener('click', e => {
+    const tr = e.target.closest('tr.fam-row');
+    if (!tr) return;
+    toggleFamily(tr);
+  });
+  tbody.addEventListener('keydown', e => {
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    const tr = e.target.closest('tr.fam-row');
+    if (!tr) return;
+    e.preventDefault();
+    toggleFamily(tr);
+  });
+  async function toggleFamily(tr) {
+    const detail = tr.nextElementSibling;
+    const open = !tr.classList.contains('open');
+    tr.classList.toggle('open', open);
+    tr.setAttribute('aria-expanded', String(open));
+    if (detail) detail.hidden = !open;
+    if (!open || !detail) return;
+    const wrap = detail.querySelector('[data-detail]');
+    if (!wrap || wrap.dataset.loaded) return;
+    wrap.innerHTML = '<div class="small">正在加载该家族的棋盘…</div>';
+    try {
+      await TFT.ensure(['catalog', 'augments']);
+      const fid = tr.dataset.fid;
+      const det = await TFT.loadFamilyDetail(fid);
+      const meta = famById.get(fid) || det.family || { family_id: fid };
+      const merged = Object.assign({}, meta, { variants: det.variants || [] });
+      wrap.innerHTML = familyDetails(merged);
+      wrap.dataset.loaded = '1';
+    } catch (e) {
+      wrap.innerHTML = '<div class="small" style="color:var(--badge-anom-fg)">该家族棋盘加载失败：' + TFT.esc(e.message) + '（数据文件缺失时如实显示，不猜）</div>';
+    }
+  }
+
+  /* ---------- excluded ---------- */
+  const low = cons.excluded_low_sample || [];
+  const anom = cons.excluded_anomaly || [];
+  document.getElementById('low-n').textContent = low.length;
+  document.getElementById('anom-n').textContent = anom.length;
+
+  function excludedSummaryHTML(summary) {
+    return '<div class="warnbox"><b>' + TFT.esc(summary.title) + '</b>：' + TFT.esc(summary.text) + '</div>';
+  }
+  function excludedCardsHTML(list, cls, vMap) {
+    return list.map(x => {
+      const f = famById.get(x.family_id);
+      const v = vMap.get(x.variant_id) || null;
+      const famStatus = x.family_included
+        ? '<span class="flag ghost fam-status" title="该家族还有合格变体进入共识榜，这条被排除的只是变体">该家族仍在榜</span>'
+        : '<span class="flag ' + (x.reason === 'anomaly' ? 'anomaly' : 'low_sample') + ' fam-status" title="该家族没有其他合格变体进入共识榜">该家族因此未上榜</span>';
+      return '<div class="sbs-card ' + cls + '" data-excluded-id="' + TFT.esc(x.variant_id) + '" data-level="' + TFT.esc(x.level || 'variant') + '">' +
+        '<div class="sbs-head"><span class="flag ' + (x.reason === 'anomaly' ? 'anomaly' : 'low_sample') + '">' + (x.reason === 'anomaly' ? '异常' : '小样本') + '</span><b>' + TFT.esc(x.display_name) + '</b>' +
+        '<span class="small">' + TFT.esc(x.family_id) + ' · ' + TFT.esc(x.variant_id) + ' · ' + TFT.esc(TFT.sourceName(x.source)) + '</span>' + famStatus + '</div>' +
+        '<div class="small">源阵容名：' + TFT.esc(TFT.compLabelFor(x.variant_id, x.source_comp_name)) + ' · 样本 ' + TFT.esc(TFT.sample(x.sample_size)) +
+        ' · pick_rate ' + TFT.esc(x.pick_rate == null ? '未提供' : TFT.pct(x.pick_rate, 3)) + ' · avg_place ' + TFT.esc(TFT.num(x.avg_place, 2)) + '</div>' +
+        (v ? TFT.boardHTML(v.roster) : '<div class="small">该变体棋盘详情未取到（如实留空）</div>') +
+        TFT.codeRowHTML(v) +
+        (f ? '<a class="v-link" href="' + (rankedIds.has(f.family_id) ? '#f-' : '#u-') + TFT.esc(f.family_id) + '">' + (rankedIds.has(f.family_id) ? '跳到家族行' : '跳到未上榜家族') + ' · ' + TFT.esc(f.display_name) + ' ↗</a>' : '') +
+        '</div>';
+    }).join('');
+  }
+  async function renderExcluded(list, summary, cls, box) {
+    box.innerHTML = excludedSummaryHTML(summary) + '<div class="small">正在加载排除变体的棋盘…</div>';
+    try {
+      await TFT.ensure(['catalog', 'augments']);
+      const fids = [...new Set(list.map(x => x.family_id))];
+      const vMap = new Map();
+      await Promise.all(fids.map(async fid => {
+        try {
+          const d = await TFT.loadFamilyDetail(fid);
+          for (const v of d.variants || []) vMap.set(v.variant_id, v);
+        } catch (e) { /* 单家族失败不吞掉整块：卡片会显示未取到 */ }
+      }));
+      box.innerHTML = excludedSummaryHTML(summary) + excludedCardsHTML(list, cls, vMap);
+    } catch (e) {
+      box.innerHTML = excludedSummaryHTML(summary) + '<div class="small" style="color:var(--badge-anom-fg)">排除变体棋盘加载失败：' + TFT.esc(e.message) + '</div>';
+    }
+  }
+  const lowFamilies = new Set(low.map(x => x.family_id));
+  const lowIncluded = new Set(low.filter(x => x.family_included).map(x => x.family_id));
+  const lowNotIncluded = new Set(low.filter(x => !x.family_included).map(x => x.family_id));
+  const lowSummary = {
+    title: '小样本变体 · ' + low.length + ' 条',
+    text: '共 ' + low.length + ' 条变体因小样本被排除，涉及 ' + lowFamilies.size + ' 个家族；其中 ' + lowIncluded.size +
+      ' 个家族另有合格变体仍在共识榜，' + lowNotIncluded.size + ' 个家族因此未上榜。下面是变体级列表，不是「' + low.length + ' 个家族不上榜」。'
+  };
+  const anomSummary = {
+    title: '异常变体 · ' + anom.length + ' 条',
+    text: anom.length + ' 条变体命中异常规则被排除' + (anom.length && anom.every(x => !x.family_included) ? '，相关家族因此未上榜。' : '。')
+  };
+  const lowBox = document.getElementById('excluded-low');
+  const anomBox = document.getElementById('excluded-anom');
+  lowBox.innerHTML = excludedSummaryHTML(lowSummary);
+  anomBox.innerHTML = excludedSummaryHTML(anomSummary);
+  const showLow = document.getElementById('show-low');
+  const showAnom = document.getElementById('show-anom');
+  showLow.addEventListener('change', async () => {
+    lowBox.hidden = !showLow.checked;
+    if (!showLow.checked || lowBox.dataset.state === 'loading' || lowBox.dataset.state === 'done') return;
+    lowBox.dataset.state = 'loading';
+    await renderExcluded(low, lowSummary, 'excl-low', lowBox);
+    lowBox.dataset.state = 'done';
+  });
+  showAnom.addEventListener('change', async () => {
+    anomBox.hidden = !showAnom.checked;
+    if (!showAnom.checked || anomBox.dataset.state === 'loading' || anomBox.dataset.state === 'done') return;
+    anomBox.dataset.state = 'loading';
+    await renderExcluded(anom, anomSummary, 'excl-anom', anomBox);
+    anomBox.dataset.state = 'done';
+  });
+
+  /* ---------- unranked families ---------- */
+  const curatedIds = new Set((cons.excluded_no_metrics || []).map(x => x.family_id));
+  const anomalyIds = new Set(anom.map(x => x.family_id));
+  const unranked = (fam.families || []).filter(f => !rankedIds.has(f.family_id));
+  const nCurated = unranked.filter(f => curatedIds.has(f.family_id)).length;
+  const nAnomaly = unranked.filter(f => anomalyIds.has(f.family_id)).length;
+  const nLowOnly = unranked.filter(f => !curatedIds.has(f.family_id) && !anomalyIds.has(f.family_id)).length;
+  document.getElementById('unranked-counts').textContent = nLowOnly + ' / ' + nAnomaly + ' / ' + nCurated;
+  const unrankedEl = document.getElementById('unranked-list');
+  unrankedEl.innerHTML = unranked.length ? unranked.map(f => {
+    const reason = curatedIds.has(f.family_id)
+      ? '<span class="flag ghost">纯策展 · 无率值</span>'
+      : (anomalyIds.has(f.family_id)
+        ? '<span class="flag anomaly">仅异常变体</span>'
+        : '<span class="flag low_sample">仅小样本变体</span>');
+    return '<details class="box" id="u-' + TFT.esc(f.family_id) + '" data-unranked-id="' + TFT.esc(f.family_id) + '"><summary><span class="tri">▶</span>' + TFT.esc(f.display_name) + ' ' + reason +
+      ' <span class="small">' + TFT.esc(f.family_id) + ' · ' + (f.variants || []).length + ' 个变体 · 来源 ' + TFT.esc((f.sources || []).join(' / ')) + '</span></summary>' +
+      '<div class="inner"><div class="variant-list" data-unranked-detail><div class="small">展开后加载棋盘…</div></div></div></details>';
+  }).join('') : '<div class="small">无</div>';
+  unrankedEl.querySelectorAll('details[data-unranked-id]').forEach(d => {
+    d.addEventListener('toggle', async () => {
+      if (!d.open || d.dataset.loaded) return;
+      const fid = d.dataset.unrankedId;
+      const wrap = d.querySelector('[data-unranked-detail]');
+      wrap.innerHTML = '<div class="small">正在加载该家族棋盘…</div>';
+      try {
+        await TFT.ensure(['catalog', 'augments']);
+        const det = await TFT.loadFamilyDetail(fid);
+        const meta = famById.get(fid) || det.family || { family_id: fid };
+        wrap.innerHTML = sortedVariants(det.variants || []).map(v => variantCard(Object.assign({}, meta, { family_id: fid }), v)).join('');
+        d.dataset.loaded = '1';
+      } catch (e) {
+        wrap.innerHTML = '<div class="small" style="color:var(--badge-anom-fg)">棋盘加载失败：' + TFT.esc(e.message) + '</div>';
+      }
+    });
+  });
+
+  /* ---------- unclassified（按需加载） ---------- */
+  const uncList = (fam.unclassified || []);
+  const uncEl = document.getElementById('unclassified-list');
+  uncEl.innerHTML = uncList.length ? uncList.map(u => {
+    const flags = (u.flags || []).map(x => TFT.flagHTML(x, u)).join('') || '<span class="flag unclassified">未分类</span>';
+    return '<details class="sbs-card" data-unclassified-id="' + TFT.esc(u.variant_id) + '"><summary class="sbs-head" style="cursor:pointer;list-style:none">' +
+      TFT.sourceTag(u.source) + '<b>' + TFT.esc(TFT.compLabelPartial(u.source_comp_name, u.name_cn, u.name_cn_partial)) + '</b>' + flags +
+      '<span class="small">' + TFT.esc(u.variant_id) + ' · 展开棋盘</span></summary>' +
+      '<div class="small">原因：' + TFT.esc(u.reason || ((u.flags || []).includes('unclassified') ? '源未给可确定的主 C 或对不上任何家族；保留原棋盘，不猜主 C、不硬合并。' : (u.flags || []).join(', ') || '未提供')) + '</div>' +
+      '<div data-unc-detail><div class="small">展开后加载棋盘…</div></div></details>';
+  }).join('') : '<div class="small">无</div>';
+  uncEl.querySelectorAll('details[data-unclassified-id]').forEach(d => {
+    d.addEventListener('toggle', async () => {
+      if (!d.open || d.dataset.loaded) return;
+      const id = d.dataset.unclassifiedId;
+      const wrap = d.querySelector('[data-unc-detail]');
+      wrap.innerHTML = '<div class="small">正在加载棋盘…</div>';
+      try {
+        await TFT.ensure(['catalog', 'augments']);
+        let u = null;
+        try {
+          const det = await TFT.loadFamilyDetail('UNCLASSIFIED');
+          u = (det.variants || []).find(v => v.variant_id === id);
+        } catch (e) { /* 家族文件缺失时回退完整 families */ }
+        if (!u) {
+          await TFT.ensure(['families']);
+          u = (TFT.data.families.unclassified || []).find(x => x.variant_id === id);
+        }
+        if (!u || !u.roster) throw new Error('未找到该变体棋盘');
+        wrap.innerHTML = TFT.boardHTML(u.roster) + TFT.augmentsHTML('UNCLASSIFIED', u.variant_id) +
+          (u.source_url ? '<a class="v-link" href="' + TFT.esc(u.source_url) + '" target="_blank" rel="noopener noreferrer">源详情页 ↗</a>' : '');
+        d.dataset.loaded = '1';
+      } catch (e) {
+        wrap.innerHTML = '<div class="small" style="color:var(--badge-anom-fg)">棋盘加载失败：' + TFT.esc(e.message) + '</div>';
+      }
+    });
+  });
+
+  /* ---------- how to read ---------- */
+  const w = cons.weights || {};
+  const wrows = ['datatft', 'tactics', 'opgg', 'tftlabs'].filter(s => w[s]).map(s =>
+    '<tr><td>' + TFT.esc(TFT.sourceName(s)) + '</td><td class="n">' + TFT.num(w[s].tier_match, 2) + '</td><td class="n">' + TFT.num(w[s].freshness, 2) + '</td><td class="n">' + TFT.num(w[s].stability, 2) + '</td><td class="n"><b>' + TFT.num(w[s].weight, 4) + '</b></td></tr>').join('');
+  document.getElementById('how-body').innerHTML =
+    '<dl class="kv">' +
+    '<dt>百分位</dt><dd>' + TFT.esc(cons.algorithm.percentile) + '</dd>' +
+    '<dt>家族代表</dt><dd>' + TFT.esc(cons.algorithm.family_representative) + '</dd>' +
+    '<dt>共识分</dt><dd>' + TFT.esc(cons.algorithm.consensus_score) + '</dd>' +
+    '<dt>分歧度</dt><dd>' + TFT.esc(cons.algorithm.divergence) + '</dd>' +
+    '<dt>闸门</dt><dd>' + TFT.esc(cons.algorithm.gates.low_sample) + '；异常值：' + TFT.esc(cons.algorithm.gates.anomaly) + '；' + TFT.esc(cons.algorithm.gates.patch_mismatch) + '</dd>' +
+    '<dt>tftlabs</dt><dd>' + TFT.esc(cons.algorithm.tftlabs) + '</dd>' +
+    '<dt>强化</dt><dd>只展示「适合哪些强化」并按经济/装备/战力分类、附阶段；<b>不做强化胜率排名</b>。当前只有 TFT Labs 落盘的策展强化，韩文原名缺中文映射时会明确标注。</dd>' +
+    '</dl>' +
+    '<h3>源权重</h3>' +
+    '<div class="scroll" style="box-shadow:none"><table><thead><tr><th>源</th><th class="n">段位匹配</th><th class="n">新鲜度</th><th class="n">稳定性</th><th class="n">权重</th></tr></thead><tbody>' + wrows + '</tbody></table></div>' +
+    '<p class="small" style="margin-top:8px">' + TFT.esc(w._formula || '') + '</p>';
+
+  TFT.renderCodeNote('code-note');
+  TFT.renderFooter('<div><b>本页算法</b>：' + TFT.esc(cons.algorithm.consensus_score) + '；tftlabs 只进变体树。</div>');
+});
+</script>
+</body>
+</html>

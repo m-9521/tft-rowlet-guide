@@ -1,0 +1,129 @@
+{
+  "family_id": "F060",
+  "variants": [
+    {
+      "variant_id": "F060-V01",
+      "source": "tactics",
+      "source_url": "https://tactics.tools/team-compositions",
+      "roster": [
+        {
+          "chessId": 919060,
+          "unit_key": "DA_Elise19",
+          "name": "伊莉丝",
+          "cost": 1,
+          "star": 2,
+          "icon": "assets/images/heros/default/919060.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919236,
+          "unit_key": "DA_Lucian19",
+          "name": "卢锡安",
+          "cost": 2,
+          "star": 2,
+          "icon": "assets/images/heros/default/919236.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919003,
+          "unit_key": "DA_Galio19",
+          "name": "加里奥",
+          "cost": 3,
+          "star": 2,
+          "icon": "assets/images/heros/default/919003.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919222,
+          "unit_key": "DA_Jinx19",
+          "name": "金克丝",
+          "cost": 4,
+          "star": 2,
+          "icon": "assets/images/heros/default/919222.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919102,
+          "unit_key": "DA_Shyvana19",
+          "name": "希瓦娜",
+          "cost": 4,
+          "star": 2,
+          "icon": "assets/images/heros/default/919102.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919062,
+          "unit_key": "DA_Wukong19",
+          "name": "孙悟空",
+          "cost": 4,
+          "star": 1,
+          "icon": "assets/images/heros/default/919062.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919498,
+          "unit_key": "DA_Xayah19",
+          "name": "霞",
+          "cost": 4,
+          "star": 2,
+          "icon": "assets/images/heros/default/919498.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919021,
+          "unit_key": "DA_MissFortune19",
+          "name": "厄运小姐",
+          "cost": 5,
+          "star": 1,
+          "icon": "assets/images/heros/default/919021.jpg",
+          "items_resolved": []
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Frontman19",
+          "name": "主唱",
+          "name_en": "Frontman",
+          "count": 4
+        },
+        {
+          "key": "DA_Hitmaker19",
+          "name": "音乐制作人",
+          "name_en": "Hitmaker",
+          "count": 4
+        },
+        {
+          "key": "DA_IonicSpark19",
+          "name": "离子火花",
+          "name_en": "Ionic Spark",
+          "count": 3
+        },
+        {
+          "key": "DA_Jazz19",
+          "name": "爵士乐",
+          "name_en": "Jazz",
+          "count": 2
+        },
+        {
+          "key": "DA_Heavenscale19",
+          "name": "国风",
+          "name_en": "Gu Feng",
+          "count": 2
+        },
+        {
+          "key": "DA_Encore19",
+          "name": "安可",
+          "name_en": "Encore",
+          "count": 1
+        },
+        {
+          "key": "DA_MissFortune19_UniqueTrait",
+          "name": "8比特音乐",
+          "name_en": "8-Bit",
+          "count": 1
+        }
+      ],
+      "positioning": null
+    }
+  ]
+}

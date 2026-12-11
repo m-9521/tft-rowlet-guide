@@ -1,0 +1,214 @@
+{
+  "family_id": "F024",
+  "variants": [
+    {
+      "variant_id": "F024-V01",
+      "source": "opgg",
+      "source_url": "https://op.gg/tft/meta-trends/comps",
+      "roster": [
+        {
+          "chessId": 919104,
+          "unit_key": "DA_Graves19",
+          "name": "格雷福斯",
+          "cost": 4,
+          "star": null,
+          "icon": "assets/images/heros/default/919104.jpg",
+          "items_resolved": [
+            {
+              "raw": "Hand Of Justice",
+              "raw_key": "DA_HandOfJustice",
+              "name_cn": "正义之手",
+              "equipId": 577,
+              "icon": "assets/images/equips/577.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Sterak's Gage",
+              "raw_key": "DA_SteraksGage",
+              "name_cn": "斯特拉克的挑战护手",
+              "equipId": 618,
+              "icon": "assets/images/equips/618.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Last Whisper",
+              "raw_key": "DA_LastWhisper",
+              "name_cn": "最后的轻语",
+              "equipId": 551,
+              "icon": "assets/images/equips/551.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919893,
+          "unit_key": "DA_Aurora19",
+          "name": "阿萝拉",
+          "cost": 4,
+          "star": null,
+          "icon": "assets/images/heros/default/919893.jpg",
+          "items_resolved": [
+            {
+              "raw": "Spear of Shojin",
+              "raw_key": "DA_SpearOfShojin",
+              "name_cn": "朔极之矛",
+              "equipId": 525,
+              "icon": "assets/images/equips/525.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Morellonomicon",
+              "raw_key": "DA_Morellonomicon",
+              "name_cn": "莫雷洛秘典",
+              "equipId": 561,
+              "icon": "assets/images/equips/561.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Rabadon's Deathcap",
+              "raw_key": "DA_RabadonsDeathcap",
+              "name_cn": "灭世者的死亡之帽",
+              "equipId": 553,
+              "icon": "assets/images/equips/553.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919154,
+          "unit_key": "DA_Zac19",
+          "name": "扎克",
+          "cost": 4,
+          "star": null,
+          "icon": "assets/images/heros/default/919154.jpg",
+          "items_resolved": [
+            {
+              "raw": "Gargoyle Stoneplate",
+              "raw_key": "DA_GargoyleStoneplate",
+              "name_cn": "石像鬼石板甲",
+              "equipId": 581,
+              "icon": "assets/images/equips/581.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Crownguard",
+              "raw_key": "DA_Crownguard",
+              "name_cn": "冕卫",
+              "equipId": 620,
+              "icon": "assets/images/equips/620.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Spirit Visage",
+              "raw_key": "DA_SpiritVisage",
+              "name_cn": "振奋盔甲",
+              "equipId": 31012,
+              "icon": "assets/images/equips/31012.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919555,
+          "unit_key": "DA_Pyke19",
+          "name": "派克",
+          "cost": 5,
+          "star": null,
+          "icon": "assets/images/heros/default/919555.jpg",
+          "items_resolved": [
+            {
+              "raw": "Edge of Night",
+              "raw_key": "DA_EdgeOfNight",
+              "name_cn": "夜之锋刃",
+              "equipId": 615,
+              "icon": "assets/images/equips/615.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Hand Of Justice",
+              "raw_key": "DA_HandOfJustice",
+              "name_cn": "正义之手",
+              "equipId": 577,
+              "icon": "assets/images/equips/577.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Bloodthirster",
+              "raw_key": "DA_Bloodthirster",
+              "name_cn": "饮血剑",
+              "equipId": 529,
+              "icon": "assets/images/equips/529.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919083,
+          "unit_key": "DA_Yorick19",
+          "name": "约里克",
+          "cost": 4,
+          "star": null,
+          "icon": "assets/images/heros/default/919083.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919028,
+          "unit_key": "DA_Evelynn19",
+          "name": "伊芙琳",
+          "cost": 3,
+          "star": null,
+          "icon": "assets/images/heros/default/919028.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919044,
+          "unit_key": "DA_Taric19",
+          "name": "塔里克",
+          "cost": 1,
+          "star": null,
+          "icon": "assets/images/heros/default/919044.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919254,
+          "unit_key": "DA_Vi19",
+          "name": "蔚",
+          "cost": 5,
+          "star": null,
+          "icon": "assets/images/heros/default/919254.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919360,
+          "unit_key": "DA_Samira19",
+          "name": "莎弥拉",
+          "cost": 2,
+          "star": null,
+          "icon": "assets/images/heros/default/919360.jpg",
+          "items_resolved": []
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Juggernaut19",
+          "name": "主宰",
+          "name_en": "Juggernaut",
+          "count": 4
+        },
+        {
+          "key": "DA_OceanSong19",
+          "name": "海之歌",
+          "name_en": "Beach Pop",
+          "count": 3
+        },
+        {
+          "key": "DA_Renegade19",
+          "name": "非主流",
+          "name_en": "Renegade",
+          "count": 5
+        }
+      ],
+      "positioning": null
+    }
+  ]
+}

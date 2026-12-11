@@ -1,0 +1,249 @@
+{
+  "family_id": "F002",
+  "variants": [
+    {
+      "variant_id": "F002-V01",
+      "source": "datatft",
+      "source_url": "https://www.datatft.com/comp/rank#16408",
+      "roster": [
+        {
+          "chessId": 919086,
+          "unit_key": "DA_Garen19",
+          "name": "盖伦",
+          "cost": 4,
+          "star": null,
+          "icon": "assets/images/heros/default/919086.jpg",
+          "items_resolved": [
+            {
+              "raw": "石像鬼石板甲",
+              "raw_key": "DA_GargoyleStoneplate",
+              "name_cn": "石像鬼石板甲",
+              "equipId": 581,
+              "icon": "assets/images/equips/581.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "斯特拉克的挑战护手",
+              "raw_key": "DA_SteraksGage",
+              "name_cn": "斯特拉克的挑战护手",
+              "equipId": 618,
+              "icon": "assets/images/equips/618.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "斯特拉克的挑战护手",
+              "raw_key": "DA_SteraksGage",
+              "name_cn": "斯特拉克的挑战护手",
+              "equipId": 618,
+              "icon": "assets/images/equips/618.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919089,
+          "unit_key": "DA_Leona19",
+          "name": "蕾欧娜",
+          "cost": 4,
+          "star": null,
+          "icon": "assets/images/heros/default/919089.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919897,
+          "unit_key": "DA_KSante19",
+          "name": "奎桑提",
+          "cost": 3,
+          "star": null,
+          "icon": "assets/images/heros/default/919897.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919003,
+          "unit_key": "DA_Galio19",
+          "name": "加里奥",
+          "cost": 3,
+          "star": null,
+          "icon": "assets/images/heros/default/919003.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919050,
+          "unit_key": "DA_Swain19",
+          "name": "斯维因",
+          "cost": 3,
+          "star": null,
+          "icon": "assets/images/heros/default/919050.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919036,
+          "unit_key": "DA_DrMundo19",
+          "name": "蒙多医生",
+          "cost": 5,
+          "star": null,
+          "icon": "assets/images/heros/default/919036.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919958,
+          "unit_key": "DA_Smeech19",
+          "name": "史密奇",
+          "cost": 7,
+          "star": null,
+          "icon": "assets/images/heros/default/919958.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919800,
+          "unit_key": "DA_Mel19",
+          "name": "梅尔",
+          "cost": 4,
+          "star": null,
+          "icon": "assets/images/heros/default/919800.jpg",
+          "items_resolved": [
+            {
+              "raw": "莫雷洛秘典",
+              "raw_key": "DA_Morellonomicon",
+              "name_cn": "莫雷洛秘典",
+              "equipId": 561,
+              "icon": "assets/images/equips/561.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "朔极之矛",
+              "raw_key": "DA_SpearOfShojin",
+              "name_cn": "朔极之矛",
+              "equipId": 525,
+              "icon": "assets/images/equips/525.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "虚空之杖",
+              "raw_key": "DA_VoidStaff",
+              "name_cn": "虚空之杖",
+              "equipId": 31008,
+              "icon": "assets/images/equips/31008.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919103,
+          "unit_key": "DA_Ahri19",
+          "name": "阿狸",
+          "cost": 4,
+          "star": null,
+          "icon": "assets/images/heros/default/919103.jpg",
+          "items_resolved": [
+            {
+              "raw": "珠光护手",
+              "raw_key": "DA_JeweledGauntlet",
+              "name_cn": "珠光护手",
+              "equipId": 565,
+              "icon": "assets/images/equips/565.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "朔极之矛",
+              "raw_key": "DA_SpearOfShojin",
+              "name_cn": "朔极之矛",
+              "equipId": 525,
+              "icon": "assets/images/equips/525.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "强袭者的链枷",
+              "raw_key": "DA_StrikersFlail",
+              "name_cn": "强袭者的链枷",
+              "equipId": 617,
+              "icon": "assets/images/equips/617.png",
+              "evidence": "confirmed"
+            }
+          ]
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_KDA19",
+          "name": "K/DA",
+          "name_en": "K/DA",
+          "count": 4
+        },
+        {
+          "key": "DA_Choreographer19",
+          "name": "编舞师",
+          "name_en": "Choreographer",
+          "count": 2
+        },
+        {
+          "key": "DA_Arcanist19",
+          "name": "法师",
+          "name_en": "Arcanist",
+          "count": 2
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "name": "护卫",
+          "name_en": "Bodyguard",
+          "count": 2
+        },
+        {
+          "key": "DA_Manager19",
+          "name": "经纪人",
+          "name_en": "Manager",
+          "count": 2
+        },
+        {
+          "key": "DA_Jazz19",
+          "name": "爵士乐",
+          "name_en": "Jazz",
+          "count": 2
+        },
+        {
+          "key": "DA_Frontman19",
+          "name": "主唱",
+          "name_en": "Frontman",
+          "count": 2
+        },
+        {
+          "key": "DA_DrMundo19_UniqueTrait",
+          "name": "唱片大亨",
+          "name_en": "Record Mogul",
+          "count": 1
+        },
+        {
+          "key": "DA_Garen19_UniqueTrait",
+          "name": "合成器浪潮",
+          "name_en": "Synthwave",
+          "count": 1
+        },
+        {
+          "key": "DA_Mosher19",
+          "name": "舞者",
+          "name_en": "Slayer",
+          "count": 1
+        },
+        {
+          "key": "DA_Heartsteel19",
+          "name": "心之钢",
+          "name_en": "Heartsteel",
+          "count": 1
+        },
+        {
+          "key": "DA_DemonVision19",
+          "name": "摇滚恶魔",
+          "name_en": "Rock",
+          "count": 1
+        },
+        {
+          "key": "DA_RnB19",
+          "name": "R&B",
+          "name_en": "R&B",
+          "count": 1
+        }
+      ],
+      "positioning": null
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "family_id": "F042",
+  "variants": [
+    {
+      "variant_id": "F042-V01",
+      "source": "datatft",
+      "source_url": "https://www.datatft.com/comp/rank#16348",
+      "roster": [
+        {
+          "chessId": 919079,
+          "unit_key": "DA_Gragas19",
+          "name": "古拉加斯",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919079.jpg",
+          "items_resolved": [
+            {
+              "raw": "冕卫",
+              "raw_key": "DA_Crownguard",
+              "name_cn": "冕卫",
+              "equipId": 620,
+              "icon": "assets/images/equips/620.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "石像鬼石板甲",
+              "raw_key": "DA_GargoyleStoneplate",
+              "name_cn": "石像鬼石板甲",
+              "equipId": 581,
+              "icon": "assets/images/equips/581.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "振奋盔甲",
+              "raw_key": "DA_SpiritVisage",
+              "name_cn": "振奋盔甲",
+              "equipId": 31012,
+              "icon": "assets/images/equips/31012.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919876,
+          "unit_key": "DA_Lillia19",
+          "name": "莉莉娅",
+          "cost": 1,
+          "star": 3,
+          "icon": "assets/images/heros/default/919876.jpg",
+          "items_resolved": [
+            {
+              "raw": "大天使之杖",
+              "raw_key": "DA_ArchangelsStaff",
+              "name_cn": "大天使之杖",
+              "equipId": 555,
+              "icon": "assets/images/equips/555.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "饮血剑",
+              "raw_key": "DA_Bloodthirster",
+              "name_cn": "饮血剑",
+              "equipId": 529,
+              "icon": "assets/images/equips/529.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "泰坦的坚决",
+              "raw_key": "DA_TitansResolve",
+              "name_cn": "泰坦的坚决",
+              "equipId": 613,
+              "icon": "assets/images/equips/613.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919245,
+          "unit_key": "DA_Ekko19",
+          "name": "艾克",
+          "cost": 3,
+          "star": null,
+          "icon": "assets/images/heros/default/919245.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919089,
+          "unit_key": "DA_Leona19",
+          "name": "蕾欧娜",
+          "cost": 4,
+          "star": null,
+          "icon": "assets/images/heros/default/919089.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919028,
+          "unit_key": "DA_Evelynn19",
+          "name": "伊芙琳",
+          "cost": 3,
+          "star": 3,
+          "icon": "assets/images/heros/default/919028.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919952,
+          "unit_key": "DA_AkaliKDA19",
+          "name": "阿卡丽",
+          "cost": 5,
+          "star": null,
+          "icon": "assets/images/heros/default/919952.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919518,
+          "unit_key": "DA_Neeko19",
+          "name": "妮蔻",
+          "cost": 1,
+          "star": 3,
+          "icon": "assets/images/heros/default/919518.jpg",
+          "items_resolved": [
+            {
+              "raw": "珠光护手",
+              "raw_key": "DA_JeweledGauntlet",
+              "name_cn": "珠光护手",
+              "equipId": 565,
+              "icon": "assets/images/equips/565.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "朔极之矛",
+              "raw_key": "DA_SpearOfShojin",
+              "name_cn": "朔极之矛",
+              "equipId": 525,
+              "icon": "assets/images/equips/525.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "强袭者的链枷",
+              "raw_key": "DA_StrikersFlail",
+              "name_cn": "强袭者的链枷",
+              "equipId": 617,
+              "icon": "assets/images/equips/617.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919145,
+          "unit_key": "DA_Kaisa19",
+          "name": "卡莎",
+          "cost": 3,
+          "star": null,
+          "icon": "assets/images/heros/default/919145.jpg",
+          "items_resolved": []
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_KDA19",
+          "name": "K/DA",
+          "name_en": "K/DA",
+          "count": 18
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "name": "护卫",
+          "name_en": "Bodyguard",
+          "count": 2
+        },
+        {
+          "key": "DA_Prodigy19",
+          "name": "天才",
+          "name_en": "Prodigy",
+          "count": 2
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "name": "主宰",
+          "name_en": "Juggernaut",
+          "count": 2
+        },
+        {
+          "key": "DA_Encore19",
+          "name": "安可",
+          "name_en": "Encore",
+          "count": 1
+        },
+        {
+          "key": "DA_Renegade19",
+          "name": "非主流",
+          "name_en": "Renegade",
+          "count": 1
+        },
+        {
+          "key": "DA_Trickshot19",
+          "name": "花式射手",
+          "name_en": "Trickshot",
+          "count": 1
+        },
+        {
+          "key": "DA_Manager19",
+          "name": "经纪人",
+          "name_en": "Manager",
+          "count": 1
+        },
+        {
+          "key": "DA_TrueDamage19",
+          "name": "真实伤害",
+          "name_en": "True Damage",
+          "count": 1
+        }
+      ],
+      "positioning": null
+    }
+  ]
+}

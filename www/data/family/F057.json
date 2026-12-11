@@ -1,0 +1,387 @@
+{
+  "family_id": "F057",
+  "variants": [
+    {
+      "variant_id": "F057-V01",
+      "source": "tactics",
+      "source_url": "https://tactics.tools/team-compositions",
+      "roster": [
+        {
+          "chessId": 919085,
+          "unit_key": "DA_Kennen19",
+          "name": "凯南",
+          "cost": 1,
+          "star": 2,
+          "icon": "assets/images/heros/default/919085.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919032,
+          "unit_key": "DA_Amumu19",
+          "name": "阿木木",
+          "cost": 3,
+          "star": 3,
+          "icon": "assets/images/heros/default/919032.jpg",
+          "items_resolved": [
+            {
+              "raw": "Gargoyle Stoneplate",
+              "raw_key": "DA_GargoyleStoneplate",
+              "name_cn": "石像鬼石板甲",
+              "equipId": 581,
+              "icon": "assets/images/equips/581.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Crownguard",
+              "raw_key": "DA_Crownguard",
+              "name_cn": "冕卫",
+              "equipId": 620,
+              "icon": "assets/images/equips/620.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919245,
+          "unit_key": "DA_Ekko19",
+          "name": "艾克",
+          "cost": 3,
+          "star": 2,
+          "icon": "assets/images/heros/default/919245.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919235,
+          "unit_key": "DA_Senna19",
+          "name": "赛娜",
+          "cost": 3,
+          "star": 3,
+          "icon": "assets/images/heros/default/919235.jpg",
+          "items_resolved": [
+            {
+              "raw": "Infinity Edge",
+              "raw_key": "DA_InfinityEdge",
+              "name_cn": "无尽之刃",
+              "equipId": 535,
+              "icon": "assets/images/equips/535.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Spear of Shojin",
+              "raw_key": "DA_SpearOfShojin",
+              "name_cn": "朔极之矛",
+              "equipId": 525,
+              "icon": "assets/images/equips/525.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919498,
+          "unit_key": "DA_Xayah19",
+          "name": "霞",
+          "cost": 4,
+          "star": 1,
+          "icon": "assets/images/heros/default/919498.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919157,
+          "unit_key": "DA_Yasuo19",
+          "name": "亚索",
+          "cost": 4,
+          "star": 2,
+          "icon": "assets/images/heros/default/919157.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919777,
+          "unit_key": "DA_Yone19",
+          "name": "永恩",
+          "cost": 4,
+          "star": 1,
+          "icon": "assets/images/heros/default/919777.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919953,
+          "unit_key": "DA_Akali_TrueDamage19",
+          "name": "阿卡丽",
+          "cost": 5,
+          "star": 1,
+          "icon": "assets/images/heros/default/919953.jpg",
+          "items_resolved": []
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_TrueDamage19",
+          "name": "真实伤害",
+          "name_en": "True Damage",
+          "count": 5
+        },
+        {
+          "key": "DA_Hitmaker19",
+          "name": "音乐制作人",
+          "name_en": "Hitmaker",
+          "count": 2
+        },
+        {
+          "key": "DA_Mosher19",
+          "name": "舞者",
+          "name_en": "Slayer",
+          "count": 2
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "name": "护卫",
+          "name_en": "Bodyguard",
+          "count": 1
+        },
+        {
+          "key": "DA_Amumu19_UniqueTrait",
+          "name": "EMO",
+          "name_en": "Emo",
+          "count": 1
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "name": "主宰",
+          "name_en": "Juggernaut",
+          "count": 1
+        },
+        {
+          "key": "DA_Prodigy19",
+          "name": "天才",
+          "name_en": "Prodigy",
+          "count": 1
+        },
+        {
+          "key": "DA_Heavenscale19",
+          "name": "国风",
+          "name_en": "Gu Feng",
+          "count": 1
+        }
+      ],
+      "positioning": null
+    },
+    {
+      "variant_id": "F057-V02",
+      "source": "opgg",
+      "source_url": "https://op.gg/tft/meta-trends/comps",
+      "roster": [
+        {
+          "chessId": 919235,
+          "unit_key": "DA_Senna19",
+          "name": "赛娜",
+          "cost": 3,
+          "star": null,
+          "icon": "assets/images/heros/default/919235.jpg",
+          "items_resolved": [
+            {
+              "raw": "Spear of Shojin",
+              "raw_key": "DA_SpearOfShojin",
+              "name_cn": "朔极之矛",
+              "equipId": 525,
+              "icon": "assets/images/equips/525.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Infinity Edge",
+              "raw_key": "DA_InfinityEdge",
+              "name_cn": "无尽之刃",
+              "equipId": 535,
+              "icon": "assets/images/equips/535.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Last Whisper",
+              "raw_key": "DA_LastWhisper",
+              "name_cn": "最后的轻语",
+              "equipId": 551,
+              "icon": "assets/images/equips/551.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919032,
+          "unit_key": "DA_Amumu19",
+          "name": "阿木木",
+          "cost": 3,
+          "star": null,
+          "icon": "assets/images/heros/default/919032.jpg",
+          "items_resolved": [
+            {
+              "raw": "Gargoyle Stoneplate",
+              "raw_key": "DA_GargoyleStoneplate",
+              "name_cn": "石像鬼石板甲",
+              "equipId": 581,
+              "icon": "assets/images/equips/581.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Crownguard",
+              "raw_key": "DA_Crownguard",
+              "name_cn": "冕卫",
+              "equipId": 620,
+              "icon": "assets/images/equips/620.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Spirit Visage",
+              "raw_key": "DA_SpiritVisage",
+              "name_cn": "振奋盔甲",
+              "equipId": 31012,
+              "icon": "assets/images/equips/31012.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919953,
+          "unit_key": "DA_Akali_TrueDamage19",
+          "name": "阿卡丽",
+          "cost": 5,
+          "star": null,
+          "icon": "assets/images/heros/default/919953.jpg",
+          "items_resolved": [
+            {
+              "raw": "Morellonomicon",
+              "raw_key": "DA_Morellonomicon",
+              "name_cn": "莫雷洛秘典",
+              "equipId": 561,
+              "icon": "assets/images/equips/561.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Jeweled Gauntlet",
+              "raw_key": "DA_JeweledGauntlet",
+              "name_cn": "珠光护手",
+              "equipId": 565,
+              "icon": "assets/images/equips/565.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Edge of Night",
+              "raw_key": "DA_EdgeOfNight",
+              "name_cn": "夜之锋刃",
+              "equipId": 615,
+              "icon": "assets/images/equips/615.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919157,
+          "unit_key": "DA_Yasuo19",
+          "name": "亚索",
+          "cost": 4,
+          "star": null,
+          "icon": "assets/images/heros/default/919157.jpg",
+          "items_resolved": [
+            {
+              "raw": "Sterak's Gage",
+              "raw_key": "DA_SteraksGage",
+              "name_cn": "斯特拉克的挑战护手",
+              "equipId": 618,
+              "icon": "assets/images/equips/618.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Hand Of Justice",
+              "raw_key": "DA_HandOfJustice",
+              "name_cn": "正义之手",
+              "equipId": 577,
+              "icon": "assets/images/equips/577.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Bloodthirster",
+              "raw_key": "DA_Bloodthirster",
+              "name_cn": "饮血剑",
+              "equipId": 529,
+              "icon": "assets/images/equips/529.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919777,
+          "unit_key": "DA_Yone19",
+          "name": "永恩",
+          "cost": 4,
+          "star": null,
+          "icon": "assets/images/heros/default/919777.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919245,
+          "unit_key": "DA_Ekko19",
+          "name": "艾克",
+          "cost": 3,
+          "star": null,
+          "icon": "assets/images/heros/default/919245.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919085,
+          "unit_key": "DA_Kennen19",
+          "name": "凯南",
+          "cost": 1,
+          "star": null,
+          "icon": "assets/images/heros/default/919085.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919498,
+          "unit_key": "DA_Xayah19",
+          "name": "霞",
+          "cost": 4,
+          "star": null,
+          "icon": "assets/images/heros/default/919498.jpg",
+          "items_resolved": []
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Akali_TrueDamage19_UniqueTrait",
+          "name": "说唱女王",
+          "name_en": "Freestyle",
+          "count": 1
+        },
+        {
+          "key": "DA_Amumu19_UniqueTrait",
+          "name": "EMO",
+          "name_en": "Emo",
+          "count": 1
+        },
+        {
+          "key": "DA_Heartsteel19",
+          "name": "心之钢",
+          "name_en": "Heartsteel",
+          "count": 1
+        },
+        {
+          "key": "DA_Hitmaker19",
+          "name": "音乐制作人",
+          "name_en": "Hitmaker",
+          "count": 2
+        },
+        {
+          "key": "DA_Mosher19",
+          "name": "舞者",
+          "name_en": "Slayer",
+          "count": 2
+        },
+        {
+          "key": "DA_TrueDamage19",
+          "name": "真实伤害",
+          "name_en": "True Damage",
+          "count": 5
+        }
+      ],
+      "positioning": null
+    }
+  ]
+}

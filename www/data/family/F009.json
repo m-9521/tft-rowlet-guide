@@ -1,0 +1,663 @@
+{
+  "family_id": "F009",
+  "variants": [
+    {
+      "variant_id": "F009-V01",
+      "source": "datatft",
+      "source_url": "https://www.datatft.com/comp/rank#16417",
+      "roster": [
+        {
+          "chessId": 919001,
+          "unit_key": "DA_Annie19",
+          "name": "安妮",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919001.jpg",
+          "items_resolved": [
+            {
+              "raw": "冕卫",
+              "raw_key": "DA_Crownguard",
+              "name_cn": "冕卫",
+              "equipId": 620,
+              "icon": "assets/images/equips/620.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "石像鬼石板甲",
+              "raw_key": "DA_GargoyleStoneplate",
+              "name_cn": "石像鬼石板甲",
+              "equipId": 581,
+              "icon": "assets/images/equips/581.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "振奋盔甲",
+              "raw_key": "DA_SpiritVisage",
+              "name_cn": "振奋盔甲",
+              "equipId": 31012,
+              "icon": "assets/images/equips/31012.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919058,
+          "unit_key": "DA_Renekton19",
+          "name": "雷克顿",
+          "cost": 2,
+          "star": null,
+          "icon": "assets/images/heros/default/919058.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919044,
+          "unit_key": "DA_Taric19",
+          "name": "塔里克",
+          "cost": 1,
+          "star": 3,
+          "icon": "assets/images/heros/default/919044.jpg",
+          "items_resolved": [
+            {
+              "raw": "日炎斗篷",
+              "raw_key": "DA_SunfireCape",
+              "name_cn": "日炎斗篷",
+              "equipId": 583,
+              "icon": "assets/images/equips/583.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919104,
+          "unit_key": "DA_Graves19",
+          "name": "格雷福斯",
+          "cost": 4,
+          "star": null,
+          "icon": "assets/images/heros/default/919104.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919022,
+          "unit_key": "DA_Ashe19",
+          "name": "艾希",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919022.jpg",
+          "items_resolved": [
+            {
+              "raw": "死亡之刃",
+              "raw_key": "DA_Deathblade",
+              "name_cn": "死亡之刃",
+              "equipId": 519,
+              "icon": "assets/images/equips/519.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "无尽之刃",
+              "raw_key": "DA_InfinityEdge",
+              "name_cn": "无尽之刃",
+              "equipId": 535,
+              "icon": "assets/images/equips/535.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "最后的轻语",
+              "raw_key": "DA_LastWhisper",
+              "name_cn": "最后的轻语",
+              "equipId": 551,
+              "icon": "assets/images/equips/551.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919117,
+          "unit_key": "DA_Lulu19",
+          "name": "璐璐",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919117.jpg",
+          "items_resolved": [
+            {
+              "raw": "大天使之杖",
+              "raw_key": "DA_ArchangelsStaff",
+              "name_cn": "大天使之杖",
+              "equipId": 555,
+              "icon": "assets/images/equips/555.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "蓝霸符",
+              "raw_key": "DA_BlueBuff",
+              "name_cn": "蓝霸符",
+              "equipId": 567,
+              "icon": "assets/images/equips/567.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "朔极之矛",
+              "raw_key": "DA_SpearOfShojin",
+              "name_cn": "朔极之矛",
+              "equipId": 525,
+              "icon": "assets/images/equips/525.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919134,
+          "unit_key": "DA_Syndra19",
+          "name": "辛德拉",
+          "cost": 3,
+          "star": null,
+          "icon": "assets/images/heros/default/919134.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919115,
+          "unit_key": "DA_Ziggs19",
+          "name": "吉格斯",
+          "cost": 1,
+          "star": 3,
+          "icon": "assets/images/heros/default/919115.jpg",
+          "items_resolved": []
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_OceanSong19",
+          "name": "海之歌",
+          "name_en": "Beach Pop",
+          "count": 5
+        },
+        {
+          "key": "DA_Choreographer19",
+          "name": "编舞师",
+          "name_en": "Choreographer",
+          "count": 2
+        },
+        {
+          "key": "DA_Arcanist19",
+          "name": "法师",
+          "name_en": "Arcanist",
+          "count": 2
+        },
+        {
+          "key": "DA_GlitterBomb19",
+          "name": "高能流行",
+          "name_en": "Hyperpop",
+          "count": 2
+        },
+        {
+          "key": "DA_Swiftstriker19",
+          "name": "迅击鼓手",
+          "name_en": "Swiftstriker",
+          "count": 2
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "name": "主宰",
+          "name_en": "Juggernaut",
+          "count": 2
+        },
+        {
+          "key": "DA_Renegade19",
+          "name": "非主流",
+          "name_en": "Renegade",
+          "count": 1
+        },
+        {
+          "key": "DA_IonicSpark19",
+          "name": "离子火花",
+          "name_en": "Ionic Spark",
+          "count": 1
+        },
+        {
+          "key": "DA_Frontman19",
+          "name": "主唱",
+          "name_en": "Frontman",
+          "count": 1
+        }
+      ],
+      "positioning": null
+    },
+    {
+      "variant_id": "F009-V02",
+      "source": "tactics",
+      "source_url": "https://tactics.tools/team-compositions",
+      "roster": [
+        {
+          "chessId": 919044,
+          "unit_key": "DA_Taric19",
+          "name": "塔里克",
+          "cost": 1,
+          "star": 2,
+          "icon": "assets/images/heros/default/919044.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919115,
+          "unit_key": "DA_Ziggs19",
+          "name": "吉格斯",
+          "cost": 1,
+          "star": 2,
+          "icon": "assets/images/heros/default/919115.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919001,
+          "unit_key": "DA_Annie19",
+          "name": "安妮",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919001.jpg",
+          "items_resolved": [
+            {
+              "raw": "Gargoyle Stoneplate",
+              "raw_key": "DA_GargoyleStoneplate",
+              "name_cn": "石像鬼石板甲",
+              "equipId": 581,
+              "icon": "assets/images/equips/581.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Crownguard",
+              "raw_key": "DA_Crownguard",
+              "name_cn": "冕卫",
+              "equipId": 620,
+              "icon": "assets/images/equips/620.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Spirit Visage",
+              "raw_key": "DA_SpiritVisage",
+              "name_cn": "振奋盔甲",
+              "equipId": 31012,
+              "icon": "assets/images/equips/31012.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919022,
+          "unit_key": "DA_Ashe19",
+          "name": "艾希",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919022.jpg",
+          "items_resolved": [
+            {
+              "raw": "Infinity Edge",
+              "raw_key": "DA_InfinityEdge",
+              "name_cn": "无尽之刃",
+              "equipId": 535,
+              "icon": "assets/images/equips/535.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Last Whisper",
+              "raw_key": "DA_LastWhisper",
+              "name_cn": "最后的轻语",
+              "equipId": 551,
+              "icon": "assets/images/equips/551.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Deathblade",
+              "raw_key": "DA_Deathblade",
+              "name_cn": "死亡之刃",
+              "equipId": 519,
+              "icon": "assets/images/equips/519.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919117,
+          "unit_key": "DA_Lulu19",
+          "name": "璐璐",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919117.jpg",
+          "items_resolved": [
+            {
+              "raw": "Spear of Shojin",
+              "raw_key": "DA_SpearOfShojin",
+              "name_cn": "朔极之矛",
+              "equipId": 525,
+              "icon": "assets/images/equips/525.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Archangel's Staff",
+              "raw_key": "DA_ArchangelsStaff",
+              "name_cn": "大天使之杖",
+              "equipId": 555,
+              "icon": "assets/images/equips/555.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Blue Buff",
+              "raw_key": "DA_BlueBuff",
+              "name_cn": "蓝霸符",
+              "equipId": 567,
+              "icon": "assets/images/equips/567.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919134,
+          "unit_key": "DA_Syndra19",
+          "name": "辛德拉",
+          "cost": 3,
+          "star": 2,
+          "icon": "assets/images/heros/default/919134.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919083,
+          "unit_key": "DA_Yorick19",
+          "name": "约里克",
+          "cost": 4,
+          "star": 1,
+          "icon": "assets/images/heros/default/919083.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919154,
+          "unit_key": "DA_Zac19",
+          "name": "扎克",
+          "cost": 4,
+          "star": 1,
+          "icon": "assets/images/heros/default/919154.jpg",
+          "items_resolved": []
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_OceanSong19",
+          "name": "海之歌",
+          "name_en": "Beach Pop",
+          "count": 4
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "name": "主宰",
+          "name_en": "Juggernaut",
+          "count": 4
+        },
+        {
+          "key": "DA_GlitterBomb19",
+          "name": "高能流行",
+          "name_en": "Hyperpop",
+          "count": 2
+        },
+        {
+          "key": "DA_Arcanist19",
+          "name": "法师",
+          "name_en": "Arcanist",
+          "count": 2
+        },
+        {
+          "key": "DA_Swiftstriker19",
+          "name": "迅击鼓手",
+          "name_en": "Swiftstriker",
+          "count": 2
+        },
+        {
+          "key": "DA_Choreographer19",
+          "name": "编舞师",
+          "name_en": "Choreographer",
+          "count": 2
+        },
+        {
+          "key": "DA_IonicSpark19",
+          "name": "离子火花",
+          "name_en": "Ionic Spark",
+          "count": 1
+        },
+        {
+          "key": "DA_Pentakill19",
+          "name": "五杀乐队",
+          "name_en": "Pentakill",
+          "count": 1
+        }
+      ],
+      "positioning": null
+    },
+    {
+      "variant_id": "F009-V03",
+      "source": "tftlabs",
+      "source_url": "https://www.tftlabs.cc/en",
+      "roster": [
+        {
+          "chessId": 919022,
+          "unit_key": "DA_Ashe19",
+          "name": "艾希",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919022.jpg",
+          "items_resolved": [
+            {
+              "raw": "Deathblade",
+              "raw_key": "TFT_Item_Deathblade",
+              "name_cn": "死亡之刃",
+              "equipId": 519,
+              "icon": "assets/images/equips/519.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Infinity Edge",
+              "raw_key": "TFT_Item_InfinityEdge",
+              "name_cn": "无尽之刃",
+              "equipId": 535,
+              "icon": "assets/images/equips/535.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Last Whisper",
+              "raw_key": "TFT_Item_LastWhisper",
+              "name_cn": "最后的轻语",
+              "equipId": 551,
+              "icon": "assets/images/equips/551.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919117,
+          "unit_key": "DA_Lulu19",
+          "name": "璐璐",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919117.jpg",
+          "items_resolved": [
+            {
+              "raw": "Spear of Shojin",
+              "raw_key": "TFT_Item_SpearOfShojin",
+              "name_cn": "朔极之矛",
+              "equipId": 525,
+              "icon": "assets/images/equips/525.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Blue Buff",
+              "raw_key": "TFT_Item_BlueBuff",
+              "name_cn": "蓝霸符",
+              "equipId": 567,
+              "icon": "assets/images/equips/567.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Archangel's Staff",
+              "raw_key": "TFT_Item_ArchangelsStaff",
+              "name_cn": "大天使之杖",
+              "equipId": 555,
+              "icon": "assets/images/equips/555.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919001,
+          "unit_key": "DA_Annie19",
+          "name": "安妮",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919001.jpg",
+          "items_resolved": [
+            {
+              "raw": "Gargoyle Stoneplate",
+              "raw_key": "TFT_Item_GargoyleStoneplate",
+              "name_cn": "石像鬼石板甲",
+              "equipId": 581,
+              "icon": "assets/images/equips/581.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Crownguard",
+              "raw_key": "TFT_Item_Crownguard",
+              "name_cn": "冕卫",
+              "equipId": 620,
+              "icon": "assets/images/equips/620.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Titan's Resolve",
+              "raw_key": "TFT_Item_TitansResolve",
+              "name_cn": "泰坦的坚决",
+              "equipId": 613,
+              "icon": "assets/images/equips/613.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919044,
+          "unit_key": "DA_Taric19",
+          "name": "塔里克",
+          "cost": 1,
+          "star": 2,
+          "icon": "assets/images/heros/default/919044.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919134,
+          "unit_key": "DA_Syndra19",
+          "name": "辛德拉",
+          "cost": 3,
+          "star": 2,
+          "icon": "assets/images/heros/default/919134.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919115,
+          "unit_key": "DA_Ziggs19",
+          "name": "吉格斯",
+          "cost": 1,
+          "star": 2,
+          "icon": "assets/images/heros/default/919115.jpg",
+          "items_resolved": []
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_OceanSong19",
+          "name": "海之歌",
+          "name_en": "Beach Pop",
+          "count": 3
+        },
+        {
+          "key": "DA_Swiftstriker19",
+          "name": "迅击鼓手",
+          "name_en": "Swiftstriker",
+          "count": 2
+        },
+        {
+          "key": "DA_GlitterBomb19",
+          "name": "高能流行",
+          "name_en": "Hyperpop",
+          "count": 2
+        },
+        {
+          "key": "DA_Choreographer19",
+          "name": "编舞师",
+          "name_en": "Choreographer",
+          "count": 2
+        },
+        {
+          "key": "DA_Arcanist19",
+          "name": "法师",
+          "name_en": "Arcanist",
+          "count": 2
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "name": "主宰",
+          "name_en": "Juggernaut",
+          "count": 2
+        },
+        {
+          "key": "DA_IonicSpark19",
+          "name": "离子火花",
+          "name_en": "Ionic Spark",
+          "count": 1
+        }
+      ],
+      "positioning": {
+        "basis": "tftlabs_board_hex",
+        "units": [
+          {
+            "unit_key": "DA_Ashe19",
+            "chessId": 919022,
+            "hex": {
+              "row": 0,
+              "col": 0
+            }
+          },
+          {
+            "unit_key": "DA_Lulu19",
+            "chessId": 919117,
+            "hex": {
+              "row": 0,
+              "col": 1
+            }
+          },
+          {
+            "unit_key": "DA_Annie19",
+            "chessId": 919001,
+            "hex": {
+              "row": 3,
+              "col": 3
+            }
+          },
+          {
+            "unit_key": "DA_Taric19",
+            "chessId": 919044,
+            "hex": {
+              "row": 2,
+              "col": 1
+            }
+          },
+          {
+            "unit_key": "DA_Syndra19",
+            "chessId": 919134,
+            "hex": {
+              "row": 1,
+              "col": 0
+            }
+          },
+          {
+            "unit_key": "DA_Ziggs19",
+            "chessId": 919115,
+            "hex": {
+              "row": 0,
+              "col": 6
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

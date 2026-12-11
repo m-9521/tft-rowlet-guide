@@ -1,0 +1,348 @@
+{
+  "generated_at": "2026-12-11T05:10:57.073Z",
+  "set": 19,
+  "patch_family": "19.1",
+  "build": "node collector/build.mjs",
+  "sources": {
+    "datatft": {
+      "status": "ok",
+      "patch": "19.1c",
+      "region": "cn",
+      "tier": "emerald",
+      "window": "5d",
+      "window_note": "time=5 滚动 5 天，与站点 /comps 页面一致",
+      "cohort": null,
+      "queue": "ranked",
+      "sample_size_available": false,
+      "sample_size_note": "源不公开阵容级 sample_size；A 在 pick_rate_basis 中附带 comp_games(extra.base.count) 仅用于小样本闸门，不写入 sample_size",
+      "pick_rate_basis": "share_percent",
+      "pick_rate_note": "A 定案：share_percent=playRate/8×100（playRate 为每局平均人数 0–8），分母 data.count=419136 games；总和 50.1%。与 tactics/opgg 的 percent_of_boards 同为 players-per-board 份额百分比，语义可对齐；但各源收录阵容覆盖不同，pick 绝对值不跨源排名。",
+      "comp_count": 38,
+      "snapshot_at": "2026-12-10T17:42:00+08:00",
+      "regional": null,
+      "known_limits": [
+        "sample_size 不公开；小样本闸门用 pick_rate_basis 内的 comp_games 代理",
+        "A 已标 2 条 low_sample、1 条 anomaly（16415 合奏十七 娑娜）",
+        "攻略正文只读，不抄录",
+        "titleApi 仍带旧称，主羁绊以 A 的 dominant_trait 为准"
+      ]
+    },
+    "tactics": {
+      "status": "ok",
+      "patch": "19.1d",
+      "region": "unspecified",
+      "tier": "diamond_plus",
+      "window": "patch",
+      "window_note": "补丁累计：下拉为 [Last 2 Days] + 19.1d/19.1c…，当前选中 19.1d（dateStats 12-08..09）；39 行 window 全为 patch",
+      "cohort": null,
+      "queue": "ranked",
+      "sample_size_available": true,
+      "sample_size_note": null,
+      "pick_rate_basis": "board_share_pct",
+      "pick_rate_note": "站点 Play Rate 显示为每局平均人数；适配器换算为份额百分比 pick_rate=count/27441×100（29 张卡片显示值复现）",
+      "comp_count": 39,
+      "snapshot_at": "2026-12-10T16:45:45+08:00",
+      "regional": null,
+      "known_limits": [
+        "patch=19.1d 比其他源新，同 patch_family，需打 patch_mismatch",
+        "window=patch（补丁累计），与 5d/72h 不可比",
+        "未取 augments（39/39 组全空）",
+        "低样本阵容多（sample 中位数 49）"
+      ]
+    },
+    "opgg": {
+      "status": "ok",
+      "patch": "19.1c",
+      "region": "global",
+      "tier": "platinum_plus",
+      "window": "72h",
+      "window_note": null,
+      "cohort": null,
+      "queue": "ranked",
+      "sample_size_available": true,
+      "sample_size_note": null,
+      "pick_rate_basis": "board_share_pct",
+      "pick_rate_note": "pick%=games/898174×100；卡片 Pick rate 为每局平均人数（0.86）",
+      "comp_count": 36,
+      "snapshot_at": "2026-12-10T17:10:54+08:00",
+      "regional": {
+        "file": "collector/normalized/opgg_regions.json",
+        "regions_ok": 15,
+        "regions_failed": 0,
+        "observations": 528,
+        "fetch_pattern": "?region=<r>&tier=PLATINUM%2B&window=72",
+        "caliber": {
+          "tier": "platinum_plus",
+          "window": "72h",
+          "queue": "ranked",
+          "patch": "19.1c",
+          "set": 19
+        },
+        "note": "每区 total_boards 取页面 Analyzed boards；pick_rate=games/区分母×100，528/528 公式核验零违例；global 快照 17:10 与分区快照 17:24 不同刻，global≠各区求和(928,382)，不互推。",
+        "low_sample_gate": "total_boards<20000 或低样本占比>=0.3 → low_sample_region；total_boards<1000 或占比>=0.5 → 整区排除（me 36/37）"
+      },
+      "known_limits": [
+        "region 仅 global，无分地区数据；分地区 Δ 需 B 补采 opgg_regions.json",
+        "不展示星级，roster.star 全 null",
+        "Prodigy Malzahar 同名两条 deckId 原样保留"
+      ]
+    },
+    "tftlabs": {
+      "status": "ok",
+      "patch": "19.1C",
+      "region": "unspecified",
+      "tier": null,
+      "window": null,
+      "window_note": null,
+      "cohort": null,
+      "queue": null,
+      "sample_size_available": false,
+      "sample_size_note": null,
+      "pick_rate_basis": null,
+      "pick_rate_note": null,
+      "comp_count": 51,
+      "snapshot_at": "2026-12-10T17:04:00+08:00",
+      "regional": null,
+      "known_limits": [
+        "纯策展源：无 avg_place/top4/win/pick/sample，只进家族→变体树",
+        "阵容名为韩文；棋子为 Riot championKey，映射由 C 完成",
+        "traits 为适配器按棋盘计数（非源声明），仅作结构辅助",
+        "部分装备为旧英文显示名（Riot 旧内部 key）；已用 raw TFT_Item_* key 走 equips16.5/equips16 → equipId → equips19 双重校核，46/46 confirmed，见 mapping.item_evidence"
+      ]
+    }
+  },
+  "family_tree_input": {
+    "per_source": {
+      "datatft": 38,
+      "tactics": 39,
+      "opgg": 36,
+      "tftlabs": 51
+    },
+    "total": 164,
+    "regional_observations_excluded": 528,
+    "note": "家族→变体树只吃 164 条主口径（opgg 仅 global 36）；opgg_regions 的分区观测只进 divergence，不参与聚类。"
+  },
+  "not_consumed": {
+    "count": 7,
+    "names": [
+      "MetaTFT",
+      "LoLCHESS.GG",
+      "DAK.GG",
+      "Mobalytics",
+      "TFTable",
+      "MaomiTFT",
+      "Riot API"
+    ],
+    "detail": "www/data/sources.json → not_consumed"
+  },
+  "gates": {
+    "low_sample_min_sample": 50,
+    "low_sample_null_sample_policy": "sample_size=null 且 pick_rate_basis 未定案/无代理阈值 → 标 sample_unverified，不臆造低样本结论；basis 与代理阈值一旦在 sources.yaml 登记则按代理判定 low_sample",
+    "pick_rate_proxy_threshold": {
+      "datatft": 0.25,
+      "tactics": null,
+      "opgg": null
+    },
+    "datatft_gate_note": "low_sample = comp_games(extra.base.count) < 50；basis 内无 comp_games 时回退 pick_rate share < 0.25%",
+    "anomaly": {
+      "datatft": "pick_rate < 0.02 且 (top4_rate >= 90 或 avg_place <= 2)，或 win_rate >= 40 且 pick_rate < 0.1",
+      "tactics": "avg_place <= 1.5 且 top4_rate >= 95，或 win_rate >= 50 且 avg_place <= 2（不使用 pick 阈值，语义未对齐）",
+      "opgg": "avg_place <= 1.5 且 top4_rate >= 95，或 win_rate >= 50 且 avg_place <= 2"
+    },
+    "consensus_sources": [
+      "datatft",
+      "tactics",
+      "opgg"
+    ],
+    "excluded_sources": {
+      "tftlabs": "无 metrics，仅进家族→变体树"
+    },
+    "comparable_fields": [
+      "set",
+      "patch_family",
+      "tier",
+      "window",
+      "cohort",
+      "queue"
+    ],
+    "region_is_grouping_dimension": true
+  },
+  "counts": {
+    "observations": 164,
+    "families": 82,
+    "variants": 158,
+    "unclassified": 6,
+    "unmapped_units": 0,
+    "unmapped_traits": 0,
+    "unmapped_items": 0,
+    "item_evidence_keys": 46,
+    "item_evidence_confirmed": 46,
+    "item_evidence_ambiguous": 0,
+    "item_mapping_changes": 21,
+    "consensus_ranked": 63,
+    "consensus_single_source": 43,
+    "consensus_patch_mismatch": 11,
+    "divergence_pairs": 377,
+    "divergence_side_by_side": 42,
+    "augment_comps": 37,
+    "augment_entries": 273,
+    "augment_name_cn_filled": 168,
+    "augment_stage_filled": 0,
+    "augment_families": 34,
+    "regional_observations_excluded": 528,
+    "regional_pairs": 377,
+    "regional_pairs_low_sample_flagged": 84,
+    "regional_excluded_pairs": 1
+  },
+  "mapping_coverage": {
+    "units": {
+      "input": 187,
+      "mapped": 187,
+      "unmapped": 0
+    },
+    "traits": {
+      "input": 91,
+      "mapped": 91,
+      "unmapped": 0
+    },
+    "items": {
+      "input": 94,
+      "mapped": 94,
+      "unmapped": 0
+    },
+    "augments": {
+      "dictionary": 357,
+      "input_occurrences": 273,
+      "matched_occurrences": 168,
+      "unmatched_occurrences": 105,
+      "distinct_keys": 123,
+      "matched_keys": 81,
+      "unmapped_keys": 42
+    },
+    "catalog_units": 94,
+    "catalog_traits": 49,
+    "catalog_equips": 156
+  },
+  "comparability": {
+    "region_is_grouping_dimension": true,
+    "comparable_fields": [
+      "set",
+      "patch_family",
+      "tier",
+      "window",
+      "cohort",
+      "queue"
+    ],
+    "pending": ""
+  },
+  "inputs": {
+    "collector/normalized/datatft.json": {
+      "sha256": "e9d8bab48cc87ab548f4231fb109195166bd87c3b10943b25be0dd8111675739",
+      "bytes": 112161
+    },
+    "collector/normalized/tactics.json": {
+      "sha256": "ac6ee4701c4c1414a858d95e17e74d6f2edf8284c78eca2553945eb342b38ba9",
+      "bytes": 99102
+    },
+    "collector/normalized/opgg.json": {
+      "sha256": "04e54231be4860a24f869f8f5d2cafacc3ca5a90713705993f836fa7095fbc0e",
+      "bytes": 89170
+    },
+    "collector/normalized/tftlabs.json": {
+      "sha256": "5013ebb5a0b5cd0d33b614fe54542f4b9049d32e29fce79613d07dd74efce491",
+      "bytes": 162267
+    },
+    "collector/normalized/opgg_regions.json": {
+      "sha256": "6b1c7072ba865581197e4e2071b548ec4cf39864bc61471436422c6e80c1a0ef",
+      "bytes": 1535396
+    },
+    "collector/normalized/augments.json": {
+      "sha256": "8bace9dcb7343962acdd899995a956a72939e7fe96f8e03ef3020db90068983e",
+      "bytes": 43290
+    },
+    "collector/families.datatft.json": {
+      "sha256": "1711b74f1aa2373f23152418266b4122ac779ba72158267e11f5c6075c05e1e8",
+      "bytes": 193622
+    },
+    "collector/raw/tftlabs/comps.json": {
+      "sha256": "b9b472589a94ab8efd5bda3b6ee8fdb1c851f6836bd80306244e25d816347301",
+      "bytes": 813051
+    },
+    "collector/catalog/units.json": {
+      "sha256": "2e068bf432dc7bc70eaab6856e6f04a8ce6f0bdbd0240a7226889bf013d9fd06",
+      "bytes": 38088
+    },
+    "collector/catalog/traits.json": {
+      "sha256": "b673a4ec0c028c49255cd2b9ebb1d21ba2b9f7b6df39d5c8c29cee1963ec555a",
+      "bytes": 30936
+    },
+    "collector/catalog/equips.json": {
+      "sha256": "0fc8f5512e297d00dc9782c5fe90861d76a2afeeeb67d77fba6c86c2e49a70e9",
+      "bytes": 47321
+    },
+    "collector/catalog/alias-map.json": {
+      "sha256": "f4ef6c3c0a9d93de0c46975da1ae2b05873f55cf85c721c5c30276e25aa3b503",
+      "bytes": 622
+    },
+    "collector/catalog/emblem-keymap.json": {
+      "sha256": "05a432ec95650079fd7f5b5fbc187bab5cf28c0a155d606de54564785a76ed80",
+      "bytes": 3849
+    },
+    "collector/icons-overseas/manifest.json": {
+      "sha256": "4b08ca4ca7b100f1e478eda7b654411445437f0b7a3c41d925fe4ab2785fdefc",
+      "bytes": 40942
+    },
+    "collector/raw/datatft/_source/h5-data-cn-19-BDFwoaet.json": {
+      "sha256": "6ced5c5fa32b97e6ff93a871864253015ad119b5dde3847c529cc7084410f72d",
+      "bytes": 435462
+    },
+    "collector/sources.yaml": {
+      "sha256": "a93bdd04ea7933cd0c9db2f61128861a69342f9c2dde7174034c9ef4b81db292",
+      "bytes": 13272
+    }
+  },
+  "outputs": {
+    "families.json": {
+      "bytes": 1456099
+    },
+    "consensus.json": {
+      "bytes": 53753
+    },
+    "divergence.json": {
+      "bytes": 577023
+    },
+    "catalog.json": {
+      "bytes": 312657
+    },
+    "sources.json": {
+      "bytes": 14001
+    },
+    "augments.json": {
+      "bytes": 103623
+    },
+    "mapping.json": {
+      "bytes": 314073
+    }
+  },
+  "caveats": [
+    "datatft pick_rate_basis 已由 A 定案（share_percent=playRate/8×100，分母 419136 games，总和 50.1%）；与 tactics/opgg 的 percent_of_boards 同为份额百分比，但各源收录阵容覆盖不同，pick 仅展示不排名，差异榜 Δ 不含 pick。",
+    "datatft sample_size 不公开；小样本闸门用 pick_rate_basis 内的 comp_games(extra.base.count) 作代理（<50 剔除），不写入 sample_size。A 另标 2 条 low_sample、1 条 anomaly。",
+    "tftlabs 为策展源（字母梯度+棋盘，无 metrics）→ 只进家族→变体树，不进共识榜/差异榜；梯度存 curated_tier。",
+    "tftlabs 6 条无法确定主 C（board_json 为 RSC 引用且 carry_item_options 空）→ UNCLASSIFIED(carry_missing)。",
+    "tftlabs 使用 raw/tftlabs/comps.json 的原始 TFT_Item_* key 精确映射：42 个 distinct key 全部 confirmed（A equips16.5 + B equips16 + C equips19/本地图标），4 个纹章 slug 经 catalog/emblem-keymap 确认；board 上 34 个装备 key 中 13 个相对旧英文名映射被修正（10 件原先未映射 + RapidFire 30009→624、RedBuff 624→583、Statikk 31005→31008），0 ambiguous。",
+    "家族→变体树严格只吃 164 条主口径（datatft38+tactics39+opgg global36+tftlabs51）；opgg_regions 的 528 条分区观测只进差异榜，不做变体。",
+    "跨服主口径用 opgg_regions.json（15 地区、528 条）以 opgg global 为基准出 Δ（同源同口径）；global 快照 17:10 与分区 17:24 不同刻，global≠各区求和(928,382)，不互推。",
+    "地区小样本闸门：me（352 boards，36/37 低样本）整区排除出结论；ru/lan/las/oce 的 Δ 打 low_sample_region 标记，前端应折叠或降序。",
+    "tactics patch=19.1d，datatft/opgg=19.1c（同 patch_family）→ 共识行打 patch_mismatch 并写两边 patch；tactics window 已定案为 patch（补丁累计）。",
+    "tactics 无时间窗口可比性仍与 5d/72h 不同（window=patch vs 5d/72h）→ 跨源只并列不出 Δ。",
+    "augments：tftlabs 落盘 37 套/273 条（B 的 coverage_note 写 51/51，与 items 长度不符，按 37 计）；中文名用本地 h5 hexs19 映射命中 168/273 次（61.5%），未命中保留韩文原文；stage 由 hexs19 单轮补全 0 条（匹配到的 null-stage 项均非单轮）；tactics/opgg 为空；不做胜率排名。",
+    "tactics/opgg 也走各自 raw 权威 key：tactics 154 个名称→DA key 唯一、opgg 34 个名称→DA key 唯一；items_resolved 分别 159/159、418/418 走 source_raw_key，未回退。装备证据逐件见 mapping.item_evidence / catalog.item_evidence；图标 assets/images/equips/<id>.png 46/46 存在。",
+    "家族数超过 20–40 目标：四源枚举的是不同具体阵容，按真实数据报数（不凑数、不硬合并）。",
+    "tftlabs 的 traits 为适配器按棋盘计数（非源声明），仅用于结构聚类。",
+    "数据为滚动窗口快照，跨日重抓数值与阵容集合会变；初版交付固定使用 2026-12-10 17:xx 快照。",
+    "tactics planner code 跨日不稳定：探针 20:10 vs 交付 17:36 同为 19.1d，但 total 27,441→20,152、套数 39→35、14 个同 code 组数值全变。阵容身份不得以 code 为唯一键，应以名称/主C/主羁绊匹配。",
+    "opgg 同步滚动：global boards 898,174→1,028,606、36→41 套；kr 282,392→314,424、37→42。tftlabs 51 套一致但强化条数会变（273→272）。",
+    "阵容码按棋子顺序编码：'02' + 依 roster 顺序去重的 tftCode.padStart(3,'0') 拼接 + padEnd(30,'0') + 'TFTSet19'，总长 40，最多 10 个唯一棋子，不编码装备/星级/站位。实测 28 组同棋子集合不同顺序 → 28 组不同码（0 组相同）；datatft 38 套生成码与源 tftCode 38/38 全等。导入游戏后是否等价（集合相同即等价）未经客户端验证（本机无游戏客户端）。",
+    "tftlabs key 数澄清：棋盘 units 使用 38 个 key（34 个 TFT_Item + 4 个纹章），全文件 TFT_Item_* 42 个；主会话 51 的差额来自推荐池字段(item_priority/core_items/carry_item_options)里的 ornn-* slug，ornn-* 在棋盘 units 出现 0 次，不属 roster 范围。"
+  ]
+}

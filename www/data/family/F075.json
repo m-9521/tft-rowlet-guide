@@ -1,0 +1,245 @@
+{
+  "family_id": "F075",
+  "variants": [
+    {
+      "variant_id": "F075-V01",
+      "source": "tftlabs",
+      "source_url": "https://www.tftlabs.cc/en",
+      "roster": [
+        {
+          "chessId": 919804,
+          "unit_key": "DA_Yunara19",
+          "name": "芸阿娜",
+          "cost": 1,
+          "star": 3,
+          "icon": "assets/images/heros/default/919804.jpg",
+          "items_resolved": [
+            {
+              "raw": "Guinsoo's Rageblade",
+              "raw_key": "TFT_Item_GuinsoosRageblade",
+              "name_cn": "鬼索的狂暴之刃",
+              "equipId": 539,
+              "icon": "assets/images/equips/539.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Runaans Hurricane",
+              "raw_key": "TFT_Item_RunaansHurricane",
+              "name_cn": "海妖之怒",
+              "equipId": 31010,
+              "icon": "assets/images/equips/31010.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Infinity Edge",
+              "raw_key": "TFT_Item_InfinityEdge",
+              "name_cn": "无尽之刃",
+              "equipId": 535,
+              "icon": "assets/images/equips/535.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919102,
+          "unit_key": "DA_Shyvana19",
+          "name": "希瓦娜",
+          "cost": 4,
+          "star": 2,
+          "icon": "assets/images/heros/default/919102.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919001,
+          "unit_key": "DA_Annie19",
+          "name": "安妮",
+          "cost": 2,
+          "star": 2,
+          "icon": "assets/images/heros/default/919001.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919986,
+          "unit_key": "DA_Tibbers19",
+          "name": "提伯斯",
+          "cost": 3,
+          "star": 2,
+          "icon": "assets/images/heros/default/919986.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919887,
+          "unit_key": "DA_Gwen19",
+          "name": "格温",
+          "cost": 5,
+          "star": 2,
+          "icon": "assets/images/heros/default/919887.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919024,
+          "unit_key": "DA_Jax19",
+          "name": "贾克斯",
+          "cost": 2,
+          "star": 2,
+          "icon": "assets/images/heros/default/919024.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919003,
+          "unit_key": "DA_Galio19",
+          "name": "加里奥",
+          "cost": 3,
+          "star": 2,
+          "icon": "assets/images/heros/default/919003.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919221,
+          "unit_key": "DA_Zeri19",
+          "name": "泽丽",
+          "cost": 5,
+          "star": 2,
+          "icon": "assets/images/heros/default/919221.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919432,
+          "unit_key": "DA_Bard19",
+          "name": "巴德",
+          "cost": 3,
+          "star": 2,
+          "icon": "assets/images/heros/default/919432.jpg",
+          "items_resolved": []
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_IonicSpark19",
+          "name": "离子火花",
+          "name_en": "Ionic Spark",
+          "count": 5
+        },
+        {
+          "key": "DA_Swiftstriker19",
+          "name": "迅击鼓手",
+          "name_en": "Swiftstriker",
+          "count": 4
+        },
+        {
+          "key": "DA_Frontman19",
+          "name": "主唱",
+          "name_en": "Frontman",
+          "count": 2
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "name": "护卫",
+          "name_en": "Bodyguard",
+          "count": 2
+        },
+        {
+          "key": "DA_Jazz19",
+          "name": "爵士乐",
+          "name_en": "Jazz",
+          "count": 2
+        },
+        {
+          "key": "DA_Arcanist19",
+          "name": "法师",
+          "name_en": "Arcanist",
+          "count": 1
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "name": "主宰",
+          "name_en": "Juggernaut",
+          "count": 1
+        },
+        {
+          "key": "DA_Gwen19_UniqueTrait",
+          "name": "灵罗吉他",
+          "name_en": "Melodic Heart",
+          "count": 1
+        }
+      ],
+      "positioning": {
+        "basis": "tftlabs_board_hex",
+        "units": [
+          {
+            "unit_key": "DA_Yunara19",
+            "chessId": 919804,
+            "hex": {
+              "row": 1,
+              "col": 5
+            }
+          },
+          {
+            "unit_key": "DA_Shyvana19",
+            "chessId": 919102,
+            "hex": {
+              "row": 3,
+              "col": 4
+            }
+          },
+          {
+            "unit_key": "DA_Annie19",
+            "chessId": 919001,
+            "hex": {
+              "row": 2,
+              "col": 3
+            }
+          },
+          {
+            "unit_key": "DA_Tibbers19",
+            "chessId": 919986,
+            "hex": {
+              "row": 1,
+              "col": 4
+            }
+          },
+          {
+            "unit_key": "DA_Gwen19",
+            "chessId": 919887,
+            "hex": {
+              "row": 2,
+              "col": 4
+            }
+          },
+          {
+            "unit_key": "DA_Jax19",
+            "chessId": 919024,
+            "hex": {
+              "row": 2,
+              "col": 5
+            }
+          },
+          {
+            "unit_key": "DA_Galio19",
+            "chessId": 919003,
+            "hex": {
+              "row": 3,
+              "col": 5
+            }
+          },
+          {
+            "unit_key": "DA_Zeri19",
+            "chessId": 919221,
+            "hex": {
+              "row": 0,
+              "col": 6
+            }
+          },
+          {
+            "unit_key": "DA_Bard19",
+            "chessId": 919432,
+            "hex": {
+              "row": 0,
+              "col": 0
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

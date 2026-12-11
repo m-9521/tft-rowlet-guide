@@ -1,0 +1,38 @@
+{
+  "source": "datatft",
+  "version": "19.1c",
+  "patch_family": "19.1",
+  "tier": "emerald",
+  "window": "5d",
+  "data_count": 419136,
+  "snapshot_at": "2026-12-10T16:54:42.095+08:00",
+  "trait_counting": {
+    "kda_star_sum": true,
+    "conditional_hero": 919037,
+    "conditional_traits": [
+      "DA_KDA19",
+      "DA_IonicSpark19",
+      "DA_TrueDamage19",
+      "DA_Heartsteel19",
+      "DA_Pentakill19"
+    ],
+    "collab_key": "DA_Collab19"
+  },
+  "pick_rate_semantics": {
+    "raw_field": "playRate",
+    "raw_unit": "average players per game (0-8)",
+    "conversion": "pick_rate(share_percent) = playRate / 8 * 100  (x12.5)",
+    "denominator": "data.count=419136 games",
+    "evidence": "DOM card label 出场率 shows raw value with no % (0.07); 37/38 titles match raw playRate exactly. extra base.count ~= playRate*data.count/8 (n=38, median ratio 1.01). Static Comp2 card renders e.team.playRate."
+  },
+  "flag_rules": {
+    "low_sample": "comp_games(extra.base.count) < 50; fallback when missing: pick_rate share < 0.25%",
+    "anomaly": "share < 0.25% and (top4>=90 or avg_place<=2), OR win_rate>=40 and share<1.25%"
+  },
+  "raw_dir": "raw\\datatft\\19.1c\\emerald\\5d",
+  "files": {
+    "observations": "normalized/datatft.json",
+    "families": "families.datatft.json",
+    "catalog": "catalog/"
+  }
+}

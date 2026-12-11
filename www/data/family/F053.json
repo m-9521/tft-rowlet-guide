@@ -1,0 +1,495 @@
+{
+  "family_id": "F053",
+  "variants": [
+    {
+      "variant_id": "F053-V01",
+      "source": "datatft",
+      "source_url": "https://www.datatft.com/comp/rank#16398",
+      "roster": [
+        {
+          "chessId": 919075,
+          "unit_key": "DA_Nasus19",
+          "name": "内瑟斯",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919075.jpg",
+          "items_resolved": [
+            {
+              "raw": "冕卫",
+              "raw_key": "DA_Crownguard",
+              "name_cn": "冕卫",
+              "equipId": 620,
+              "icon": "assets/images/equips/620.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "振奋盔甲",
+              "raw_key": "DA_SpiritVisage",
+              "name_cn": "振奋盔甲",
+              "equipId": 31012,
+              "icon": "assets/images/equips/31012.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "狂徒铠甲",
+              "raw_key": "DA_WarmogsArmor",
+              "name_cn": "狂徒铠甲",
+              "equipId": 597,
+              "icon": "assets/images/equips/597.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919876,
+          "unit_key": "DA_Lillia19",
+          "name": "莉莉娅",
+          "cost": 1,
+          "star": 3,
+          "icon": "assets/images/heros/default/919876.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919085,
+          "unit_key": "DA_Kennen19",
+          "name": "凯南",
+          "cost": 1,
+          "star": null,
+          "icon": "assets/images/heros/default/919085.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919089,
+          "unit_key": "DA_Leona19",
+          "name": "蕾欧娜",
+          "cost": 4,
+          "star": null,
+          "icon": "assets/images/heros/default/919089.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919086,
+          "unit_key": "DA_Garen19",
+          "name": "盖伦",
+          "cost": 4,
+          "star": null,
+          "icon": "assets/images/heros/default/919086.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919897,
+          "unit_key": "DA_KSante19",
+          "name": "奎桑提",
+          "cost": 3,
+          "star": null,
+          "icon": "assets/images/heros/default/919897.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919888,
+          "unit_key": "DA_RenataGlasc19",
+          "name": "烈娜塔·戈拉斯克",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919888.jpg",
+          "items_resolved": [
+            {
+              "raw": "大天使之杖",
+              "raw_key": "DA_ArchangelsStaff",
+              "name_cn": "大天使之杖",
+              "equipId": 555,
+              "icon": "assets/images/equips/555.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "蓝霸符",
+              "raw_key": "DA_BlueBuff",
+              "name_cn": "蓝霸符",
+              "equipId": 567,
+              "icon": "assets/images/equips/567.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "海克斯科技枪刃",
+              "raw_key": "DA_HextechGunblade",
+              "name_cn": "海克斯科技枪刃",
+              "equipId": 610,
+              "icon": "assets/images/equips/610.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919024,
+          "unit_key": "DA_Jax19",
+          "name": "贾克斯",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919024.jpg",
+          "items_resolved": [
+            {
+              "raw": "饮血剑",
+              "raw_key": "DA_Bloodthirster",
+              "name_cn": "饮血剑",
+              "equipId": 529,
+              "icon": "assets/images/equips/529.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "朔极之矛",
+              "raw_key": "DA_SpearOfShojin",
+              "name_cn": "朔极之矛",
+              "equipId": 525,
+              "icon": "assets/images/equips/525.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "泰坦的坚决",
+              "raw_key": "DA_TitansResolve",
+              "name_cn": "泰坦的坚决",
+              "equipId": 613,
+              "icon": "assets/images/equips/613.png",
+              "evidence": "confirmed"
+            }
+          ]
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Bodyguard19",
+          "name": "护卫",
+          "name_en": "Bodyguard",
+          "count": 6
+        },
+        {
+          "key": "DA_KDA19",
+          "name": "K/DA",
+          "name_en": "K/DA",
+          "count": 5
+        },
+        {
+          "key": "DA_Choreographer19",
+          "name": "编舞师",
+          "name_en": "Choreographer",
+          "count": 2
+        },
+        {
+          "key": "DA_Virtuosos19",
+          "name": "古典乐",
+          "name_en": "Classical",
+          "count": 2
+        },
+        {
+          "key": "DA_EDM19",
+          "name": "电子舞曲",
+          "name_en": "EDM",
+          "count": 1
+        },
+        {
+          "key": "DA_Garen19_UniqueTrait",
+          "name": "合成器浪潮",
+          "name_en": "Synthwave",
+          "count": 1
+        },
+        {
+          "key": "DA_Manager19",
+          "name": "经纪人",
+          "name_en": "Manager",
+          "count": 1
+        },
+        {
+          "key": "DA_Heartsteel19",
+          "name": "心之钢",
+          "name_en": "Heartsteel",
+          "count": 1
+        },
+        {
+          "key": "DA_Swiftstriker19",
+          "name": "迅击鼓手",
+          "name_en": "Swiftstriker",
+          "count": 1
+        },
+        {
+          "key": "DA_TrueDamage19",
+          "name": "真实伤害",
+          "name_en": "True Damage",
+          "count": 1
+        }
+      ],
+      "positioning": null
+    },
+    {
+      "variant_id": "F053-V02",
+      "source": "tftlabs",
+      "source_url": "https://www.tftlabs.cc/en",
+      "roster": [
+        {
+          "chessId": 919888,
+          "unit_key": "DA_RenataGlasc19",
+          "name": "烈娜塔·戈拉斯克",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919888.jpg",
+          "items_resolved": [
+            {
+              "raw": "Archangel's Staff",
+              "raw_key": "TFT_Item_ArchangelsStaff",
+              "name_cn": "大天使之杖",
+              "equipId": 555,
+              "icon": "assets/images/equips/555.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Hextech Gunblade",
+              "raw_key": "TFT_Item_HextechGunblade",
+              "name_cn": "海克斯科技枪刃",
+              "equipId": 610,
+              "icon": "assets/images/equips/610.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Blue Buff",
+              "raw_key": "TFT_Item_BlueBuff",
+              "name_cn": "蓝霸符",
+              "equipId": 567,
+              "icon": "assets/images/equips/567.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919024,
+          "unit_key": "DA_Jax19",
+          "name": "贾克斯",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919024.jpg",
+          "items_resolved": [
+            {
+              "raw": "Spear of Shojin",
+              "raw_key": "TFT_Item_SpearOfShojin",
+              "name_cn": "朔极之矛",
+              "equipId": 525,
+              "icon": "assets/images/equips/525.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Bloodthirster",
+              "raw_key": "TFT_Item_Bloodthirster",
+              "name_cn": "饮血剑",
+              "equipId": 529,
+              "icon": "assets/images/equips/529.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Titan's Resolve",
+              "raw_key": "TFT_Item_TitansResolve",
+              "name_cn": "泰坦的坚决",
+              "equipId": 613,
+              "icon": "assets/images/equips/613.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919075,
+          "unit_key": "DA_Nasus19",
+          "name": "内瑟斯",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919075.jpg",
+          "items_resolved": [
+            {
+              "raw": "Ionic Spark",
+              "raw_key": "TFT_Item_IonicSpark",
+              "name_cn": "离子火花",
+              "equipId": 611,
+              "icon": "assets/images/equips/611.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Red Buff",
+              "raw_key": "TFT_Item_RedBuff",
+              "name_cn": "日炎斗篷",
+              "equipId": 583,
+              "icon": "assets/images/equips/583.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Warmog's Armor",
+              "raw_key": "TFT_Item_WarmogsArmor",
+              "name_cn": "狂徒铠甲",
+              "equipId": 597,
+              "icon": "assets/images/equips/597.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919986,
+          "unit_key": "DA_Tibbers19",
+          "name": "提伯斯",
+          "cost": 3,
+          "star": 2,
+          "icon": "assets/images/heros/default/919986.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919086,
+          "unit_key": "DA_Garen19",
+          "name": "盖伦",
+          "cost": 4,
+          "star": 2,
+          "icon": "assets/images/heros/default/919086.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919897,
+          "unit_key": "DA_KSante19",
+          "name": "奎桑提",
+          "cost": 3,
+          "star": 2,
+          "icon": "assets/images/heros/default/919897.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919089,
+          "unit_key": "DA_Leona19",
+          "name": "蕾欧娜",
+          "cost": 4,
+          "star": 2,
+          "icon": "assets/images/heros/default/919089.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919876,
+          "unit_key": "DA_Lillia19",
+          "name": "莉莉娅",
+          "cost": 1,
+          "star": 2,
+          "icon": "assets/images/heros/default/919876.jpg",
+          "items_resolved": []
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Bodyguard19",
+          "name": "护卫",
+          "name_en": "Bodyguard",
+          "count": 6
+        },
+        {
+          "key": "DA_Virtuosos19",
+          "name": "古典乐",
+          "name_en": "Classical",
+          "count": 2
+        },
+        {
+          "key": "DA_Choreographer19",
+          "name": "编舞师",
+          "name_en": "Choreographer",
+          "count": 2
+        },
+        {
+          "key": "DA_KDA19",
+          "name": "K/DA",
+          "name_en": "K/DA",
+          "count": 2
+        },
+        {
+          "key": "DA_EDM19",
+          "name": "电子舞曲",
+          "name_en": "EDM",
+          "count": 1
+        },
+        {
+          "key": "DA_Swiftstriker19",
+          "name": "迅击鼓手",
+          "name_en": "Swiftstriker",
+          "count": 1
+        },
+        {
+          "key": "DA_IonicSpark19",
+          "name": "离子火花",
+          "name_en": "Ionic Spark",
+          "count": 1
+        },
+        {
+          "key": "DA_Garen19_UniqueTrait",
+          "name": "合成器浪潮",
+          "name_en": "Synthwave",
+          "count": 1
+        }
+      ],
+      "positioning": {
+        "basis": "tftlabs_board_hex",
+        "units": [
+          {
+            "unit_key": "DA_RenataGlasc19",
+            "chessId": 919888,
+            "hex": {
+              "row": 0,
+              "col": 6
+            }
+          },
+          {
+            "unit_key": "DA_Jax19",
+            "chessId": 919024,
+            "hex": {
+              "row": 3,
+              "col": 6
+            }
+          },
+          {
+            "unit_key": "DA_Nasus19",
+            "chessId": 919075,
+            "hex": {
+              "row": 3,
+              "col": 5
+            }
+          },
+          {
+            "unit_key": "DA_Tibbers19",
+            "chessId": 919986,
+            "hex": {
+              "row": 3,
+              "col": 4
+            }
+          },
+          {
+            "unit_key": "DA_Garen19",
+            "chessId": 919086,
+            "hex": {
+              "row": 3,
+              "col": 3
+            }
+          },
+          {
+            "unit_key": "DA_KSante19",
+            "chessId": 919897,
+            "hex": {
+              "row": 3,
+              "col": 2
+            }
+          },
+          {
+            "unit_key": "DA_Leona19",
+            "chessId": 919089,
+            "hex": {
+              "row": 3,
+              "col": 0
+            }
+          },
+          {
+            "unit_key": "DA_Lillia19",
+            "chessId": 919876,
+            "hex": {
+              "row": 3,
+              "col": 1
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

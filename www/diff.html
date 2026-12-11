@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f0e6">
+<title>跨服客观差异 · 云顶之弈 S19 数据聚合</title>
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">云顶之弈 <b>S19</b> 数据聚合站<span class="sub">全球共识 · 跨服差异 · 证据链</span></div>
+  <nav class="topnav" aria-label="主导航">
+    <a href="index.html">攻略首页</a>
+    <a href="editor.html">阵容编辑器</a>
+    <a href="meta.html">全球共识</a>
+    <a href="diff.html" class="on" aria-current="page">跨服差异</a>
+    <a href="sources.html">数据源</a>
+  </nav>
+</header>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="badges" id="hero-badges"></div>
+    <h1>跨服客观差异 <span class="accent">Δ = region − global</span></h1>
+    <p class="lede">只用同一个源、同一套段位/时间窗/队列的口径，按地区拆开相减。每行都带单位、两边完整口径与两边样本量。跨源跨口径的数据只并列、不出差值，并逐行写明不可比的原因。</p>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="callout" id="gates"></div>
+
+  <section id="delta">
+    <h2><span class="no">01</span>同源同口径：地区 Δ</h2>
+    <p class="sub">主口径来自 OP.GG 分地区快照：固定 platinum_plus / 72h / ranked / patch 19.1c，只变 region，以 global 为基准。表格按当前指标的 Δ 从高到低排序；正负号只表示方向，不给倾向判断。平均名次越小越好，因此 avg_place 的正 Δ 表示该地区名次更差。</p>
+    <div class="controls">
+      <label class="small" for="region">地区</label>
+      <select class="ctl" id="region"></select>
+      <label class="small" for="metric">指标</label>
+      <select class="ctl" id="metric">
+        <option value="avg_place">avg_place（平均名次）</option>
+        <option value="top4_rate">top4_rate（前四率）</option>
+        <option value="win_rate">win_rate（登顶率）</option>
+      </select>
+      <span class="count" id="row-count"></span>
+    </div>
+    <div class="code-note-line" id="code-note"></div>
+    <div class="scroll">
+      <table id="delta-table">
+        <thead><tr>
+          <th>家族</th>
+          <th class="n">global 基准</th>
+          <th class="n">地区值</th>
+          <th class="n" id="delta-h">Δ</th>
+          <th>两边口径 / 阵容名</th>
+          <th class="n">样本 global / 地区</th>
+        </tr></thead>
+        <tbody id="delta-body"></tbody>
+      </table>
+    </div>
+    <div id="region-warn"></div>
+
+    <details class="box" id="small-regions">
+      <summary><span class="tri">▶</span>小样本区一览（默认不进入上面的结论）</summary>
+      <div class="inner">
+        <p class="small" id="small-note"></p>
+        <div class="scroll" style="box-shadow:none"><table>
+          <thead><tr><th>地区</th><th class="n">总 boards</th><th class="n">阵容数</th><th class="n">可比 Δ 行</th><th class="n">地区最小样本</th><th>状态</th></tr></thead>
+          <tbody id="small-body"></tbody>
+        </table></div>
+      </div>
+    </details>
+  </section>
+
+  <section id="sbs">
+    <h2><span class="no">02</span>跨源跨口径：只并列，不出 Δ</h2>
+    <p class="sub">左右两边至少有一项闸门字段不同（tier / window / cohort / queue / patch_family / set），所以不能相减。国服与全球的对比在这里：DataTFT 是 emerald / 5d，OP.GG 是 platinum_plus / 72h，口径不同，因此只并列显示两边各自数值。</p>
+    <div id="sbs-list"></div>
+  </section>
+
+  <section id="caveat">
+    <h2><span class="no">03</span>时间差与不可互推</h2>
+    <div class="panel pad" id="caveat-body"></div>
+  </section>
+</div>
+
+<footer class="site">
+  <div class="foot-inner" id="foot-meta"></div>
+  <div class="foot-inner" style="margin-top:10px">
+    <b>站内互链</b>：<a href="index.html">攻略首页</a> · <a href="editor.html">阵容编辑器</a> · <a href="meta.html">全球共识榜</a> · <a href="sources.html">数据源与证据链</a>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+<script>
+TFT.boot(['manifest', 'divergence'], function (D) {
+  const man = D.manifest, div = D.divergence;
+  const srcs = (TFT.data.sources || {}).sources || man.sources || {};
+  const regions = (div.counts.regions || []).slice().sort((a, b) => b.total_boards - a.total_boards);
+  const statsByRegion = new Map((div.counts.region_stats || []).map(r => [r.region, r]));
+  /* 分组直接读数据层登记的字段，不在前端另造阈值 */
+  const smallSet = new Set(div.counts.low_sample_regions || []);
+  const excludedSet = new Set(div.counts.excluded_regions || []);
+  const byRegionCount = div.counts.pairs_by_region || {};
+  const pairs = div.pairs || [];
+  const sbs = div.side_by_side || [];
+
+  const mainPairs = pairs.filter(p => !smallSet.has(p.b.region) && !excludedSet.has(p.b.region));
+  const allPairs = pairs;
+
+  /* ---------- hero ---------- */
+  const opgg = srcs.opgg || {};
+  document.getElementById('hero-badges').innerHTML =
+    '<span class="badge gold">赛季 ' + TFT.esc(man.set) + ' · patch ' + TFT.esc(opgg.patch || '未提供') + '</span>' +
+    '<span class="badge">基准 global · ' + TFT.esc(opgg.tier || '未提供') + ' · ' + TFT.esc(opgg.window || '未提供') + ' · ' + TFT.esc(opgg.queue || '未提供') + '</span>' +
+    '<span class="badge">' + TFT.esc(regions.length) + ' 个地区快照 · ' + TFT.esc(Object.keys(byRegionCount).length) + ' 个地区可出 Δ</span>' +
+    '<span class="badge">可比 Δ ' + TFT.esc(pairs.length) + ' 行</span>' +
+    '<span class="badge plain">不可比并列 ' + TFT.esc(sbs.length) + ' 行</span>';
+
+  document.getElementById('gates').innerHTML =
+    '<ul><li><b>闸门字段</b>：' + TFT.esc((man.gates.comparable_fields || []).join(' / ')) + '；<b>region 是分组维度，不是闸门项</b>（跨服的前提就是地区不同）。</li>' +
+    '<li><b>Δ 定义</b>：Δ = 地区值 − global 值。所有 Δ 行都来自同一源 OP.GG，且 tier / window / queue / cohort / patch_family 相同。</li>' +
+    '<li><b>不互推</b>：global 快照与 15 个地区快照不是同一时刻抓的，global ≠ 各地区求和。</li></ul>';
+
+  /* ---------- controls ---------- */
+  const regionSel = document.getElementById('region');
+  const opts = [
+    ['main', '全部主要地区（' + mainPairs.length + ' 行）'],
+    ['all', '全部地区（含小样本，' + allPairs.length + ' 行）'],
+  ];
+  for (const r of regions) {
+    const tag = excludedSet.has(r.region) ? '（已排除：样本塌缩）' : (smallSet.has(r.region) ? '（小样本区）' : '');
+    opts.push([r.region, r.region + ' · ' + Number(r.total_boards).toLocaleString('zh-CN') + ' boards' + tag]);
+  }
+  regionSel.innerHTML = opts.map(([v, l], i) => '<option value="' + TFT.esc(v) + '"' + (i === 0 ? ' selected' : '') + '>' + TFT.esc(l) + '</option>').join('');
+
+  const metricSel = document.getElementById('metric');
+  let metric = metricSel.value;
+  const deltaH = document.getElementById('delta-h');
+
+  const fmtAbs = (k, v) => k === 'avg_place' ? TFT.num(v, 2) : TFT.pct(v, 2);
+  const fmtDelta = (k, v) => TFT.signed(v, TFT.deltaUnit(k), 2);
+  const dirClass = v => v == null ? 'zero' : (v > 0 ? 'up' : (v < 0 ? 'down' : 'zero'));
+
+  function caliberSide(x) {
+    const bits = [x.source, x.region, x.tier, x.window, x.cohort, x.queue, 'patch ' + x.patch].map(v => v == null ? '未提供' : v);
+    return '<div><b>' + TFT.esc(TFT.compLabelSide(x)) + '</b></div><div class="small">' + TFT.esc(bits.join(' · ')) + '</div>';
+  }
+
+  function render() {
+    const sel = regionSel.value;
+    let list;
+    if (sel === 'all') list = allPairs.slice();
+    else if (sel === 'main') list = mainPairs.slice();
+    else list = pairs.filter(p => p.b.region === sel);
+    list.sort((x, y) => (y.delta[metric] == null ? -Infinity : y.delta[metric]) - (x.delta[metric] == null ? -Infinity : x.delta[metric]));
+    deltaH.textContent = 'Δ ' + metric;
+    document.getElementById('row-count').textContent = list.length + ' 行 / ' + regions.length + ' 地区';
+    document.getElementById('delta-body').innerHTML = list.map(p => {
+      const d = p.delta[metric];
+      const rowFlag = (p.flags || []).includes('low_sample_region') ? '<span class="flag low_sample">小样本区</span> ' : '';
+      return '<tr>' +
+        '<td>' + rowFlag + '<span class="famname">' + TFT.esc(p.display_name) + '</span><div class="small">' + TFT.esc(p.family_id) + ' · <a href="meta.html#f-' + TFT.esc(p.family_id) + '">看变体</a></div>' +
+          TFT.codeRowForSide(p.b) + '</td>' +
+        '<td class="n">' + TFT.esc(fmtAbs(metric, p.a.metrics[metric])) + '</td>' +
+        '<td class="n"><b>' + TFT.esc(fmtAbs(metric, p.b.metrics[metric])) + '</b><div class="small">' + TFT.esc(p.b.region) + '</div></td>' +
+        '<td class="n"><span class="delta ' + dirClass(d) + '">' + TFT.esc(fmtDelta(metric, d)) + '</span></td>' +
+        '<td>' + caliberSide(p.a) + caliberSide(p.b) + '</td>' +
+        '<td class="n">' + TFT.esc(TFT.sample(p.a.sample_size)) + '<br>/ ' + TFT.esc(TFT.sample(p.b.sample_size)) + '</td>' +
+        '</tr>';
+    }).join('') || '<tr><td colspan="6" class="small">该地区没有可比的 Δ 行。</td></tr>';
+
+    const warn = document.getElementById('region-warn');
+    if (sel !== 'all' && sel !== 'main' && (smallSet.has(sel) || excludedSet.has(sel))) {
+      const r = regions.find(x => x.region === sel);
+      const st = statsByRegion.get(sel) || {};
+      const why = excludedSet.has(sel)
+        ? '该区已被数据层整体排除：' + TFT.esc(r.comp_count) + ' 套阵容里 ' + TFT.esc(st.low_sample_comps == null ? '?' : st.low_sample_comps) + ' 套为低样本（比例 ' + TFT.esc(st.low_sample_ratio == null ? '?' : (st.low_sample_ratio * 100).toFixed(1) + '%') + '），无法支撑跨服差值，因此没有可比的 Δ 行。'
+        : '该区总 boards 只有 ' + TFT.esc(Number(r.total_boards).toLocaleString('zh-CN')) + '，可比的 Δ 行 ' + TFT.esc(byRegionCount[sel] || 0) + ' 行。此处数值仅用于核对，不进入「主要地区」结论；低样本行已按闸门剔除。';
+      warn.innerHTML = '<div class="warnbox"><b>' + (excludedSet.has(sel) ? '已排除地区' : '小样本区') + '：' + TFT.esc(sel) + '</b>。' + why + '</div>';
+    } else warn.innerHTML = '';
+  }
+
+  const debouncedRender = TFT.debounce(render, 120);
+  regionSel.addEventListener('change', debouncedRender);
+  metricSel.addEventListener('change', () => { metric = metricSel.value; debouncedRender(); });
+
+  /* ---------- small regions table ---------- */
+  const minSample = {};
+  for (const p of pairs) {
+    const r = p.b.region;
+    minSample[r] = minSample[r] == null ? p.b.sample_size : Math.min(minSample[r], p.b.sample_size);
+  }
+  document.getElementById('small-body').innerHTML = regions.filter(r => smallSet.has(r.region) || excludedSet.has(r.region)).map(r => {
+    const st = statsByRegion.get(r.region) || {};
+    const bad = excludedSet.has(r.region);
+    return '<tr><td><b>' + TFT.esc(r.region) + '</b></td><td class="n">' + TFT.esc(Number(r.total_boards).toLocaleString('zh-CN')) + '</td>' +
+      '<td class="n">' + TFT.esc(r.comp_count) + '</td><td class="n">' + TFT.esc(byRegionCount[r.region] || 0) + '</td>' +
+      '<td class="n">' + TFT.esc(minSample[r.region] == null ? '—' : TFT.sample(minSample[r.region])) + '</td>' +
+      '<td>' + (bad ? '<span class="flag anomaly">已整体排除 · 样本塌缩</span>' : '<span class="flag low_sample">默认折叠 · 样本占比偏高</span>') +
+      (st.low_sample_comps != null ? '<div class="small">低样本阵容 ' + TFT.esc(st.low_sample_comps) + '/' + TFT.esc(st.comp_count) + '（' + TFT.esc((st.low_sample_ratio * 100).toFixed(1)) + '%）</div>' : '') +
+      '</td></tr>';
+  }).join('');
+  document.getElementById('small-note').textContent =
+    '分组依据数据层登记的 low_sample_regions / excluded_regions，不在前端另造阈值。全站可比 Δ 已剔除低样本棋盘 ' +
+    (div.counts.region_blocked_low_sample == null ? '?' : div.counts.region_blocked_low_sample) + ' 条；小样本区内部仍保留 ' +
+    (div.counts.pairs_flagged_low_sample_region == null ? '?' : div.counts.pairs_flagged_low_sample_region) + ' 条带 low_sample_region 标记的 Δ。剔除不等于该区没有这些阵容，只表示达不到本页的可算标准。';
+
+  /* ---------- side by side ---------- */
+  function sideHTML(x) {
+    const m = x.metrics || {};
+    const rows = ['avg_place', 'top4_rate', 'win_rate', 'pick_rate'].map(k =>
+      '<span style="margin-right:10px">' + TFT.metricName[k] + ' <b class="mono">' + TFT.esc(TFT.metricText(k, m[k])) + '</b></span>').join('');
+    return '<div class="sbs-side"><div class="st">' + TFT.esc(TFT.sourceName(x.source)) + ' · ' + TFT.esc(x.region || '未提供') + '</div>' +
+      '<div class="small">' + TFT.esc([x.tier, x.window, x.cohort, x.queue, 'patch ' + x.patch].map(v => v == null ? '未提供' : v).join(' · ')) + '</div>' +
+      '<div class="small">' + TFT.esc(TFT.compLabelSide(x)) + ' · n=' + TFT.esc(TFT.sample(x.sample_size)) + '</div>' +
+      '<div class="m small">' + rows + '</div>' + TFT.codeRowForSide(x) + '</div>';
+  }
+  function renderSBS() {
+    document.getElementById('sbs-list').innerHTML = sbs.length ? sbs.map(x =>
+    '<div class="sbs-card"><div class="sbs-head"><b>' + TFT.esc(x.display_name) + '</b>' +
+      '<span class="small">' + TFT.esc(x.family_id) + ' · 不出 Δ</span><span class="flag patch_mismatch">不可比，只并列</span></div>' +
+      '<div class="sbs-cols">' + sideHTML(x.a) + sideHTML(x.b) + '</div>' +
+      '<ul class="reasons">' + (x.reasons || []).map(r => '<li>' + TFT.esc(r) + '</li>').join('') + '</ul></div>'
+  ).join('') : '<div class="small">无</div>';
+  }
+  renderSBS();
+
+  /* ---------- caveat ---------- */
+  const snapCaveat = (man.caveats || []).find(c => c.indexOf('分地区快照') >= 0 || c.indexOf('相差') >= 0);
+  document.getElementById('caveat-body').innerHTML =
+    (snapCaveat ? '<p><b>快照时间差</b>：' + TFT.esc(snapCaveat) + '</p>' : '') +
+    '<p><b>为什么不合并</b>：global 与各地区的统计时刻不同、样本总体不同，地区之和与 global 不相等，不能互相推算。' +
+    '本页所有 Δ 都是「同一地区快照 vs global 快照」的差，不是时间趋势。</p>' +
+    '<p class="small">口径来源：OP.GG 分区页（固定 PLATINUM+ / 72h / patch 19.1c），逐区 boards 与阵容数见上表；逐源登记见 <a href="sources.html">数据源页</a>。</p>';
+
+  TFT.renderCodeNote('code-note');
+  setTimeout(async function () {
+    await TFT.tryLoad('families-index');
+    if (!TFT.data['families-index']) await TFT.tryLoad('families');
+    render();
+    renderSBS();
+  }, 250);
+  TFT.renderFooter('<div><b>本页差值</b>：只含 avg_place / top4_rate / win_rate；pick_rate 因各源收录阵容覆盖不同，仅展示不排名、不进入 Δ。</div>');
+  render();
+});
+</script>
+</body>
+</html>

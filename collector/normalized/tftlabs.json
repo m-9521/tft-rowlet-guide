@@ -1,0 +1,9551 @@
+[
+ {
+  "source": "tftlabs",
+  "source_comp_id": "4star-4front",
+  "source_comp_name": "4스타 4프론트",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "NunuWillump",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Shyvana",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Warmog's Armor",
+     "Crownguard",
+     "Redemption"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Jinx",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Runaans Hurricane",
+     "Runaans Hurricane"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Xayah",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Last Whisper",
+     "Infinity Edge",
+     "Spear of Shojin"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "MissFortune",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Lucian",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Galio",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Wukong",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Elise",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Frontman19",
+    "name": "Frontman",
+    "count": 4
+   },
+   {
+    "key": "DA_Hitmaker19",
+    "name": "Hitmaker",
+    "count": 4
+   },
+   {
+    "key": "DA_IonicSpark19",
+    "name": "Ionic Spark",
+    "count": 3
+   },
+   {
+    "key": "DA_Heavenscale19",
+    "name": "Gu Feng",
+    "count": 2
+   },
+   {
+    "key": "DA_Jazz19",
+    "name": "Jazz",
+    "count": 2
+   },
+   {
+    "key": "DA_Nunu19_UniqueTrait",
+    "name": "Disco",
+    "count": 1
+   },
+   {
+    "key": "DA_MissFortune19_UniqueTrait",
+    "name": "8-Bit",
+    "count": 1
+   },
+   {
+    "key": "DA_Encore19",
+    "name": "Encore",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "classic-jin",
+  "source_comp_name": "락 진",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Jhin",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Deathblade",
+     "Infinity Edge",
+     "Last Whisper"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Thresh",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Redemption",
+     "Crownguard"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Vladimir",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Vayne",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Runaans Hurricane",
+     "Runaans Hurricane"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Samira",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Varus",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Swain",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Pyke",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Virtuosos19",
+    "name": "Classical",
+    "count": 4
+   },
+   {
+    "key": "DA_DemonVision19",
+    "name": "Rock",
+    "count": 4
+   },
+   {
+    "key": "DA_Encore19",
+    "name": "Encore",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "Frontman",
+    "count": 2
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "Arcanist",
+    "count": 2
+   },
+   {
+    "key": "DA_Trickshot19",
+    "name": "Trickshot",
+    "count": 2
+   },
+   {
+    "key": "DA_Renegade19",
+    "name": "Renegade",
+    "count": 2
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "edm-miss-fo",
+  "source_comp_name": "EDM 미포",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "MissFortune",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Spear of Shojin",
+     "Infinity Edge",
+     "Rapid Fire Cannon"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Ekko",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Senna",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Bard",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Vi",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Thief's Gloves"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Rell",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Redemption",
+     "Frozen Heart"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Smeech",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Bloodthirster",
+     "Titan's Resolve",
+     "Sterak's Gage"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Yasuo",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Jax",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_TrueDamage19",
+    "name": "True Damage",
+    "count": 3
+   },
+   {
+    "key": "DA_Hitmaker19",
+    "name": "Hitmaker",
+    "count": 2
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "Juggernaut",
+    "count": 2
+   },
+   {
+    "key": "DA_Jazz19",
+    "name": "Jazz",
+    "count": 2
+   },
+   {
+    "key": "DA_Swiftstriker19",
+    "name": "Swiftstriker",
+    "count": 2
+   },
+   {
+    "key": "DA_EDM19",
+    "name": "EDM",
+    "count": 2
+   },
+   {
+    "key": "DA_Mosher19",
+    "name": "Slayer",
+    "count": 2
+   },
+   {
+    "key": "DA_MissFortune19_UniqueTrait",
+    "name": "8-Bit",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-m4v953",
+  "source_comp_name": "R&B 멜",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Rell",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Warmog's Armor",
+     "Night Harvester"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Vladimir",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Morellonomicon",
+     "Adaptive Helm",
+     "Jeweled Gauntlet"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Mel",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Blue Buff",
+     "Statikk Shiv",
+     "Archangel's Staff"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DrMundo",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "NunuWillump",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Swain",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Annie",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Leona",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Nasus",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Arcanist19",
+    "name": "Arcanist",
+    "count": 4
+   },
+   {
+    "key": "DA_RnB19",
+    "name": "R&B",
+    "count": 2
+   },
+   {
+    "key": "DA_Virtuosos19",
+    "name": "Classical",
+    "count": 2
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "Manager",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "Frontman",
+    "count": 2
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "key": "DA_Rell19_UniqueTrait",
+    "name": "Beat Master",
+    "count": 1
+   },
+   {
+    "key": "DA_DrMundo19_UniqueTrait",
+    "name": "Record Mogul",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-wzylqr",
+  "source_comp_name": "유미 일류 비트",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "TwistedFate",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Statikk Shiv"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Yuumi",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Blue Buff",
+     "Jeweled Gauntlet",
+     "Power Gauntlet"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Draven",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Shyvana",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Warmog's Armor",
+     "Redemption"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Galio",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Illaoi",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "NunuWillump",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Braum",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Lucian",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Illbeats19",
+    "name": "Illbeats",
+    "count": 4
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "Frontman",
+    "count": 4
+   },
+   {
+    "key": "DA_Trickshot19",
+    "name": "Trickshot",
+    "count": 2
+   },
+   {
+    "key": "DA_Encore19",
+    "name": "Encore",
+    "count": 2
+   },
+   {
+    "key": "DA_Jazz19",
+    "name": "Jazz",
+    "count": 2
+   },
+   {
+    "key": "DA_TwistedFate19_UniqueTrait",
+    "name": "Tango",
+    "count": 1
+   },
+   {
+    "key": "DA_IonicSpark19",
+    "name": "Ionic Spark",
+    "count": 1
+   },
+   {
+    "key": "DA_Nunu19_UniqueTrait",
+    "name": "Disco",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-rnuqut",
+  "source_comp_name": "안무가 벨류",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Rakan",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Guardian Angel",
+     "Jeweled Gauntlet",
+     "Unstable Concoction"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Nidalee",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Statikk Shiv",
+     "Morellonomicon"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Leona",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DrMundo",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Redemption",
+     "Night Harvester"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Viego",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "KSante",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Garen",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Ahri",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Rell",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Choreographer19",
+    "name": "Choreographer",
+    "count": 5
+   },
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 2
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "Manager",
+    "count": 2
+   },
+   {
+    "key": "DA_Rakan19_UniqueTrait",
+    "name": "Boy Band",
+    "count": 1
+   },
+   {
+    "key": "DA_Nidalee19_UniqueTrait",
+    "name": "Mariachi",
+    "count": 1
+   },
+   {
+    "key": "DA_DrMundo19_UniqueTrait",
+    "name": "Record Mogul",
+    "count": 1
+   },
+   {
+    "key": "DA_Pentakill19",
+    "name": "Pentakill",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "gu-peng-aphelios",
+  "source_comp_name": "고풍 아펠",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Aphelios",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Infinity Edge",
+     "Last Whisper"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Alune",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Xayah",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Janna",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Spear of Shojin",
+     "Jeweled Gauntlet",
+     "Power Gauntlet"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Wukong",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Warmog's Armor",
+     "Gargoyle Stoneplate",
+     "Gargoyle Stoneplate"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "LeeSin",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Bloodthirster",
+     "Sterak's Gage"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Leona",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "KSante",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DrMundo",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Heavenscale19",
+    "name": "Gu Feng",
+    "count": 4
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "Heartsteel",
+    "count": 3
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "Manager",
+    "count": 3
+   },
+   {
+    "key": "DA_Prodigy19",
+    "name": "Prodigy",
+    "count": 2
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "key": "DA_Hitmaker19",
+    "name": "Hitmaker",
+    "count": 1
+   },
+   {
+    "key": "DA_Janna19_UniqueTrait",
+    "name": "Windblessed",
+    "count": 1
+   },
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-opjlqj",
+  "source_comp_name": "재주꾼 트페",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "TwistedFate",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Statikk Shiv"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DrMundo",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Warmog's Armor",
+     "Redemption"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "NunuWillump",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Rell",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Samira",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Draven",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Illaoi",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Braum",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Swain",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Vi",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Trickshot19",
+    "name": "Trickshot",
+    "count": 3
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "Frontman",
+    "count": 3
+   },
+   {
+    "key": "DA_Illbeats19",
+    "name": "Illbeats",
+    "count": 3
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "Juggernaut",
+    "count": 2
+   },
+   {
+    "key": "DA_TwistedFate19_UniqueTrait",
+    "name": "Tango",
+    "count": 1
+   },
+   {
+    "key": "DA_DrMundo19_UniqueTrait",
+    "name": "Record Mogul",
+    "count": 1
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "Manager",
+    "count": 1
+   },
+   {
+    "key": "DA_Nunu19_UniqueTrait",
+    "name": "Disco",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-15w6g8",
+  "source_comp_name": "바이 재즈 벨류",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Vi",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Bloodthirster",
+     "Sterak's Gage",
+     "Guardian Angel"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "DrMundo",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Redemption",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Bard",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Jax",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Braum",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Galio",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Yorick",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Leona",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "KSante",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Ekko",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Juggernaut19",
+    "name": "Juggernaut",
+    "count": 4
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "Bodyguard",
+    "count": 3
+   },
+   {
+    "key": "DA_EDM19",
+    "name": "EDM",
+    "count": 2
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "Manager",
+    "count": 2
+   },
+   {
+    "key": "DA_Jazz19",
+    "name": "Jazz",
+    "count": 2
+   },
+   {
+    "key": "DA_Swiftstriker19",
+    "name": "Swiftstriker",
+    "count": 2
+   },
+   {
+    "key": "DA_DrMundo19_UniqueTrait",
+    "name": "Record Mogul",
+    "count": 1
+   },
+   {
+    "key": "DA_Illbeats19",
+    "name": "Illbeats",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-7vdskq",
+  "source_comp_name": "잭스 리롤",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Jax",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Titan's Resolve",
+     "Spear of Shojin",
+     "Bloodthirster"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Nasus",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Ionic Spark",
+     "Red Buff",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Vi",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Thief's Gloves"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "KSante",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Leona",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Tibbers",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Lillia",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Seraphine",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Spear of Shojin",
+     "Statikk Shiv",
+     "Morellonomicon"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Bodyguard19",
+    "name": "Bodyguard",
+    "count": 6
+   },
+   {
+    "key": "DA_EDM19",
+    "name": "EDM",
+    "count": 2
+   },
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 2
+   },
+   {
+    "key": "DA_Swiftstriker19",
+    "name": "Swiftstriker",
+    "count": 1
+   },
+   {
+    "key": "DA_Virtuosos19",
+    "name": "Classical",
+    "count": 1
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "Juggernaut",
+    "count": 1
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "Heartsteel",
+    "count": 1
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "Manager",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "판도라의 대기석",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "약간 신비한 주사위",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "영웅 꾸러미++",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "4-2",
+    "basis": "curated"
+   },
+   {
+    "name": "S19_portableforge2.tft_set6",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "S19_cybernetic-uplink-ii.tft_set6_stage2",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "기다림의 미학 II",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "2-1",
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-eic3kw",
+  "source_comp_name": "바드 리롤",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Amumu",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Crownguard",
+     "Frozen Heart"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Bard",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Jeweled Gauntlet",
+     "Power Gauntlet",
+     "Guinsoo's Rageblade"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Mel",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Morellonomicon",
+     "Statikk Shiv"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Jax",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Swain",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Galio",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "KSante",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Jazz19",
+    "name": "Jazz",
+    "count": 2
+   },
+   {
+    "key": "DA_Swiftstriker19",
+    "name": "Swiftstriker",
+    "count": 2
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "Arcanist",
+    "count": 2
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "Frontman",
+    "count": 2
+   },
+   {
+    "key": "DA_Amumu19_UniqueTrait",
+    "name": "Emo",
+    "count": 1
+   },
+   {
+    "key": "DA_RnB19",
+    "name": "R&B",
+    "count": 1
+   },
+   {
+    "key": "DA_EDM19",
+    "name": "EDM",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "챔피언 배달+",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "3-2",
+    "basis": "curated"
+   },
+   {
+    "name": "새로고침의 날",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "이거나 들어봐",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "3단계 군단",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "고독한 방패",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "지팡이 제작자 II",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "4-2",
+    "basis": "curated"
+   },
+   {
+    "name": "영웅 꾸러미++",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "4-2",
+    "basis": "curated"
+   },
+   {
+    "name": "자본 이익 II",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "프리즘 티켓",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "재즈 머리띠",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-stmsmv",
+  "source_comp_name": "하트스틸",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Alune",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Morellonomicon",
+     "Statikk Shiv"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Kayn",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Sett",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Neeko",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Yone",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Guardian Angel",
+     "Infinity Edge",
+     "Unstable Concoction"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Aphelios",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Infinity Edge",
+     "Last Whisper"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "KSante",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Leona",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "emblem-heartsteel",
+     "Gargoyle Stoneplate",
+     "Warmog's Armor"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Heartsteel19",
+    "name": "Heartsteel",
+    "count": 6
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "Manager",
+    "count": 2
+   },
+   {
+    "key": "DA_Prodigy19",
+    "name": "Prodigy",
+    "count": 2
+   },
+   {
+    "key": "DA_Mosher19",
+    "name": "Slayer",
+    "count": 2
+   },
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 2
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "Frontman",
+    "count": 1
+   },
+   {
+    "key": "DA_Encore19",
+    "name": "Encore",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "고단수 I",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "위대한 솔로",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "경호대 훈련",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "S19_cybernetic2.tft_set6",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "HEARTSTEEL 머리띠",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "HEARTSTEEL 왕관",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "고단수 III",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-7ip3f4",
+  "source_comp_name": "로크 오로라",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Bard",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Locke",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Guardian Angel",
+     "Jeweled Gauntlet",
+     "Unstable Concoction"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Swain",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Alistar",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Frozen Heart",
+     "Warmog's Armor",
+     "Frozen Heart"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Galio",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Pyke",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Aurora",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Statikk Shiv",
+     "Morellonomicon"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Mel",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_DemonVision19",
+    "name": "Rock",
+    "count": 3
+   },
+   {
+    "key": "DA_Jazz19",
+    "name": "Jazz",
+    "count": 2
+   },
+   {
+    "key": "DA_Swiftstriker19",
+    "name": "Swiftstriker",
+    "count": 2
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "Arcanist",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "Frontman",
+    "count": 2
+   },
+   {
+    "key": "DA_Renegade19",
+    "name": "Renegade",
+    "count": 2
+   },
+   {
+    "key": "DA_Alistar19_UniqueTrait",
+    "name": "Country",
+    "count": 1
+   },
+   {
+    "key": "DA_IonicSpark19",
+    "name": "Ionic Spark",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "빠른 연승 및 연패",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "은수저",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "돈독+",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "3-2",
+    "basis": "curated"
+   },
+   {
+    "name": "검 제작자 II",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "4-2",
+    "basis": "curated"
+   },
+   {
+    "name": "지팡이 제작자 II",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "4-2",
+    "basis": "curated"
+   },
+   {
+    "name": "복제",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "약속된 보호",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "파묻힌 보물 III",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "돈 폭풍",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "4-2",
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-zcw0zc",
+  "source_comp_name": "드븐 비에고",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Braum",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Crownguard",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Yorick",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Red Buff",
+     "Spectral Gauntlet"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Draven",
+    "name": null,
+    "cost": null,
+    "star": 1,
+    "items": [
+     "Spear of Shojin",
+     "Infinity Edge",
+     "Deathblade"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "TwistedFate",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Viego",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Infinity Edge",
+     "Guardian Angel",
+     "Unstable Concoction"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Gnar",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Kayn",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Pentakill19",
+    "name": "Pentakill",
+    "count": 3
+   },
+   {
+    "key": "DA_Trickshot19",
+    "name": "Trickshot",
+    "count": 3
+   },
+   {
+    "key": "DA_Illbeats19",
+    "name": "Illbeats",
+    "count": 2
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "Juggernaut",
+    "count": 2
+   },
+   {
+    "key": "DA_Mosher19",
+    "name": "Slayer",
+    "count": 2
+   },
+   {
+    "key": "DA_TwistedFate19_UniqueTrait",
+    "name": "Tango",
+    "count": 1
+   },
+   {
+    "key": "DA_Choreographer19",
+    "name": "Choreographer",
+    "count": 1
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "Heartsteel",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "길을 내라",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "검 제작자",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "4-2",
+    "basis": "curated"
+   },
+   {
+    "name": "챔피언 배달+",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "3-2",
+    "basis": "curated"
+   },
+   {
+    "name": "S19_cybernetic2.tft_set6",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "영웅 꾸러미++",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "4-2",
+    "basis": "curated"
+   },
+   {
+    "name": "3단계 군단",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "S19_radiantrelic-iii.tft_set6_stage2",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "넘치는 대검",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-g52ht7",
+  "source_comp_name": "레넥톤 영증",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Ashe",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Last Whisper",
+     "Rapid Fire Cannon"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Zac",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Crownguard",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Renekton",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Infinity Edge",
+     "Bloodthirster",
+     "Sterak's Gage"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Vi",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "KSante",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Bard",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Jax",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Galio",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_OceanSong19",
+    "name": "Beach Pop",
+    "count": 3
+   },
+   {
+    "key": "DA_Swiftstriker19",
+    "name": "Swiftstriker",
+    "count": 3
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "Juggernaut",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "Frontman",
+    "count": 2
+   },
+   {
+    "key": "DA_EDM19",
+    "name": "EDM",
+    "count": 2
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "key": "DA_Jazz19",
+    "name": "Jazz",
+    "count": 2
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "Heartsteel",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "끈끈한 우정",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "안전 요원 근무 중",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "영웅 꾸러미+",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "3-2",
+    "basis": "curated"
+   },
+   {
+    "name": "S19_portableforge2.tft_set6",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "S19_radiantrelic-iii.tft_set6_stage2",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "경품 추첨+",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "3-2",
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-lpbgoe",
+  "source_comp_name": "재즈 징크스",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Jinx",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Infinity Edge",
+     "Last Whisper"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Shyvana",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Redemption",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Braum",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Galio",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Annie",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Yuumi",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Jeweled Gauntlet",
+     "Power Gauntlet",
+     "Blue Buff"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Lucian",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Mel",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Blue Buff",
+     "Morellonomicon"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Smeech",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Bloodthirster",
+     "Titan's Resolve",
+     "Sterak's Gage"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_IonicSpark19",
+    "name": "Ionic Spark",
+    "count": 3
+   },
+   {
+    "key": "DA_Jazz19",
+    "name": "Jazz",
+    "count": 3
+   },
+   {
+    "key": "DA_Hitmaker19",
+    "name": "Hitmaker",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "Frontman",
+    "count": 2
+   },
+   {
+    "key": "DA_Illbeats19",
+    "name": "Illbeats",
+    "count": 2
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "Juggernaut",
+    "count": 2
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "Arcanist",
+    "count": 2
+   },
+   {
+    "key": "DA_Encore19",
+    "name": "Encore",
+    "count": 2
+   }
+  ],
+  "augments": [
+   {
+    "name": "원거리 딜러 수습생",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "3-2",
+    "basis": "curated"
+   },
+   {
+    "name": "서사적 새로고침",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "3-2",
+    "basis": "curated"
+   },
+   {
+    "name": "어수선한 마음",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "반짝이는 것들",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "판도라의 아이템 III",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "거래 중심지",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "4-2",
+    "basis": "curated"
+   },
+   {
+    "name": "파묻힌 보물 III",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "2-1",
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-jai3i0",
+  "source_comp_name": "신동 말자하",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Ekko",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Adaptive Helm",
+     "Gargoyle Stoneplate",
+     "Crownguard"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Malzahar",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Jeweled Gauntlet",
+     "Power Gauntlet",
+     "Rabadon's Deathcap"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Lux",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Neeko",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Braum",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Alune",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Morellonomicon",
+     "Statikk Shiv"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "BaronNashor",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Bloodthirster",
+     "Titan's Resolve",
+     "Sterak's Gage"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Prodigy19",
+    "name": "Prodigy",
+    "count": 5
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "Juggernaut",
+    "count": 2
+   },
+   {
+    "key": "DA_TrueDamage19",
+    "name": "True Damage",
+    "count": 1
+   },
+   {
+    "key": "DA_Malzahar19_UniqueTrait",
+    "name": "Composer",
+    "count": 1
+   },
+   {
+    "key": "DA_IonicSpark19",
+    "name": "Ionic Spark",
+    "count": 1
+   },
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 1
+   },
+   {
+    "key": "DA_Encore19",
+    "name": "Encore",
+    "count": 1
+   },
+   {
+    "key": "DA_Illbeats19",
+    "name": "Illbeats",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "끈끈한 우정",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "판도라의 대기석",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "새로고침의 날",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "영웅 꾸러미+",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "3-2",
+    "basis": "curated"
+   },
+   {
+    "name": "힘의 성배",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "끈질긴 연구",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "지팡이 제작자 II",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "4-2",
+    "basis": "curated"
+   },
+   {
+    "name": "더욱 치명적인 모자",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "넘치는 지팡이",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "남작의 소굴",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-0bla4t",
+  "source_comp_name": "4전쟁 그브",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Pyke",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Vayne",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Runaans Hurricane",
+     "Last Whisper"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Taric",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Gnar",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Graves",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Unstable Concoction",
+     "Quicksilver",
+     "Sterak's Gage"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Olaf",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Yorick",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Zac",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Frozen Heart",
+     "Warmog's Armor",
+     "Crownguard"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Juggernaut19",
+    "name": "Juggernaut",
+    "count": 4
+   },
+   {
+    "key": "DA_DemonVision19",
+    "name": "Rock",
+    "count": 3
+   },
+   {
+    "key": "DA_OceanSong19",
+    "name": "Beach Pop",
+    "count": 3
+   },
+   {
+    "key": "DA_Pentakill19",
+    "name": "Pentakill",
+    "count": 3
+   },
+   {
+    "key": "DA_Renegade19",
+    "name": "Renegade",
+    "count": 2
+   },
+   {
+    "key": "DA_Trickshot19",
+    "name": "Trickshot",
+    "count": 2
+   }
+  ],
+  "augments": [
+   {
+    "name": "돈독",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "끈질긴 연구",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "slayer-reroll",
+  "source_comp_name": "학살자 비에고",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Amumu",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Spectral Gauntlet",
+     "Gargoyle Stoneplate",
+     "Red Buff"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Viego",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Infinity Edge",
+     "Unstable Concoction",
+     "Guardian Angel"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Briar",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Bloodthirster",
+     "Titan's Resolve",
+     "Sterak's Gage"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Yone",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Olaf",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Yorick",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Kayn",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Mosher19",
+    "name": "Slayer",
+    "count": 4
+   },
+   {
+    "key": "DA_Pentakill19",
+    "name": "Pentakill",
+    "count": 3
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "Heartsteel",
+    "count": 2
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "Juggernaut",
+    "count": 2
+   },
+   {
+    "key": "DA_Amumu19_UniqueTrait",
+    "name": "Emo",
+    "count": 1
+   },
+   {
+    "key": "DA_Choreographer19",
+    "name": "Choreographer",
+    "count": 1
+   },
+   {
+    "key": "DA_IonicSpark19",
+    "name": "Ionic Spark",
+    "count": 1
+   },
+   {
+    "key": "DA_DemonVision19",
+    "name": "Rock",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "검 제작자",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "4-2",
+    "basis": "curated"
+   },
+   {
+    "name": "길을 내라",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "영웅 꾸러미++",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "4-2",
+    "basis": "curated"
+   },
+   {
+    "name": "S19_cybernetic2.tft_set6",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "고독한 방패",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "넘치는 대검",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "jazz-kayle",
+  "source_comp_name": "재즈 케일",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Kayle",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Jeweled Gauntlet",
+     "Rabadon's Deathcap"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Galio",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Yorick",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Redemption",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Smeech",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Bloodthirster",
+     "Titan's Resolve",
+     "Sterak's Gage"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Swain",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Olaf",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Bard",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Camille",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Mel",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Morellonomicon",
+     "Statikk Shiv"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Pentakill19",
+    "name": "Pentakill",
+    "count": 3
+   },
+   {
+    "key": "DA_Jazz19",
+    "name": "Jazz",
+    "count": 3
+   },
+   {
+    "key": "DA_DemonVision19",
+    "name": "Rock",
+    "count": 3
+   },
+   {
+    "key": "DA_Swiftstriker19",
+    "name": "Swiftstriker",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "Frontman",
+    "count": 2
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "Juggernaut",
+    "count": 2
+   },
+   {
+    "key": "DA_Mosher19",
+    "name": "Slayer",
+    "count": 2
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "Arcanist",
+    "count": 2
+   }
+  ],
+  "augments": [
+   {
+    "name": "가지 뻗기",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "미래 집중",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "재빠른 더블 킬",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "지팡이 제작자 II",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "4-2",
+    "basis": "curated"
+   },
+   {
+    "name": "끈질긴 연구",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "돈독+",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "3-2",
+    "basis": "curated"
+   },
+   {
+    "name": "생일 선물",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "전략가의 주방",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "특성 나무",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "특성 나무+",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "3-2",
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-au5lli",
+  "source_comp_name": "드븐 카이사",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Gragas",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Braum",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Frozen Heart",
+     "Gargoyle Stoneplate",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Draven",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Spear of Shojin",
+     "Infinity Edge",
+     "Last Whisper"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Samira",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "KaiSa",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Runaans Hurricane",
+     "Madreds Bloodrazor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Lillia",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Leona",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 4
+   },
+   {
+    "key": "DA_Trickshot19",
+    "name": "Trickshot",
+    "count": 3
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "Juggernaut",
+    "count": 2
+   },
+   {
+    "key": "DA_Illbeats19",
+    "name": "Illbeats",
+    "count": 2
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "key": "DA_Virtuosos19",
+    "name": "Classical",
+    "count": 1
+   },
+   {
+    "key": "DA_Renegade19",
+    "name": "Renegade",
+    "count": 1
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "Manager",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "원거리 딜러 수습생",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "3-2",
+    "basis": "curated"
+   },
+   {
+    "name": "판도라의 대기석",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "영웅 꾸러미++",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "4-2",
+    "basis": "curated"
+   },
+   {
+    "name": "S19_cybernetic2.tft_set6",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "자본 이익 II",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "영혼 각성",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "남작의 소굴",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-vlqhv9",
+  "source_comp_name": "카이사 이블린",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "KaiSa",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Runaans Hurricane",
+     "Hextech Gunblade"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Neeko",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Lillia",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Evelynn",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Jeweled Gauntlet",
+     "Unstable Concoction",
+     "Rabadon's Deathcap"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Samira",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Gragas",
+    "name": null,
+    "cost": null,
+    "star": 1,
+    "items": [
+     "Frozen Heart",
+     "Warmog's Armor",
+     "Gargoyle Stoneplate"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Leona",
+    "name": null,
+    "cost": null,
+    "star": 1,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Ekko",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 6
+   },
+   {
+    "key": "DA_Trickshot19",
+    "name": "Trickshot",
+    "count": 2
+   },
+   {
+    "key": "DA_Prodigy19",
+    "name": "Prodigy",
+    "count": 2
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "key": "DA_Renegade19",
+    "name": "Renegade",
+    "count": 2
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "Juggernaut",
+    "count": 2
+   },
+   {
+    "key": "DA_Encore19",
+    "name": "Encore",
+    "count": 1
+   },
+   {
+    "key": "DA_Virtuosos19",
+    "name": "Classical",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "판도라의 대기석",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "예비 활",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "끈끈한 우정",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "영웅 꾸러미+",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "3-2",
+    "basis": "curated"
+   },
+   {
+    "name": "3단계 군단",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "반짝이는 것들",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "넘치는 지팡이",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "치명적인 칼날",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "2-1",
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "kda-ahri",
+  "source_comp_name": "K/DA 아리",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Ahri",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Spear of Shojin",
+     "Jeweled Gauntlet",
+     "Power Gauntlet"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Garen",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Lillia",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Leona",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Warmog's Armor",
+     "Redemption",
+     "Crownguard"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Evelynn",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Neeko",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Gragas",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "KaiSa",
+    "name": null,
+    "cost": null,
+    "star": 1,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "AkaliAP",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Rapid Fire Cannon",
+     "Guardian Angel",
+     "Adaptive Helm"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 7
+   },
+   {
+    "key": "DA_Choreographer19",
+    "name": "Choreographer",
+    "count": 2
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "key": "DA_Garen19_UniqueTrait",
+    "name": "Synthwave",
+    "count": 1
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "Manager",
+    "count": 1
+   },
+   {
+    "key": "DA_Renegade19",
+    "name": "Renegade",
+    "count": 1
+   },
+   {
+    "key": "DA_Encore19",
+    "name": "Encore",
+    "count": 1
+   },
+   {
+    "key": "DA_Prodigy19",
+    "name": "Prodigy",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "미래 집중",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "빠른 연승 및 연패",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "돈독",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "끈질긴 연구",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "서사적 새로고침",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "3-2",
+    "basis": "curated"
+   },
+   {
+    "name": "고단수 II",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "흥청망청",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "고단수 III",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-rbn1jb",
+  "source_comp_name": "7펜타킬 케일",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Yorick",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Warmog's Armor",
+     "Gargoyle Stoneplate"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Kayle",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Statikk Shiv",
+     "Jeweled Gauntlet"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Mordekaiser",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Bloodthirster",
+     "Guinsoo's Rageblade",
+     "Guardian Angel"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Viego",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Olaf",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Karthus",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Swain",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Locke",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "emblem-pentakill"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Pentakill19",
+    "name": "Pentakill",
+    "count": 6
+   },
+   {
+    "key": "DA_DemonVision19",
+    "name": "Rock",
+    "count": 3
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "Juggernaut",
+    "count": 2
+   },
+   {
+    "key": "DA_Swiftstriker19",
+    "name": "Swiftstriker",
+    "count": 2
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "Arcanist",
+    "count": 2
+   },
+   {
+    "key": "DA_Choreographer19",
+    "name": "Choreographer",
+    "count": 1
+   },
+   {
+    "key": "DA_Mosher19",
+    "name": "Slayer",
+    "count": 1
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "Frontman",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "가지 뻗기",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "월드 투어",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "경호대 훈련",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "뻗어가는 뿌리",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "폭풍의 결집",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "고단수 II",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "남작의 소굴",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "펜타킬 왕관",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "고단수 III",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "ionic-spark-jinx",
+  "source_comp_name": "Ionic 징크스",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Jinx",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Infinity Edge",
+     "Last Whisper"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "MissFortune",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Gwen",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Jeweled Gauntlet",
+     "Rabadon's Deathcap",
+     "Unstable Concoction"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Elise",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Leona",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Shyvana",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Redemption",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Tibbers",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Aurora",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Morellonomicon",
+     "Spear of Shojin"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Annie",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_IonicSpark19",
+    "name": "Ionic Spark",
+    "count": 7
+   },
+   {
+    "key": "DA_Hitmaker19",
+    "name": "Hitmaker",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "Frontman",
+    "count": 2
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "key": "DA_MissFortune19_UniqueTrait",
+    "name": "8-Bit",
+    "count": 1
+   },
+   {
+    "key": "DA_Gwen19_UniqueTrait",
+    "name": "Melodic Heart",
+    "count": 1
+   },
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 1
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "Manager",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "은수저",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "하늘을 수놓는 불꽃",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "돈독",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "끈질긴 연구",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "파묻힌 보물 III",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "조합 아이템 퀘스트",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "2-1",
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-7cidzb",
+  "source_comp_name": "앙코르 리롤",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Nasus",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Red Buff",
+     "Warmog's Armor",
+     "Crownguard"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Sett",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Ezreal",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Spear of Shojin",
+     "Infinity Edge",
+     "Power Gauntlet"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Lucian",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Spear of Shojin",
+     "Infinity Edge",
+     "Last Whisper"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Galio",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "KSante",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Yuumi",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Jhin",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Encore19",
+    "name": "Encore",
+    "count": 4
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "Heartsteel",
+    "count": 3
+   },
+   {
+    "key": "DA_Virtuosos19",
+    "name": "Classical",
+    "count": 2
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "Frontman",
+    "count": 2
+   },
+   {
+    "key": "DA_Jazz19",
+    "name": "Jazz",
+    "count": 2
+   },
+   {
+    "key": "DA_Hitmaker19",
+    "name": "Hitmaker",
+    "count": 1
+   },
+   {
+    "key": "DA_Illbeats19",
+    "name": "Illbeats",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "판도라의 대기석",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "길을 내라",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "끈끈한 우정",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "탐사",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "계산된 패배",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "소규모 팀",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "영웅 꾸러미++",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "4-2",
+    "basis": "curated"
+   },
+   {
+    "name": "S19_cybernetic2.tft_set6",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "S19_radiantrelic-iii.tft_set6_stage2",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-d52wqy",
+  "source_comp_name": "Gu Feng 자야",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Xayah",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Spear of Shojin",
+     "Infinity Edge",
+     "Last Whisper"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "MissFortune",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Wukong",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Night Harvester",
+     "Gargoyle Stoneplate",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "KSante",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DrMundo",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "LeeSin",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Leona",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Alune",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Janna",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Spear of Shojin",
+     "Morellonomicon"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Heavenscale19",
+    "name": "Gu Feng",
+    "count": 4
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "Manager",
+    "count": 3
+   },
+   {
+    "key": "DA_Hitmaker19",
+    "name": "Hitmaker",
+    "count": 2
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "Heartsteel",
+    "count": 2
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "key": "DA_Prodigy19",
+    "name": "Prodigy",
+    "count": 2
+   },
+   {
+    "key": "DA_MissFortune19_UniqueTrait",
+    "name": "8-Bit",
+    "count": 1
+   },
+   {
+    "key": "DA_DrMundo19_UniqueTrait",
+    "name": "Record Mogul",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "미래 집중",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "부스터 팩+",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "3-2",
+    "basis": "curated"
+   },
+   {
+    "name": "예상된 예상 밖의 결과",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "불멸의 영웅",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "3-2",
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-em91kr",
+  "source_comp_name": "세트 영증",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Ezreal",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Sett",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Infinity Edge",
+     "Unstable Concoction",
+     "Quicksilver"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Alune",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Aphelios",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Rapid Fire Cannon",
+     "Last Whisper"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Leona",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Redemption",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Yone",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "KSante",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Kayn",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Heartsteel19",
+    "name": "Heartsteel",
+    "count": 7
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "Manager",
+    "count": 2
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "key": "DA_Mosher19",
+    "name": "Slayer",
+    "count": 2
+   },
+   {
+    "key": "DA_Encore19",
+    "name": "Encore",
+    "count": 1
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "Frontman",
+    "count": 1
+   },
+   {
+    "key": "DA_Prodigy19",
+    "name": "Prodigy",
+    "count": 1
+   },
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "펀치라인",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "연결 불가",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "원거리 딜러 수습생",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "3-2",
+    "basis": "curated"
+   },
+   {
+    "name": "가지 뻗기+",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "3-2",
+    "basis": "curated"
+   },
+   {
+    "name": "위대한 솔로",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "U.R.F",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "S19_cybernetic2.tft_set6",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "이 몸 등장",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "고단수 III",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "HEARTSTEEL 머리띠",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-69tcjd",
+  "source_comp_name": "6전쟁기계",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Yuumi",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Blue Buff",
+     "Jeweled Gauntlet",
+     "Archangel's Staff"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Taliyah",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Spear of Shojin",
+     "Statikk Shiv",
+     "Morellonomicon"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Braum",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Zac",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Crownguard",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Yorick",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Ekko",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Taric",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Annie",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Juggernaut19",
+    "name": "Juggernaut",
+    "count": 6
+   },
+   {
+    "key": "DA_OceanSong19",
+    "name": "Beach Pop",
+    "count": 3
+   },
+   {
+    "key": "DA_Illbeats19",
+    "name": "Illbeats",
+    "count": 2
+   },
+   {
+    "key": "DA_Encore19",
+    "name": "Encore",
+    "count": 2
+   },
+   {
+    "key": "DA_Pentakill19",
+    "name": "Pentakill",
+    "count": 1
+   },
+   {
+    "key": "DA_TrueDamage19",
+    "name": "True Damage",
+    "count": 1
+   },
+   {
+    "key": "DA_Prodigy19",
+    "name": "Prodigy",
+    "count": 1
+   },
+   {
+    "key": "DA_IonicSpark19",
+    "name": "Ionic Spark",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "불완전한 초월",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "흐르는 눈물",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "경호대 훈련",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "S19_electrocharge-ii.tft_set6_stage2",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "지팡이 제작자 II",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "4-2",
+    "basis": "curated"
+   },
+   {
+    "name": "초월",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "남작의 소굴",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "더욱 치명적인 모자",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "2-1",
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "renata-reroll",
+  "source_comp_name": "레나타 리롤",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "RenataGlasc",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Archangel's Staff",
+     "Hextech Gunblade",
+     "Blue Buff"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Jax",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Spear of Shojin",
+     "Bloodthirster",
+     "Titan's Resolve"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Nasus",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Ionic Spark",
+     "Red Buff",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Tibbers",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Garen",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "KSante",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Leona",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Lillia",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Bodyguard19",
+    "name": "Bodyguard",
+    "count": 6
+   },
+   {
+    "key": "DA_Virtuosos19",
+    "name": "Classical",
+    "count": 2
+   },
+   {
+    "key": "DA_Choreographer19",
+    "name": "Choreographer",
+    "count": 2
+   },
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 2
+   },
+   {
+    "key": "DA_EDM19",
+    "name": "EDM",
+    "count": 1
+   },
+   {
+    "key": "DA_Swiftstriker19",
+    "name": "Swiftstriker",
+    "count": 1
+   },
+   {
+    "key": "DA_IonicSpark19",
+    "name": "Ionic Spark",
+    "count": 1
+   },
+   {
+    "key": "DA_Garen19_UniqueTrait",
+    "name": "Synthwave",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "끈끈한 우정",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "수호자의 친구",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "영웅 꾸러미",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "고위천사의 지팡이",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "특별 맞춤 설정",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "무장한 관대함",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "남작의 소굴",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "기다림의 미학 II",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "2-1",
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "kennen-hero",
+  "source_comp_name": "케넨 영증",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Kennen",
+    "name": null,
+    "cost": null,
+    "star": 1,
+    "items": [
+     "Jeweled Gauntlet",
+     "Unstable Concoction",
+     "Unstable Concoction"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Jax",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Thief's Gloves"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "KSante",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Seraphine",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Spear of Shojin",
+     "Jeweled Gauntlet",
+     "Power Gauntlet"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Leona",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Vi",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Nasus",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Red Buff",
+     "Ionic Spark",
+     "Crownguard"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Lillia",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Bodyguard19",
+    "name": "Bodyguard",
+    "count": 6
+   },
+   {
+    "key": "DA_EDM19",
+    "name": "EDM",
+    "count": 2
+   },
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 2
+   },
+   {
+    "key": "DA_TrueDamage19",
+    "name": "True Damage",
+    "count": 1
+   },
+   {
+    "key": "DA_Swiftstriker19",
+    "name": "Swiftstriker",
+    "count": 1
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "Heartsteel",
+    "count": 1
+   },
+   {
+    "key": "DA_Seraphine19_IndieTrait",
+    "name": "Indie",
+    "count": 1
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "Manager",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "짜릿한 사나이",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "연결 불가",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "불완전한 초월",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "판도라의 아이템 II+",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "3-2",
+    "basis": "curated"
+   },
+   {
+    "name": "S19_cybernetic-uplink-ii.tft_set6_stage2",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "초월",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "미학의 기다림",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "3-2",
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-pqxx5r",
+  "source_comp_name": "카서스 리롤",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Karthus",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Blue Buff",
+     "Jeweled Gauntlet",
+     "Archangel's Staff"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Olaf",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Yorick",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Gragas",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "SeraphineSuperstar",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Statikk Shiv",
+     "Morellonomicon",
+     "Spear of Shojin"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Taric",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Zac",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Annie",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Warmog's Armor",
+     "Redemption"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Juggernaut19",
+    "name": "Juggernaut",
+    "count": 6
+   },
+   {
+    "key": "DA_Pentakill19",
+    "name": "Pentakill",
+    "count": 3
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "Arcanist",
+    "count": 2
+   },
+   {
+    "key": "DA_OceanSong19",
+    "name": "Beach Pop",
+    "count": 2
+   },
+   {
+    "key": "DA_DemonVision19",
+    "name": "Rock",
+    "count": 1
+   },
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 1
+   },
+   {
+    "key": "DA_IonicSpark19",
+    "name": "Ionic Spark",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-91m3z1",
+  "source_comp_name": "케인카타 리롤",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "KSante",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Nasus",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Elise",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Sett",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Spectral Gauntlet",
+     "Gargoyle Stoneplate",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Katarina",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Jeweled Gauntlet",
+     "Unstable Concoction",
+     "Guardian Angel"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Kayn",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Infinity Edge",
+     "Unstable Concoction",
+     "Sterak's Gage"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Heartsteel19",
+    "name": "Heartsteel",
+    "count": 3
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "key": "DA_Virtuosos19",
+    "name": "Classical",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "Frontman",
+    "count": 2
+   },
+   {
+    "key": "DA_Mosher19",
+    "name": "Slayer",
+    "count": 2
+   },
+   {
+    "key": "DA_IonicSpark19",
+    "name": "Ionic Spark",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-sd4lny",
+  "source_comp_name": "세나 리롤",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Senna",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Spear of Shojin",
+     "Infinity Edge",
+     "Last Whisper"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "KSante",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Redemption",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Akali",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Guardian Angel",
+     "Morellonomicon"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Galio",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Frozen Heart"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Sett",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Kennen",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Ezreal",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Lucian",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_TrueDamage19",
+    "name": "True Damage",
+    "count": 3
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "Heartsteel",
+    "count": 3
+   },
+   {
+    "key": "DA_Hitmaker19",
+    "name": "Hitmaker",
+    "count": 2
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "key": "DA_Jazz19",
+    "name": "Jazz",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "Frontman",
+    "count": 2
+   },
+   {
+    "key": "DA_Encore19",
+    "name": "Encore",
+    "count": 2
+   },
+   {
+    "key": "DA_Akali_TrueDamage19_UniqueTrait",
+    "name": "Freestyle",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-i9grn5",
+  "source_comp_name": "릴리아 영증",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Lillia",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Bloodthirster",
+     "Titan's Resolve",
+     "Archangel's Staff"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Gragas",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Redemption",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Ekko",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "SeraphineSuperstar",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Morellonomicon",
+     "Spear of Shojin",
+     "emblem-kda"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Neeko",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Evelynn",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "KaiSa",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Leona",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 6
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "Juggernaut",
+    "count": 2
+   },
+   {
+    "key": "DA_Prodigy19",
+    "name": "Prodigy",
+    "count": 2
+   },
+   {
+    "key": "DA_TrueDamage19",
+    "name": "True Damage",
+    "count": 1
+   },
+   {
+    "key": "DA_Encore19",
+    "name": "Encore",
+    "count": 1
+   },
+   {
+    "key": "DA_Renegade19",
+    "name": "Renegade",
+    "count": 1
+   },
+   {
+    "key": "DA_Trickshot19",
+    "name": "Trickshot",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "춤추고 뛰놀기",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "2-1",
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-rmde5u",
+  "source_comp_name": "유나라 리롤",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Yunara",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Runaans Hurricane",
+     "Infinity Edge"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Shyvana",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Annie",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Tibbers",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Gwen",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Jax",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Galio",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Zeri",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Bard",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_IonicSpark19",
+    "name": "Ionic Spark",
+    "count": 5
+   },
+   {
+    "key": "DA_Swiftstriker19",
+    "name": "Swiftstriker",
+    "count": 4
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "Frontman",
+    "count": 2
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "key": "DA_Jazz19",
+    "name": "Jazz",
+    "count": 2
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "Arcanist",
+    "count": 1
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "Juggernaut",
+    "count": 1
+   },
+   {
+    "key": "DA_Gwen19_UniqueTrait",
+    "name": "Melodic Heart",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-4lwkoj",
+  "source_comp_name": "5트루 야스오",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Ekko",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Vi",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Pyke",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Leona",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Redemption",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Akali",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Guardian Angel",
+     "Unstable Concoction",
+     "Jeweled Gauntlet"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Yasuo",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Guardian Angel",
+     "Infinity Edge",
+     "Unstable Concoction"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Yone",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Kennen",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Qiyana",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_TrueDamage19",
+    "name": "True Damage",
+    "count": 5
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "Juggernaut",
+    "count": 2
+   },
+   {
+    "key": "DA_Renegade19",
+    "name": "Renegade",
+    "count": 2
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "key": "DA_Mosher19",
+    "name": "Slayer",
+    "count": 2
+   },
+   {
+    "key": "DA_Prodigy19",
+    "name": "Prodigy",
+    "count": 1
+   },
+   {
+    "key": "DA_EDM19",
+    "name": "EDM",
+    "count": 1
+   },
+   {
+    "key": "DA_DemonVision19",
+    "name": "Rock",
+    "count": 1
+   }
+  ],
+  "augments": [],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-ng0ull",
+  "source_comp_name": "엘리스 영증",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Elise",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Jeweled Gauntlet",
+     "Unstable Concoction",
+     "Power Gauntlet"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Illaoi",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Warmog's Armor",
+     "Redemption"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Gwen",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Statikk Shiv",
+     "Jeweled Gauntlet"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Galio",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Annie",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Sett",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Swain",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Shyvana",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Frontman19",
+    "name": "Frontman",
+    "count": 6
+   },
+   {
+    "key": "DA_IonicSpark19",
+    "name": "Ionic Spark",
+    "count": 4
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "Arcanist",
+    "count": 2
+   },
+   {
+    "key": "DA_Illbeats19",
+    "name": "Illbeats",
+    "count": 1
+   },
+   {
+    "key": "DA_Gwen19_UniqueTrait",
+    "name": "Melodic Heart",
+    "count": 1
+   },
+   {
+    "key": "DA_Jazz19",
+    "name": "Jazz",
+    "count": 1
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "Juggernaut",
+    "count": 1
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "Heartsteel",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "물린 자국",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "연결 불가",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "단체 포옹 I",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "마법사 수습생",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "3-2",
+    "basis": "curated"
+   },
+   {
+    "name": "구원의 영혼",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "절정 II",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "S19_cybernetic-uplink-ii.tft_set6_stage2",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "고단수 III",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "lucian-reroll",
+  "source_comp_name": "루시안 리롤",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Sett",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Lucian",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Spear of Shojin",
+     "Infinity Edge",
+     "Last Whisper"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Galio",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Crownguard",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Illaoi",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Swain",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "KSante",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Jhin",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Bard",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "MissFortune",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Frontman19",
+    "name": "Frontman",
+    "count": 4
+   },
+   {
+    "key": "DA_Jazz19",
+    "name": "Jazz",
+    "count": 3
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "Heartsteel",
+    "count": 2
+   },
+   {
+    "key": "DA_Hitmaker19",
+    "name": "Hitmaker",
+    "count": 2
+   },
+   {
+    "key": "DA_Encore19",
+    "name": "Encore",
+    "count": 2
+   },
+   {
+    "key": "DA_Illbeats19",
+    "name": "Illbeats",
+    "count": 1
+   },
+   {
+    "key": "DA_DemonVision19",
+    "name": "Rock",
+    "count": 1
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "Arcanist",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "수호자의 친구",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "새로고침의 날",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "영웅 꾸러미+",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "3-2",
+    "basis": "curated"
+   },
+   {
+    "name": "S19_cybernetic2.tft_set6",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "검 제작자 II",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "4-2",
+    "basis": "curated"
+   },
+   {
+    "name": "특별 맞춤 설정",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "기다림의 미학 II",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "넘치는 대검",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-qf8fca",
+  "source_comp_name": "올라프 영증",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Olaf",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Runaans Hurricane",
+     "Infinity Edge"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Taric",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Spectral Gauntlet",
+     "Gargoyle Stoneplate",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Yorick",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Braum",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Annie",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Gragas",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Karthus",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Juggernaut19",
+    "name": "Juggernaut",
+    "count": 6
+   },
+   {
+    "key": "DA_Pentakill19",
+    "name": "Pentakill",
+    "count": 3
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "Arcanist",
+    "count": 2
+   },
+   {
+    "key": "DA_DemonVision19",
+    "name": "Rock",
+    "count": 1
+   },
+   {
+    "key": "DA_OceanSong19",
+    "name": "Beach Pop",
+    "count": 1
+   },
+   {
+    "key": "DA_Illbeats19",
+    "name": "Illbeats",
+    "count": 1
+   },
+   {
+    "key": "DA_IonicSpark19",
+    "name": "Ionic Spark",
+    "count": 1
+   },
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "도끼 크레센도",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "연결 불가",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "원거리 딜러 수습생",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "3-2",
+    "basis": "curated"
+   },
+   {
+    "name": "S19_portableforge2.tft_set6",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "초월",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "반짝이는 것들+",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "3-2",
+    "basis": "curated"
+   },
+   {
+    "name": "검 제작자 II",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "4-2",
+    "basis": "curated"
+   },
+   {
+    "name": "남작의 소굴",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "annie-hero",
+  "source_comp_name": "애니 영증",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Gwen",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Annie",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Jeweled Gauntlet",
+     "Power Gauntlet",
+     "Leviathan"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Swain",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "KSante",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Tibbers",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Jinx",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Aurora",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Shyvana",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Gargoyle Stoneplate",
+     "Redemption"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Elise",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_IonicSpark19",
+    "name": "Ionic Spark",
+    "count": 7
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "Frontman",
+    "count": 3
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "Arcanist",
+    "count": 2
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "key": "DA_Gwen19_UniqueTrait",
+    "name": "Melodic Heart",
+    "count": 1
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "Juggernaut",
+    "count": 1
+   },
+   {
+    "key": "DA_DemonVision19",
+    "name": "Rock",
+    "count": 1
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "Heartsteel",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "Tibbers! I Can't See the Stage",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-l2j4iy",
+  "source_comp_name": "안무가 아리",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Viego",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Yone",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Ahri",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Spear of Shojin",
+     "Jeweled Gauntlet",
+     "Power Gauntlet"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Alune",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Morellonomicon",
+     "Statikk Shiv",
+     "Blue Buff"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Leona",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "KSante",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Malzahar",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Garen",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Sterak's Gage",
+     "Sterak's Gage"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Choreographer19",
+    "name": "Choreographer",
+    "count": 3
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "Heartsteel",
+    "count": 3
+   },
+   {
+    "key": "DA_Mosher19",
+    "name": "Slayer",
+    "count": 2
+   },
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 2
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "Manager",
+    "count": 2
+   },
+   {
+    "key": "DA_Prodigy19",
+    "name": "Prodigy",
+    "count": 2
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "key": "DA_Pentakill19",
+    "name": "Pentakill",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "흐르는 눈물",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "지팡이 제작자 I",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "4-2",
+    "basis": "curated"
+   },
+   {
+    "name": "서사적 새로고침",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "3-2",
+    "basis": "curated"
+   },
+   {
+    "name": "지팡이 제작자 II",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "4-2",
+    "basis": "curated"
+   },
+   {
+    "name": "유리 대포 II",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "어수선한 마음",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "거래 중심지",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "4-2",
+    "basis": "curated"
+   },
+   {
+    "name": "넘치는 지팡이",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "edm-jerry",
+  "source_comp_name": "EDM 제리 벨류",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Zeri",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Infinity Edge",
+     "Power Gauntlet",
+     "Spear of Shojin"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Bard",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Galio",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "DrMundo",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Warmog's Armor",
+     "Redemption",
+     "Crownguard"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Leona",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Gragas",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Jax",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "NunuWillump",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Morellonomicon",
+     "Adaptive Helm"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Vi",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Unstable Concoction",
+     "Titan's Resolve",
+     "Sterak's Gage"
+    ]
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Swiftstriker19",
+    "name": "Swiftstriker",
+    "count": 3
+   },
+   {
+    "key": "DA_Jazz19",
+    "name": "Jazz",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "Frontman",
+    "count": 2
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "Manager",
+    "count": 2
+   },
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 2
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "Juggernaut",
+    "count": 2
+   },
+   {
+    "key": "DA_EDM19",
+    "name": "EDM",
+    "count": 2
+   }
+  ],
+  "augments": [
+   {
+    "name": "후반 전문가",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "3-2",
+    "basis": "curated"
+   },
+   {
+    "name": "빠른 연승 및 연패",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "생일 모임",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "후반 성장",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "검 제작자 II",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "4-2",
+    "basis": "curated"
+   },
+   {
+    "name": "시간 건너뛰기",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "치트 코드 II",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "S19_levelup3.tft_set6",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "생일 선물",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "2-1",
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-89g28u",
+  "source_comp_name": "재즈 진",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Jhin",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Deathblade",
+     "Infinity Edge",
+     "Last Whisper"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Thresh",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Redemption",
+     "Crownguard"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Nasus",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "KSante",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Vladimir",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Blue Buff",
+     "Morellonomicon",
+     "Adaptive Helm"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Lucian",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Mel",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Galio",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Smeech",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Virtuosos19",
+    "name": "Classical",
+    "count": 4
+   },
+   {
+    "key": "DA_Jazz19",
+    "name": "Jazz",
+    "count": 3
+   },
+   {
+    "key": "DA_Encore19",
+    "name": "Encore",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "Frontman",
+    "count": 2
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "Arcanist",
+    "count": 2
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "Heartsteel",
+    "count": 1
+   },
+   {
+    "key": "DA_Hitmaker19",
+    "name": "Hitmaker",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "길을 내라",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "검 제작자",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "4-2",
+    "basis": "curated"
+   },
+   {
+    "name": "원거리 딜러 수습생",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "3-2",
+    "basis": "curated"
+   },
+   {
+    "name": "불멸로 남을 무대",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "서사적 새로고침",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "3-2",
+    "basis": "curated"
+   },
+   {
+    "name": "끈질긴 연구",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "반짝이는 것들",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "치명적인 칼날",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "넘치는 대검",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-4ekm82",
+  "source_comp_name": "재주꾼 베인",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Zac",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Warmog's Armor",
+     "Gargoyle Stoneplate",
+     "Crownguard"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Gnar",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "TwistedFate",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Jeweled Gauntlet"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Vayne",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Runaans Hurricane",
+     "Last Whisper"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Samira",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Olaf",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Taric",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Yorick",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Graves",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Unstable Concoction",
+     "Sterak's Gage",
+     "Guardian Angel"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Pyke",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Juggernaut19",
+    "name": "Juggernaut",
+    "count": 4
+   },
+   {
+    "key": "DA_Trickshot19",
+    "name": "Trickshot",
+    "count": 4
+   },
+   {
+    "key": "DA_OceanSong19",
+    "name": "Beach Pop",
+    "count": 3
+   },
+   {
+    "key": "DA_Pentakill19",
+    "name": "Pentakill",
+    "count": 3
+   },
+   {
+    "key": "DA_DemonVision19",
+    "name": "Rock",
+    "count": 3
+   },
+   {
+    "key": "DA_Renegade19",
+    "name": "Renegade",
+    "count": 3
+   },
+   {
+    "key": "DA_TwistedFate19_UniqueTrait",
+    "name": "Tango",
+    "count": 1
+   },
+   {
+    "key": "DA_Virtuosos19",
+    "name": "Classical",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "원거리 딜러 수습생",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "3-2",
+    "basis": "curated"
+   },
+   {
+    "name": "불완전한 초월",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "화력 집중",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "경호대 훈련",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "S19_cybernetic2.tft_set6",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "초월",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "약속된 보호",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "S19_portableforge2.tft_set6",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "진형 유지",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "남작의 소굴",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "hyper-pop-reroll",
+  "source_comp_name": "하이퍼팝 세라핀",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Ziggs",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Guinsoo's Rageblade",
+     "Jeweled Gauntlet",
+     "Power Gauntlet"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Kobuko",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Gargoyle Stoneplate",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Seraphine",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Statikk Shiv",
+     "Morellonomicon"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Lulu",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Tristana",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Teemo",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Spear of Shojin",
+     "Jeweled Gauntlet",
+     "Power Gauntlet"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Garen",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Swain",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_GlitterBomb19",
+    "name": "Hyperpop",
+    "count": 5
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "Arcanist",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "Frontman",
+    "count": 2
+   },
+   {
+    "key": "DA_Choreographer19",
+    "name": "Choreographer",
+    "count": 2
+   },
+   {
+    "key": "DA_Swiftstriker19",
+    "name": "Swiftstriker",
+    "count": 1
+   },
+   {
+    "key": "DA_Seraphine19_IndieTrait",
+    "name": "Indie",
+    "count": 1
+   },
+   {
+    "key": "DA_Hitmaker19",
+    "name": "Hitmaker",
+    "count": 1
+   },
+   {
+    "key": "DA_Teemo19_UniqueTrait",
+    "name": "Hype Man",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "연결 불가",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "국왕시해자",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "참는 자에게 복을",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "단일 조합 사수",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "조기 교육",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "힘의 성배",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "재빠른 더블 킬",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "빛비늘 정수",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "2-1",
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "kda-rerol",
+  "source_comp_name": "K/DA 리롤",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Neeko",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Spear of Shojin",
+     "Jeweled Gauntlet",
+     "Power Gauntlet"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Gragas",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Redemption",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Seraphine",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Statikk Shiv",
+     "Morellonomicon",
+     "emblem-kda"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Lillia",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Ekko",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Leona",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "KaiSa",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Evelynn",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 6
+   },
+   {
+    "key": "DA_Prodigy19",
+    "name": "Prodigy",
+    "count": 2
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "Juggernaut",
+    "count": 2
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "key": "DA_Encore19",
+    "name": "Encore",
+    "count": 1
+   },
+   {
+    "key": "DA_Seraphine19_IndieTrait",
+    "name": "Indie",
+    "count": 1
+   },
+   {
+    "key": "DA_TrueDamage19",
+    "name": "True Damage",
+    "count": 1
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "Manager",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "가지 뻗기",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "판도라의 대기석",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "S19_trade2.tft_set6",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "지팡이 제작자 II",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "4-2",
+    "basis": "curated"
+   },
+   {
+    "name": "힘의 성배",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "조기 교육",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "단일 조합 사수",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "K/DA 머리띠",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "더욱 치명적인 모자",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "2-1",
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-guy418",
+  "source_comp_name": "소나 벨류",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "DrMundo",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Redemption",
+     "Night Harvester"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Sona",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Blue Buff",
+     "Jeweled Gauntlet",
+     "Rabadon's Deathcap"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Smeech",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Bloodthirster",
+     "Titan's Resolve",
+     "Sterak's Gage"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Lucian",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Galio",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "NunuWillump",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Morellonomicon"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Shyvana",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Leona",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Yorick",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Rell",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Jazz19",
+    "name": "Jazz",
+    "count": 3
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "Frontman",
+    "count": 3
+   },
+   {
+    "key": "DA_Manager19",
+    "name": "Manager",
+    "count": 2
+   },
+   {
+    "key": "DA_DrMundo19_UniqueTrait",
+    "name": "Record Mogul",
+    "count": 1
+   },
+   {
+    "key": "DA_Sona19_UniqueTrait",
+    "name": "Producer",
+    "count": 1
+   },
+   {
+    "key": "DA_Collab19",
+    "name": "Collab",
+    "count": 1
+   },
+   {
+    "key": "DA_Mosher19",
+    "name": "Slayer",
+    "count": 1
+   },
+   {
+    "key": "DA_Hitmaker19",
+    "name": "Hitmaker",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "후반 전문가",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "3-2",
+    "basis": "curated"
+   },
+   {
+    "name": "부스터 팩++",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "4-2",
+    "basis": "curated"
+   },
+   {
+    "name": "S19_levelup3.tft_set6",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "돈 폭풍",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "4-2",
+    "basis": "curated"
+   },
+   {
+    "name": "생일 선물",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "투자+",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "3-2",
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-0lv2zw",
+  "source_comp_name": "키아나 리롤",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Qiyana",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Guardian Angel",
+     "Unstable Concoction",
+     "Power Gauntlet"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Evelynn",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Gragas",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Crownguard",
+     "Frozen Heart"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Graves",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Aurora",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "KSante",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Ekko",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Kennen",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_Renegade19",
+    "name": "Renegade",
+    "count": 4
+   },
+   {
+    "key": "DA_TrueDamage19",
+    "name": "True Damage",
+    "count": 3
+   },
+   {
+    "key": "DA_KDA19",
+    "name": "K/DA",
+    "count": 2
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "Juggernaut",
+    "count": 2
+   },
+   {
+    "key": "DA_Bodyguard19",
+    "name": "Bodyguard",
+    "count": 2
+   },
+   {
+    "key": "DA_OceanSong19",
+    "name": "Beach Pop",
+    "count": 1
+   },
+   {
+    "key": "DA_IonicSpark19",
+    "name": "Ionic Spark",
+    "count": 1
+   },
+   {
+    "key": "DA_Heartsteel19",
+    "name": "Heartsteel",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "길을 내라",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "검 제작자",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "4-2",
+    "basis": "curated"
+   },
+   {
+    "name": "S19_portableforge2.tft_set6",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "반짝이는 것들",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "치명적인 칼날",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "넘치는 대검",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "남작의 소굴",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "파묻힌 보물 III",
+    "name_cn": "",
+    "class": "战力",
+    "stage": "2-1",
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "comp-h4gyk0",
+  "source_comp_name": "애쉬 룰루 리롤",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Ashe",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Deathblade",
+     "Infinity Edge",
+     "Last Whisper"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Lulu",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Spear of Shojin",
+     "Blue Buff",
+     "Archangel's Staff"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Annie",
+    "name": null,
+    "cost": null,
+    "star": 3,
+    "items": [
+     "Gargoyle Stoneplate",
+     "Crownguard",
+     "Titan's Resolve"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Taric",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Syndra",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Ziggs",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_OceanSong19",
+    "name": "Beach Pop",
+    "count": 3
+   },
+   {
+    "key": "DA_Swiftstriker19",
+    "name": "Swiftstriker",
+    "count": 2
+   },
+   {
+    "key": "DA_GlitterBomb19",
+    "name": "Hyperpop",
+    "count": 2
+   },
+   {
+    "key": "DA_Choreographer19",
+    "name": "Choreographer",
+    "count": 2
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "Arcanist",
+    "count": 2
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "Juggernaut",
+    "count": 2
+   },
+   {
+    "key": "DA_IonicSpark19",
+    "name": "Ionic Spark",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "판도라의 대기석",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "원거리 딜러 수습생",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "3-2",
+    "basis": "curated"
+   },
+   {
+    "name": "S19_pandora1.tft_set6",
+    "name_cn": "",
+    "class": "装备",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "마법사 수습생",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "3-2",
+    "basis": "curated"
+   },
+   {
+    "name": "계산된 패배",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "영웅 꾸러미+",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "3-2",
+    "basis": "curated"
+   },
+   {
+    "name": "S19_radiantrelic-iii.tft_set6_stage2",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ },
+ {
+  "source": "tftlabs",
+  "source_comp_id": "beach-pop-rock",
+  "source_comp_name": "비치팝 유미",
+  "family_id": null,
+  "variant_id": null,
+  "set": 19,
+  "patch": "19.1C",
+  "patch_family": "19.1",
+  "region": "unspecified",
+  "tier": null,
+  "cohort": null,
+  "queue": null,
+  "window": null,
+  "sample_size": null,
+  "ci": null,
+  "metrics": {
+   "avg_place": null,
+   "top4_rate": null,
+   "win_rate": null,
+   "pick_rate": null
+  },
+  "roster": [
+   {
+    "chessId": null,
+    "unit_key": "Zac",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Frozen Heart",
+     "Redemption",
+     "Warmog's Armor"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Graves",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Sterak's Gage",
+     "Madreds Bloodrazor",
+     "Quicksilver"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Taliyah",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Spear of Shojin",
+     "Rabadon's Deathcap"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Pyke",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "Infinity Edge",
+     "Unstable Concoction"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Renekton",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Yuumi",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": [
+     "emblem-beachpop",
+     "Morellonomicon",
+     "Statikk Shiv"
+    ]
+   },
+   {
+    "chessId": null,
+    "unit_key": "Zoe",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Taric",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   },
+   {
+    "chessId": null,
+    "unit_key": "Illaoi",
+    "name": null,
+    "cost": null,
+    "star": 2,
+    "items": []
+   }
+  ],
+  "traits": [
+   {
+    "key": "DA_OceanSong19",
+    "name": "Beach Pop",
+    "count": 6
+   },
+   {
+    "key": "DA_Juggernaut19",
+    "name": "Juggernaut",
+    "count": 2
+   },
+   {
+    "key": "DA_Renegade19",
+    "name": "Renegade",
+    "count": 2
+   },
+   {
+    "key": "DA_Encore19",
+    "name": "Encore",
+    "count": 2
+   },
+   {
+    "key": "DA_Frontman19",
+    "name": "Frontman",
+    "count": 2
+   },
+   {
+    "key": "DA_Illbeats19",
+    "name": "Illbeats",
+    "count": 2
+   },
+   {
+    "key": "DA_DemonVision19",
+    "name": "Rock",
+    "count": 1
+   },
+   {
+    "key": "DA_Arcanist19",
+    "name": "Arcanist",
+    "count": 1
+   }
+  ],
+  "augments": [
+   {
+    "name": "미래 집중",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "검 제작자",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "4-2",
+    "basis": "curated"
+   },
+   {
+    "name": "약간 신비한 주사위",
+    "name_cn": "",
+    "class": "装备",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "돈독",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "2-1",
+    "basis": "curated"
+   },
+   {
+    "name": "U.R.F",
+    "name_cn": "",
+    "class": "经济",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "지팡이 제작자 II",
+    "name_cn": "",
+    "class": "经济",
+    "stage": "4-2",
+    "basis": "curated"
+   },
+   {
+    "name": "우르프의 꾸러미",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   },
+   {
+    "name": "비치 팝 머리띠",
+    "name_cn": "",
+    "class": "战力",
+    "stage": null,
+    "basis": "curated"
+   }
+  ],
+  "snapshot_at": "2026-12-10T17:04:00+08:00",
+  "source_url": "https://www.tftlabs.cc/en",
+  "flags": []
+ }
+]

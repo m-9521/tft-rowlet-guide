@@ -1,0 +1,1153 @@
+{
+  "family_id": "F046",
+  "variants": [
+    {
+      "variant_id": "F046-V01",
+      "source": "datatft",
+      "source_url": "https://www.datatft.com/comp/rank#16362",
+      "roster": [
+        {
+          "chessId": 919032,
+          "unit_key": "DA_Amumu19",
+          "name": "阿木木",
+          "cost": 3,
+          "star": 3,
+          "icon": "assets/images/heros/default/919032.jpg",
+          "items_resolved": [
+            {
+              "raw": "石像鬼石板甲",
+              "raw_key": "DA_GargoyleStoneplate",
+              "name_cn": "石像鬼石板甲",
+              "equipId": 581,
+              "icon": "assets/images/equips/581.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "振奋盔甲",
+              "raw_key": "DA_SpiritVisage",
+              "name_cn": "振奋盔甲",
+              "equipId": 31012,
+              "icon": "assets/images/equips/31012.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "天才纹章",
+              "raw_key": "TFT_Emblem_CHANGEME",
+              "name_cn": "天才纹章",
+              "equipId": 33077,
+              "icon": "assets/images/equips/33077.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919245,
+          "unit_key": "DA_Ekko19",
+          "name": "艾克",
+          "cost": 3,
+          "star": 3,
+          "icon": "assets/images/heros/default/919245.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919201,
+          "unit_key": "DA_Braum19",
+          "name": "布隆",
+          "cost": 3,
+          "star": null,
+          "icon": "assets/images/heros/default/919201.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919089,
+          "unit_key": "DA_Leona19",
+          "name": "蕾欧娜",
+          "cost": 4,
+          "star": null,
+          "icon": "assets/images/heros/default/919089.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919518,
+          "unit_key": "DA_Neeko19",
+          "name": "妮蔻",
+          "cost": 1,
+          "star": null,
+          "icon": "assets/images/heros/default/919518.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919350,
+          "unit_key": "DA_Yuumi19",
+          "name": "悠米",
+          "cost": 4,
+          "star": null,
+          "icon": "assets/images/heros/default/919350.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919955,
+          "unit_key": "DA_Alune19",
+          "name": "拉露恩",
+          "cost": 4,
+          "star": null,
+          "icon": "assets/images/heros/default/919955.jpg",
+          "items_resolved": [
+            {
+              "raw": "莫雷洛秘典",
+              "raw_key": "DA_Morellonomicon",
+              "name_cn": "莫雷洛秘典",
+              "equipId": 561,
+              "icon": "assets/images/equips/561.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919090,
+          "unit_key": "DA_Malzahar19",
+          "name": "玛尔扎哈",
+          "cost": 3,
+          "star": 3,
+          "icon": "assets/images/heros/default/919090.jpg",
+          "items_resolved": [
+            {
+              "raw": "珠光护手",
+              "raw_key": "DA_JeweledGauntlet",
+              "name_cn": "珠光护手",
+              "equipId": 565,
+              "icon": "assets/images/equips/565.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "灭世者的死亡之帽",
+              "raw_key": "DA_RabadonsDeathcap",
+              "name_cn": "灭世者的死亡之帽",
+              "equipId": 553,
+              "icon": "assets/images/equips/553.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "强袭者的链枷",
+              "raw_key": "DA_StrikersFlail",
+              "name_cn": "强袭者的链枷",
+              "equipId": 617,
+              "icon": "assets/images/equips/617.png",
+              "evidence": "confirmed"
+            }
+          ]
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Prodigy19",
+          "name": "天才",
+          "name_en": "Prodigy",
+          "count": 5
+        },
+        {
+          "key": "DA_KDA19",
+          "name": "K/DA",
+          "name_en": "K/DA",
+          "count": 4
+        },
+        {
+          "key": "DA_Encore19",
+          "name": "安可",
+          "name_en": "Encore",
+          "count": 2
+        },
+        {
+          "key": "DA_Illbeats19",
+          "name": "大触打击乐",
+          "name_en": "Illbeats",
+          "count": 2
+        },
+        {
+          "key": "DA_Manager19",
+          "name": "经纪人",
+          "name_en": "Manager",
+          "count": 2
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "name": "主宰",
+          "name_en": "Juggernaut",
+          "count": 2
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "name": "护卫",
+          "name_en": "Bodyguard",
+          "count": 1
+        },
+        {
+          "key": "DA_Heartsteel19",
+          "name": "心之钢",
+          "name_en": "Heartsteel",
+          "count": 1
+        },
+        {
+          "key": "DA_TrueDamage19",
+          "name": "真实伤害",
+          "name_en": "True Damage",
+          "count": 1
+        },
+        {
+          "key": "DA_Malzahar19_UniqueTrait",
+          "name": "作曲家",
+          "name_en": "Composer",
+          "count": 1
+        },
+        {
+          "key": "DA_Amumu19_UniqueTrait",
+          "name": "EMO",
+          "name_en": "Emo",
+          "count": 1
+        }
+      ],
+      "positioning": null
+    },
+    {
+      "variant_id": "F046-V02",
+      "source": "tactics",
+      "source_url": "https://tactics.tools/team-compositions",
+      "roster": [
+        {
+          "chessId": 919518,
+          "unit_key": "DA_Neeko19",
+          "name": "妮蔻",
+          "cost": 1,
+          "star": 2,
+          "icon": "assets/images/heros/default/919518.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919099,
+          "unit_key": "DA_Lux19",
+          "name": "拉克丝",
+          "cost": 2,
+          "star": 2,
+          "icon": "assets/images/heros/default/919099.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919032,
+          "unit_key": "DA_Amumu19",
+          "name": "阿木木",
+          "cost": 3,
+          "star": 3,
+          "icon": "assets/images/heros/default/919032.jpg",
+          "items_resolved": [
+            {
+              "raw": "Gargoyle Stoneplate",
+              "raw_key": "DA_GargoyleStoneplate",
+              "name_cn": "石像鬼石板甲",
+              "equipId": 581,
+              "icon": "assets/images/equips/581.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919201,
+          "unit_key": "DA_Braum19",
+          "name": "布隆",
+          "cost": 3,
+          "star": 2,
+          "icon": "assets/images/heros/default/919201.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919245,
+          "unit_key": "DA_Ekko19",
+          "name": "艾克",
+          "cost": 3,
+          "star": 2,
+          "icon": "assets/images/heros/default/919245.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919090,
+          "unit_key": "DA_Malzahar19",
+          "name": "玛尔扎哈",
+          "cost": 3,
+          "star": 3,
+          "icon": "assets/images/heros/default/919090.jpg",
+          "items_resolved": [
+            {
+              "raw": "Jeweled Gauntlet",
+              "raw_key": "DA_JeweledGauntlet",
+              "name_cn": "珠光护手",
+              "equipId": 565,
+              "icon": "assets/images/equips/565.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919955,
+          "unit_key": "DA_Alune19",
+          "name": "拉露恩",
+          "cost": 4,
+          "star": 2,
+          "icon": "assets/images/heros/default/919955.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919036,
+          "unit_key": "DA_DrMundo19",
+          "name": "蒙多医生",
+          "cost": 5,
+          "star": 1,
+          "icon": "assets/images/heros/default/919036.jpg",
+          "items_resolved": []
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Prodigy19",
+          "name": "天才",
+          "name_en": "Prodigy",
+          "count": 5
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "name": "主宰",
+          "name_en": "Juggernaut",
+          "count": 2
+        },
+        {
+          "key": "DA_Manager19",
+          "name": "经纪人",
+          "name_en": "Manager",
+          "count": 2
+        },
+        {
+          "key": "DA_KDA19",
+          "name": "K/DA",
+          "name_en": "K/DA",
+          "count": 1
+        },
+        {
+          "key": "DA_Encore19",
+          "name": "安可",
+          "name_en": "Encore",
+          "count": 1
+        },
+        {
+          "key": "DA_IonicSpark19",
+          "name": "离子火花",
+          "name_en": "Ionic Spark",
+          "count": 1
+        },
+        {
+          "key": "DA_Amumu19_UniqueTrait",
+          "name": "EMO",
+          "name_en": "Emo",
+          "count": 1
+        },
+        {
+          "key": "DA_Illbeats19",
+          "name": "大触打击乐",
+          "name_en": "Illbeats",
+          "count": 1
+        }
+      ],
+      "positioning": null
+    },
+    {
+      "variant_id": "F046-V03",
+      "source": "tactics",
+      "source_url": "https://tactics.tools/team-compositions",
+      "roster": [
+        {
+          "chessId": 919518,
+          "unit_key": "DA_Neeko19",
+          "name": "妮蔻",
+          "cost": 1,
+          "star": 2,
+          "icon": "assets/images/heros/default/919518.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919001,
+          "unit_key": "DA_Annie19",
+          "name": "安妮",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919001.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919099,
+          "unit_key": "DA_Lux19",
+          "name": "拉克丝",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919099.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919245,
+          "unit_key": "DA_Ekko19",
+          "name": "艾克",
+          "cost": 3,
+          "star": 2,
+          "icon": "assets/images/heros/default/919245.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919090,
+          "unit_key": "DA_Malzahar19",
+          "name": "玛尔扎哈",
+          "cost": 3,
+          "star": 2,
+          "icon": "assets/images/heros/default/919090.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919986,
+          "unit_key": "DA_Tibbers19",
+          "name": "提伯斯",
+          "cost": 3,
+          "star": 2,
+          "icon": "assets/images/heros/default/919986.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919955,
+          "unit_key": "DA_Alune19",
+          "name": "拉露恩",
+          "cost": 4,
+          "star": 2,
+          "icon": "assets/images/heros/default/919955.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919089,
+          "unit_key": "DA_Leona19",
+          "name": "蕾欧娜",
+          "cost": 4,
+          "star": 2,
+          "icon": "assets/images/heros/default/919089.jpg",
+          "items_resolved": []
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Prodigy19",
+          "name": "天才",
+          "name_en": "Prodigy",
+          "count": 5
+        },
+        {
+          "key": "DA_IonicSpark19",
+          "name": "离子火花",
+          "name_en": "Ionic Spark",
+          "count": 3
+        },
+        {
+          "key": "DA_KDA19",
+          "name": "K/DA",
+          "name_en": "K/DA",
+          "count": 2
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "name": "主宰",
+          "name_en": "Juggernaut",
+          "count": 2
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "name": "护卫",
+          "name_en": "Bodyguard",
+          "count": 2
+        },
+        {
+          "key": "DA_Manager19",
+          "name": "经纪人",
+          "name_en": "Manager",
+          "count": 2
+        },
+        {
+          "key": "DA_Encore19",
+          "name": "安可",
+          "name_en": "Encore",
+          "count": 1
+        },
+        {
+          "key": "DA_Arcanist19",
+          "name": "法师",
+          "name_en": "Arcanist",
+          "count": 1
+        }
+      ],
+      "positioning": null
+    },
+    {
+      "variant_id": "F046-V04",
+      "source": "opgg",
+      "source_url": "https://op.gg/tft/meta-trends/comps",
+      "roster": [
+        {
+          "chessId": 919090,
+          "unit_key": "DA_Malzahar19",
+          "name": "玛尔扎哈",
+          "cost": 3,
+          "star": null,
+          "icon": "assets/images/heros/default/919090.jpg",
+          "items_resolved": [
+            {
+              "raw": "Jeweled Gauntlet",
+              "raw_key": "DA_JeweledGauntlet",
+              "name_cn": "珠光护手",
+              "equipId": 565,
+              "icon": "assets/images/equips/565.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Striker's Flail",
+              "raw_key": "DA_StrikersFlail",
+              "name_cn": "强袭者的链枷",
+              "equipId": 617,
+              "icon": "assets/images/equips/617.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Rabadon's Deathcap",
+              "raw_key": "DA_RabadonsDeathcap",
+              "name_cn": "灭世者的死亡之帽",
+              "equipId": 553,
+              "icon": "assets/images/equips/553.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919032,
+          "unit_key": "DA_Amumu19",
+          "name": "阿木木",
+          "cost": 3,
+          "star": null,
+          "icon": "assets/images/heros/default/919032.jpg",
+          "items_resolved": [
+            {
+              "raw": "Gargoyle Stoneplate",
+              "raw_key": "DA_GargoyleStoneplate",
+              "name_cn": "石像鬼石板甲",
+              "equipId": 581,
+              "icon": "assets/images/equips/581.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Spirit Visage",
+              "raw_key": "DA_SpiritVisage",
+              "name_cn": "振奋盔甲",
+              "equipId": 31012,
+              "icon": "assets/images/equips/31012.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919955,
+          "unit_key": "DA_Alune19",
+          "name": "拉露恩",
+          "cost": 4,
+          "star": null,
+          "icon": "assets/images/heros/default/919955.jpg",
+          "items_resolved": [
+            {
+              "raw": "Morellonomicon",
+              "raw_key": "DA_Morellonomicon",
+              "name_cn": "莫雷洛秘典",
+              "equipId": 561,
+              "icon": "assets/images/equips/561.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Void Staff",
+              "raw_key": "DA_VoidStaff",
+              "name_cn": "虚空之杖",
+              "equipId": 31008,
+              "icon": "assets/images/equips/31008.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Spear of Shojin",
+              "raw_key": "DA_SpearOfShojin",
+              "name_cn": "朔极之矛",
+              "equipId": 525,
+              "icon": "assets/images/equips/525.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919245,
+          "unit_key": "DA_Ekko19",
+          "name": "艾克",
+          "cost": 3,
+          "star": null,
+          "icon": "assets/images/heros/default/919245.jpg",
+          "items_resolved": [
+            {
+              "raw": "Gargoyle Stoneplate",
+              "raw_key": "DA_GargoyleStoneplate",
+              "name_cn": "石像鬼石板甲",
+              "equipId": 581,
+              "icon": "assets/images/equips/581.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Spirit Visage",
+              "raw_key": "DA_SpiritVisage",
+              "name_cn": "振奋盔甲",
+              "equipId": 31012,
+              "icon": "assets/images/equips/31012.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Warmog's Armor",
+              "raw_key": "DA_WarmogsArmor",
+              "name_cn": "狂徒铠甲",
+              "equipId": 597,
+              "icon": "assets/images/equips/597.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919201,
+          "unit_key": "DA_Braum19",
+          "name": "布隆",
+          "cost": 3,
+          "star": null,
+          "icon": "assets/images/heros/default/919201.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919099,
+          "unit_key": "DA_Lux19",
+          "name": "拉克丝",
+          "cost": 2,
+          "star": null,
+          "icon": "assets/images/heros/default/919099.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919518,
+          "unit_key": "DA_Neeko19",
+          "name": "妮蔻",
+          "cost": 1,
+          "star": null,
+          "icon": "assets/images/heros/default/919518.jpg",
+          "items_resolved": []
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Amumu19_UniqueTrait",
+          "name": "EMO",
+          "name_en": "Emo",
+          "count": 1
+        },
+        {
+          "key": "DA_Heartsteel19",
+          "name": "心之钢",
+          "name_en": "Heartsteel",
+          "count": 1
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "name": "主宰",
+          "name_en": "Juggernaut",
+          "count": 2
+        },
+        {
+          "key": "DA_Malzahar19_UniqueTrait",
+          "name": "作曲家",
+          "name_en": "Composer",
+          "count": 1
+        },
+        {
+          "key": "DA_Prodigy19",
+          "name": "天才",
+          "name_en": "Prodigy",
+          "count": 5
+        }
+      ],
+      "positioning": null
+    },
+    {
+      "variant_id": "F046-V05",
+      "source": "opgg",
+      "source_url": "https://op.gg/tft/meta-trends/comps",
+      "roster": [
+        {
+          "chessId": 919090,
+          "unit_key": "DA_Malzahar19",
+          "name": "玛尔扎哈",
+          "cost": 3,
+          "star": null,
+          "icon": "assets/images/heros/default/919090.jpg",
+          "items_resolved": [
+            {
+              "raw": "Jeweled Gauntlet",
+              "raw_key": "DA_JeweledGauntlet",
+              "name_cn": "珠光护手",
+              "equipId": 565,
+              "icon": "assets/images/equips/565.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Striker's Flail",
+              "raw_key": "DA_StrikersFlail",
+              "name_cn": "强袭者的链枷",
+              "equipId": 617,
+              "icon": "assets/images/equips/617.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Hextech Gunblade",
+              "raw_key": "DA_HextechGunblade",
+              "name_cn": "海克斯科技枪刃",
+              "equipId": 610,
+              "icon": "assets/images/equips/610.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919032,
+          "unit_key": "DA_Amumu19",
+          "name": "阿木木",
+          "cost": 3,
+          "star": null,
+          "icon": "assets/images/heros/default/919032.jpg",
+          "items_resolved": [
+            {
+              "raw": "Gargoyle Stoneplate",
+              "raw_key": "DA_GargoyleStoneplate",
+              "name_cn": "石像鬼石板甲",
+              "equipId": 581,
+              "icon": "assets/images/equips/581.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Spirit Visage",
+              "raw_key": "DA_SpiritVisage",
+              "name_cn": "振奋盔甲",
+              "equipId": 31012,
+              "icon": "assets/images/equips/31012.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919955,
+          "unit_key": "DA_Alune19",
+          "name": "拉露恩",
+          "cost": 4,
+          "star": null,
+          "icon": "assets/images/heros/default/919955.jpg",
+          "items_resolved": [
+            {
+              "raw": "Morellonomicon",
+              "raw_key": "DA_Morellonomicon",
+              "name_cn": "莫雷洛秘典",
+              "equipId": 561,
+              "icon": "assets/images/equips/561.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Void Staff",
+              "raw_key": "DA_VoidStaff",
+              "name_cn": "虚空之杖",
+              "equipId": 31008,
+              "icon": "assets/images/equips/31008.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Red Buff",
+              "raw_key": "DA_RedBuff",
+              "name_cn": "红霸符",
+              "equipId": 624,
+              "icon": "assets/images/equips/624.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919245,
+          "unit_key": "DA_Ekko19",
+          "name": "艾克",
+          "cost": 3,
+          "star": null,
+          "icon": "assets/images/heros/default/919245.jpg",
+          "items_resolved": [
+            {
+              "raw": "Gargoyle Stoneplate",
+              "raw_key": "DA_GargoyleStoneplate",
+              "name_cn": "石像鬼石板甲",
+              "equipId": 581,
+              "icon": "assets/images/equips/581.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Spirit Visage",
+              "raw_key": "DA_SpiritVisage",
+              "name_cn": "振奋盔甲",
+              "equipId": 31012,
+              "icon": "assets/images/equips/31012.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Warmog's Armor",
+              "raw_key": "DA_WarmogsArmor",
+              "name_cn": "狂徒铠甲",
+              "equipId": 597,
+              "icon": "assets/images/equips/597.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919099,
+          "unit_key": "DA_Lux19",
+          "name": "拉克丝",
+          "cost": 2,
+          "star": null,
+          "icon": "assets/images/heros/default/919099.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919201,
+          "unit_key": "DA_Braum19",
+          "name": "布隆",
+          "cost": 3,
+          "star": null,
+          "icon": "assets/images/heros/default/919201.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919518,
+          "unit_key": "DA_Neeko19",
+          "name": "妮蔻",
+          "cost": 1,
+          "star": null,
+          "icon": "assets/images/heros/default/919518.jpg",
+          "items_resolved": []
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Amumu19_UniqueTrait",
+          "name": "EMO",
+          "name_en": "Emo",
+          "count": 1
+        },
+        {
+          "key": "DA_Heartsteel19",
+          "name": "心之钢",
+          "name_en": "Heartsteel",
+          "count": 1
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "name": "主宰",
+          "name_en": "Juggernaut",
+          "count": 2
+        },
+        {
+          "key": "DA_Malzahar19_UniqueTrait",
+          "name": "作曲家",
+          "name_en": "Composer",
+          "count": 1
+        },
+        {
+          "key": "DA_Prodigy19",
+          "name": "天才",
+          "name_en": "Prodigy",
+          "count": 5
+        }
+      ],
+      "positioning": null
+    },
+    {
+      "variant_id": "F046-V06",
+      "source": "tftlabs",
+      "source_url": "https://www.tftlabs.cc/en",
+      "roster": [
+        {
+          "chessId": 919245,
+          "unit_key": "DA_Ekko19",
+          "name": "艾克",
+          "cost": 3,
+          "star": 3,
+          "icon": "assets/images/heros/default/919245.jpg",
+          "items_resolved": [
+            {
+              "raw": "Adaptive Helm",
+              "raw_key": "TFT_Item_AdaptiveHelm",
+              "name_cn": "适应性头盔",
+              "equipId": 621,
+              "icon": "assets/images/equips/621.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Gargoyle Stoneplate",
+              "raw_key": "TFT_Item_GargoyleStoneplate",
+              "name_cn": "石像鬼石板甲",
+              "equipId": 581,
+              "icon": "assets/images/equips/581.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Crownguard",
+              "raw_key": "TFT_Item_Crownguard",
+              "name_cn": "冕卫",
+              "equipId": 620,
+              "icon": "assets/images/equips/620.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919090,
+          "unit_key": "DA_Malzahar19",
+          "name": "玛尔扎哈",
+          "cost": 3,
+          "star": 3,
+          "icon": "assets/images/heros/default/919090.jpg",
+          "items_resolved": [
+            {
+              "raw": "Jeweled Gauntlet",
+              "raw_key": "TFT_Item_JeweledGauntlet",
+              "name_cn": "珠光护手",
+              "equipId": 565,
+              "icon": "assets/images/equips/565.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Power Gauntlet",
+              "raw_key": "TFT_Item_PowerGauntlet",
+              "name_cn": "强袭者的链枷",
+              "equipId": 617,
+              "icon": "assets/images/equips/617.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Rabadon's Deathcap",
+              "raw_key": "TFT_Item_RabadonsDeathcap",
+              "name_cn": "灭世者的死亡之帽",
+              "equipId": 553,
+              "icon": "assets/images/equips/553.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919099,
+          "unit_key": "DA_Lux19",
+          "name": "拉克丝",
+          "cost": 2,
+          "star": 2,
+          "icon": "assets/images/heros/default/919099.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919518,
+          "unit_key": "DA_Neeko19",
+          "name": "妮蔻",
+          "cost": 1,
+          "star": 2,
+          "icon": "assets/images/heros/default/919518.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919201,
+          "unit_key": "DA_Braum19",
+          "name": "布隆",
+          "cost": 3,
+          "star": 2,
+          "icon": "assets/images/heros/default/919201.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919955,
+          "unit_key": "DA_Alune19",
+          "name": "拉露恩",
+          "cost": 4,
+          "star": 2,
+          "icon": "assets/images/heros/default/919955.jpg",
+          "items_resolved": [
+            {
+              "raw": "Morellonomicon",
+              "raw_key": "TFT_Item_Morellonomicon",
+              "name_cn": "莫雷洛秘典",
+              "equipId": 561,
+              "icon": "assets/images/equips/561.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Statikk Shiv",
+              "raw_key": "TFT_Item_StatikkShiv",
+              "name_cn": "虚空之杖",
+              "equipId": 31008,
+              "icon": "assets/images/equips/31008.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919981,
+          "unit_key": "DA_BaronNashor19",
+          "name": "纳什男爵",
+          "cost": 7,
+          "star": 2,
+          "icon": "assets/images/heros/default/919981.jpg",
+          "items_resolved": [
+            {
+              "raw": "Bloodthirster",
+              "raw_key": "TFT_Item_Bloodthirster",
+              "name_cn": "饮血剑",
+              "equipId": 529,
+              "icon": "assets/images/equips/529.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Titan's Resolve",
+              "raw_key": "TFT_Item_TitansResolve",
+              "name_cn": "泰坦的坚决",
+              "equipId": 613,
+              "icon": "assets/images/equips/613.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Sterak's Gage",
+              "raw_key": "TFT_Item_SteraksGage",
+              "name_cn": "斯特拉克的挑战护手",
+              "equipId": 618,
+              "icon": "assets/images/equips/618.png",
+              "evidence": "confirmed"
+            }
+          ]
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Prodigy19",
+          "name": "天才",
+          "name_en": "Prodigy",
+          "count": 5
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "name": "主宰",
+          "name_en": "Juggernaut",
+          "count": 2
+        },
+        {
+          "key": "DA_TrueDamage19",
+          "name": "真实伤害",
+          "name_en": "True Damage",
+          "count": 1
+        },
+        {
+          "key": "DA_Malzahar19_UniqueTrait",
+          "name": "作曲家",
+          "name_en": "Composer",
+          "count": 1
+        },
+        {
+          "key": "DA_IonicSpark19",
+          "name": "离子火花",
+          "name_en": "Ionic Spark",
+          "count": 1
+        },
+        {
+          "key": "DA_KDA19",
+          "name": "K/DA",
+          "name_en": "K/DA",
+          "count": 1
+        },
+        {
+          "key": "DA_Encore19",
+          "name": "安可",
+          "name_en": "Encore",
+          "count": 1
+        },
+        {
+          "key": "DA_Illbeats19",
+          "name": "大触打击乐",
+          "name_en": "Illbeats",
+          "count": 1
+        }
+      ],
+      "positioning": {
+        "basis": "tftlabs_board_hex",
+        "units": [
+          {
+            "unit_key": "DA_Ekko19",
+            "chessId": 919245,
+            "hex": {
+              "row": 3,
+              "col": 3
+            }
+          },
+          {
+            "unit_key": "DA_Malzahar19",
+            "chessId": 919090,
+            "hex": {
+              "row": 0,
+              "col": 0
+            }
+          },
+          {
+            "unit_key": "DA_Lux19",
+            "chessId": 919099,
+            "hex": {
+              "row": 0,
+              "col": 6
+            }
+          },
+          {
+            "unit_key": "DA_Neeko19",
+            "chessId": 919518,
+            "hex": {
+              "row": 0,
+              "col": 4
+            }
+          },
+          {
+            "unit_key": "DA_Braum19",
+            "chessId": 919201,
+            "hex": {
+              "row": 0,
+              "col": 5
+            }
+          },
+          {
+            "unit_key": "DA_Alune19",
+            "chessId": 919955,
+            "hex": {
+              "row": 0,
+              "col": 1
+            }
+          },
+          {
+            "unit_key": "DA_BaronNashor19",
+            "chessId": 919981,
+            "hex": {
+              "row": 0,
+              "col": 2
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

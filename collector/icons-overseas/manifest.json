@@ -1,0 +1,1338 @@
+{
+ "generated_at": "2026-12-10T17:30:00+08:00",
+ "units": {
+  "Ahri": {
+   "key": "DA_19_Ahri",
+   "file": "units/DA_19_Ahri.jpg",
+   "bytes": 4240,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/ahri.jpg"
+  },
+  "Akali": {
+   "key": "DA_Akali_TrueDamage19",
+   "file": "units/DA_Akali_TrueDamage19.jpg",
+   "bytes": 4440,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/akali-true-damage.jpg"
+  },
+  "Alistar": {
+   "key": "DA_Alistar19",
+   "file": "units/DA_Alistar19.jpg",
+   "bytes": 4494,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/alistar.jpg"
+  },
+  "Alune": {
+   "key": "DA_Alune19",
+   "file": "units/DA_Alune19.jpg",
+   "bytes": 4380,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/alune.jpg"
+  },
+  "Amumu": {
+   "key": "DA_Amumu19",
+   "file": "units/DA_Amumu19.jpg",
+   "bytes": 3978,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/amumu.jpg"
+  },
+  "Annie": {
+   "key": "DA_Annie19",
+   "file": "units/DA_Annie19.jpg",
+   "bytes": 4154,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/annie.jpg"
+  },
+  "Aphelios": {
+   "key": "DA_Aphelios19",
+   "file": "units/DA_Aphelios19.jpg",
+   "bytes": 4452,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/aphelios.jpg"
+  },
+  "Ashe": {
+   "key": "DA_Ashe19",
+   "file": "units/DA_Ashe19.jpg",
+   "bytes": 4716,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/ashe.jpg"
+  },
+  "Aurora": {
+   "key": "DA_Aurora19",
+   "file": "units/DA_Aurora19.jpg",
+   "bytes": 4332,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/aurora.jpg"
+  },
+  "Bard": {
+   "key": "DA_Bard19",
+   "file": "units/DA_Bard19.jpg",
+   "bytes": 5249,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/bard.jpg"
+  },
+  "BaronNashor": {
+   "key": "DA_BaronNashor19",
+   "file": "units/DA_BaronNashor19.jpg",
+   "bytes": 3034,
+   "source_url": "https://ap.tft.tools/img/s99/face/da_baronnashor19.jpg?w=107"
+  },
+  "Braum": {
+   "key": "DA_Braum19",
+   "file": "units/DA_Braum19.jpg",
+   "bytes": 4022,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/braum.jpg"
+  },
+  "Briar": {
+   "key": "DA_Briar19",
+   "file": "units/DA_Briar19.jpg",
+   "bytes": 4048,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/briar.jpg"
+  },
+  "Camille": {
+   "key": "DA_Camille19",
+   "file": "units/DA_Camille19.jpg",
+   "bytes": 4442,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/camille.jpg"
+  },
+  "DA_19_Ahri": {
+   "key": "DA_19_Ahri",
+   "file": "units/DA_19_Ahri.jpg",
+   "bytes": 4240,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/ahri.jpg"
+  },
+  "DA_AkaliKDA19": {
+   "key": "DA_AkaliKDA19",
+   "file": "units/DA_AkaliKDA19.jpg",
+   "bytes": 4714,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/akali-kda.jpg"
+  },
+  "DA_Akali_TrueDamage19": {
+   "key": "DA_Akali_TrueDamage19",
+   "file": "units/DA_Akali_TrueDamage19.jpg",
+   "bytes": 4440,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/akali-true-damage.jpg"
+  },
+  "DA_Alistar19": {
+   "key": "DA_Alistar19",
+   "file": "units/DA_Alistar19.jpg",
+   "bytes": 4494,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/alistar.jpg"
+  },
+  "DA_Alune19": {
+   "key": "DA_Alune19",
+   "file": "units/DA_Alune19.jpg",
+   "bytes": 4380,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/alune.jpg"
+  },
+  "DA_Amumu19": {
+   "key": "DA_Amumu19",
+   "file": "units/DA_Amumu19.jpg",
+   "bytes": 3978,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/amumu.jpg"
+  },
+  "DA_Annie19": {
+   "key": "DA_Annie19",
+   "file": "units/DA_Annie19.jpg",
+   "bytes": 4154,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/annie.jpg"
+  },
+  "DA_Aphelios19": {
+   "key": "DA_Aphelios19",
+   "file": "units/DA_Aphelios19.jpg",
+   "bytes": 4452,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/aphelios.jpg"
+  },
+  "DA_Ashe19": {
+   "key": "DA_Ashe19",
+   "file": "units/DA_Ashe19.jpg",
+   "bytes": 4716,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/ashe.jpg"
+  },
+  "DA_Aurora19": {
+   "key": "DA_Aurora19",
+   "file": "units/DA_Aurora19.jpg",
+   "bytes": 4332,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/aurora.jpg"
+  },
+  "DA_Bard19": {
+   "key": "DA_Bard19",
+   "file": "units/DA_Bard19.jpg",
+   "bytes": 5249,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/bard.jpg"
+  },
+  "DA_Braum19": {
+   "key": "DA_Braum19",
+   "file": "units/DA_Braum19.jpg",
+   "bytes": 4022,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/braum.jpg"
+  },
+  "DA_Briar19": {
+   "key": "DA_Briar19",
+   "file": "units/DA_Briar19.jpg",
+   "bytes": 4048,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/briar.jpg"
+  },
+  "DA_Camille19": {
+   "key": "DA_Camille19",
+   "file": "units/DA_Camille19.jpg",
+   "bytes": 4442,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/camille.jpg"
+  },
+  "DA_DrMundo19": {
+   "key": "DA_DrMundo19",
+   "file": "units/DA_DrMundo19.jpg",
+   "bytes": 4267,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/dr-mundo.jpg"
+  },
+  "DA_Draven19": {
+   "key": "DA_Draven19",
+   "file": "units/DA_Draven19.jpg",
+   "bytes": 4628,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/draven.jpg"
+  },
+  "DA_Ekko19": {
+   "key": "DA_Ekko19",
+   "file": "units/DA_Ekko19.jpg",
+   "bytes": 4653,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/ekko.jpg"
+  },
+  "DA_Elise19": {
+   "key": "DA_Elise19",
+   "file": "units/DA_Elise19.jpg",
+   "bytes": 4513,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/elise.jpg"
+  },
+  "DA_Evelynn19": {
+   "key": "DA_Evelynn19",
+   "file": "units/DA_Evelynn19.jpg",
+   "bytes": 4328,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/evelynn.jpg"
+  },
+  "DA_Ezreal19": {
+   "key": "DA_Ezreal19",
+   "file": "units/DA_Ezreal19.jpg",
+   "bytes": 4059,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/ezreal.jpg"
+  },
+  "DA_Galio19": {
+   "key": "DA_Galio19",
+   "file": "units/DA_Galio19.jpg",
+   "bytes": 4377,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/galio.jpg"
+  },
+  "DA_Garen19": {
+   "key": "DA_Garen19",
+   "file": "units/DA_Garen19.jpg",
+   "bytes": 3965,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/garen.jpg"
+  },
+  "DA_Gnar19": {
+   "key": "DA_Gnar19",
+   "file": "units/DA_Gnar19.jpg",
+   "bytes": 4698,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/gnar.jpg"
+  },
+  "DA_Gragas19": {
+   "key": "DA_Gragas19",
+   "file": "units/DA_Gragas19.jpg",
+   "bytes": 4326,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/gragas.jpg"
+  },
+  "DA_Graves19": {
+   "key": "DA_Graves19",
+   "file": "units/DA_Graves19.jpg",
+   "bytes": 4908,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/graves.jpg"
+  },
+  "DA_Gwen19": {
+   "key": "DA_Gwen19",
+   "file": "units/DA_Gwen19.jpg",
+   "bytes": 5078,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/gwen.jpg"
+  },
+  "DA_Illaoi19": {
+   "key": "DA_Illaoi19",
+   "file": "units/DA_Illaoi19.jpg",
+   "bytes": 4766,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/illaoi.jpg"
+  },
+  "DA_Janna19": {
+   "key": "DA_Janna19",
+   "file": "units/DA_Janna19.jpg",
+   "bytes": 4636,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/janna.jpg"
+  },
+  "DA_Jax19": {
+   "key": "DA_Jax19",
+   "file": "units/DA_Jax19.jpg",
+   "bytes": 4647,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/jax.jpg"
+  },
+  "DA_Jhin19": {
+   "key": "DA_Jhin19",
+   "file": "units/DA_Jhin19.jpg",
+   "bytes": 4042,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/jhin.jpg"
+  },
+  "DA_Jinx19": {
+   "key": "DA_Jinx19",
+   "file": "units/DA_Jinx19.jpg",
+   "bytes": 5110,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/jinx.jpg"
+  },
+  "DA_KSante19": {
+   "key": "DA_KSante19",
+   "file": "units/DA_KSante19.jpg",
+   "bytes": 4383,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/ksante.jpg"
+  },
+  "DA_KaiSa19": {
+   "key": "DA_KaiSa19",
+   "file": "units/DA_KaiSa19.jpg",
+   "bytes": 4076,
+   "source_url": "https://ap.tft.tools/img/s99/face/da_kaisa19.jpg?w=107"
+  },
+  "DA_Kaisa19": {
+   "key": "DA_Kaisa19",
+   "file": "units/DA_Kaisa19.jpg",
+   "bytes": 4076,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/kaisa.jpg"
+  },
+  "DA_Karthus19": {
+   "key": "DA_Karthus19",
+   "file": "units/DA_Karthus19.jpg",
+   "bytes": 4264,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/karthus.jpg"
+  },
+  "DA_Katarina19": {
+   "key": "DA_Katarina19",
+   "file": "units/DA_Katarina19.jpg",
+   "bytes": 4400,
+   "source_url": "https://ap.tft.tools/img/s99/face/da_katarina19.jpg?w=107"
+  },
+  "DA_Kayle19": {
+   "key": "DA_Kayle19",
+   "file": "units/DA_Kayle19.jpg",
+   "bytes": 4198,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/kayle.jpg"
+  },
+  "DA_Kayn19": {
+   "key": "DA_Kayn19",
+   "file": "units/DA_Kayn19.jpg",
+   "bytes": 4799,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/kayn.jpg"
+  },
+  "DA_Kennen19": {
+   "key": "DA_Kennen19",
+   "file": "units/DA_Kennen19.jpg",
+   "bytes": 4688,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/kennen.jpg"
+  },
+  "DA_Kobuko19": {
+   "key": "DA_Kobuko19",
+   "file": "units/DA_Kobuko19.jpg",
+   "bytes": 4823,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/kobuko.jpg"
+  },
+  "DA_LeeSin19": {
+   "key": "DA_LeeSin19",
+   "file": "units/DA_LeeSin19.jpg",
+   "bytes": 4473,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/lee-sin.jpg"
+  },
+  "DA_Leona19": {
+   "key": "DA_Leona19",
+   "file": "units/DA_Leona19.jpg",
+   "bytes": 4230,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/leona.jpg"
+  },
+  "DA_Lillia19": {
+   "key": "DA_Lillia19",
+   "file": "units/DA_Lillia19.jpg",
+   "bytes": 4423,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/lillia.jpg"
+  },
+  "DA_Locke19": {
+   "key": "DA_Locke19",
+   "file": "units/DA_Locke19.jpg",
+   "bytes": 3979,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/locke.jpg"
+  },
+  "DA_Lucian19": {
+   "key": "DA_Lucian19",
+   "file": "units/DA_Lucian19.jpg",
+   "bytes": 4407,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/lucian.jpg"
+  },
+  "DA_Lulu19": {
+   "key": "DA_Lulu19",
+   "file": "units/DA_Lulu19.jpg",
+   "bytes": 5625,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/lulu.jpg"
+  },
+  "DA_Lux19": {
+   "key": "DA_Lux19",
+   "file": "units/DA_Lux19.jpg",
+   "bytes": 4131,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/lux.jpg"
+  },
+  "DA_Malzahar19": {
+   "key": "DA_Malzahar19",
+   "file": "units/DA_Malzahar19.jpg",
+   "bytes": 3567,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/malzahar.jpg"
+  },
+  "DA_Mel19": {
+   "key": "DA_Mel19",
+   "file": "units/DA_Mel19.jpg",
+   "bytes": 3416,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/mel.jpg"
+  },
+  "DA_MissFortune19": {
+   "key": "DA_MissFortune19",
+   "file": "units/DA_MissFortune19.jpg",
+   "bytes": 4191,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/miss-fortune.jpg"
+  },
+  "DA_Mordekaiser19": {
+   "key": "DA_Mordekaiser19",
+   "file": "units/DA_Mordekaiser19.jpg",
+   "bytes": 4473,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/mordekaiser.jpg"
+  },
+  "DA_Nasus19": {
+   "key": "DA_Nasus19",
+   "file": "units/DA_Nasus19.jpg",
+   "bytes": 3495,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/nasus.jpg"
+  },
+  "DA_Neeko19": {
+   "key": "DA_Neeko19",
+   "file": "units/DA_Neeko19.jpg",
+   "bytes": 4504,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/neeko.jpg"
+  },
+  "DA_Nunu19": {
+   "key": "DA_Nunu19",
+   "file": "units/DA_Nunu19.jpg",
+   "bytes": 3992,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/nunu-willump.jpg"
+  },
+  "DA_Olaf19": {
+   "key": "DA_Olaf19",
+   "file": "units/DA_Olaf19.jpg",
+   "bytes": 3835,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/olaf.jpg"
+  },
+  "DA_Pyke19": {
+   "key": "DA_Pyke19",
+   "file": "units/DA_Pyke19.jpg",
+   "bytes": 4119,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/pyke.jpg"
+  },
+  "DA_Qiyana19": {
+   "key": "DA_Qiyana19",
+   "file": "units/DA_Qiyana19.jpg",
+   "bytes": 5134,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/qiyana.jpg"
+  },
+  "DA_Rell19": {
+   "key": "DA_Rell19",
+   "file": "units/DA_Rell19.jpg",
+   "bytes": 3684,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/rell.jpg"
+  },
+  "DA_Renekton19": {
+   "key": "DA_Renekton19",
+   "file": "units/DA_Renekton19.jpg",
+   "bytes": 3649,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/renekton.jpg"
+  },
+  "DA_Samira19": {
+   "key": "DA_Samira19",
+   "file": "units/DA_Samira19.jpg",
+   "bytes": 4275,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/samira.jpg"
+  },
+  "DA_Senna19": {
+   "key": "DA_Senna19",
+   "file": "units/DA_Senna19.jpg",
+   "bytes": 4624,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/senna.jpg"
+  },
+  "DA_Seraphine19_Indie": {
+   "key": "DA_Seraphine19_Indie",
+   "file": "units/DA_Seraphine19_Indie.jpg",
+   "bytes": 3904,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/seraphine.jpg"
+  },
+  "DA_Sett19": {
+   "key": "DA_Sett19",
+   "file": "units/DA_Sett19.jpg",
+   "bytes": 4434,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/sett.jpg"
+  },
+  "DA_Shyvana19": {
+   "key": "DA_Shyvana19",
+   "file": "units/DA_Shyvana19.jpg",
+   "bytes": 4719,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/shyvana.jpg"
+  },
+  "DA_Smeech19": {
+   "key": "DA_Smeech19",
+   "file": "units/DA_Smeech19.jpg",
+   "bytes": 4340,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/smeech.jpg"
+  },
+  "DA_Sona19": {
+   "key": "DA_Sona19",
+   "file": "units/DA_Sona19.jpg",
+   "bytes": 3794,
+   "source_url": "https://ap.tft.tools/img/s99/face/da_sona19.jpg?w=107"
+  },
+  "DA_Swain19": {
+   "key": "DA_Swain19",
+   "file": "units/DA_Swain19.jpg",
+   "bytes": 4364,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/swain.jpg"
+  },
+  "DA_Syndra19": {
+   "key": "DA_Syndra19",
+   "file": "units/DA_Syndra19.jpg",
+   "bytes": 4432,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/syndra.jpg"
+  },
+  "DA_Taliyah19": {
+   "key": "DA_Taliyah19",
+   "file": "units/DA_Taliyah19.jpg",
+   "bytes": 3878,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/taliyah.jpg"
+  },
+  "DA_Taric19": {
+   "key": "DA_Taric19",
+   "file": "units/DA_Taric19.jpg",
+   "bytes": 3776,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/taric.jpg"
+  },
+  "DA_Teemo19": {
+   "key": "DA_Teemo19",
+   "file": "units/DA_Teemo19.jpg",
+   "bytes": 5056,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/teemo.jpg"
+  },
+  "DA_Thresh19": {
+   "key": "DA_Thresh19",
+   "file": "units/DA_Thresh19.jpg",
+   "bytes": 4197,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/thresh.jpg"
+  },
+  "DA_Tibbers19": {
+   "key": "DA_Tibbers19",
+   "file": "units/DA_Tibbers19.jpg",
+   "bytes": 4542,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/tibbers.jpg"
+  },
+  "DA_Tristana19": {
+   "key": "DA_Tristana19",
+   "file": "units/DA_Tristana19.jpg",
+   "bytes": 4281,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/tristana.jpg"
+  },
+  "DA_TwistedFate19": {
+   "key": "DA_TwistedFate19",
+   "file": "units/DA_TwistedFate19.jpg",
+   "bytes": 4132,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/twisted-fate.jpg"
+  },
+  "DA_Vayne19": {
+   "key": "DA_Vayne19",
+   "file": "units/DA_Vayne19.jpg",
+   "bytes": 4348,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/vayne.jpg"
+  },
+  "DA_Vi19": {
+   "key": "DA_Vi19",
+   "file": "units/DA_Vi19.jpg",
+   "bytes": 4282,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/vi.jpg"
+  },
+  "DA_Viego19": {
+   "key": "DA_Viego19",
+   "file": "units/DA_Viego19.jpg",
+   "bytes": 4607,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/viego.jpg"
+  },
+  "DA_Vladimir19": {
+   "key": "DA_Vladimir19",
+   "file": "units/DA_Vladimir19.jpg",
+   "bytes": 3900,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/vladimir.jpg"
+  },
+  "DA_Wukong19": {
+   "key": "DA_Wukong19",
+   "file": "units/DA_Wukong19.jpg",
+   "bytes": 4576,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/wukong.jpg"
+  },
+  "DA_Xayah19": {
+   "key": "DA_Xayah19",
+   "file": "units/DA_Xayah19.jpg",
+   "bytes": 4617,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/xayah.jpg"
+  },
+  "DA_Yasuo19": {
+   "key": "DA_Yasuo19",
+   "file": "units/DA_Yasuo19.jpg",
+   "bytes": 4331,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/yasuo.jpg"
+  },
+  "DA_Yone19": {
+   "key": "DA_Yone19",
+   "file": "units/DA_Yone19.jpg",
+   "bytes": 4335,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/yone.jpg"
+  },
+  "DA_Yorick19": {
+   "key": "DA_Yorick19",
+   "file": "units/DA_Yorick19.jpg",
+   "bytes": 4038,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/yorick.jpg"
+  },
+  "DA_Yuumi19": {
+   "key": "DA_Yuumi19",
+   "file": "units/DA_Yuumi19.jpg",
+   "bytes": 4873,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/yuumi.jpg"
+  },
+  "DA_Zac19": {
+   "key": "DA_Zac19",
+   "file": "units/DA_Zac19.jpg",
+   "bytes": 4541,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/zac.jpg"
+  },
+  "DA_Zeri19": {
+   "key": "DA_Zeri19",
+   "file": "units/DA_Zeri19.jpg",
+   "bytes": 4496,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/zeri.jpg"
+  },
+  "DA_Ziggs19": {
+   "key": "DA_Ziggs19",
+   "file": "units/DA_Ziggs19.jpg",
+   "bytes": 5209,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/ziggs.jpg"
+  },
+  "DA_Zoe19": {
+   "key": "DA_Zoe19",
+   "file": "units/DA_Zoe19.jpg",
+   "bytes": 5336,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/zoe.jpg"
+  },
+  "DrMundo": {
+   "key": "DA_DrMundo19",
+   "file": "units/DA_DrMundo19.jpg",
+   "bytes": 4267,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/dr-mundo.jpg"
+  },
+  "Draven": {
+   "key": "DA_Draven19",
+   "file": "units/DA_Draven19.jpg",
+   "bytes": 4628,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/draven.jpg"
+  },
+  "Ekko": {
+   "key": "DA_Ekko19",
+   "file": "units/DA_Ekko19.jpg",
+   "bytes": 4653,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/ekko.jpg"
+  },
+  "Elise": {
+   "key": "DA_Elise19",
+   "file": "units/DA_Elise19.jpg",
+   "bytes": 4513,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/elise.jpg"
+  },
+  "Evelynn": {
+   "key": "DA_Evelynn19",
+   "file": "units/DA_Evelynn19.jpg",
+   "bytes": 4328,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/evelynn.jpg"
+  },
+  "Ezreal": {
+   "key": "DA_Ezreal19",
+   "file": "units/DA_Ezreal19.jpg",
+   "bytes": 4059,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/ezreal.jpg"
+  },
+  "Galio": {
+   "key": "DA_Galio19",
+   "file": "units/DA_Galio19.jpg",
+   "bytes": 4377,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/galio.jpg"
+  },
+  "Garen": {
+   "key": "DA_Garen19",
+   "file": "units/DA_Garen19.jpg",
+   "bytes": 3965,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/garen.jpg"
+  },
+  "Gnar": {
+   "key": "DA_Gnar19",
+   "file": "units/DA_Gnar19.jpg",
+   "bytes": 4698,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/gnar.jpg"
+  },
+  "Gragas": {
+   "key": "DA_Gragas19",
+   "file": "units/DA_Gragas19.jpg",
+   "bytes": 4326,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/gragas.jpg"
+  },
+  "Graves": {
+   "key": "DA_Graves19",
+   "file": "units/DA_Graves19.jpg",
+   "bytes": 4908,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/graves.jpg"
+  },
+  "Gwen": {
+   "key": "DA_Gwen19",
+   "file": "units/DA_Gwen19.jpg",
+   "bytes": 5078,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/gwen.jpg"
+  },
+  "Illaoi": {
+   "key": "DA_Illaoi19",
+   "file": "units/DA_Illaoi19.jpg",
+   "bytes": 4766,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/illaoi.jpg"
+  },
+  "Janna": {
+   "key": "DA_Janna19",
+   "file": "units/DA_Janna19.jpg",
+   "bytes": 4636,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/janna.jpg"
+  },
+  "Jax": {
+   "key": "DA_Jax19",
+   "file": "units/DA_Jax19.jpg",
+   "bytes": 4647,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/jax.jpg"
+  },
+  "Jhin": {
+   "key": "DA_Jhin19",
+   "file": "units/DA_Jhin19.jpg",
+   "bytes": 4042,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/jhin.jpg"
+  },
+  "Jinx": {
+   "key": "DA_Jinx19",
+   "file": "units/DA_Jinx19.jpg",
+   "bytes": 5110,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/jinx.jpg"
+  },
+  "KSante": {
+   "key": "DA_KSante19",
+   "file": "units/DA_KSante19.jpg",
+   "bytes": 4383,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/ksante.jpg"
+  },
+  "KaiSa": {
+   "key": "DA_KaiSa19",
+   "file": "units/DA_KaiSa19.jpg",
+   "bytes": 4076,
+   "source_url": "https://ap.tft.tools/img/s99/face/da_kaisa19.jpg?w=107"
+  },
+  "Karthus": {
+   "key": "DA_Karthus19",
+   "file": "units/DA_Karthus19.jpg",
+   "bytes": 4264,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/karthus.jpg"
+  },
+  "Katarina": {
+   "key": "DA_Katarina19",
+   "file": "units/DA_Katarina19.jpg",
+   "bytes": 4400,
+   "source_url": "https://ap.tft.tools/img/s99/face/da_katarina19.jpg?w=107"
+  },
+  "Kayle": {
+   "key": "DA_Kayle19",
+   "file": "units/DA_Kayle19.jpg",
+   "bytes": 4198,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/kayle.jpg"
+  },
+  "Kayn": {
+   "key": "DA_Kayn19",
+   "file": "units/DA_Kayn19.jpg",
+   "bytes": 4799,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/kayn.jpg"
+  },
+  "Kennen": {
+   "key": "DA_Kennen19",
+   "file": "units/DA_Kennen19.jpg",
+   "bytes": 4688,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/kennen.jpg"
+  },
+  "Kobuko": {
+   "key": "DA_Kobuko19",
+   "file": "units/DA_Kobuko19.jpg",
+   "bytes": 4823,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/kobuko.jpg"
+  },
+  "LeeSin": {
+   "key": "DA_LeeSin19",
+   "file": "units/DA_LeeSin19.jpg",
+   "bytes": 4473,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/lee-sin.jpg"
+  },
+  "Leona": {
+   "key": "DA_Leona19",
+   "file": "units/DA_Leona19.jpg",
+   "bytes": 4230,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/leona.jpg"
+  },
+  "Lillia": {
+   "key": "DA_Lillia19",
+   "file": "units/DA_Lillia19.jpg",
+   "bytes": 4423,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/lillia.jpg"
+  },
+  "Locke": {
+   "key": "DA_Locke19",
+   "file": "units/DA_Locke19.jpg",
+   "bytes": 3979,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/locke.jpg"
+  },
+  "Lucian": {
+   "key": "DA_Lucian19",
+   "file": "units/DA_Lucian19.jpg",
+   "bytes": 4407,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/lucian.jpg"
+  },
+  "Lulu": {
+   "key": "DA_Lulu19",
+   "file": "units/DA_Lulu19.jpg",
+   "bytes": 5625,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/lulu.jpg"
+  },
+  "Lux": {
+   "key": "DA_Lux19",
+   "file": "units/DA_Lux19.jpg",
+   "bytes": 4131,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/lux.jpg"
+  },
+  "Malzahar": {
+   "key": "DA_Malzahar19",
+   "file": "units/DA_Malzahar19.jpg",
+   "bytes": 3567,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/malzahar.jpg"
+  },
+  "Mel": {
+   "key": "DA_Mel19",
+   "file": "units/DA_Mel19.jpg",
+   "bytes": 3416,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/mel.jpg"
+  },
+  "MissFortune": {
+   "key": "DA_MissFortune19",
+   "file": "units/DA_MissFortune19.jpg",
+   "bytes": 4191,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/miss-fortune.jpg"
+  },
+  "Mordekaiser": {
+   "key": "DA_Mordekaiser19",
+   "file": "units/DA_Mordekaiser19.jpg",
+   "bytes": 4473,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/mordekaiser.jpg"
+  },
+  "Nasus": {
+   "key": "DA_Nasus19",
+   "file": "units/DA_Nasus19.jpg",
+   "bytes": 3495,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/nasus.jpg"
+  },
+  "Neeko": {
+   "key": "DA_Neeko19",
+   "file": "units/DA_Neeko19.jpg",
+   "bytes": 4504,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/neeko.jpg"
+  },
+  "Nidalee": {
+   "key": "DA_Nidalee19",
+   "file": "units/DA_Nidalee19.jpg",
+   "bytes": 2860,
+   "source_url": "https://ap.tft.tools/img/s99/face/da_nidalee19.jpg?w=107"
+  },
+  "NunuWillump": {
+   "key": "DA_Nunu19",
+   "file": "units/DA_Nunu19.jpg",
+   "bytes": 3992,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/nunu-willump.jpg"
+  },
+  "Olaf": {
+   "key": "DA_Olaf19",
+   "file": "units/DA_Olaf19.jpg",
+   "bytes": 3835,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/olaf.jpg"
+  },
+  "Pyke": {
+   "key": "DA_Pyke19",
+   "file": "units/DA_Pyke19.jpg",
+   "bytes": 4119,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/pyke.jpg"
+  },
+  "Qiyana": {
+   "key": "DA_Qiyana19",
+   "file": "units/DA_Qiyana19.jpg",
+   "bytes": 5134,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/qiyana.jpg"
+  },
+  "Rakan": {
+   "key": "DA_Rakan19",
+   "file": "units/DA_Rakan19.jpg",
+   "bytes": 2696,
+   "source_url": "https://ap.tft.tools/img/s99/face/da_rakan19.jpg?w=107"
+  },
+  "Rell": {
+   "key": "DA_Rell19",
+   "file": "units/DA_Rell19.jpg",
+   "bytes": 3684,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/rell.jpg"
+  },
+  "RenataGlasc": {
+   "key": "DA_RenataGlasc19",
+   "file": "units/DA_RenataGlasc19.jpg",
+   "bytes": 3540,
+   "source_url": "https://ap.tft.tools/img/s99/face/da_renataglasc19.jpg?w=107"
+  },
+  "Renekton": {
+   "key": "DA_Renekton19",
+   "file": "units/DA_Renekton19.jpg",
+   "bytes": 3649,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/renekton.jpg"
+  },
+  "Samira": {
+   "key": "DA_Samira19",
+   "file": "units/DA_Samira19.jpg",
+   "bytes": 4275,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/samira.jpg"
+  },
+  "Senna": {
+   "key": "DA_Senna19",
+   "file": "units/DA_Senna19.jpg",
+   "bytes": 4624,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/senna.jpg"
+  },
+  "Seraphine": {
+   "key": "DA_Seraphine19_Indie",
+   "file": "units/DA_Seraphine19_Indie.jpg",
+   "bytes": 3904,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/seraphine.jpg"
+  },
+  "Sett": {
+   "key": "DA_Sett19",
+   "file": "units/DA_Sett19.jpg",
+   "bytes": 4434,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/sett.jpg"
+  },
+  "Shyvana": {
+   "key": "DA_Shyvana19",
+   "file": "units/DA_Shyvana19.jpg",
+   "bytes": 4719,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/shyvana.jpg"
+  },
+  "Smeech": {
+   "key": "DA_Smeech19",
+   "file": "units/DA_Smeech19.jpg",
+   "bytes": 4340,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/smeech.jpg"
+  },
+  "Sona": {
+   "key": "DA_Sona19",
+   "file": "units/DA_Sona19.jpg",
+   "bytes": 3794,
+   "source_url": "https://ap.tft.tools/img/s99/face/da_sona19.jpg?w=107"
+  },
+  "Swain": {
+   "key": "DA_Swain19",
+   "file": "units/DA_Swain19.jpg",
+   "bytes": 4364,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/swain.jpg"
+  },
+  "Syndra": {
+   "key": "DA_Syndra19",
+   "file": "units/DA_Syndra19.jpg",
+   "bytes": 4432,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/syndra.jpg"
+  },
+  "Taliyah": {
+   "key": "DA_Taliyah19",
+   "file": "units/DA_Taliyah19.jpg",
+   "bytes": 3878,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/taliyah.jpg"
+  },
+  "Taric": {
+   "key": "DA_Taric19",
+   "file": "units/DA_Taric19.jpg",
+   "bytes": 3776,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/taric.jpg"
+  },
+  "Teemo": {
+   "key": "DA_Teemo19",
+   "file": "units/DA_Teemo19.jpg",
+   "bytes": 5056,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/teemo.jpg"
+  },
+  "Thresh": {
+   "key": "DA_Thresh19",
+   "file": "units/DA_Thresh19.jpg",
+   "bytes": 4197,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/thresh.jpg"
+  },
+  "Tibbers": {
+   "key": "DA_Tibbers19",
+   "file": "units/DA_Tibbers19.jpg",
+   "bytes": 4542,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/tibbers.jpg"
+  },
+  "Tristana": {
+   "key": "DA_Tristana19",
+   "file": "units/DA_Tristana19.jpg",
+   "bytes": 4281,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/tristana.jpg"
+  },
+  "TwistedFate": {
+   "key": "DA_TwistedFate19",
+   "file": "units/DA_TwistedFate19.jpg",
+   "bytes": 4132,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/twisted-fate.jpg"
+  },
+  "Varus": {
+   "key": "DA_Varus19",
+   "file": "units/DA_Varus19.jpg",
+   "bytes": 3834,
+   "source_url": "https://ap.tft.tools/img/s99/face/da_varus19.jpg?w=107"
+  },
+  "Vayne": {
+   "key": "DA_Vayne19",
+   "file": "units/DA_Vayne19.jpg",
+   "bytes": 4348,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/vayne.jpg"
+  },
+  "Vi": {
+   "key": "DA_Vi19",
+   "file": "units/DA_Vi19.jpg",
+   "bytes": 4282,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/vi.jpg"
+  },
+  "Viego": {
+   "key": "DA_Viego19",
+   "file": "units/DA_Viego19.jpg",
+   "bytes": 4607,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/viego.jpg"
+  },
+  "Vladimir": {
+   "key": "DA_Vladimir19",
+   "file": "units/DA_Vladimir19.jpg",
+   "bytes": 3900,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/vladimir.jpg"
+  },
+  "Wukong": {
+   "key": "DA_Wukong19",
+   "file": "units/DA_Wukong19.jpg",
+   "bytes": 4576,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/wukong.jpg"
+  },
+  "Xayah": {
+   "key": "DA_Xayah19",
+   "file": "units/DA_Xayah19.jpg",
+   "bytes": 4617,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/xayah.jpg"
+  },
+  "Yasuo": {
+   "key": "DA_Yasuo19",
+   "file": "units/DA_Yasuo19.jpg",
+   "bytes": 4331,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/yasuo.jpg"
+  },
+  "Yone": {
+   "key": "DA_Yone19",
+   "file": "units/DA_Yone19.jpg",
+   "bytes": 4335,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/yone.jpg"
+  },
+  "Yorick": {
+   "key": "DA_Yorick19",
+   "file": "units/DA_Yorick19.jpg",
+   "bytes": 4038,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/yorick.jpg"
+  },
+  "Yunara": {
+   "key": "DA_Yunara19",
+   "file": "units/DA_Yunara19.jpg",
+   "bytes": 3432,
+   "source_url": "https://ap.tft.tools/img/s99/face/da_yunara19.jpg?w=107"
+  },
+  "Yuumi": {
+   "key": "DA_Yuumi19",
+   "file": "units/DA_Yuumi19.jpg",
+   "bytes": 4873,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/yuumi.jpg"
+  },
+  "Zac": {
+   "key": "DA_Zac19",
+   "file": "units/DA_Zac19.jpg",
+   "bytes": 4541,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/zac.jpg"
+  },
+  "Zeri": {
+   "key": "DA_Zeri19",
+   "file": "units/DA_Zeri19.jpg",
+   "bytes": 4496,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/zeri.jpg"
+  },
+  "Ziggs": {
+   "key": "DA_Ziggs19",
+   "file": "units/DA_Ziggs19.jpg",
+   "bytes": 5209,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/ziggs.jpg"
+  },
+  "Zoe": {
+   "key": "DA_Zoe19",
+   "file": "units/DA_Zoe19.jpg",
+   "bytes": 5336,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-champion/tiles/zoe.jpg"
+  }
+ },
+ "items": {
+  "Adaptive Helm": {
+   "key": "DA_AdaptiveHelm",
+   "file": "items/DA_AdaptiveHelm.png",
+   "bytes": 35312,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-item/DA_AdaptiveHelm.png"
+  },
+  "Archangel's Staff": {
+   "key": "DA_ArchangelsStaff",
+   "file": "items/DA_ArchangelsStaff.png",
+   "bytes": 21025,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-item/DA_ArchangelsStaff.png"
+  },
+  "Beach Pop Emblem": {
+   "key": "DA_Oceansong19_Emblem",
+   "file": "items/DA_Oceansong19_Emblem.jpg",
+   "bytes": 1883,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/beach-pop.svg"
+  },
+  "Bloodthirster": {
+   "key": "DA_Bloodthirster",
+   "file": "items/DA_Bloodthirster.png",
+   "bytes": 22571,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-item/DA_Bloodthirster.png"
+  },
+  "Blue Buff": {
+   "key": "DA_BlueBuff",
+   "file": "items/DA_BlueBuff.png",
+   "bytes": 20909,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-item/DA_BlueBuff.png"
+  },
+  "Crownguard": {
+   "key": "DA_Crownguard",
+   "file": "items/DA_Crownguard.png",
+   "bytes": 30952,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-item/DA_Crownguard.png"
+  },
+  "Deathblade": {
+   "key": "DA_Deathblade",
+   "file": "items/DA_Deathblade.png",
+   "bytes": 22504,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-item/DA_Deathblade.png"
+  },
+  "Edge of Night": {
+   "key": "DA_EdgeOfNight",
+   "file": "items/DA_EdgeOfNight.png",
+   "bytes": 36575,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-item/DA_EdgeOfNight.png"
+  },
+  "Evenshroud": {
+   "key": "DA_Evenshroud",
+   "file": "items/DA_Evenshroud.png",
+   "bytes": 31958,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-item/DA_Evenshroud.png"
+  },
+  "Gargoyle Stoneplate": {
+   "key": "DA_GargoyleStoneplate",
+   "file": "items/DA_GargoyleStoneplate.png",
+   "bytes": 22305,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-item/DA_GargoyleStoneplate.png"
+  },
+  "Guinsoo's Rageblade": {
+   "key": "DA_GuinsoosRageblade",
+   "file": "items/DA_GuinsoosRageblade.png",
+   "bytes": 36254,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-item/DA_GuinsoosRageblade.png"
+  },
+  "Hand Of Justice": {
+   "key": "DA_HandOfJustice",
+   "file": "items/DA_HandOfJustice.png",
+   "bytes": 21763,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-item/DA_HandOfJustice.png"
+  },
+  "Hextech Gunblade": {
+   "key": "DA_HextechGunblade",
+   "file": "items/DA_HextechGunblade.png",
+   "bytes": 24171,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-item/DA_HextechGunblade.png"
+  },
+  "Hitmaker Emblem": {
+   "key": "DA_Hitmaker19_Emblem",
+   "file": "items/DA_Hitmaker19_Emblem.jpg",
+   "bytes": 1566,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/hitmaker.svg"
+  },
+  "Infinity Edge": {
+   "key": "DA_InfinityEdge",
+   "file": "items/DA_InfinityEdge.png",
+   "bytes": 25928,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-item/DA_InfinityEdge.png"
+  },
+  "Ionic Spark": {
+   "key": "DA_IonicSpark",
+   "file": "items/DA_IonicSpark.png",
+   "bytes": 23835,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-item/DA_IonicSpark.png"
+  },
+  "Jeweled Gauntlet": {
+   "key": "DA_JeweledGauntlet",
+   "file": "items/DA_JeweledGauntlet.png",
+   "bytes": 20824,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-item/DA_JeweledGauntlet.png"
+  },
+  "K/DA Emblem": {
+   "key": "DA_KDA19_Emblem",
+   "file": "items/DA_KDA19_Emblem.jpg",
+   "bytes": 338,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/k-da.svg"
+  },
+  "Kraken's Fury": {
+   "key": "DA_KrakensFury",
+   "file": "items/DA_KrakensFury.png",
+   "bytes": 12018,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-item/DA_KrakensFury.png"
+  },
+  "Last Whisper": {
+   "key": "DA_LastWhisper",
+   "file": "items/DA_LastWhisper.png",
+   "bytes": 19869,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-item/DA_LastWhisper.png"
+  },
+  "Morellonomicon": {
+   "key": "DA_Morellonomicon",
+   "file": "items/DA_Morellonomicon.png",
+   "bytes": 25793,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-item/DA_Morellonomicon.png"
+  },
+  "Protector's Vow": {
+   "key": "DA_ProtectorsVow",
+   "file": "items/DA_ProtectorsVow.png",
+   "bytes": 23977,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-item/DA_ProtectorsVow.png"
+  },
+  "Quicksilver": {
+   "key": "DA_Quicksilver",
+   "file": "items/DA_Quicksilver.png",
+   "bytes": 1494,
+   "source_url": "https://ap.tft.tools/img/items_s14/DA_Quicksilver.png"
+  },
+  "Rabadon's Deathcap": {
+   "key": "DA_RabadonsDeathcap",
+   "file": "items/DA_RabadonsDeathcap.png",
+   "bytes": 23678,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-item/DA_RabadonsDeathcap.png"
+  },
+  "Red Buff": {
+   "key": "DA_RedBuff",
+   "file": "items/DA_RedBuff.png",
+   "bytes": 9115,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-item/DA_RedBuff.png"
+  },
+  "Spear of Shojin": {
+   "key": "DA_SpearOfShojin",
+   "file": "items/DA_SpearOfShojin.png",
+   "bytes": 24692,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-item/DA_SpearOfShojin.png"
+  },
+  "Spirit Visage": {
+   "key": "DA_SpiritVisage",
+   "file": "items/DA_SpiritVisage.png",
+   "bytes": 35704,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-item/DA_SpiritVisage.png"
+  },
+  "Statikk Shiv": {
+   "key": "DA_Artifact_StatikkShiv",
+   "file": "items/DA_Artifact_StatikkShiv.png",
+   "bytes": 3348,
+   "source_url": "https://ap.tft.tools/img/items_s14/DA_Artifact_StatikkShiv.png"
+  },
+  "Sterak's Gage": {
+   "key": "DA_SteraksGage",
+   "file": "items/DA_SteraksGage.png",
+   "bytes": 40220,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-item/DA_SteraksGage.png"
+  },
+  "Striker's Flail": {
+   "key": "DA_StrikersFlail",
+   "file": "items/DA_StrikersFlail.png",
+   "bytes": 39428,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-item/DA_StrikersFlail.png"
+  },
+  "Sunfire Cape": {
+   "key": "DA_SunfireCape",
+   "file": "items/DA_SunfireCape.png",
+   "bytes": 24581,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-item/DA_SunfireCape.png"
+  },
+  "Swiftstriker Emblem": {
+   "key": "DA_Swiftstriker19_Emblem",
+   "file": "items/DA_Swiftstriker19_Emblem.jpg",
+   "bytes": 1702,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-trait/swiftstriker.svg"
+  },
+  "Thief's Gloves": {
+   "key": "DA_ThiefsGloves",
+   "file": "items/DA_ThiefsGloves.png",
+   "bytes": 20394,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-item/DA_ThiefsGloves.png"
+  },
+  "Titan's Resolve": {
+   "key": "DA_TitansResolve",
+   "file": "items/DA_TitansResolve.png",
+   "bytes": 24951,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-item/DA_TitansResolve.png"
+  },
+  "Void Staff": {
+   "key": "DA_VoidStaff",
+   "file": "items/DA_VoidStaff.png",
+   "bytes": 34525,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-item/DA_VoidStaff.png"
+  },
+  "Warmog's Armor": {
+   "key": "DA_WarmogsArmor",
+   "file": "items/DA_WarmogsArmor.png",
+   "bytes": 41349,
+   "source_url": "https://c-tft-api.op.gg/img/set/19/tft-item/DA_WarmogsArmor.png"
+  }
+ },
+ "missing": {
+  "units": [
+   "AkaliAP",
+   "SeraphineSuperstar"
+  ],
+  "items": [
+   "Frozen Heart",
+   "Guardian Angel",
+   "Leviathan",
+   "Madreds Bloodrazor",
+   "Night Harvester",
+   "Power Gauntlet",
+   "Rapid Fire Cannon",
+   "Redemption",
+   "Runaans Hurricane",
+   "Spectral Gauntlet",
+   "Unstable Concoction",
+   "emblem-beachpop",
+   "emblem-heartsteel",
+   "emblem-kda",
+   "emblem-pentakill"
+  ]
+ }
+}

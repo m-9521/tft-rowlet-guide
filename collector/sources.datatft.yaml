@@ -1,0 +1,169 @@
+# DataTFT (CN) source registration — contract v1
+# Owner: session A. Consumed by C (sources.yaml merge) and D (acceptance).
+source: datatft
+display_name: DataTFT
+site: https://www.datatft.com
+region: cn
+platform: tft
+set: 19
+patch: "19.1c"
+patch_family: "19.1"
+patch_evidence: >-
+  Current bootstrap version array starts with {value:"19.1c"}; POST /team/list with
+  version=19.1c, season="19", tier=emerald, time=5 returns 38 comps with complete stats
+  (data.count=419136). POST /team/rank {"season":19} still reports data.version="19.1b"
+  (38 rows, updateTime 2026-12-10T16:08:45) — that field lags and is NOT the statistics
+  filter used by the comps page. A request with a non-existent version returns code=1 but
+  an empty stats skeleton, which must be treated as failure, never as empty data.
+tier: emerald
+cohort: null
+cohort_note: DataTFT exposes no cohort dimension; not filled.
+queue: ranked
+queue_note: >-
+  Inferred from the tier filter (unranked games have no tier). DataTFT does not send an
+  explicit queue parameter; kept as "ranked" with this caveat.
+window: 5d
+window_note: time=5 (rolling 5-day window), exactly as the site /comps page sends it.
+rank_probe:
+  endpoint: POST https://api.datatft.com/team/rank
+  body: {season: 19}
+  file: raw/datatft/_probes/rank-<data.version>-<YYYYMMDD>.json
+  daily_requests: 1
+  note: >-
+    Daily source-display order for collector/guide/build_guide.mjs. data.version may lag
+    the stats patch (e.g. 19.1b vs 19.1c); the probe is stored anyway. The guide matches
+    probes by comp-id set, not version, and falls back to the comparator only when no probe
+    matches the current list. 42000 semantics are unchanged (stop immediately); any other
+    rank error is non-fatal (recorded, guide falls back) so the daily data still builds.
+pick_rate_semantics:
+  raw_field: playRate
+  raw_unit: average players per game (0-8), NOT a board-share percent
+  display: 'card label 出场率 shows the raw value bare (0.07, no %); 前四率/登顶率 show %'
+  conversion: pick_rate(share_percent) = playRate / 8 * 100  (x12.5)
+  denominator: data.count=419136 games
+  evidence:
+    - static: Comp2 card renders e.team.playRate; StatisticsList tables render count*8/base.count as "X/8" (players per game)
+    - dom: 37/38 titles matched raw playRate exactly; /comps DOM at 2026-12-10 (scratch/a/playrate-dom.json)
+    - identity: extra base.count ~= playRate*data.count/8, n=38, median ratio 1.013 (range 0.777-1.506 due to 2dp rounding)
+  sum_share_percent: 50.125
+  comparability: >-
+    After conversion datatft pick_rate is the same unit as tactics/opgg post-B conversion
+    (share percent). Source sums: datatft 50.125%, tactics 58.22%, opgg 83.76% — comparable.
+    The 2026-12-07 conclusion "playRate 0.03 = 0.03%" was wrong (that is 0.375% share).
+  evidence_files:
+    - .scratch/tft-meta-work/a/playrate-evidence.md
+    - .scratch/tft-meta-work/a/playrate-static-evidence.txt
+    - .scratch/tft-meta-work/a/playrate-dom.json
+    - .scratch/tft-meta-work/a/dom-vs-raw.txt
+flag_rules:
+  low_sample: "comp_games (extra base.count) < 50; fallback when missing: share < 0.25%"
+  anomaly: "share < 0.25% and (top4_rate >= 90 or avg_place <= 2), OR win_rate >= 40 and share < 1.25%"
+sample_size: null
+sample_size_note: >-
+  The source does not publish a comp-level sample size in the list response. data.count
+  (419136) is the denominator (games), not a per-comp sample. /team/strategy/extra exposes
+  base.count, which in 19.1c is comp-level and equals games containing the comp
+  (base.count ~= playRate*data.count/8, median ratio 1.013); it is used as low_sample
+  evidence and embedded in each observation's pick_rate_basis, but NOT promoted to
+  observation.sample_size (kept null for contract compatibility).
+
+endpoints:
+  list:
+    method: POST
+    url: https://api.datatft.com/team/list
+    body: {version: "19.1c", season: "19", tier: "emerald", time: 5}
+    notes: season is a string; page/pageSize are not sent; the complete body is mandatory.
+  strategy:
+    method: POST
+    url: https://api.datatft.com/team/strategy
+    body: {id: "<comp id as number>"}
+    notes: Returns open/earlyDesc/core/midDesc/finalDesc/conditions/equips/tips. Prose is read-only and not copied into outputs.
+  extra:
+    method: POST
+    url: https://api.datatft.com/team/strategy/extra
+    body: {id: "<comp id as number>"}
+    notes: >-
+      explorerDataList -> data.equipBuilds[{unitKey,count,top4,won,place,key[3 items]}],
+      data.base. Version/tier/time are ignored (verified by probe). equipBuilds capped at
+      200 per unit sorted by count desc: API result is the obtainable subset, not the
+      page display set. A missing emblem does NOT mean "not applicable".
+
+static_sources:
+  desktop_shell: {url: "https://www.datatft.com/desktop-shell.json", used_for: "seasonRules (conditional hero, collab key, structured unlock, hero aliases), not for stats version"}
+  bootstrap: {url: "https://www.datatft.com/assets/bootstrap-BNNc-Fh_.js", used_for: "version options; first 19.x option is the current statistics version"}
+  load_data: {url: "https://www.datatft.com/assets/loadData-C9ildO57.js", used_for: "current plaintext h5 data filename"}
+  h5_data:
+    file: h5-data-cn-19-BDFwoaet.json
+    bytes: 435462
+    md5: 050e4eadae841a14f4c2fd75de926097
+    database_update_time: "2026-12-09T09:41:59.454Z"
+    contents: {heros19: 94, races19: 35, jobs19: 14, equips19: 156, summons19: 6}
+    notes: >-
+      Names are patch-specific. Never reuse names across sets. tftCode is exported as-is
+      (hex strings such as 447/42c), intended as the bridge field for later Riot unit-key
+      alignment.
+
+catalog_semantics:
+  units: chessId, key, tftCode, Chinese name, cost, traits [{key,name,kind}], unlockDesc (verbatim for the 32 units that have it)
+  structured_unlock: Only Smeech (919958) has a machine rule in desktop-shell seasonRules["19"].unlock {level:9, traitCount:9, population:{919981:2}}. The other 31 unlockDesc texts are free text and are NOT parsed.
+  emblem_keys: Identified by key suffix _Emblem / TFT_Emblem_CHANGEME and resolved through equips19[].traitId -> races19/jobs19. All 22 resolve; TFT_Emblem_CHANGEME => 33077 => DA_Prodigy19 (天才), kept as a real emblem.
+  alias_map: Business aliases DA_19_Ahri -> 919103 and DA_Seraphine19_Indie -> 919147; trait display-name aliases for legacy titleApi strings.
+  duplicate_names: 阿卡丽 has two units (919952 K/DA, 919953 真实伤害). Never resolve by name.
+
+trait_counting:
+  method: >-
+    Per the site trait engine, a unit counts once per trait it reaches via innate
+    membership OR an equipped emblem (an emblem on an innate member does not add a second
+    copy). Counts match or exceed the source's own conditions thresholds in every comp
+    checked after the K/DA rule below (e.g. 16371 主宰4 vs condition 主宰4; 16418 心之钢3
+    vs condition 心之钢3; K/DA comps 18-19 vs condition 10+).
+  kda_star_rule: >-
+    K/DA (starKey=DA_KDA19) counts the SUM OF STAR LEVELS, not units: 3 when the source
+    emits stars=3, otherwise 2 (Number(stars)||2 in the site engine). This is the only
+    star-weighted trait in S19 and the only place where an absent stars field is treated
+    as 2. Example: 16348 has 7 K/DA units (some 3-star) => count 18. The site displays it
+    as "N★". Family shell selection deliberately uses unweighted unit counts, otherwise two
+    different Ahri boards with 2 K/DA units each would merge into one family.
+  conditional_hero: >-
+    Sona (919037) is listed in the heros[] arrays of KDA / 离子火花 / 真实伤害 / 心之钢 /
+    五杀乐队, but per the site's trait engine (iw.js) she only counts for those traits when
+    she holds the matching emblem. Direct contributions were skipped (5 trait memberships),
+    applied direct contributions = 0.
+  collab: >-
+    合奏 (DA_Collab19) is dynamic and not derivable from the roster alone; the declared
+    level in conditions (3 for 16415) is used as a floor, otherwise roster membership stands.
+  star: >-
+    The source only emits a stars field for 3-star units (74/313 entries). Absent stars are
+    left null, not back-filled with 2.
+
+family_naming:
+  carry: >-
+    heroId (the unit on the site comp card). Known quirk: 16370 title says 厄斐琉斯 but
+    heroId=919955 拉露恩; 16423 title spells 琪亚娜 while the catalog is 奇亚娜.
+  primary_trait: >-
+    Dominant on-board trait by computed count; ties broken by the source-declared titleApi
+    trait (type-resolved), then conditions order. Family id = Fxxx, variant = Fxxx-Vxx.
+  declared_trait: >-
+    titleApi can contain a non-roster unit (16371 DA_Taliyah19) or reversed [trait,hero]
+    order (16416/16422/16423/16424). It is stored as declared_trait evidence but is not
+    used as the family key.
+  unclassified: comps with no resolvable carry/trait go to UNCLASSIFIED; 0 in this snapshot.
+
+known_noise:
+  - "16415 合奏十七 娑娜: 19.1c snapshot raw playRate=0.07 (share 0.875%), top4=73, win=45.9, place=2.96, comp_games=3848. Flagged anomaly (win>=40 and share<1.25%). On 2026-12-07 the same comp read share 0.125%, top4=95.8, win=80.1, place=1.42 — values swing violently between snapshots; do not render as the definitive best comp."
+  - "extra 19.1c base.count is comp-level games (16346=674, matching playRate/8*data.count); the 19.1b cache base 54,202 came from a different, looser filter and must not be compared. Within the 19.1c comp games, 96.9% of emblem detail rows have count<50 and only 2 compxtrait aggregates have a count>=50 best — emblem uplift rankings are NOT publishable from this snapshot."
+  - "equipBuilds truncation: 70/114 explorer entries are exactly 200 rows; max 200."
+  - "19.1c fixed the five condition display-name mismatches (海洋之歌/五杀摇滚/炫音返场/酷炫节拍/迅捷射手 now use catalog names), but titleApi still carries the legacy strings; see catalog/alias-map.json."
+  - "titleList order from /team/list is id-ascending, not display order. The contract comparator reproduces 36/38 of the /team/rank display order; the 2 differences are score=0 comps 16422/16423."
+
+collection:
+  snapshot_at: "2026-12-10T16:54:42.095+08:00"
+  api_requests_total: 83
+  api_breakdown: "Dec-10 collection 82 (incl. probes) + Dec-11 rank refresh 1. A daily full run on a fresh patch is 1 list + 1 rank + 38 strategy + 38 extra = 78."
+  rate_limit_events: 0
+  static_requests: 76
+  static_requests_note: "Approximate: the adapter was rerun several times while fixing schema bugs; each run re-detects the patch via 5 static assets. Static assets are not rate-limited."
+  playrate_verification: "headless Chrome DOM check on /comps (2 page loads, separate profile). Only page-generated same-origin XHR; no explicit collector API calls. No 42000."
+  failures: "No 42000 and no dropped comp. Several adapter bugs were fixed during the run (numeric-string count, family shell field, diagnostics sidecar, raw-vs-normalized unit fields, KDA star weighting vs family grouping) plus the playRate unit misread (avg players/game mistaken for percent; now x12.5 to share). Stored payloads were regenerated by the adapter, not hand-edited."
+  resume: "Raw snapshots are keyed by patch/tier/window and per-comp id; rerunning without --force reuses them. --force refetches."
+  old_cache_policy: "The 2026-12-07 19.1b cache in .scratch/tft-work was used only for comparison (anomaly history, extra base semantics); no 19.1b metric was mixed into the 19.1c outputs."

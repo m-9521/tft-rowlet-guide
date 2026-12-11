@@ -1,0 +1,279 @@
+{
+  "family_id": "F065",
+  "variants": [
+    {
+      "variant_id": "F065-V01",
+      "source": "tftlabs",
+      "source_url": "https://www.tftlabs.cc/en",
+      "roster": [
+        {
+          "chessId": 919004,
+          "unit_key": "DA_TwistedFate19",
+          "name": "崔斯特",
+          "cost": 5,
+          "star": 2,
+          "icon": "assets/images/heros/default/919004.jpg",
+          "items_resolved": [
+            {
+              "raw": "Guinsoo's Rageblade",
+              "raw_key": "TFT_Item_GuinsoosRageblade",
+              "name_cn": "鬼索的狂暴之刃",
+              "equipId": 539,
+              "icon": "assets/images/equips/539.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Statikk Shiv",
+              "raw_key": "TFT_Item_StatikkShiv",
+              "name_cn": "虚空之杖",
+              "equipId": 31008,
+              "icon": "assets/images/equips/31008.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919036,
+          "unit_key": "DA_DrMundo19",
+          "name": "蒙多医生",
+          "cost": 5,
+          "star": 2,
+          "icon": "assets/images/heros/default/919036.jpg",
+          "items_resolved": [
+            {
+              "raw": "Gargoyle Stoneplate",
+              "raw_key": "TFT_Item_GargoyleStoneplate",
+              "name_cn": "石像鬼石板甲",
+              "equipId": 581,
+              "icon": "assets/images/equips/581.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Warmog's Armor",
+              "raw_key": "TFT_Item_WarmogsArmor",
+              "name_cn": "狂徒铠甲",
+              "equipId": 597,
+              "icon": "assets/images/equips/597.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "Redemption",
+              "raw_key": "TFT_Item_Redemption",
+              "name_cn": "振奋盔甲",
+              "equipId": 31012,
+              "icon": "assets/images/equips/31012.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919020,
+          "unit_key": "DA_Nunu19",
+          "name": "努努和威朗普",
+          "cost": 5,
+          "star": 2,
+          "icon": "assets/images/heros/default/919020.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919526,
+          "unit_key": "DA_Rell19",
+          "name": "芮尔",
+          "cost": 5,
+          "star": 2,
+          "icon": "assets/images/heros/default/919526.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919360,
+          "unit_key": "DA_Samira19",
+          "name": "莎弥拉",
+          "cost": 2,
+          "star": 2,
+          "icon": "assets/images/heros/default/919360.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919119,
+          "unit_key": "DA_Draven19",
+          "name": "德莱文",
+          "cost": 3,
+          "star": 2,
+          "icon": "assets/images/heros/default/919119.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919420,
+          "unit_key": "DA_Illaoi19",
+          "name": "俄洛伊",
+          "cost": 2,
+          "star": 2,
+          "icon": "assets/images/heros/default/919420.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919201,
+          "unit_key": "DA_Braum19",
+          "name": "布隆",
+          "cost": 3,
+          "star": 2,
+          "icon": "assets/images/heros/default/919201.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919050,
+          "unit_key": "DA_Swain19",
+          "name": "斯维因",
+          "cost": 3,
+          "star": 2,
+          "icon": "assets/images/heros/default/919050.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919254,
+          "unit_key": "DA_Vi19",
+          "name": "蔚",
+          "cost": 5,
+          "star": 2,
+          "icon": "assets/images/heros/default/919254.jpg",
+          "items_resolved": []
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Trickshot19",
+          "name": "花式射手",
+          "name_en": "Trickshot",
+          "count": 3
+        },
+        {
+          "key": "DA_Frontman19",
+          "name": "主唱",
+          "name_en": "Frontman",
+          "count": 3
+        },
+        {
+          "key": "DA_Illbeats19",
+          "name": "大触打击乐",
+          "name_en": "Illbeats",
+          "count": 3
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "name": "主宰",
+          "name_en": "Juggernaut",
+          "count": 2
+        },
+        {
+          "key": "DA_TwistedFate19_UniqueTrait",
+          "name": "探戈",
+          "name_en": "Tango",
+          "count": 1
+        },
+        {
+          "key": "DA_DrMundo19_UniqueTrait",
+          "name": "唱片大亨",
+          "name_en": "Record Mogul",
+          "count": 1
+        },
+        {
+          "key": "DA_Manager19",
+          "name": "经纪人",
+          "name_en": "Manager",
+          "count": 1
+        },
+        {
+          "key": "DA_Nunu19_UniqueTrait",
+          "name": "迪斯科",
+          "name_en": "Disco",
+          "count": 1
+        }
+      ],
+      "positioning": {
+        "basis": "tftlabs_board_hex",
+        "units": [
+          {
+            "unit_key": "DA_TwistedFate19",
+            "chessId": 919004,
+            "hex": {
+              "row": 0,
+              "col": 5
+            }
+          },
+          {
+            "unit_key": "DA_DrMundo19",
+            "chessId": 919036,
+            "hex": {
+              "row": 3,
+              "col": 4
+            }
+          },
+          {
+            "unit_key": "DA_Nunu19",
+            "chessId": 919020,
+            "hex": {
+              "row": 1,
+              "col": 6
+            }
+          },
+          {
+            "unit_key": "DA_Rell19",
+            "chessId": 919526,
+            "hex": {
+              "row": 1,
+              "col": 1
+            }
+          },
+          {
+            "unit_key": "DA_Samira19",
+            "chessId": 919360,
+            "hex": {
+              "row": 0,
+              "col": 0
+            }
+          },
+          {
+            "unit_key": "DA_Draven19",
+            "chessId": 919119,
+            "hex": {
+              "row": 0,
+              "col": 6
+            }
+          },
+          {
+            "unit_key": "DA_Illaoi19",
+            "chessId": 919420,
+            "hex": {
+              "row": 1,
+              "col": 3
+            }
+          },
+          {
+            "unit_key": "DA_Braum19",
+            "chessId": 919201,
+            "hex": {
+              "row": 1,
+              "col": 4
+            }
+          },
+          {
+            "unit_key": "DA_Swain19",
+            "chessId": 919050,
+            "hex": {
+              "row": 1,
+              "col": 2
+            }
+          },
+          {
+            "unit_key": "DA_Vi19",
+            "chessId": 919254,
+            "hex": {
+              "row": 1,
+              "col": 5
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

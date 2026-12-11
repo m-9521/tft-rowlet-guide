@@ -1,0 +1,1250 @@
+[
+  {
+    "equipId": 501,
+    "key": "DA_Component_BFSword",
+    "name": "暴风大剑",
+    "type": "part",
+    "effect": "【AD】+10%",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 502,
+    "key": "DA_Component_RecurveBow",
+    "name": "反曲之弓",
+    "type": "part",
+    "effect": "【AS】+10%",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 503,
+    "key": "DA_Component_NeedlesslyLargeRod",
+    "name": "无用大棒",
+    "type": "part",
+    "effect": "【AP】+10%",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 504,
+    "key": "DA_Component_TearOfTheGoddess",
+    "name": "女神之泪",
+    "type": "part",
+    "effect": "【MANAREGEN】+1",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 505,
+    "key": "DA_Component_ChainVest",
+    "name": "锁子甲",
+    "type": "part",
+    "effect": "【ARMOR】+20",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 506,
+    "key": "DA_Component_NegatronCloak",
+    "name": "负极斗篷",
+    "type": "part",
+    "effect": "【MR】+20",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 507,
+    "key": "DA_Component_GiantsBelt",
+    "name": "巨人腰带",
+    "type": "part",
+    "effect": "【HP】+150",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 509,
+    "key": "DA_Component_SparringGloves",
+    "name": "拳套",
+    "type": "part",
+    "effect": "【CRIT】+20%",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 508,
+    "key": "DA_Component_Spatula",
+    "name": "金铲铲",
+    "type": "part",
+    "effect": "<tftitemrules>它必须做点什么...</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 31000,
+    "key": "DA_Component_FryingPan",
+    "name": "金锅锅",
+    "type": "part",
+    "effect": "<tftitemrules>.……不然它怎么会在这里？</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 519,
+    "key": "DA_Deathblade",
+    "name": "死亡之刃",
+    "type": "common",
+    "effect": "从所有来源中获得15%额外物理加成。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 521,
+    "key": "DA_GiantSlayer",
+    "name": "巨人杀手",
+    "type": "common",
+    "effect": "对抗坦克时获得15%额外伤害增幅。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 610,
+    "key": "DA_HextechGunblade",
+    "name": "海克斯科技枪刃",
+    "type": "common",
+    "effect": "为生命值百分比最低的友军提供相当于造成伤害值20%的治疗。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 525,
+    "key": "DA_SpearOfShojin",
+    "name": "朔极之矛",
+    "type": "common",
+    "effect": "每次普攻提供5额外法力值。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 615,
+    "key": "DA_EdgeOfNight",
+    "name": "夜之锋刃",
+    "type": "common",
+    "effect": "在40%生命值时，短暂变为不可被选取状态、摆脱负面效果并回复15%已损失生命值。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 529,
+    "key": "DA_Bloodthirster",
+    "name": "饮血剑",
+    "type": "common",
+    "effect": "每场战斗仅触发1次：在50%生命值时，获得相当于25%最大生命值的护盾值。在该效果触发后，获得15%全能吸血，持续至战斗结束。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 618,
+    "key": "DA_SteraksGage",
+    "name": "斯特拉克的挑战护手",
+    "type": "common",
+    "effect": "在60%生命值时，获得相当于携带者40%最大生命值的护盾值，在4秒内快速衰减。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 535,
+    "key": "DA_InfinityEdge",
+    "name": "无尽之刃",
+    "type": "common",
+    "effect": "获得<TFTKeyword>技能暴击</TFTKeyword>。<br><tftitemrules>【技能暴击】：技能伤害可以造成暴击。额外的【技能暴击】提供10%暴击伤害。</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 624,
+    "key": "DA_RedBuff",
+    "name": "红霸符",
+    "type": "common",
+    "effect": "攻击和技能的伤害对敌人们造成持续5秒的1%<TFTKeyword>灼烧</TFTKeyword>效果和33%<TFTKeyword>重伤</TFTKeyword>效果。<br><tftitemrules>灼烧：每秒造成目标一部分最大生命值的真实伤害</tftitemrules><tftitemrules>重伤：降低受到的治疗效果</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 539,
+    "key": "DA_GuinsoosRageblade",
+    "name": "鬼索的狂暴之刃",
+    "type": "common",
+    "effect": "每秒获得7%可叠加的攻击速度。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 31008,
+    "key": "DA_VoidStaff",
+    "name": "虚空之杖",
+    "type": "common",
+    "effect": "攻击和技能伤害都会对目标施加持续5秒的30%<TFTKeyword>魔抗击碎</TFTKeyword>。这个效果不会叠加。<br><tftitemrules>魔抗击碎：降低魔法抗性</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 613,
+    "key": "DA_TitansResolve",
+    "name": "泰坦的坚决",
+    "type": "common",
+    "effect": "在攻击或受到伤害时获得2%物理加成和法术加成，至多可叠加25次。<br>在叠满层数后，获得15%最大生命值，并获得不可阻挡效果。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 31010,
+    "key": "DA_KrakensFury",
+    "name": "海妖之怒",
+    "type": "common",
+    "effect": "每次攻击提供3.5%可叠加物理加成，最多叠加15次。攻击15次后，获得15%攻击速度。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 619,
+    "key": "DA_NashorsTooth",
+    "name": "纳什之牙",
+    "type": "common",
+    "effect": "每次普攻提供2额外法力值，如果暴击则提升至4额外法力值。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 551,
+    "key": "DA_LastWhisper",
+    "name": "最后的轻语",
+    "type": "common",
+    "effect": "普攻和技能伤害都会对目标施加持续3秒的30%<TFTKeyword>护甲击碎</TFTKeyword>。这个效果不会叠加。<br><tftitemrules>护甲击碎：降低护甲值</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 553,
+    "key": "DA_RabadonsDeathcap",
+    "name": "灭世者的死亡之帽",
+    "type": "common",
+    "effect": "从所有来源中获得15%额外法术加成。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 555,
+    "key": "DA_ArchangelsStaff",
+    "name": "大天使之杖",
+    "type": "common",
+    "effect": "在战斗期间，每5秒获得20%法术加成。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 620,
+    "key": "DA_Crownguard",
+    "name": "冕卫",
+    "type": "common",
+    "effect": "战斗开始时：获得持续8秒的相当于20%最大生命值的护盾值。<br>携带者获得的所有治疗量和护盾值提升20%。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 611,
+    "key": "DA_IonicSpark",
+    "name": "离子火花",
+    "type": "common",
+    "effect": "对2格内的敌人们施加30%<TFTKeyword>魔抗击碎</TFTKeyword>。在敌人施放一次技能时，对该敌人造成相当于其150%法力值消耗的魔法伤害。<br><tftitemrules>魔抗击碎：降低魔法抗性</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 561,
+    "key": "DA_Morellonomicon",
+    "name": "莫雷洛秘典",
+    "type": "common",
+    "effect": "攻击和技能的伤害对敌人们造成持续10秒的1%<TFTKeyword>灼烧</TFTKeyword>效果和33%<TFTKeyword>重伤</TFTKeyword>效果。<br><tftitemrules>灼烧：每秒造成目标一部分最大生命值的真实伤害</tftitemrules><tftitemrules>重伤：降低受到的治疗效果</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 565,
+    "key": "DA_JeweledGauntlet",
+    "name": "珠光护手",
+    "type": "common",
+    "effect": "获得<TFTKeyword>技能暴击</TFTKeyword>。<br><tftitemrules>【技能暴击】：技能伤害可以造成暴击。额外的【技能暴击】提供10%暴击伤害。</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 567,
+    "key": "DA_BlueBuff",
+    "name": "蓝霸符",
+    "type": "common",
+    "effect": "战斗开始时：获得10法力值。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 616,
+    "key": "DA_ProtectorsVow",
+    "name": "圣盾使的誓约",
+    "type": "common",
+    "effect": "战斗开始时：获得20法力值。<br>生命值达到40%时，获得15法力值和相当于20%最大生命值的护盾值。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 621,
+    "key": "DA_AdaptiveHelm",
+    "name": "适应性头盔",
+    "type": "common",
+    "effect": "从所有来源中获得额外的15%法力值。携带者获得基于其角色定位的一个额外加成：<br>坦克和战士：获得30护甲和魔法抗性。<br>其它角色定位：获得10%物理加成和法术加成。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 31012,
+    "key": "DA_SpiritVisage",
+    "name": "振奋盔甲",
+    "type": "common",
+    "effect": "每秒回复2%已损失生命值。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 577,
+    "key": "DA_HandOfJustice",
+    "name": "正义之手",
+    "type": "common",
+    "effect": "获得2个效果：• 18%物理加成和18%法术加成。• 12%全能吸血。<br>生命值高于50%时，物理加成和法术加成翻倍。生命值低于50%时，全能吸血翻倍。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 579,
+    "key": "DA_BrambleVest",
+    "name": "棘刺背心",
+    "type": "common",
+    "effect": "获得6%最大生命值。<br>减免来自攻击的5%伤害。在被任一攻击命中时，对邻格所有敌人造成100<magicDamage>魔法伤害</magicDamage>。<br><tftitemrules>冷却时间：</tftitemrules>2<tftitemrules>秒</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 581,
+    "key": "DA_GargoyleStoneplate",
+    "name": "石像鬼石板甲",
+    "type": "common",
+    "effect": "每有一个敌人以携带者为目标，携带者就会获得10护甲和10魔抗。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 583,
+    "key": "DA_SunfireCape",
+    "name": "日炎斗篷",
+    "type": "common",
+    "effect": "获得8%最大生命值。<br>每过2秒，对2格内的一名敌人施加持续10秒的1%<TFTKeyword>灼烧</TFTKeyword>效果和33%<TFTKeyword>重伤</TFTKeyword>效果。<br><tftitemrules>灼烧：每秒造成目标一部分最大生命值的真实伤害</tftitemrules><tftitemrules>重伤：降低受到的治疗效果。</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 625,
+    "key": "DA_SteadfastHeart",
+    "name": "坚定之心",
+    "type": "common",
+    "effect": "获得5%伤害减免。在高于50%生命值时，转而获得15%伤害减免。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 609,
+    "key": "DA_DragonsClaw",
+    "name": "巨龙之爪",
+    "type": "common",
+    "effect": "获得6%最大生命值。每2秒，回复2.5%最大生命值。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 623,
+    "key": "DA_Evenshroud",
+    "name": "薄暮法袍",
+    "type": "common",
+    "effect": "2格内的敌人们会被施加30%<TFTKeyword>护甲击碎</TFTKeyword>。在战斗的最初15秒获得15护甲和魔抗。<br><tftitemrules>护甲击碎：降低护甲值</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 595,
+    "key": "DA_Quicksilver",
+    "name": "水银",
+    "type": "common",
+    "effect": "在战斗的最初18秒内获得不可阻挡效果。<br>每秒获得3%可叠加的攻击速度。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 597,
+    "key": "DA_WarmogsArmor",
+    "name": "狂徒铠甲",
+    "type": "common",
+    "effect": "获得18%最大生命值。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 617,
+    "key": "DA_StrikersFlail",
+    "name": "强袭者的链枷",
+    "type": "common",
+    "effect": "暴击提供持续5秒的5%伤害增幅，可叠加至多4次。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 607,
+    "key": "DA_ThiefsGloves",
+    "name": "窃贼手套",
+    "type": "common",
+    "effect": "每回合：装备2件随机装备<br><tftitemrules>[需要用掉3个装备格。]</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 608,
+    "key": "DA_TacticiansCrown",
+    "name": "金铲铲冠冕",
+    "type": "common",
+    "effect": "你的队伍获得+1最大队伍规模。在你赢下战斗时，有10%几率掉落1金币。<br><tftitemrules>“……英雄的心……”</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 31002,
+    "key": "DA_TacticiansShield",
+    "name": "金锅锅冠冕",
+    "type": "common",
+    "effect": "你的队伍获得+1最大队伍规模。<br>在携带者阵亡时，有10%几率掉落1金币。<br><tftitemrules>充满了某位哲学家的智慧……</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 31003,
+    "key": "DA_TacticiansCape",
+    "name": "金锅铲冠冕",
+    "type": "common",
+    "effect": "你的队伍获得最大队伍规模+1。<br>在战斗10秒后，有10%几率掉落1金币。<br><tftitemrules>……外加几分运气。</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 32345,
+    "key": "DA_Artifact_VoidGauntlet",
+    "name": "虚空护手",
+    "type": "aoen",
+    "effect": "储存30%最大生命值且每秒再额外储存2.5%。阵亡时，释放相当于已储存生命值的魔法伤害，由4格内的敌人均摊。<br><tftitemrules>唯一 - 每个弈子仅可装备1件</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 32346,
+    "key": "DA_Artifact_AegisOfDawn",
+    "name": "黎明圣盾",
+    "type": "aoen",
+    "effect": "每2.5秒，从1格内的敌人处偷取3护甲，并治疗相当于携带者20%护甲值的生命值。<br>如果还携带了【黄昏圣盾】，则转而每1.25秒触发这件装备的效果。<br><tftitemrules>治疗效果基于阶段提升。</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 32347,
+    "key": "DA_Artifact_HellfireHatchet",
+    "name": "恶火小斧",
+    "type": "aoen",
+    "effect": "攻击造成相当于携带者最大生命值3%的额外物理伤害。每损失1%生命值，获得1.5%攻击速度。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 32349,
+    "key": "DA_Artifact_AegisOfDusk",
+    "name": "黄昏圣盾",
+    "type": "aoen",
+    "effect": "每2.5秒，从1格内的敌人处偷取3魔抗，并造成相当于携带者18%魔抗值的魔法伤害。<br>如果还携带了【黎明圣盾】，则转而每1.25秒触发这件装备的效果。<br><tftitemrules>造成的伤害基于阶段提升。</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 32351,
+    "key": "DA_Artifact_EternalPact",
+    "name": "永恒契约",
+    "type": "aoen",
+    "effect": "每场战斗仅触发1次：绑定最大生命值最高的那个己方弈子。如果该友军阵亡，则获得10法力回复和40%法术加成。<br>当该友军使用其技能时，则获得10法力值。每6秒，为该友军提供相当于携带者200%法术加成的护盾值。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 20044,
+    "key": "DA_Artifact_Dawncore",
+    "name": "黎明核心",
+    "type": "aoen",
+    "effect": "携带者施放技能所消耗的法力值降低10。后续每次施放技能时，会使所消耗的法力值降低5%，直至最小值15。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 31004,
+    "key": "DA_Artifact_NavoriFlickerblade",
+    "name": "纳沃利烁刃",
+    "type": "aoen",
+    "effect": "攻击提供4%可叠加的攻击速度。每3次攻击还会提供2%物理加成和2%法术加成。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 31005,
+    "key": "DA_Artifact_StatikkShiv",
+    "name": "斯塔缇克电刃",
+    "type": "aoen",
+    "effect": "每第3次攻击对6名敌人造成15+携带者35%法术加成的额外魔法伤害。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 31006,
+    "key": "DA_Artifact_TitanicHydra",
+    "name": "巨型九头蛇",
+    "type": "aoen",
+    "effect": "攻击对目标和邻格敌人造成相当于携带者最大生命值2%外加4%物理加成的额外物理伤害。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 31007,
+    "key": "DA_Artifact_TheIndomitable",
+    "name": "顽强不屈",
+    "type": "aoen",
+    "effect": "携带者的移动速度大幅降低。<br>获得15%最大生命值、不可阻挡效果，并将当前目标拉到近战距离。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 20002,
+    "key": "DA_Artifact_DeathsDefiance",
+    "name": "死亡蔑视",
+    "type": "aoen",
+    "effect": "携带者受到伤害的50%会转而在4秒内作为非致命伤害逐渐承受。<br><tftitemrules>唯一 - 每个弈子仅可装备1件</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 20004,
+    "key": "DA_Artifact_InfinityForce",
+    "name": "三相之力",
+    "type": "aoen",
+    "effect": "<tftitemrules>成吨的一切！</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 20009,
+    "key": "DA_Artifact_GoldCollector",
+    "name": "金币收集者",
+    "type": "aoen",
+    "effect": "攻击和技能会处决生命值低于最大生命值12%的目标。处决有25%几率掉落1金币。<br><tftitemrules>唯一 - 每个弈子仅可装备1件</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 20010,
+    "key": "DA_Artifact_ZhonyasParadox",
+    "name": "中娅悖论",
+    "type": "aoen",
+    "effect": "每场战斗仅触发1次：在40%生命值时，携带者获得持续3秒的免疫伤害、不可阻挡和不可被选取效果。<br><tftitemrules>唯一 - 每个弈子仅可装备1件</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 20011,
+    "key": "DA_Artifact_Hullcrusher",
+    "name": "碎舰者",
+    "type": "aoen",
+    "effect": "战斗开始时：如果邻格内没有友军，获得500生命值、15%物理加成和15%法术加成。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 20017,
+    "key": "DA_Artifact_MogulsMail",
+    "name": "大亨之铠",
+    "type": "aoen",
+    "effect": "在承受伤害时提供1护甲、1魔抗和3生命值，这个效果至多叠加至35次。<br>在满层时，提供【GOLD】1金币并且每11秒继续提供【GOLD】1金币。<br><tftitemrules>唯一 - 每位弈子仅可装备1件</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 20101,
+    "key": "DA_Artifact_GamblersBlade",
+    "name": "投机者之刃",
+    "type": "aoen",
+    "effect": "获得1%x你金币存款的额外攻击速度（在30金币时达到最大值）。<br>每次攻击有6%几率掉落1金币。<br><tftitemrules>唯一 - 每位英雄仅可装备1件</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 30002,
+    "key": "DA_Item_Artifact_TalismanOfAscension",
+    "name": "飞升护符",
+    "type": "aoen",
+    "effect": "在22秒后，获得100%最大生命值、12法力回复和120%伤害增幅，持续到战斗环节结束。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 30004,
+    "key": "DA_Artifact_Fishbones",
+    "name": "鱼骨头",
+    "type": "aoen",
+    "effect": "携带者的攻击会瞄准随机的敌人。获得+2攻击距离。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 30007,
+    "key": "DA_Artifact_Mittens",
+    "name": "连指手套",
+    "type": "aoen",
+    "effect": "将携带者缩小，为其提供移动速度提升并免疫缓速、灼烧、以及重伤。<br><tftitemrules>缓速：降低攻击速度。</tftitemrules><tftitemrules>灼烧：每秒造成目标一部分最大生命值的真实伤害。</tftitemrules><tftitemrules>重伤：降低受到的治疗效果。</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 30009,
+    "key": "DA_Artifact_RapidFireCannon",
+    "name": "疾射火炮",
+    "type": "aoen",
+    "effect": "获得+1攻击距离，并且这个距离会在携带者每击败一个敌人时提升1。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 30012,
+    "key": "DA_Artifact_SilvermereDawn",
+    "name": "密银黎明",
+    "type": "aoen",
+    "effect": "为携带者提供免疫晕眩，并且携带者的攻击可以使目标晕眩0.8秒。<br>携带者的攻击速度被锁定在0.5。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 30013,
+    "key": "TFT_Item_Artifact_ProwlersClaw",
+    "name": "暗行者之爪",
+    "type": "aoen",
+    "effect": "在击杀一个目标后，摆脱负面效果并冲刺到4格内相距最远的那个目标处。下两次暴击攻击造成50%额外暴击伤害。<br><tftitemrules>该装备云顶已移除，金铲铲正常。</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 30016,
+    "key": "DA_Artifact_BlightingJewel",
+    "name": "枯萎珠宝",
+    "type": "aoen",
+    "effect": "造成魔法伤害时会将目标的魔法抗性削减3。如果目标的魔法抗性是0，则转而为携带者提供2法力值。<br><tftitemrules>持续伤害每</tftitemrules>0.5<tftitemrules>秒仅能在每个敌人身上触发1次该效果。</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 30017,
+    "key": "DA_Artifact_WitsEnd",
+    "name": "智慧末刃",
+    "type": "aoen",
+    "effect": "攻击造成25/45/65/85/100额外魔法伤害。治疗携带者，数额为造成所有魔法伤害的25%。<br><tftitemrules>此伤害基于阶段提升。</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 30019,
+    "key": "DA_Artifact_LichBane",
+    "name": "巫妖之祸",
+    "type": "aoen",
+    "effect": "携带者在每次技能施放后的第一次攻击造成200/300/400/500/600额外魔法伤害。<br><tftitemrules>这个伤害基于阶段数提升。</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 30020,
+    "key": "DA_Artifact_LightshieldCrest",
+    "name": "光盾徽章",
+    "type": "aoen",
+    "effect": "每3秒，为生命值百分比最低的友军提供持续5秒的护盾，护盾值相当于携带者70%的护甲与魔法抗性总和。<br>阵亡时，为所有友军提供该护盾。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 30021,
+    "key": "DA_Artifact_SeekersArmguard",
+    "name": "探索者的护臂",
+    "type": "aoen",
+    "effect": "参与击杀后会使携带者的护甲、魔抗和法术加成提升20。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 30011,
+    "key": "DA_Artifact_LudensTempest",
+    "name": "卢登的激荡",
+    "type": "aoen",
+    "effect": "在击杀目标时，会对与目标相距最近的两个敌人造成魔法伤害，伤害值为过量伤害的100%外加130。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 20003,
+    "key": "DA_Artifact_Manazane",
+    "name": "魔蕴",
+    "type": "aoen",
+    "effect": "在战斗中首次施放技能后，在5秒内持续回复共110法力值。<br><tftitemrules>唯一 - 每个弈子仅可装备1件</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 30018,
+    "key": "DA_Artifact_ForbiddenIdol",
+    "name": "禁忌雕像",
+    "type": "aoen",
+    "effect": "护盾效果会将其40%的护盾值转化为最大生命值作为替代。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 30006,
+    "key": "DA_Artifact_HorizonFocus",
+    "name": "视界专注",
+    "type": "aoen",
+    "effect": "将一名敌人眩晕时会引发闪电对其进行打击，造成相当于其30%最大生命值的魔法伤害。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1519,
+    "key": "DA_DeathbladeRadiant",
+    "name": "光明版死亡之刃",
+    "type": "guangming",
+    "effect": "从所有来源中获得30%额外物理加成。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1521,
+    "key": "DA_GiantSlayer_Radiant",
+    "name": "光明版巨人杀手",
+    "type": "guangming",
+    "effect": "对抗坦克时获得30%额外伤害增幅。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1523,
+    "key": "DA_HextechGunbladeRadiant",
+    "name": "光明版海克斯科技枪刃",
+    "type": "guangming",
+    "effect": "为生命值百分比最低的友军提供相当于造成伤害40%的治疗。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1525,
+    "key": "DA_SpearOfShojinRadiant",
+    "name": "光明版朔极之矛",
+    "type": "guangming",
+    "effect": "每次攻击提供10 <TFTRadiantItemBonus>额外法力值</TFTRadiantItemBonus>。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1527,
+    "key": "DA_EdgeOfNightRadiant",
+    "name": "光明版夜之锋刃",
+    "type": "guangming",
+    "effect": "在40%生命值时，短暂变为不可被选取状态、摆脱负面效果并<TFTRadiantItemBonus>治疗所有已损失生命值</TFTRadiantItemBonus>。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1529,
+    "key": "DA_BloodthirsterRadiant",
+    "name": "光明版饮血剑",
+    "type": "guangming",
+    "effect": "每场战斗仅触发1次：在50%生命值时，获得相当于50%最大生命值的护盾值。在该效果触发后，获得30%全能吸血，持续至战斗结束。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1618,
+    "key": "DA_SteraksGageRadiant",
+    "name": "光明版斯特拉克的挑战护手",
+    "type": "guangming",
+    "effect": "在60%生命值时，获得相当于携带者80%最大生命值的护盾值，在6秒内快速衰减。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1535,
+    "key": "DA_InfinityEdgeRadiant",
+    "name": "光明版无尽之刃",
+    "type": "guangming",
+    "effect": "获得<TFTKeyword>技能暴击</TFTKeyword>。<br><tftitemrules>【技能暴击】：技能伤害可以造成暴击。额外的【技能暴击】提供10%暴击伤害。</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1624,
+    "key": "DA_RedBuffRadiant",
+    "name": "光明版红霸符",
+    "type": "guangming",
+    "effect": "攻击和技能的伤害对敌人们造成持续5秒的2<TFTRadiantItemBonus>%</TFTRadiantItemBonus><TFTKeyword>灼烧</TFTKeyword>效果和33%<TFTKeyword>重伤</TFTKeyword>效果。<br><tftitemrules>灼烧：每秒造成目标一部分最大生命值的真实伤害</tftitemrules><tftitemrules>重伤：降低受到的治疗效果</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1539,
+    "key": "DA_GuinsoosRagebladeRadiant",
+    "name": "光明版鬼索的狂暴之刃",
+    "type": "guangming",
+    "effect": "每秒获得16<TFTRadiantItemBonus>%</TFTRadiantItemBonus>可叠加的攻击速度。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 31009,
+    "key": "DA_VoidStaffRadiant",
+    "name": "光明版虚空之杖",
+    "type": "guangming",
+    "effect": "攻击和技能伤害都会对目标施加持续<TFTRadiantItemBonus>至战斗环节结束</TFTRadiantItemBonus>的30%<TFTKeyword>魔抗击碎</TFTKeyword>。这个效果不会叠加。<br><tftitemrules>魔抗击碎：降低魔法抗性</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1543,
+    "key": "DA_TitansResolve_Radiant",
+    "name": "光明版泰坦的坚决",
+    "type": "guangming",
+    "effect": "在攻击或受到伤害时获得4%物理加成和法术加成，至多可叠加25次。<br>在叠满层数后，获得30%最大生命值，并获得不可阻挡效果。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 31011,
+    "key": "DA_KrakensFury_Radiant",
+    "name": "光明版海妖之怒",
+    "type": "guangming",
+    "effect": "每次普攻提供7<TFTRadiantItemBonus>%</TFTRadiantItemBonus>可叠加物理加成，最多叠加15次。攻击15次后，获得30%攻击速度。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1619,
+    "key": "DA_NashorsToothRadiant",
+    "name": "光明版纳什之牙",
+    "type": "guangming",
+    "effect": "每次普攻提供4额外法力值，如果暴击则提升至6额外法力值。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1551,
+    "key": "DA_LastWhisperRadiant",
+    "name": "光明版最后的轻语",
+    "type": "guangming",
+    "effect": "攻击和技能伤害都会对目标施加持续<TFTRadiantItemBonus>至战斗环节结束</TFTRadiantItemBonus>的30%<TFTKeyword>护甲击碎</TFTKeyword>。这个效果不会叠加。<br><tftitemrules>护甲击碎：降低护甲值</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1553,
+    "key": "DA_RabadonsDeathcap_Radiant",
+    "name": "光明版灭世者的死亡之帽",
+    "type": "guangming",
+    "effect": "从所有来源中获得30%额外法术加成。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1555,
+    "key": "DA_ArchangelsStaffRadiant",
+    "name": "光明版大天使之杖",
+    "type": "guangming",
+    "effect": "在战斗期间，每5秒获得40<TFTRadiantItemBonus>%</TFTRadiantItemBonus>法术加成。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1620,
+    "key": "DA_CrownguardRadiant",
+    "name": "棱彩版冕卫",
+    "type": "guangming",
+    "effect": "战斗开始时：获得持续8秒的相当于30<TFTRadiantItemBonus>%</TFTRadiantItemBonus>最大生命值的护盾值。<br>携带者获得的所有治疗量和护盾值提升50%。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1559,
+    "key": "DA_IonicSparkRadiant",
+    "name": "光明版离子火花",
+    "type": "guangming",
+    "effect": "对2格内的敌人们施加30%<TFTKeyword>魔抗击碎</TFTKeyword>。在敌人施放一次技能时，对该敌人造成相当于其300%法力值消耗的魔法伤害。<br><tftitemrules>魔抗击碎：降低魔法抗性</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1561,
+    "key": "DA_MorellonomiconRadiant",
+    "name": "光明版莫雷洛秘典",
+    "type": "guangming",
+    "effect": "攻击和技能的伤害对敌人们造成持续10秒的2<TFTRadiantItemBonus>%</TFTRadiantItemBonus>灼烧效果和33%重伤效果。<br><tftitemrules>灼烧：每秒造成目标一部分最大生命值的真实伤害</tftitemrules><tftitemrules>重伤：降低受到的治疗效果</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1565,
+    "key": "DA_JeweledGauntletRadiant",
+    "name": "光明版珠光护手",
+    "type": "guangming",
+    "effect": "获得<TFTKeyword>技能暴击</TFTKeyword>。<br><tftitemrules>【技能暴击】：技能伤害可以造成暴击。额外的【技能暴击】提供10%暴击伤害。</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1567,
+    "key": "DA_BlueBuffRadiant",
+    "name": "光明版蓝霸符",
+    "type": "guangming",
+    "effect": "战斗开始时：获得20法力值。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1616,
+    "key": "DA_ProtectorsVowRadiant",
+    "name": "光明版圣盾使的誓约",
+    "type": "guangming",
+    "effect": "战斗开始时：获得40法力值。<br>生命值达到40%时，获得30<TFTRadiantItemBonus>法力值</TFTRadiantItemBonus>和相当于<TFTRadiantItemBonus>最大生命值</TFTRadiantItemBonus>50%的护盾值。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1621,
+    "key": "DA_AdaptiveHelm_Radiant",
+    "name": "光明版适应性头盔",
+    "type": "guangming",
+    "effect": "从所有来源中获得额外的30%法力值。携带者获得基于其角色定位的一个额外加成：<br>坦克和战士：获得80护甲和魔法抗性。<br>其它角色定位：获得35%物理加成和法术加成。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 31013,
+    "key": "DA_SpiritVisage_Radiant",
+    "name": "光明版振奋盔甲",
+    "type": "guangming",
+    "effect": "每秒回复4<TFTRadiantItemBonus>%</TFTRadiantItemBonus>已损失生命值。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1577,
+    "key": "DA_HandOfJusticeRadiant",
+    "name": "光明版正义之手",
+    "type": "guangming",
+    "effect": "获得2个效果：• 35%物理加成和35%法术加成。• 25%全能吸血。<br>生命值高于50%时，物理加成和法术加成翻倍。生命值低于50%时，全能吸血翻倍。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1579,
+    "key": "DA_BrambleVestRadiant",
+    "name": "光明版棘刺背心",
+    "type": "guangming",
+    "effect": "获得12%最大生命值。<br>使来自攻击的伤害降低10%。在被任一攻击命中时，对邻格所有敌人造成200魔法伤害。<br><tftitemrules>冷却时间：</tftitemrules>2<tftitemrules>秒</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1581,
+    "key": "DA_GargoyleStoneplate_Radiant",
+    "name": "光明版石像鬼石板甲",
+    "type": "guangming",
+    "effect": "每有一个敌人以携带者为目标，携带者就会获得20护甲和20魔抗。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1583,
+    "key": "DA_SunfireCape_Radiant",
+    "name": "光明版日炎斗篷",
+    "type": "guangming",
+    "effect": "获得16%最大生命值。<br>每过2秒，对2格内的一名敌人施加持续10秒的2<TFTRadiantItemBonus>%</TFTRadiantItemBonus><TFTKeyword>灼烧</TFTKeyword>效果和33%<TFTKeyword>重伤</TFTKeyword>效果。<br><tftitemrules>灼烧：每秒造成目标一部分最大生命值的真实伤害</tftitemrules><tftitemrules>重伤：降低受到的治疗效果。</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1625,
+    "key": "DA_SteadfastHeartRadiant",
+    "name": "光明版坚定之心",
+    "type": "guangming",
+    "effect": "获得10%伤害减免。在高于50%生命值时，转而获得30%伤害减免。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 30044,
+    "key": "DA_DragonsClawRadiant",
+    "name": "光明版巨龙之爪",
+    "type": "guangming",
+    "effect": "获得28%最大生命值。<br>每2秒，回复5%最大生命值。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1623,
+    "key": "DA_EvenshroudRadiant",
+    "name": "光明版薄暮法袍",
+    "type": "guangming",
+    "effect": "3格内的敌人们会被施加30%<TFTKeyword>护甲击碎</TFTKeyword>。在战斗的最初20<TFTRadiantItemBonus>秒</TFTRadiantItemBonus>获得50<TFTRadiantItemBonus>护甲和魔抗</TFTRadiantItemBonus>。<br><tftitemrules>护甲击碎：降低护甲值</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1595,
+    "key": "DA_QuicksilverRadiant",
+    "name": "光明版水银",
+    "type": "guangming",
+    "effect": "在战斗的最初45秒内获得不可阻挡效果。<br>每秒获得6%可叠加的攻击速度。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1597,
+    "key": "DA_WarmogsArmorRadiant",
+    "name": "光明版狂徒铠甲",
+    "type": "guangming",
+    "effect": "获得36%最大生命值。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1617,
+    "key": "DA_StrikersFlailRadiant",
+    "name": "光明版强袭者的链枷",
+    "type": "guangming",
+    "effect": "暴击提供持续5秒的10%伤害增幅，可叠加至多4次。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 1607,
+    "key": "DA_ThiefsGlovesRadiant",
+    "name": "光明版窃贼手套",
+    "type": "guangming",
+    "effect": "每回合：装备2件随机<TFTRadiantItemBonus>光明版</TFTRadiantItemBonus>装备<br><tftitemrules>[需要用掉3个装备格。]</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 32311,
+    "key": "DA_LuckyItemChest",
+    "name": "幸运装备宝箱",
+    "type": "remove",
+    "effect": "用在一个弈子身上即可开启一个武器库，包含为其特别定制的装备。<br><tftitemrules>这些装备都是基于该弈子的推荐装备。</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 32312,
+    "key": "TFT_Consumable_RecommendedArmoryRadiant",
+    "name": "光明版幸运装备宝箱",
+    "type": "remove",
+    "effect": "用在一个弈子身上即可开启一个武器库，包含为其特别定制的装备。<br><tftitemrules>这些装备都是基于该弈子的推荐装备。</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 32314,
+    "key": "DA_SalvagerUpgrade18",
+    "name": "打捞术",
+    "type": "remove",
+    "effect": "你备战席的任何弈子都会被移除装备，且这些装备会被拆解。<Set18CharmUpgrade>获得</Set18CharmUpgrade>2<Set18CharmUpgrade>金币。</Set18CharmUpgrade>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 33056,
+    "key": "DA_KDA19_Emblem",
+    "name": "K/DA纹章",
+    "type": "zhuanzhi",
+    "effect": "携带者获得【K/DA】羁绊。",
+    "emblemTraitKey": "DA_KDA19"
+  },
+  {
+    "equipId": 33057,
+    "key": "DA_Heartsteel19_Emblem",
+    "name": "心之钢纹章",
+    "type": "zhuanzhi",
+    "effect": "携带者获得【心之钢】羁绊。<br>【本命】效果：获得每种【心之钢】加成的125%。",
+    "emblemTraitKey": "DA_Heartsteel19"
+  },
+  {
+    "equipId": 33058,
+    "key": "DA_Arcanist19_Emblem",
+    "name": "法师纹章",
+    "type": "zhuanzhiJgg",
+    "effect": "携带者获得【法师】羁绊。<br>在击杀时获得10法力值。",
+    "emblemTraitKey": "DA_Arcanist19"
+  },
+  {
+    "equipId": 33059,
+    "key": "DA_Bodyguard19_Emblem",
+    "name": "护卫纹章",
+    "type": "zhuanzhiJgg",
+    "effect": "携带者获得【护卫】羁绊。<br>获得相当于20%总护甲的物理加成和相当于20%总魔法抗性的法术加成。",
+    "emblemTraitKey": "DA_Bodyguard19"
+  },
+  {
+    "equipId": 33060,
+    "key": "DA_IllBeats19_Emblem",
+    "name": "大触打击乐纹章",
+    "type": "zhuanzhi",
+    "effect": "携带者获得【大触打击乐】羁绊。",
+    "emblemTraitKey": "DA_Illbeats19"
+  },
+  {
+    "equipId": 33061,
+    "key": "DA_IonicSpark19_Emblem",
+    "name": "离子火花纹章",
+    "type": "zhuanzhi",
+    "effect": "携带者获得【离子火花】羁绊。",
+    "emblemTraitKey": "DA_IonicSpark19"
+  },
+  {
+    "equipId": 33062,
+    "key": "DA_DemonVision19_Emblem",
+    "name": "摇滚恶魔纹章",
+    "type": "zhuanzhi",
+    "effect": "携带者获得【摇滚恶魔】羁绊。",
+    "emblemTraitKey": "DA_DemonVision19"
+  },
+  {
+    "equipId": 33063,
+    "key": "DA_Oceansong19_Emblem",
+    "name": "海之歌纹章",
+    "type": "zhuanzhi",
+    "effect": "携带者获得【海之歌】羁绊。",
+    "emblemTraitKey": "DA_OceanSong19"
+  },
+  {
+    "equipId": 33064,
+    "key": "DA_Pentakill19_Emblem",
+    "name": "五杀乐队纹章",
+    "type": "zhuanzhi",
+    "effect": "携带者获得【五杀乐队】羁绊。",
+    "emblemTraitKey": "DA_Pentakill19"
+  },
+  {
+    "equipId": 33065,
+    "key": "DA_Jazz19_Emblem",
+    "name": "爵士乐纹章",
+    "type": "zhuanzhi2",
+    "effect": "携带者获得【爵士乐】羁绊。<br><tftitemrules>难以捉摸 - 无法被打造。</tftitemrules>",
+    "emblemTraitKey": "DA_Jazz19"
+  },
+  {
+    "equipId": 33066,
+    "key": "DA_TrueDamage19_Emblem",
+    "name": "真实伤害纹章",
+    "type": "zhuanzhi2",
+    "effect": "携带者获得【真实伤害】羁绊。<br><tftitemrules>难以捉摸 - 无法被打造。</tftitemrules>",
+    "emblemTraitKey": "DA_TrueDamage19"
+  },
+  {
+    "equipId": 33067,
+    "key": "DA_Swiftstriker19_Emblem",
+    "name": "迅击鼓手纹章",
+    "type": "zhuanzhiJgg",
+    "effect": "携带者获得【迅击鼓手】羁绊。<br>攻击造成12/22/33/42/50额外真实伤害。<br><tftitemrules>伤害基于阶段数提升。</tftitemrules>",
+    "emblemTraitKey": "DA_Swiftstriker19"
+  },
+  {
+    "equipId": 33068,
+    "key": "DA_Renegade19_Emblem",
+    "name": "非主流纹章",
+    "type": "zhuanzhiJgg",
+    "effect": "携带者获得【非主流】羁绊。<br>暴击有50%几率造成40%额外暴击伤害。",
+    "emblemTraitKey": "DA_Renegade19"
+  },
+  {
+    "equipId": 33069,
+    "key": "DA_Virtuosos19_Emblem",
+    "name": "古典乐纹章",
+    "type": "zhuanzhi",
+    "effect": "携带者获得【古典乐】羁绊。被其技能命中的敌人会陷入<TFTKeyword>沉醉</TFTKeyword>3秒。<br><tftitemrules>陷入【沉醉】的敌人会为【古典乐】弈子提供加成。</tftitemrules>",
+    "emblemTraitKey": "DA_Virtuosos19"
+  },
+  {
+    "equipId": 33070,
+    "key": "DA_Choreographer19_Emblem",
+    "name": "编舞师纹章",
+    "type": "zhuanzhi2",
+    "effect": "携带者获得【编舞师】羁绊，并根据其位于前2排还是后2排获得额外加成。<br>前排：提升25%治疗量和护盾值。<br>后排：20%攻击速度和额外移动速度。<br><tftitemrules>难以捉摸 - 无法被打造。</tftitemrules>",
+    "emblemTraitKey": "DA_Choreographer19"
+  },
+  {
+    "equipId": 33071,
+    "key": "DA_Juggernaut19_Emblem",
+    "name": "主宰纹章",
+    "type": "zhuanzhi2",
+    "effect": "携带者获得【主宰】羁绊，以及不可阻挡效果。<br>携带者每拥有1000最大生命值，就会获得5%伤害增幅。<br><tftitemrules>难以捉摸 - 无法被打造。</tftitemrules>",
+    "emblemTraitKey": "DA_Juggernaut19"
+  },
+  {
+    "equipId": 33072,
+    "key": "DA_Manager19_Emblem",
+    "name": "经纪人纹章",
+    "type": "zhuanzhi2",
+    "effect": "携带者获得【经纪人】羁绊。<br>在施放技能时，将携带者消耗法力值的20%提供给位于【聚光灯格】内的友军。<br><tftitemrules>难以捉摸 - 无法被打造。</tftitemrules>",
+    "emblemTraitKey": "DA_Manager19"
+  },
+  {
+    "equipId": 33073,
+    "key": "DA_Mosher19_Emblem",
+    "name": "舞者纹章",
+    "type": "zhuanzhiJgg",
+    "effect": "携带者获得【舞者】羁绊。<br>基于敌人的已损失生命值，对其造成至多40%额外伤害。",
+    "emblemTraitKey": "DA_Mosher19"
+  },
+  {
+    "equipId": 33074,
+    "key": "DA_Hitmaker19_Emblem",
+    "name": "音乐制作人纹章",
+    "type": "zhuanzhiJgg",
+    "effect": "携带者获得【音乐制作人】羁绊。<br>变为1个额外的【金曲制作人】。",
+    "emblemTraitKey": "DA_Hitmaker19"
+  },
+  {
+    "equipId": 33075,
+    "key": "DA_Frontman19_Emblem",
+    "name": "主唱纹章",
+    "type": "zhuanzhiJgg",
+    "effect": "携带者获得【主唱】羁绊。<br>每过5秒，携带者的下次攻击会造成相当于其12%最大生命值的魔法伤害。",
+    "emblemTraitKey": "DA_Frontman19"
+  },
+  {
+    "equipId": 33076,
+    "key": "DA_GlitterBomb19_Emblem",
+    "name": "高能流行纹章",
+    "type": "zhuanzhi2",
+    "effect": "携带者获得【高能流行】羁绊。<br><tftitemrules>难以捉摸 - 无法被打造。</tftitemrules>",
+    "emblemTraitKey": "DA_GlitterBomb19"
+  },
+  {
+    "equipId": 33077,
+    "key": "TFT_Emblem_CHANGEME",
+    "name": "天才纹章",
+    "type": "zhuanzhiJgg",
+    "effect": "携带者获得【天才】羁绊。<br>施放技能时，每消耗15法力值，就会获得1%最大生命值。",
+    "emblemTraitKey": "DA_Prodigy19"
+  },
+  {
+    "equipId": 32350,
+    "key": "DA_Artifact_CappaJuice",
+    "name": "帽子饮品",
+    "type": "aoen",
+    "effect": "携带者在每次参与击杀后戴上1顶帽子。携带者从每顶帽子中获得1%物理加成和法术加成。阵亡时，失去20%总帽子数。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 33078,
+    "key": "DA_Bard19_UniqueItem",
+    "name": "巴德的旅者号角",
+    "type": "other",
+    "effect": "将【巴德】的技能替换为一个召唤木灵的技能，你可以出售这些木灵来获取经验值。施放该技能需额外消耗130法力值。<br><tftitemrules>只能由【巴德】携带该装备。将【巴德】移至备战席，即可移除该装备！在超时状态施放后，或在野怪对战回合中，会暂时中断</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 33080,
+    "key": "DA_RanduinsOmen",
+    "name": "兰顿之兆",
+    "type": "other",
+    "effect": "提供33护甲和魔法抗性给携带者和1格内的友军。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 33081,
+    "key": "DA_ZZRotPortal",
+    "name": "兹若特传送门",
+    "type": "other",
+    "effect": "召唤1个大型虚灵。它的强度基于阶段数提升。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 33082,
+    "key": "DA_ZekesHerald",
+    "name": "基克的先驱",
+    "type": "other",
+    "effect": "提供33%攻击速度给携带者和同一排2格内的友军。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 33083,
+    "key": "DA_ChaliceOfPower",
+    "name": "能量圣杯",
+    "type": "other",
+    "effect": "提供25%法术加成和1法力回复给携带者和同一排2格内的友军。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 33084,
+    "key": "DA_Heavenscale19_HeavenlyPrayer",
+    "name": "天祈绘卷",
+    "type": "other",
+    "effect": "每回合：配备1件随机推荐装备。<br><tftitemrules>只能由【国风】弈子携带该装备。</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 33079,
+    "key": "DA_Heavenscale19_DangerousItem",
+    "name": "异兽绘卷",
+    "type": "other",
+    "effect": "立刻获得相当于你20%玩家生命值的经验值。<TFTKeyword>吞噬万曲之兽</TFTKeyword>对你虎视眈眈，这份威压将笼罩至游戏结束。如果你连续输掉2场玩家对战，<TFTKeyword>异兽</TFTKeyword>会将你吞噬！<br>当你赢得玩家对战时，获得4经验值，若你已到达10级则获得200经验值。通过获得999经验值到达11级后，你将开悟<TFTKeyword>异兽</TFTKeyword>，并<TFTRadiantItemBonus>羽化登仙</TFTRadiantItemBonus>。<br><tftitemrules>只能由【国风】弈子携带该装备。</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 33086,
+    "key": "TFT19_Heartsteel19_Selector1",
+    "name": "本命选择器#1",
+    "type": "other",
+    "effect": "用在一个【心之钢】成员身上，使其成为你的【本命】，并将其技能升级。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 33087,
+    "key": "TFT19_Heartsteel19_Selector2",
+    "name": "本命选择器#2",
+    "type": "other",
+    "effect": "用在另一个【心之钢】成员身上，将其技能升级。",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 33088,
+    "key": "DA_IonicSpark19_SmallADConsumable",
+    "name": "无畏护符",
+    "type": "other",
+    "effect": "用在一个【离子火花】弈子身上，可为其提供15%物理加成。<br><tftitemrules>消耗品：这个物品会在使用后消失</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 33089,
+    "key": "DA_IonicSpark19_SmallAPConsumable",
+    "name": "热情护符",
+    "type": "other",
+    "effect": "用在一个【离子火花】弈子身上，可为其提供15%法术加成。<br><tftitemrules>消耗品：这个物品会在使用后消失</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 33090,
+    "key": "DA_IonicSpark19_SmallASConsumable",
+    "name": "元气护符",
+    "type": "other",
+    "effect": "用在一个【离子火花】弈子身上，可为其提供12%攻击速度。<br><tftitemrules>消耗品：这个物品会在使用后消失</tftitemrules>",
+    "emblemTraitKey": null
+  },
+  {
+    "equipId": 33091,
+    "key": "DA_IonicSpark19_SmallHPConsumable",
+    "name": "喜悦护符",
+    "type": "other",
+    "effect": "用在一个【离子火花】弈子身上，可为其提供15%最大生命值。<br><tftitemrules>消耗品：这个物品会在使用后消失</tftitemrules>",
+    "emblemTraitKey": null
+  }
+]

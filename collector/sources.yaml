@@ -1,0 +1,223 @@
+{
+  "_note": "C 会话合并 A/B 口径登记 + 引擎源权重 + 可比性闸门。文件内容为 JSON（JSON 是 YAML 1.2 的子集），这样无依赖即可被 build.mjs 解析；扩展名沿用契约要求的 sources.yaml。",
+  "generated_for": "tft-site-v2 初版",
+  "set": 19,
+  "sources": {
+    "datatft": {
+      "source": "datatft",
+      "display_name": "DataTFT",
+      "status": "ok",
+      "site": "https://www.datatft.com",
+      "entry_url": "https://www.datatft.com/comps",
+      "data_endpoint": "POST https://api.datatft.com/team/list {\"version\":\"19.1c\",\"season\":\"19\",\"tier\":\"emerald\",\"time\":5}",
+      "fetch_method": "POST JSON API（完整 body 必填；Origin 白名单，前端不可直连）",
+      "set": 19,
+      "patch": "19.1c",
+      "patch_family": "19.1",
+      "region": "cn",
+      "region_note": "国服唯一源",
+      "tier": "emerald",
+      "cohort": null,
+      "queue": "ranked",
+      "window": "5d",
+      "window_note": "time=5 滚动 5 天，与站点 /comps 页面一致",
+      "sample_size_available": false,
+      "sample_size_note": "源不公开阵容级 sample_size；A 在 pick_rate_basis 中附带 comp_games(extra.base.count) 仅用于小样本闸门，不写入 sample_size",
+      "pick_rate_basis": "share_percent",
+      "pick_rate_note": "A 定案：share_percent=playRate/8×100（playRate 为每局平均人数 0–8），分母 data.count=419136 games；总和 50.1%。与 tactics/opgg 的 percent_of_boards 同为 players-per-board 份额百分比，语义可对齐；但各源收录阵容覆盖不同，pick 绝对值不跨源排名。",
+      "metrics_available": ["avg_place", "top4_rate", "win_rate", "pick_rate"],
+      "comp_count": 38,
+      "snapshot_at": "2026-12-10T17:42:00+08:00",
+      "known_limits": [
+        "sample_size 不公开；小样本闸门用 pick_rate_basis 内的 comp_games 代理",
+        "A 已标 2 条 low_sample、1 条 anomaly（16415 合奏十七 娑娜）",
+        "攻略正文只读，不抄录",
+        "titleApi 仍带旧称，主羁绊以 A 的 dominant_trait 为准"
+      ]
+    },
+    "tactics": {
+      "source": "tactics",
+      "display_name": "Tactics.tools",
+      "status": "ok",
+      "site": "https://tactics.tools",
+      "entry_url": "https://tactics.tools/team-compositions",
+      "data_endpoint": "https://api.tft.tools/team-compositions/1/16243",
+      "fetch_method": "curl-SSR + 同站 JSON API（headless Chrome 仅用于卡片名校验）",
+      "set": 19,
+      "patch": "19.1d",
+      "patch_family": "19.1",
+      "region": "unspecified",
+      "region_note": "界面无地区选择、接口无 region 参数；未明示，不猜 global",
+      "tier": "diamond_plus",
+      "window": "patch",
+      "window_note": "补丁累计：下拉为 [Last 2 Days] + 19.1d/19.1c…，当前选中 19.1d（dateStats 12-08..09）；39 行 window 全为 patch",
+      "cohort": null,
+      "queue": "ranked",
+      "sample_size_available": true,
+      "pick_rate_basis": "board_share_pct",
+      "pick_rate_note": "站点 Play Rate 显示为每局平均人数；适配器换算为份额百分比 pick_rate=count/27441×100（29 张卡片显示值复现）",
+      "metrics_available": ["avg_place", "top4_rate", "win_rate", "pick_rate"],
+      "comp_count": 39,
+      "snapshot_at": "2026-12-10T16:45:45+08:00",
+      "known_limits": [
+        "patch=19.1d 比其他源新，同 patch_family，需打 patch_mismatch",
+        "window=patch（补丁累计），与 5d/72h 不可比",
+        "未取 augments（39/39 组全空）",
+        "低样本阵容多（sample 中位数 49）"
+      ]
+    },
+    "opgg": {
+      "source": "opgg",
+      "display_name": "OP.GG",
+      "status": "ok",
+      "site": "https://op.gg",
+      "entry_url": "https://op.gg/tft/meta-trends/comps",
+      "data_endpoint": "https://op.gg/tft/meta-trends/comps（Next.js RSC 内嵌）",
+      "fetch_method": "curl-SSR 解析 Next.js RSC",
+      "set": 19,
+      "patch": "19.1c",
+      "patch_family": "19.1",
+      "region": "global",
+      "region_note": "页面过滤器 Global；JSON-LD 明示 all regions",
+      "tier": "platinum_plus",
+      "window": "72h",
+      "cohort": null,
+      "queue": "ranked",
+      "sample_size_available": true,
+      "pick_rate_basis": "board_share_pct",
+      "pick_rate_note": "pick%=games/898174×100；卡片 Pick rate 为每局平均人数（0.86）",
+      "metrics_available": ["avg_place", "top4_rate", "win_rate", "pick_rate"],
+      "comp_count": 36,
+      "snapshot_at": "2026-12-10T17:10:54+08:00",
+      "regional": {
+        "file": "collector/normalized/opgg_regions.json",
+        "regions_ok": 15,
+        "regions_failed": 0,
+        "observations": 528,
+        "fetch_pattern": "?region=<r>&tier=PLATINUM%2B&window=72",
+        "caliber": { "tier": "platinum_plus", "window": "72h", "queue": "ranked", "patch": "19.1c", "set": 19 },
+        "note": "每区 total_boards 取页面 Analyzed boards；pick_rate=games/区分母×100，528/528 公式核验零违例；global 快照 17:10 与分区快照 17:24 不同刻，global≠各区求和(928,382)，不互推。",
+        "low_sample_gate": "total_boards<20000 或低样本占比>=0.3 → low_sample_region；total_boards<1000 或占比>=0.5 → 整区排除（me 36/37）"
+      },
+      "known_limits": [
+        "region 仅 global，无分地区数据；分地区 Δ 需 B 补采 opgg_regions.json",
+        "不展示星级，roster.star 全 null",
+        "Prodigy Malzahar 同名两条 deckId 原样保留"
+      ]
+    },
+    "tftlabs": {
+      "source": "tftlabs",
+      "display_name": "TFT Labs",
+      "status": "ok",
+      "site": "https://www.tftlabs.cc",
+      "entry_url": "https://www.tftlabs.cc/en",
+      "data_endpoint": "https://www.tftlabs.cc/en（Next.js RSC comps 数组，含 board_json）",
+      "fetch_method": "curl-SSR 解析 Next.js RSC",
+      "set": 19,
+      "patch": "19.1C",
+      "patch_family": "19.1",
+      "region": "unspecified",
+      "tier": null,
+      "window": null,
+      "cohort": null,
+      "queue": null,
+      "sample_size_available": false,
+      "pick_rate_basis": null,
+      "metrics_available": [],
+      "comp_count": 51,
+      "snapshot_at": "2026-12-10T17:04:00+08:00",
+      "curated_tier_note": "字母梯度 OP/S/A/B/C 不是段位，存 curated_tier，不当 tier；不入共识榜与差异榜",
+      "known_limits": [
+        "纯策展源：无 avg_place/top4/win/pick/sample，只进家族→变体树",
+        "阵容名为韩文；棋子为 Riot championKey，映射由 C 完成",
+        "traits 为适配器按棋盘计数（非源声明），仅作结构辅助",
+        "部分装备为旧英文显示名（Riot 旧内部 key）；已用 raw TFT_Item_* key 走 equips16.5/equips16 → equipId → equips19 双重校核，46/46 confirmed，见 mapping.item_evidence"
+      ]
+    }
+  },
+  "weights": {
+    "_formula": "weight = tier_match × freshness × stability；tier_match 以 diamond_plus 为 1.0（最接近高分段），platinum_plus 0.9，emerald 0.75；freshness 24h=1.0,72h=0.95,5d=0.85,7d=0.8,patch=0.9,null=0.75；stability 按源内 sample 中位数：>=10000→1.0, >=1000→0.9, >=50→0.8, <50→0.7, null→0.75。tftlabs 权重 0（不参与）。",
+    "datatft": { "tier_match": 0.75, "freshness": 0.85, "stability": 0.75, "weight": 0.4781 },
+    "tactics": { "tier_match": 1.0, "freshness": 0.9, "stability": 0.7, "weight": 0.63 },
+    "opgg": { "tier_match": 0.9, "freshness": 0.95, "stability": 1.0, "weight": 0.855 },
+    "tftlabs": { "tier_match": 0, "freshness": 0, "stability": 0, "weight": 0 }
+  },
+  "augments": {
+    "tftlabs": { "status": "curated_collected", "comps": 37, "entries": 273, "names": "韩文原文；name_cn 用本地 h5 hexs19 映射，未命中留空", "class_source": "详情页 1st Gold/2nd Items/3rd Combat ↔ augment_priority(돈/아이템/전투)", "basis": "curated" },
+    "tactics": { "status": "not_available", "reason": "39/39 组 augmentSingles/aug1s/aug2s/aug3s 全空" },
+    "opgg": { "status": "not_available", "reason": "meta-trends 无强化字段；challenger-picks 属 TFT Labs 内容，无法对齐 OP.GG 阵容簇" },
+    "datatft": { "status": "empty", "reason": "本轮 normalized augments 为空" },
+    "no_ranking": "强化只给适配分类与阶段，绝不做胜率排名"
+  },
+  "not_consumed": [
+    {
+      "name": "MetaTFT", "site": "https://metatft.com", "status": "not_consumed",
+      "reason_code": "js_rendered_shell",
+      "reason": "纯 JS App，curl 只拿到页面壳；自述每天 200 万+ 局、ML 识别阵容；ToS/反爬风险最高。",
+      "evidence": "curl 仅返回空壳 HTML，需 JS 渲染", "batch": "B"
+    },
+    {
+      "name": "LoLCHESS.GG", "site": "https://lolchess.gg", "status": "not_consumed",
+      "reason_code": "js_rendered_empty",
+      "reason": "JS 渲染，直接抓 HTML 为空。",
+      "evidence": "curl HTML 无阵容数据", "batch": "B"
+    },
+    {
+      "name": "DAK.GG", "site": "https://dak.gg", "status": "not_consumed",
+      "reason_code": "js_rendered_empty",
+      "reason": "JS 渲染，直接抓 HTML 为空；韩国系站点。",
+      "evidence": "curl HTML 无阵容数据", "batch": "B"
+    },
+    {
+      "name": "Mobalytics", "site": "https://mobalytics.gg", "status": "not_consumed",
+      "reason_code": "http_403",
+      "reason": "403 拦 bot。",
+      "evidence": "HTTP 403", "batch": "B"
+    },
+    {
+      "name": "TFTable", "site": "https://tftable.cc", "status": "not_consumed",
+      "reason_code": "caliber_risk",
+      "reason": "Win Share / Top4 Share 是「占全部吃鸡/前四的份额」不是率，不能当强度排名；region 未明示，不宜直接进共识。属口径问题而非可达性问题。",
+      "evidence": "SSR __NEXT_DATA__ 可解析", "batch": "B"
+    },
+    {
+      "name": "MaomiTFT", "site": "https://maomitft.com", "status": "not_consumed",
+      "reason_code": "region_and_license_unverified",
+      "reason": "需先确认地区与授权；家族去重算法（mainCarry + \"::\" + traitApi）与声明字段优先的做法值得借鉴。",
+      "evidence": "地区/授权未核实", "batch": "B"
+    },
+    {
+      "name": "Riot API", "site": "https://developer.riotgames.com", "status": "optional_not_enabled",
+      "reason_code": "optional_not_enabled",
+      "reason": "赛后 TFT-MATCH-V1 只有结果级、无逐单位伤害/治疗，不覆盖腾讯国服；需 key，本轮未启用。",
+      "evidence": "官方 API 文档与端点能力边界", "batch": "B"
+    }
+  ],
+  "known_limitations": [
+    "数据为滚动窗口快照，跨日重抓数值与阵容集合会变；初版交付固定使用 2026-12-10 17:xx 快照。",
+    "tactics planner code 跨日不稳定：探针 20:10 vs 交付 17:36 同为 19.1d，但 total 27,441→20,152、套数 39→35、14 个同 code 组数值全变。阵容身份不得以 code 为唯一键，应以名称/主C/主羁绊匹配。",
+    "opgg 同步滚动：global boards 898,174→1,028,606、36→41 套；kr 282,392→314,424、37→42。tftlabs 51 套一致但强化条数会变（273→272）。",
+    "阵容码按棋子顺序编码：'02' + 依 roster 顺序去重的 tftCode.padStart(3,'0') 拼接 + padEnd(30,'0') + 'TFTSet19'，总长 40，最多 10 个唯一棋子，不编码装备/星级/站位。实测 28 组同棋子集合不同顺序 → 28 组不同码（0 组相同）；datatft 38 套生成码与源 tftCode 38/38 全等。导入游戏后是否等价（集合相同即等价）未经客户端验证（本机无游戏客户端）。",
+    "tftlabs key 数澄清：棋盘 units 使用 38 个 key（34 个 TFT_Item + 4 个纹章），全文件 TFT_Item_* 42 个；主会话 51 的差额来自推荐池字段(item_priority/core_items/carry_item_options)里的 ornn-* slug，ornn-* 在棋盘 units 出现 0 次，不属 roster 范围。"
+  ],
+  "gates": {
+    "low_sample_min_sample": 50,
+    "low_sample_null_sample_policy": "sample_size=null 且 pick_rate_basis 未定案/无代理阈值 → 标 sample_unverified，不臆造低样本结论；basis 与代理阈值一旦在 sources.yaml 登记则按代理判定 low_sample",
+    "pick_rate_proxy_threshold": { "datatft": 0.25, "tactics": null, "opgg": null },
+    "datatft_gate_note": "low_sample = comp_games(extra.base.count) < 50；basis 内无 comp_games 时回退 pick_rate share < 0.25%",
+    "anomaly": {
+      "datatft": "pick_rate < 0.02 且 (top4_rate >= 90 或 avg_place <= 2)，或 win_rate >= 40 且 pick_rate < 0.1",
+      "tactics": "avg_place <= 1.5 且 top4_rate >= 95，或 win_rate >= 50 且 avg_place <= 2（不使用 pick 阈值，语义未对齐）",
+      "opgg": "avg_place <= 1.5 且 top4_rate >= 95，或 win_rate >= 50 且 avg_place <= 2"
+    },
+    "consensus_sources": ["datatft", "tactics", "opgg"],
+    "excluded_sources": { "tftlabs": "无 metrics，仅进家族→变体树" },
+    "comparable_fields": ["set", "patch_family", "tier", "window", "cohort", "queue"],
+    "region_is_grouping_dimension": true
+  },
+  "provenance": {
+    "datatft_registration": "collector/sources.datatft.yaml（A）",
+    "overseas_registration": "collector/sources.overseas.yaml（B）",
+    "contract": "collector/CONTRACT.md v1 §10"
+  }
+}

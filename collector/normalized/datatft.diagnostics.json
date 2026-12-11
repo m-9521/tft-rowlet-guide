@@ -1,0 +1,724 @@
+[
+ {
+  "source_comp_id": "16346",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 0
+  },
+  "conditions_trait_count": 2,
+  "conditions_hero_count": 2,
+  "has_strategy": true,
+  "raw_play_rate": 0.01,
+  "pick_rate_converted": 0.125,
+  "comp_games_extra_base": 674
+ },
+ {
+  "source_comp_id": "16347",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 1
+  },
+  "conditions_trait_count": 2,
+  "conditions_hero_count": 3,
+  "has_strategy": true,
+  "raw_play_rate": 0,
+  "pick_rate_converted": 0,
+  "comp_games_extra_base": 105
+ },
+ {
+  "source_comp_id": "16348",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 7
+  },
+  "conditions_trait_count": 1,
+  "conditions_hero_count": 3,
+  "has_strategy": true,
+  "raw_play_rate": 0.05,
+  "pick_rate_converted": 0.625,
+  "comp_games_extra_base": 2548
+ },
+ {
+  "source_comp_id": "16349",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 0
+  },
+  "conditions_trait_count": 2,
+  "conditions_hero_count": 1,
+  "has_strategy": true,
+  "raw_play_rate": 0,
+  "pick_rate_converted": 0,
+  "comp_games_extra_base": 54
+ },
+ {
+  "source_comp_id": "16350",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 2
+  },
+  "conditions_trait_count": 1,
+  "conditions_hero_count": 3,
+  "has_strategy": true,
+  "raw_play_rate": 0.03,
+  "pick_rate_converted": 0.375,
+  "comp_games_extra_base": 1333
+ },
+ {
+  "source_comp_id": "16351",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 0
+  },
+  "conditions_trait_count": 1,
+  "conditions_hero_count": 3,
+  "has_strategy": true,
+  "raw_play_rate": 0.19,
+  "pick_rate_converted": 2.375,
+  "comp_games_extra_base": 9857
+ },
+ {
+  "source_comp_id": "16352",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 1,
+   "emblem_added_traits": 1,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 7
+  },
+  "conditions_trait_count": 1,
+  "conditions_hero_count": 3,
+  "has_strategy": true,
+  "raw_play_rate": 0.13,
+  "pick_rate_converted": 1.625,
+  "comp_games_extra_base": 6808
+ },
+ {
+  "source_comp_id": "16353",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 0
+  },
+  "conditions_trait_count": 2,
+  "conditions_hero_count": 3,
+  "has_strategy": true,
+  "raw_play_rate": 0,
+  "pick_rate_converted": 0,
+  "comp_games_extra_base": 106
+ },
+ {
+  "source_comp_id": "16355",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 0
+  },
+  "conditions_trait_count": 3,
+  "conditions_hero_count": 2,
+  "has_strategy": true,
+  "raw_play_rate": 0.05,
+  "pick_rate_converted": 0.625,
+  "comp_games_extra_base": 2654
+ },
+ {
+  "source_comp_id": "16356",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 1
+  },
+  "conditions_trait_count": 1,
+  "conditions_hero_count": 2,
+  "has_strategy": true,
+  "raw_play_rate": 0.01,
+  "pick_rate_converted": 0.125,
+  "comp_games_extra_base": 596
+ },
+ {
+  "source_comp_id": "16360",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 0
+  },
+  "conditions_trait_count": 1,
+  "conditions_hero_count": 3,
+  "has_strategy": true,
+  "raw_play_rate": 0,
+  "pick_rate_converted": 0,
+  "comp_games_extra_base": 41
+ },
+ {
+  "source_comp_id": "16362",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 1,
+   "emblem_added_traits": 1,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 2
+  },
+  "conditions_trait_count": 1,
+  "conditions_hero_count": 4,
+  "has_strategy": true,
+  "raw_play_rate": 0.09,
+  "pick_rate_converted": 1.125,
+  "comp_games_extra_base": 4533
+ },
+ {
+  "source_comp_id": "16363",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 7
+  },
+  "conditions_trait_count": 1,
+  "conditions_hero_count": 3,
+  "has_strategy": true,
+  "raw_play_rate": 0.01,
+  "pick_rate_converted": 0.125,
+  "comp_games_extra_base": 407
+ },
+ {
+  "source_comp_id": "16365",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 2
+  },
+  "conditions_trait_count": 2,
+  "conditions_hero_count": 4,
+  "has_strategy": true,
+  "raw_play_rate": 0.01,
+  "pick_rate_converted": 0.125,
+  "comp_games_extra_base": 789
+ },
+ {
+  "source_comp_id": "16366",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 1,
+   "emblem_added_traits": 1,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 0
+  },
+  "conditions_trait_count": 1,
+  "conditions_hero_count": 3,
+  "has_strategy": true,
+  "raw_play_rate": 0.1,
+  "pick_rate_converted": 1.25,
+  "comp_games_extra_base": 5331
+ },
+ {
+  "source_comp_id": "16367",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 1
+  },
+  "conditions_trait_count": 2,
+  "conditions_hero_count": 2,
+  "has_strategy": true,
+  "raw_play_rate": 0.13,
+  "pick_rate_converted": 1.625,
+  "comp_games_extra_base": 7158
+ },
+ {
+  "source_comp_id": "16370",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 1,
+   "emblem_added_traits": 1,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 1
+  },
+  "conditions_trait_count": 2,
+  "conditions_hero_count": 3,
+  "has_strategy": true,
+  "raw_play_rate": 0.07,
+  "pick_rate_converted": 0.875,
+  "comp_games_extra_base": 3679
+ },
+ {
+  "source_comp_id": "16371",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 0
+  },
+  "conditions_trait_count": 1,
+  "conditions_hero_count": 4,
+  "has_strategy": true,
+  "raw_play_rate": 0.47,
+  "pick_rate_converted": 5.875,
+  "comp_games_extra_base": 25116
+ },
+ {
+  "source_comp_id": "16372",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 0
+  },
+  "conditions_trait_count": 3,
+  "conditions_hero_count": 2,
+  "has_strategy": true,
+  "raw_play_rate": 0.64,
+  "pick_rate_converted": 8,
+  "comp_games_extra_base": 34076
+ },
+ {
+  "source_comp_id": "16373",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 1,
+   "emblem_added_traits": 1,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 1
+  },
+  "conditions_trait_count": 3,
+  "conditions_hero_count": 2,
+  "has_strategy": true,
+  "raw_play_rate": 0.01,
+  "pick_rate_converted": 0.125,
+  "comp_games_extra_base": 616
+ },
+ {
+  "source_comp_id": "16377",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 1
+  },
+  "conditions_trait_count": 1,
+  "conditions_hero_count": 2,
+  "has_strategy": true,
+  "raw_play_rate": 0.17,
+  "pick_rate_converted": 2.125,
+  "comp_games_extra_base": 9045
+ },
+ {
+  "source_comp_id": "16396",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 2,
+   "emblem_added_traits": 2,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 1
+  },
+  "conditions_trait_count": 2,
+  "conditions_hero_count": 3,
+  "has_strategy": true,
+  "raw_play_rate": 0.13,
+  "pick_rate_converted": 1.625,
+  "comp_games_extra_base": 6803
+ },
+ {
+  "source_comp_id": "16397",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 1,
+   "emblem_added_traits": 1,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 0
+  },
+  "conditions_trait_count": 2,
+  "conditions_hero_count": 3,
+  "has_strategy": true,
+  "raw_play_rate": 0.1,
+  "pick_rate_converted": 1.25,
+  "comp_games_extra_base": 5432
+ },
+ {
+  "source_comp_id": "16398",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 2
+  },
+  "conditions_trait_count": 1,
+  "conditions_hero_count": 3,
+  "has_strategy": true,
+  "raw_play_rate": 0.04,
+  "pick_rate_converted": 0.5,
+  "comp_games_extra_base": 1852
+ },
+ {
+  "source_comp_id": "16399",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 1
+  },
+  "conditions_trait_count": 2,
+  "conditions_hero_count": 2,
+  "has_strategy": true,
+  "raw_play_rate": 0.02,
+  "pick_rate_converted": 0.25,
+  "comp_games_extra_base": 904
+ },
+ {
+  "source_comp_id": "16402",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 0
+  },
+  "conditions_trait_count": 4,
+  "conditions_hero_count": 2,
+  "has_strategy": true,
+  "raw_play_rate": 0.02,
+  "pick_rate_converted": 0.25,
+  "comp_games_extra_base": 852
+ },
+ {
+  "source_comp_id": "16407",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 0
+  },
+  "conditions_trait_count": 3,
+  "conditions_hero_count": 3,
+  "has_strategy": true,
+  "raw_play_rate": 0.01,
+  "pick_rate_converted": 0.125,
+  "comp_games_extra_base": 684
+ },
+ {
+  "source_comp_id": "16408",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 2
+  },
+  "conditions_trait_count": 1,
+  "conditions_hero_count": 3,
+  "has_strategy": true,
+  "raw_play_rate": 0.04,
+  "pick_rate_converted": 0.5,
+  "comp_games_extra_base": 1943
+ },
+ {
+  "source_comp_id": "16409",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 0
+  },
+  "conditions_trait_count": 2,
+  "conditions_hero_count": 3,
+  "has_strategy": true,
+  "raw_play_rate": 0.28,
+  "pick_rate_converted": 3.5,
+  "comp_games_extra_base": 14805
+ },
+ {
+  "source_comp_id": "16413",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 0
+  },
+  "conditions_trait_count": 0,
+  "conditions_hero_count": 3,
+  "has_strategy": true,
+  "raw_play_rate": 0.31,
+  "pick_rate_converted": 3.875,
+  "comp_games_extra_base": 16732
+ },
+ {
+  "source_comp_id": "16414",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 0
+  },
+  "conditions_trait_count": 3,
+  "conditions_hero_count": 2,
+  "has_strategy": true,
+  "raw_play_rate": 0.03,
+  "pick_rate_converted": 0.375,
+  "comp_games_extra_base": 1661
+ },
+ {
+  "source_comp_id": "16415",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 5,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 2
+  },
+  "conditions_trait_count": 1,
+  "conditions_hero_count": 1,
+  "has_strategy": true,
+  "raw_play_rate": 0.07,
+  "pick_rate_converted": 0.875,
+  "comp_games_extra_base": 3848
+ },
+ {
+  "source_comp_id": "16416",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 0
+  },
+  "conditions_trait_count": 2,
+  "conditions_hero_count": 3,
+  "has_strategy": true,
+  "raw_play_rate": 0.01,
+  "pick_rate_converted": 0.125,
+  "comp_games_extra_base": 456
+ },
+ {
+  "source_comp_id": "16417",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 0
+  },
+  "conditions_trait_count": 2,
+  "conditions_hero_count": 3,
+  "has_strategy": true,
+  "raw_play_rate": 0.06,
+  "pick_rate_converted": 0.75,
+  "comp_games_extra_base": 3486
+ },
+ {
+  "source_comp_id": "16418",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 2
+  },
+  "conditions_trait_count": 4,
+  "conditions_hero_count": 3,
+  "has_strategy": true,
+  "raw_play_rate": 0.36,
+  "pick_rate_converted": 4.5,
+  "comp_games_extra_base": 19160
+ },
+ {
+  "source_comp_id": "16422",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 0
+  },
+  "conditions_trait_count": 2,
+  "conditions_hero_count": 3,
+  "has_strategy": true,
+  "raw_play_rate": 0.08,
+  "pick_rate_converted": 1,
+  "comp_games_extra_base": 3958
+ },
+ {
+  "source_comp_id": "16423",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 1,
+   "emblem_added_traits": 1,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 2
+  },
+  "conditions_trait_count": 1,
+  "conditions_hero_count": 3,
+  "has_strategy": true,
+  "raw_play_rate": 0.28,
+  "pick_rate_converted": 3.5,
+  "comp_games_extra_base": 14732
+ },
+ {
+  "source_comp_id": "16424",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 2
+  },
+  "conditions_trait_count": 1,
+  "conditions_hero_count": 3,
+  "has_strategy": true,
+  "raw_play_rate": 0,
+  "pick_rate_converted": 0,
+  "comp_games_extra_base": 8
+ }
+]

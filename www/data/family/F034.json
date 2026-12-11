@@ -1,0 +1,188 @@
+{
+  "family_id": "F034",
+  "variants": [
+    {
+      "variant_id": "F034-V01",
+      "source": "datatft",
+      "source_url": "https://www.datatft.com/comp/rank#16353",
+      "roster": [
+        {
+          "chessId": 919075,
+          "unit_key": "DA_Nasus19",
+          "name": "内瑟斯",
+          "cost": 2,
+          "star": null,
+          "icon": "assets/images/heros/default/919075.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919897,
+          "unit_key": "DA_KSante19",
+          "name": "奎桑提",
+          "cost": 3,
+          "star": null,
+          "icon": "assets/images/heros/default/919897.jpg",
+          "items_resolved": [
+            {
+              "raw": "巨人腰带",
+              "raw_key": "DA_Component_GiantsBelt",
+              "name_cn": "巨人腰带",
+              "equipId": 507,
+              "icon": "assets/images/equips/507.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919412,
+          "unit_key": "DA_Thresh19",
+          "name": "锤石",
+          "cost": 4,
+          "star": null,
+          "icon": "assets/images/heros/default/919412.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919055,
+          "unit_key": "DA_Katarina19",
+          "name": "卡特琳娜",
+          "cost": 1,
+          "star": 3,
+          "icon": "assets/images/heros/default/919055.jpg",
+          "items_resolved": [
+            {
+              "raw": "夜之锋刃",
+              "raw_key": "DA_EdgeOfNight",
+              "name_cn": "夜之锋刃",
+              "equipId": 615,
+              "icon": "assets/images/equips/615.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "正义之手",
+              "raw_key": "DA_HandOfJustice",
+              "name_cn": "正义之手",
+              "equipId": 577,
+              "icon": "assets/images/equips/577.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "珠光护手",
+              "raw_key": "DA_JeweledGauntlet",
+              "name_cn": "珠光护手",
+              "equipId": 565,
+              "icon": "assets/images/equips/565.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919777,
+          "unit_key": "DA_Yone19",
+          "name": "永恩",
+          "cost": 4,
+          "star": null,
+          "icon": "assets/images/heros/default/919777.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919141,
+          "unit_key": "DA_Kayn19",
+          "name": "凯隐",
+          "cost": 1,
+          "star": 3,
+          "icon": "assets/images/heros/default/919141.jpg",
+          "items_resolved": [
+            {
+              "raw": "正义之手",
+              "raw_key": "DA_HandOfJustice",
+              "name_cn": "正义之手",
+              "equipId": 577,
+              "icon": "assets/images/equips/577.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "无尽之刃",
+              "raw_key": "DA_InfinityEdge",
+              "name_cn": "无尽之刃",
+              "equipId": 535,
+              "icon": "assets/images/equips/535.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "斯特拉克的挑战护手",
+              "raw_key": "DA_SteraksGage",
+              "name_cn": "斯特拉克的挑战护手",
+              "equipId": 618,
+              "icon": "assets/images/equips/618.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919234,
+          "unit_key": "DA_Viego19",
+          "name": "佛耶戈",
+          "cost": 3,
+          "star": null,
+          "icon": "assets/images/heros/default/919234.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919888,
+          "unit_key": "DA_RenataGlasc19",
+          "name": "烈娜塔·戈拉斯克",
+          "cost": 2,
+          "star": null,
+          "icon": "assets/images/heros/default/919888.jpg",
+          "items_resolved": []
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Virtuosos19",
+          "name": "古典乐",
+          "name_en": "Classical",
+          "count": 4
+        },
+        {
+          "key": "DA_Mosher19",
+          "name": "舞者",
+          "name_en": "Slayer",
+          "count": 4
+        },
+        {
+          "key": "DA_Heartsteel19",
+          "name": "心之钢",
+          "name_en": "Heartsteel",
+          "count": 3
+        },
+        {
+          "key": "DA_Choreographer19",
+          "name": "编舞师",
+          "name_en": "Choreographer",
+          "count": 2
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "name": "护卫",
+          "name_en": "Bodyguard",
+          "count": 2
+        },
+        {
+          "key": "DA_Pentakill19",
+          "name": "五杀乐队",
+          "name_en": "Pentakill",
+          "count": 1
+        },
+        {
+          "key": "DA_Frontman19",
+          "name": "主唱",
+          "name_en": "Frontman",
+          "count": 1
+        }
+      ],
+      "positioning": null
+    }
+  ]
+}

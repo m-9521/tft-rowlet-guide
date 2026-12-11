@@ -1,0 +1,1318 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f0e6">
+<title>云顶之弈 S19 / 19.1c · 强势阵容、纹章与棋子解锁</title>
+<style>
+:root{
+  /* shared design tokens with editor.html */
+  --bg:#f4f0e6; --panel:#fdfbf5; --panel2:#f6f2e8; --panel3:#f1ecdf;
+  --line:#e5ddcc; --line2:#d8cfba;
+  --fg:#2b2822; --dim:#5f594a; --muted:#6d6757;
+  --accent:#0f6b58; --accent-soft:rgba(15,107,88,.10);
+  --gold:#8a6410; --teal:#0f6b58; --violet:#6d3fae;
+  --blue:#0c5f9e; --grey:#6d6757; --red:#b3261e; --amber:#8a5a00;
+  --shadow-soft:0 1px 2px rgba(88,72,42,.05),0 10px 28px rgba(88,72,42,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--fg);
+  font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:
+    radial-gradient(1100px 520px at 15% -10%,rgba(255,252,244,.9),rgba(255,252,244,0) 60%),
+    radial-gradient(900px 420px at 92% 0%,rgba(232,224,204,.5),rgba(232,224,204,0) 55%)}
+body>*{position:relative;z-index:1}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px 90px}
+code{background:var(--panel3);color:#0b5a4c;padding:1px 6px;border-radius:4px;font-size:.9em;overflow-wrap:anywhere}
+::selection{background:var(--accent-soft)}
+
+header.hero{
+  background:linear-gradient(160deg,#faf7ef 0%,#f3eee1 55%,#efe9da 100%);
+  border-bottom:1px solid var(--line); padding:52px 20px 40px;
+}
+.hero-inner{max-width:1120px;margin:0 auto}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.badge{
+  font-size:12.5px;letter-spacing:.4px;padding:5px 12px;border-radius:999px;
+  background:rgba(15,107,88,.07);border:1px solid rgba(15,107,88,.26);color:var(--accent);
+}
+.badge.gold{background:rgba(138,100,16,.08);border-color:rgba(138,100,16,.30);color:var(--gold)}
+h1{font-size:clamp(26px,4.2vw,38px);line-height:1.3;margin:0 0 12px;font-weight:800;letter-spacing:.2px}
+h1 .accent{color:var(--gold)}
+.lede{color:var(--dim);max-width:74ch;margin:0}
+
+nav.toc{
+  position:sticky;top:0;z-index:20;background:rgba(250,247,240,.90);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);margin:0 -20px 34px;padding:11px 20px;
+  display:flex;gap:6px;flex-wrap:wrap;
+}
+nav.toc a{font-size:13.5px;color:var(--dim);padding:5px 11px;border-radius:999px;transition:background .15s,color .15s}
+nav.toc a:hover{background:var(--panel2);color:var(--fg);text-decoration:none}
+
+section{margin:52px 0 0;scroll-margin-top:64px}
+h2{font-size:22px;margin:0 0 6px;display:flex;align-items:center;gap:10px;font-weight:800}
+h2::before{content:"";width:4px;height:20px;border-radius:2px;background:var(--gold);display:inline-block}
+h3{font-size:17px;margin:30px 0 10px;color:var(--gold);font-weight:700}
+.sub{color:var(--dim);font-size:14.5px;margin:0 0 22px}
+.callout{
+  background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent);
+  border-radius:10px;padding:15px 18px;margin:18px 0;color:var(--fg);font-size:15px;
+  box-shadow:var(--shadow-soft);
+}
+.callout b{color:var(--accent)}
+.callout ul{margin:6px 0 0;padding-left:20px}
+.callout li{margin:5px 0}
+
+/* table */
+.controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:18px 0 14px}
+.chip{
+  border:1px solid var(--line);background:var(--panel);color:var(--dim);
+  padding:6px 13px;border-radius:999px;font-size:13.5px;cursor:pointer;font-family:inherit;
+  transition:background .15s,border-color .15s,color .15s;
+}
+.chip:hover{border-color:var(--accent);color:var(--fg)}
+.chip.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600}
+#q{
+  flex:1;min-width:180px;background:var(--panel);border:1px solid var(--line);border-radius:10px;
+  color:var(--fg);padding:8px 13px;font-size:14px;font-family:inherit;outline:none;
+}
+#q::placeholder{color:var(--muted)}
+#q:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel);box-shadow:var(--shadow-soft)}
+table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:1000px}
+th{
+  background:var(--panel2);color:var(--dim);font-weight:600;font-size:13px;text-align:left;
+  padding:11px 12px;white-space:nowrap;border-bottom:1px solid var(--line);cursor:pointer;user-select:none;
+}
+th:hover{color:var(--fg)}
+th.n,td.n{text-align:right;font-variant-numeric:tabular-nums}
+td{padding:11px 12px;border-bottom:1px solid rgba(229,221,204,.8);vertical-align:top}
+tbody tr:last-child td{border-bottom:none}
+.name{font-weight:600;white-space:nowrap}
+.gate{color:var(--dim);font-size:12.5px;line-height:1.6;min-width:240px}
+.tier{
+  display:inline-block;width:26px;text-align:center;font-weight:800;border-radius:6px;font-size:13px;padding:2px 0;
+}
+.T-S{background:rgba(138,100,16,.12);color:#7d5a0c;border:1px solid rgba(138,100,16,.38)}
+.T-A{background:rgba(109,63,174,.10);color:var(--violet);border:1px solid rgba(109,63,174,.34)}
+.T-B{background:rgba(12,95,158,.10);color:var(--blue);border:1px solid rgba(12,95,158,.32)}
+.T-C{background:rgba(99,96,90,.10);color:#63605a;border:1px solid rgba(99,96,90,.32)}
+.T-D{background:rgba(179,38,30,.09);color:var(--red);border:1px solid rgba(179,38,30,.30)}
+.line-tag{font-size:12.5px;color:var(--dim);white-space:nowrap}
+.hl{color:var(--accent);font-weight:600}
+.count{color:var(--dim);font-size:13px;margin-left:auto}
+
+.tag{display:inline-block;font-size:11.5px;padding:1px 8px;border-radius:999px;border:1px solid;white-space:nowrap;margin:1px 2px;line-height:1.7}
+.tag-unlock{color:var(--accent);border-color:rgba(15,107,88,.40);background:rgba(15,107,88,.08);white-space:normal}
+.tag-smeech{color:var(--amber);border-color:rgba(138,90,0,.42);background:rgba(138,90,0,.08)}
+.tag-anom{color:var(--red);border-color:rgba(179,38,30,.38);background:rgba(179,38,30,.07)}
+.tag-sample{color:var(--muted);border-color:rgba(109,103,87,.38);background:rgba(109,103,87,.08)}
+.copybtn{font-family:inherit;font-size:12px;line-height:1.4;padding:4px 9px;border-radius:7px;border:1px solid rgba(15,107,88,.40);background:var(--accent-soft);color:var(--accent);cursor:pointer;white-space:nowrap;transition:background .15s,color .15s,border-color .15s}
+.copybtn:hover{background:rgba(15,107,88,.16)}
+.copybtn.ok{background:var(--accent);color:#fff;border-color:var(--accent)}
+.copybtn.fail{background:rgba(179,38,30,.09);color:var(--red);border-color:rgba(179,38,30,.35)}
+.copybtn:disabled{color:var(--muted);border-color:var(--line2);background:var(--panel2);cursor:not-allowed}
+.marks{min-width:132px;line-height:1.9}
+
+tr.row{cursor:pointer}
+tr.row:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+a.ext{color:var(--fg);text-decoration:none;display:inline-flex;align-items:center;gap:5px}
+a.ext .arrow{color:var(--muted);font-size:11px;transition:.15s}
+tr.row:hover{background:rgba(15,107,88,.07)}
+tr.row:hover a.ext{color:var(--accent)}
+tr.row:hover .arrow{color:var(--accent);transform:translate(2px,-2px)}
+.hint{font-size:13px;color:var(--muted);margin:10px 2px 0}
+.hint b{color:var(--accent);font-weight:600}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-top:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:17px 18px;box-shadow:var(--shadow-soft)}
+.card h4{margin:0 0 8px;font-size:15.5px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:700}
+.card p{margin:0;font-size:14px;color:var(--dim);line-height:1.7}
+.card .map{margin-top:11px;font-size:13.5px;color:var(--fg);line-height:1.95;
+  border-top:1px dashed var(--line2);padding-top:10px}
+.card .map a{color:var(--accent)}
+.card .map .rk{color:var(--gold);font-weight:700;font-size:12.5px;margin-right:2px}
+
+/* flow */
+ol.flow{list-style:none;padding:0;margin:20px 0 0;counter-reset:f}
+ol.flow li{
+  counter-increment:f;position:relative;padding:14px 16px 14px 54px;background:var(--panel);
+  border:1px solid var(--line);border-radius:12px;margin-bottom:10px;font-size:14.8px;
+  box-shadow:var(--shadow-soft);
+}
+ol.flow li::before{
+  content:counter(f);position:absolute;left:15px;top:50%;transform:translateY(-50%);
+  width:26px;height:26px;border-radius:50%;background:var(--panel2);border:1px solid var(--line);
+  color:var(--gold);font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;
+}
+ol.flow li b{color:var(--gold)}
+ol.flow li code{background:var(--panel3);color:#0b5a4c;padding:1px 6px;border-radius:4px;font-size:13px}
+
+/* timeline */
+ul.tl{list-style:none;padding:0;margin:18px 0 0;border-left:2px solid var(--line2)}
+ul.tl li{position:relative;padding:0 0 20px 24px}
+ul.tl li::before{content:"";position:absolute;left:-7px;top:7px;width:11px;height:11px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 3px var(--bg)}
+ul.tl .d{font-size:12.5px;color:var(--accent);font-variant-numeric:tabular-nums;letter-spacing:.5px}
+ul.tl p{margin:3px 0 0;font-size:14.5px;color:var(--dim)}
+ul.tl p b{color:var(--fg)}
+ul.tl .risk{color:var(--red)}
+ul.tl .gain{color:var(--gold)}
+
+/* takeaways */
+ol.tk{padding-left:0;list-style:none;margin:18px 0 0;counter-reset:t}
+ol.tk li{counter-increment:t;position:relative;padding:0 0 16px 46px;font-size:15px;color:var(--dim)}
+ol.tk li::before{content:counter(t);position:absolute;left:0;top:1px;width:30px;height:30px;border-radius:8px;
+  background:var(--panel2);border:1px solid var(--line);color:var(--gold);font-weight:700;font-size:14px;
+  display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow-soft)}
+ol.tk li b{color:var(--fg)}
+
+footer{margin-top:60px;padding-top:22px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;line-height:1.9}
+
+/* companion tool */
+.tool-card{display:flex;gap:26px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px;padding:20px 22px;box-shadow:var(--shadow-soft)}
+.tool-info{flex:1 1 340px;min-width:0}
+.tool-head{font-size:16px;font-weight:700;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.tool-tag{font-size:12px;font-weight:400;color:var(--gold);background:rgba(138,100,16,.08);border:1px solid rgba(138,100,16,.30);border-radius:999px;padding:2px 10px;white-space:nowrap}
+.tool-points{margin:12px 0 0;padding-left:20px;font-size:14px;color:var(--dim);line-height:1.9}
+.tool-points li{margin:4px 0}
+.tool-points kbd{font-family:inherit;font-size:12px;background:var(--panel2);border:1px solid var(--line2);border-bottom-width:2px;border-radius:5px;padding:0 6px;color:var(--fg)}
+.tool-actions{display:flex;flex-direction:column;gap:9px;flex:1 1 240px;max-width:320px}
+.tool-btn{display:inline-flex;align-items:center;justify-content:center;background:var(--accent);color:#fff;font-weight:700;font-size:15px;padding:11px 20px;border-radius:10px;box-shadow:0 6px 16px rgba(15,107,88,.22);transition:background .15s,transform .15s}
+.tool-btn:hover{background:#0c5949;color:#fff;text-decoration:none;transform:translateY(-1px)}
+.tool-mirror{display:inline-flex;align-items:center;justify-content:center;font-size:13.5px;color:var(--accent);border:1px solid var(--line);border-radius:999px;padding:7px 14px;background:var(--panel2)}
+.tool-mirror:hover{border-color:var(--accent);text-decoration:none}
+.tool-note{font-size:12px;color:var(--muted);text-align:center;line-height:1.7}
+
+/* emblem / trait picker */
+.sig-groups{margin-top:22px}
+.sig-group{margin-bottom:26px}
+.sig-label{font-size:14px;color:var(--fg);font-weight:600;margin-bottom:10px}
+.sig-label span{color:var(--muted);font-weight:400;font-size:13px}
+.chiprow{display:flex;flex-wrap:wrap;gap:9px}
+.iconchip{
+  display:flex;align-items:center;gap:8px;background:var(--panel);border:1px solid var(--line);
+  border-radius:11px;padding:6px 12px 6px 6px;cursor:pointer;font-family:inherit;color:var(--dim);
+  font-size:13.5px;transition:background .15s,border-color .15s,color .15s,transform .15s;
+}
+.iconchip img{width:30px;height:30px;border-radius:7px;display:block;background:var(--panel2);border:1px solid rgba(60,50,20,.10)}
+.iconchip:hover{border-color:var(--accent);color:var(--fg);transform:translateY(-1px)}
+.iconchip.on{border-color:var(--accent);color:var(--accent);background:var(--accent-soft);font-weight:600}
+.iconchip.on img{box-shadow:0 0 0 2px rgba(15,107,88,.35)}
+.iconchip.noimg{padding:6px 14px}
+.iconchip.noimg::before{content:"◈";color:var(--muted);font-size:14px}
+.textchip{
+  background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:6px 14px;
+  cursor:pointer;font-family:inherit;color:var(--dim);font-size:13.5px;transition:background .15s,border-color .15s,color .15s;
+}
+.textchip:hover{border-color:var(--accent);color:var(--fg)}
+.textchip.on{border-color:var(--accent);color:var(--accent);background:var(--accent-soft);font-weight:600}
+.pick-result{margin-top:8px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;box-shadow:var(--shadow-soft)}
+.pick-empty{color:var(--muted);font-size:14px;margin:0}
+.pick-head{font-size:14px;color:var(--dim);margin:0 0 12px;line-height:1.8}
+.pick-head b{color:var(--fg)}
+.pick-row{
+  display:flex;align-items:flex-start;gap:12px;padding:12px 14px;border:1px solid var(--line);
+  border-radius:11px;margin-bottom:9px;background:var(--panel2);text-decoration:none;color:inherit;
+}
+
+.pick-row:hover{border-color:var(--accent)}
+.pick-row.best{border-color:rgba(138,100,16,.55);background:rgba(138,100,16,.06)}
+.pick-main{flex:1;min-width:0}
+.pick-name{font-weight:600;font-size:15px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.pick-flag{font-size:11.5px;padding:2px 8px;border-radius:999px;background:rgba(138,100,16,.12);color:var(--gold);border:1px solid rgba(138,100,16,.40)}
+.pick-stats{font-size:13px;color:var(--dim);margin-top:5px;font-variant-numeric:tabular-nums;line-height:1.8}
+.pick-stats b{color:var(--accent)}
+.pick-why{font-size:13px;color:var(--muted);margin-top:6px;line-height:1.6}
+.covnote{margin-top:16px;font-size:13px;color:var(--muted);line-height:1.85;border-left:3px solid var(--line2);padding-left:14px}
+.covnote b{color:var(--fg)}
+.unlabeled{color:var(--muted);font-style:normal;opacity:.9}
+.chip.sm{padding:4px 10px;font-size:12.5px}
+.mini-label{font-size:12.5px;color:var(--muted);margin-right:2px}
+.cf{font-size:11px;padding:1px 7px;border-radius:999px;border:1px solid;white-space:nowrap}
+.cf2{color:var(--accent);border-color:rgba(15,107,88,.38);background:rgba(15,107,88,.08)}
+.cf1{color:var(--muted);border-color:rgba(109,103,87,.35);background:rgba(109,103,87,.08)}
+.cf0{color:var(--red);border-color:rgba(179,38,30,.35);background:rgba(179,38,30,.07)}
+.dl{font-variant-numeric:tabular-nums;font-weight:700}
+.dl-good{color:#0d7d60}
+.dl-bad{color:var(--red)}
+.pick-row.neg{border-left:3px solid rgba(13,125,96,.55)}
+.pick-row.pos{border-left:3px solid rgba(179,38,30,.5);opacity:.96}
+.pick-flex{display:flex;align-items:flex-start;gap:14px}
+.itembox{display:flex;flex-direction:column;align-items:flex-end;gap:4px;flex-shrink:0;min-width:110px}
+.itembox .lbl{font-size:11px;color:var(--muted)}
+.itemline{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--dim)}
+.itemline img{width:22px;height:22px;border-radius:5px;background:var(--panel);border:1px solid var(--line);display:block}
+.all-emb{font-size:12px;color:var(--gold)}
+.hero-tag{font-size:11.5px;color:var(--dim);border:1px solid var(--line);border-radius:5px;padding:1px 6px;background:var(--panel2)}
+.warn-line{font-size:12.5px;color:var(--amber);margin-top:6px;line-height:1.65}
+.hidden-note{font-size:12.5px;color:var(--muted);margin-top:8px}
+td.n.rk,.rk{color:var(--muted);font-variant-numeric:tabular-nums;font-size:13px}
+.pick-name .rk{color:var(--gold);font-weight:700;font-size:13px}
+
+/* unlock */
+.smeech-card{background:#fcf7ea;border:1px solid rgba(138,90,0,.40);border-radius:12px;padding:18px 20px;margin:20px 0}
+.smeech-card h3{margin:0 0 8px;color:var(--amber);font-size:17px;display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.urule{margin-top:10px;font-size:13.5px;color:var(--amber);line-height:1.9;border-top:1px dashed rgba(138,90,0,.35);padding-top:10px}
+.steams{margin-top:10px;font-size:13.5px;line-height:2.1}
+.steams a{color:var(--accent);border-bottom:1px dotted rgba(15,107,88,.4)}
+.ugroup{margin:24px 0 0}
+.uglabel{font-size:15px;color:var(--fg);font-weight:600;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.uglabel .cnt{font-size:12.5px;color:var(--muted);font-weight:400}
+.ugrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:10px}
+.ucard{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:13px 15px;box-shadow:var(--shadow-soft)}
+.ucard.smeech{border-color:rgba(138,90,0,.5);background:#fcf7ea}
+.uc-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.uc-name{font-weight:600;font-size:15px}
+.ucost{font-size:11.5px;padding:1px 8px;border-radius:999px;background:var(--panel2);border:1px solid var(--line);color:var(--gold);white-space:nowrap}
+.uc-id{font-size:11px;color:var(--muted);margin-left:auto;font-variant-numeric:tabular-nums}
+.udesc{margin:8px 0 0;font-size:13.5px;color:var(--fg);line-height:1.7}
+.usrc{display:inline-block;margin-top:9px;font-size:11px;color:var(--muted);border:1px dashed var(--line2);border-radius:5px;padding:1px 7px}
+
+@media(max-width:640px){
+  body{font-size:15px}
+  nav.toc{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;gap:2px;padding:9px 14px}
+  nav.toc a{white-space:nowrap;padding:4px 9px;font-size:13px}
+  header.hero{padding:36px 20px 28px}
+  table{min-width:920px}
+  .pick-flex{flex-direction:column}
+  .itembox{align-items:flex-start}
+  .tool-card{flex-direction:column}
+  .tool-actions{max-width:none;width:100%}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="badges">
+      <span class="badge gold">赛季 S19</span>
+      <span class="badge gold">版本 19.1c</span>
+      <span class="badge">翡翠及以上 · 近 5 天</span>
+      <span class="badge">榜单快照 2026-12-10 16:54</span>
+      <span class="badge">对局数 419,136</span>
+      <span class="badge">38 套阵容</span>
+    </div>
+    <h1>云顶之弈 <span class="accent">S19 · 19.1c</span><br>强势阵容、纹章与棋子解锁</h1>
+    <p class="lede">个人学习笔记。数值取自云顶大数据 datatft.com 与站点 /comps 完全同口径的公开接口（版本 19.1c · 翡翠及以上 · 近 5 天 · 38 套 · 快照 2026-12-10 16:54 · data.count 419,136）。出场率一列保留源站 playRate 原值——它是每局平均登场人数（0–8），不是份额百分比；旁边另列按 playRate/8×100 换算的份额。优先级与结论是我自己归纳的，不代表原站观点。页面只保留可核实的条件、数字与游戏机制原文，不复述原站攻略行文。</p>
+  </div>
+</header>
+
+<div class="wrap">
+
+<nav class="toc">
+  <a href="#meta">版本前提</a>
+  <a href="#list">完整榜单</a>
+  <a href="#pick">纹章筛选</a>
+  <a href="#unlock">棋子解锁</a>
+  <a href="#lines">节奏线</a>
+  <a href="#flow">定阵流程</a>
+  <a href="#tk">思路总结</a>
+  <a href="#tools">截图工具</a>
+  <a href="editor.html">阵容编辑器</a>
+  <a href="meta.html">全球共识</a>
+  <a href="diff.html">跨服差异</a>
+  <a href="sources.html">数据源</a>
+</nav>
+
+<section id="meta">
+  <h2>版本前提：19.1c 的口径与异常值</h2>
+  <p class="sub">这一页所有数字的唯一口径如下；跨段位、跨补丁的数据不可直接比较，本页也不提供 19.1b→19.1c 的涨跌对比。</p>
+  <div class="callout">
+    <ul>
+      <li><b>口径</b>：版本 <b>19.1c</b> · 段位 <b>翡翠及以上（emerald）</b> · 近 <b>5</b> 天 · 快照 <b>2026-12-10T16:54:42+08:00</b> · <code>data.count = 419,136</code>。完整请求体 <code>{"version":"19.1c","season":"19","tier":"emerald","time":5}</code>。data.count 据证据推定为窗口内对局数（extra.base.count ≈ playRate×data.count/8，中位比值 1.013），<b>不是源站声明的样本量</b>；源站不公开单套样本数。</li>
+      <li><b>出场率口径</b>：源站 <code>playRate</code> 原值 = <b>每局平均登场人数（0–8）</b>，不是份额百分比。榜单保留原值，另列 <b>份额% = playRate / 8 × 100</b>。证据：站点卡片「出场率」显示裸值、无百分号（37/38 标题精确匹配）。</li>
+      <li><b>规模</b>：<b>38</b> 套阵容，tier 五档 S/A/B/C/D（<b>2 / 14 / 10 / 5 / 7</b>）。每局平均登场人数最高的一套「古典乐 烬」为 <b>0.64 人/局</b>（份额 8.0%）——没有“人人抢”的公共选择，开局仍是读开局信号、认领空位。</li>
+      <li><b>异常值与小样本</b>：S 档头名「合奏十七 娑娜」每局 <b>0.07 人</b>（份额 0.875%）、前四 <b>73.0%</b>、登顶 <b>45.9%</b>、均名 <b>2.96</b>；2026-12-07 的同套快照曾为 0.01 / 95.8 / 80.1 / 1.42，跨快照摆动极大，疑似极小样本，不能当“版本答案”看。榜单名次按站点排序原样保留。另有 <b>2</b> 套 comp 级局数 &lt;50（16424 = 8 局、16360 = 41 局），标「小样本」；其余按份额&lt;0.25% 回退判定（本快照无缺失）。</li>
+      <li><b>棋子解锁</b>：S19 有 <b>32</b> 个棋子带解锁条件。其中史密奇出现在 <b>7</b> 套榜单阵容里，定阵前必须先确认解锁前置，见<a href="#unlock">棋子解锁</a>一节。</li>
+    </ul>
+  </div>
+</section>
+
+<section id="list">
+  <h2>完整阵容榜单</h2>
+  <p class="sub">38 套全部显示，默认按站点榜单名次（直接采用 <code>/team/rank</code> 快照的显示顺序，不按均名重排）。点表头改排序、点档位筛选、搜索框支持阵容名 / 开局信号 / 解锁棋子；点整行在新标签页打开该阵容的 datatft 详情页。</p>
+
+  <div class="controls">
+    <button class="chip on" data-tier="S">S</button>
+    <button class="chip on" data-tier="A">A</button>
+    <button class="chip on" data-tier="B">B</button>
+    <button class="chip on" data-tier="C">C</button>
+    <button class="chip on" data-tier="D">D</button>
+    <input id="q" type="search" placeholder="筛选：阵容名 / 开局信号 / 解锁棋子，如 羊刀、法系、史密奇">
+    <span class="count" id="count"></span>
+  </div>
+
+  <div class="tablewrap">
+    <table>
+      <thead><tr>
+        <th class="n" data-k="rank" title="站点榜单名次">#</th>
+        <th data-k="tier">级</th>
+        <th data-k="name">阵容</th>
+        <th class="n" data-k="pr" title="源站 playRate 原值：每局平均登场人数（0–8），不是份额百分比">场均人数</th>
+        <th class="n" data-k="share" title="份额% = playRate / 8 × 100">份额%</th>
+        <th class="n" data-k="top4">前四%</th>
+        <th class="n" data-k="wn">登顶%</th>
+        <th class="n" data-k="pl">均名</th>
+        <th data-k="line">节奏线</th>
+        <th data-k="diff">难度</th>
+        <th>开局定阵信号</th>
+        <th>标记 / 阵容码</th>
+      </tr></thead>
+      <tbody id="tb"></tbody>
+    </table>
+  </div>
+  <p class="hint">点阵容名或整行 → 在<a href="https://www.datatft.com/comp/allinone" target="_blank" rel="noopener noreferrer">云顶大数据</a>新标签页打开完整详情页。<br>
+  <b>出场率</b>：源站 <code>playRate</code> 原值为每局平均登场人数（0–8），「份额%」= 原值 ÷ 8 × 100；源站卡片上的「出场率」也是这个裸值、没有百分号，不要当成 0.07% 这样的份额。<br>
+  <b>开局信号</b>取自 <code>team/strategy</code> 的 <code>open</code>（开局条件）与 <code>earlyDesc</code>（前期思路），由本页自行归纳成“开局出现 X 就选这套”的短语：保留关键强化名 / 英雄 / 装备类型 / 羁绊，去掉运营细节；不是原站原文，完整攻略以原站为准。open 缺失的阵容标「未标注」，不猜。<br>
+  <b>标记</b>：「需解锁」按该套阵容的完整棋子名单（roster）与 32 个可解锁棋子取交集，列出最终阵容里需要解锁的弈子名（同名的阿卡丽双形态按「阿卡丽（K/DA）」「阿卡丽（真实伤害）」区分）；「史密奇」按阵容棋子名单判定（7 套）并强制提示解锁前置；「小样本」按 comp 级局数（<code>extra.base.count</code>）&lt;50 判定（16424=8 局、16360=41 局）；「数据异常」只标已知的娑娜一套。纹章相关内容只出现在下面的<a href="#pick">纹章筛选</a>里。</p>
+</section>
+
+<section id="pick">
+  <h2>纹章筛选：拿到纹章 → 哪套阵容的名次被拉高</h2>
+  <p class="sub">点纹章图标，看它在哪些阵容的三件套里能提升名次、以及另外两件要配什么。数据换为 S19 19.1c（22 个纹章、365 条阵容×纹章聚合记录）。</p>
+
+  <div class="callout">
+    <b>推理链</b>：数据取自每套阵容详情页的「三神装 → 纹章」栏（<code>team/strategy/extra</code>）。每行是一个「纹章 + 另两件装备」的三件组合，带登场次数 count 与组合平均名次。
+    <b>差值 delta = 该组合平均名次 − 该弈子/条目基线的平均名次</b>，<u>负数代表名次被拉高，绝对值越大提升越多</u>。
+    同一「阵容 × 纹章」只保留 delta 最优的一条；每行右侧标出另两件装备。<b>delta 为正会标红</b>：这个纹章在这套配装下反而更差，别这么合。<b>本快照截断很重，绝大多数最优行的 count 极小，结论必须先看 count。</b>
+  </div>
+
+  <div class="sig-groups">
+    <div class="sig-group">
+      <div class="sig-label">转职纹章 · 22 种 <span>（33056–33077；21 种在三件组合层有数据，33076 只有单件统计，见下）</span></div>
+      <div class="chiprow" id="row-emblem"></div>
+      <div class="controls" style="margin-top:12px">
+        <span class="mini-label">样本门槛（count）</span>
+        <button class="chip sm on" data-min="0">全部</button>
+        <button class="chip sm" data-min="50">≥50</button>
+        <button class="chip sm" data-min="100">≥100</button>
+        <button class="chip sm" data-min="200">≥200</button>
+        <span class="count" id="emb-count"></span>
+      </div>
+    </div>
+    <div class="sig-group">
+      <div class="sig-label">门票羁绊 · 25 种 <span>（只覆盖 conditions 里带层数门槛的羁绊与 37 套阵容，不是完整羁绊构成）</span></div>
+      <div class="chiprow" id="row-trait"></div>
+    </div>
+  </div>
+
+  <div id="pick-result" class="pick-result"><p class="pick-empty">点上面任意一个纹章图标或门票羁绊查看结论。</p></div>
+
+  <p class="covnote">
+    <b>口径与边界（务必看）</b><br>
+    · <b>这是 API 可得子集，不等于站点展示集。</b>已实证 extra 接口每弈子上限 <b>200 条</b>、按 count 降序截断：38 套的 <b>114</b> 个条目里 <b>70</b> 个恰好 200 条。组合层共 <b>1,922</b> 行明细、聚合 <b>365</b> 行；单件纹章记录 <b>1,438</b> 条中有 <b>46.6%</b> 在该阵容的组合层找不到对应记录。所以「某纹章没出现在某阵容的三件组合里」≠ 不适用，可能只是被截断。<br>
+    · <b>33076 高能流行纹章</b>在三件组合层 0 行，但单件统计存在（3 组“阵容×弈子”单件记录、涉及 3 套阵容、单件 count 最高 11）——组合层被截断，不是不适用；点它的图标可看专门说明。其余 21 个纹章在组合层有数据。<br>
+    · <b>33077 的 key 是占位符</b> <code>TFT_Emblem_CHANGEME</code>，实为<b>天才纹章</b>，已计入，不是脏数据。<br>
+    · <b>样本分级</b>：聚合 365 行中 <b>363 行（99.5%）count&lt;50</b>，这些行标「小样本」；全量明细 1,922 行中 count&lt;50 占 <b>96.9%</b>（1,862 行）、delta&gt;0 占 <b>37.3%</b>（717 行）、base 回退 77 行。默认显示全部，可用上方 count 门槛收紧。<br>
+    · <b>差值最优 ≠ 可靠结论</b>：21 个有数据的纹章里，<b>21 个</b>的差值最优行 count&lt;50；聚合层达到 count≥50 的只有 <b>2 行</b>（33071×16371 count 60、33062×16371 count 56），且两行 delta 均为正（+0.54 / +0.21），即纹章反而拉低名次。因此本快照没有可标「提升最大」的可靠正向记录，金框不会出现。明细层 count≥50 的 60 行中有 48 行 delta&lt;0，但它们是同一阵容×纹章下的具体配装，不能替代聚合最优。<br>
+    · <b>另两件装备</b>：聚合 365 行全部为 2 件（最优行均来自单纹章组合）；明细层 0 / 1 / 2 件分别为 9 / 102 / 1,811 行（0 件 = 三件全纹章）。<br>
+    · 佩戴者里的两个别名已按源数据 name+id 配对还原：<code>DA_Seraphine19_Indie</code> = 萨勒芬妮、<code>DA_19_Ahri</code> = 阿狸。<br>
+    · 羁绊名：19.1c 的 conditions 已改用目录名（旧 titleApi 仍可能带旧串），本页按已验证的 key→目录名统一；纹章图标已本地化自托管，原始来源 <code>static.datatft.com/images/equips/</code>，版权归原作者。
+  </p>
+</section>
+
+<section id="unlock">
+  <h2>棋子解锁：S19 新增的 32 道前置条件</h2>
+  <p class="sub">S19 里 32 个棋子带 <code>unlockDesc</code>（1/2/3/4/5/7 费全覆盖）。除史密奇外，其余 31 条都是自由文本，没有结构化前置字段——本页原样展示并标注来源，<b>不尝试解析成“等级/羁绊”硬字段</b>（会大量误判）。</p>
+
+  <div class="smeech-card">
+    <h3>史密奇（7 费 · chessId 919958）：唯一可计算的结构化规则</h3>
+    <p style="margin:0;font-size:14.5px;color:var(--fg);line-height:1.8">unlockDesc 原文：「达到9级后，激活至少9个非专属羁绊。」</p>
+    <div class="urule">
+      站点 <code>seasonRules["19"].unlock</code> 结构化配置（desktop-shell-20261210.json）：<b>heroId 919958 · level 9 · traitCount ≥ 9 · population {919981: 2}</b><br>
+      即：<b>达到 9 级 + 激活至少 9 个非专属羁绊 + 纳什男爵（919981）人口 2</b>。前两条与 unlockDesc 一致；「纳什男爵人口 2」只在结构化配置里出现，原文未提，但它是可计算的门槛。
+    </div>
+    <div class="steams" id="smeech-teams"></div>
+    <p class="warn-line" style="margin-top:8px"><b>这些阵容的定阵建议必须挂解锁前置警示</b>：未达成史密奇解锁条件时，该棋子无法上场，阵容不成立。上面 7 套阵在榜单里的标记列也标了「史密奇」。</p>
+  </div>
+
+  <div id="unlock-groups"></div>
+
+  <p class="covnote">
+    <b>来源与边界</b>：<code>unlockDesc</code> 原样取自 datatft.com 的<b>游戏基础数据</b>（h5-data-cn-19，database_update_time 2026-12-10T17:22:59Z），并与本页 19.1c 棋子目录逐条核对一致；它是游戏机制规则文本、版权归 Riot Games，不是站内攻略行文，未做改写或翻译。<br>
+    · 32 条中价格分布：1 费 ×1、2 费 ×5、3 费 ×2、4 费 ×9、5 费 ×11、7 费 ×4。<br>
+    · <b>阿卡丽有两个同名单位</b>（919952 K/DA、919953 真实伤害），按 chessId 区分，不能按名反查唯一。<br>
+    · <b>娑娜（919037）</b>的解锁描述同样原样展示；她的条件羁绊只在携带对应纹章时计入，本页既不按 conditions 反推，也不把自由文本解析成硬字段。<br>
+    · 6 个乐器召唤物（砂槌 / 邦戈鼓 / 雨棍 / 尤克里里 / 钢鼓 / 排箫）没有 unlockDesc，不属于可解锁棋子。<br>
+    · 除史密奇外，本页不对任何一条自由文本做机读解析；游戏内实际判定以客户端为准。
+  </p>
+</section>
+
+<section id="lines">
+  <h2>节奏线：五类 tags 的分组</h2>
+  <p class="sub">直接用源站 <code>tags</code> 分组。38 套全部有标注。组内按榜单名次排序；同组不代表同强度，数值分化很大。</p>
+  <div class="grid" id="lines-grid"></div>
+  <p class="hint">组内「最优」指<b>站点名次最高</b>，不代表数值可靠：速升8级组的名次最高者「合奏十七 娑娜」是<b>数据异常</b>样本（见版本前提），不能作为强度依据。</p>
+</section>
+
+<section id="flow">
+  <h2>定阵判断流程（我的归纳）</h2>
+  <p class="sub">把榜单、纹章与解锁合成一条线；每一步都先确认“开局信号成立”，再谈评级。</p>
+  <ol class="flow">
+    <li><b>先查解锁。</b> 核心棋子是否在 32 个可解锁名单里？史密奇出现在 7 套阵中，前置最硬（9 级 + ≥9 非专属羁绊 + 纳什男爵人口 2）；没达成直接换线，不要硬等。→ <a href="#unlock">棋子解锁</a></li>
+    <li><b>拿到纹章？</b> → 用<a href="#pick">纹章筛选</a>查它在哪些阵容里 delta&lt;0 且 count 不过小；delta&gt;0 或 count&lt;50 的组合不要当理由。19.1c 聚合层只有 2 行 count≥50，且都为正向 delta，本轮没有可靠的纹章提升结论。</li>
+    <li><b>有门票羁绊层数</b>（如 7 离子火花、4 主宰、3+ 爵士乐）→ 用「门票羁绊」筛出同羁绊的阵，优先站点名次靠前的一套。</li>
+    <li><b>2 阶段低费体系牌重复度高</b>（3+星核心，如 奥拉夫 / 卡特琳娜 / 妮蔻 / 凯南）→ 走 4/5 级或 6 级追三星；否则默认走速升 8 级，8 级再 D。</li>
+    <li><b>评级只作参考。</b> 每局平均登场人数最高 0.64 人（份额 8.0%），样本天然稀薄；先确认开局信号与解锁，再比较均名与前四。</li>
+  </ol>
+  <div class="callout" style="border-left-color:var(--red)">
+    <b style="color:var(--red)">3-2 是分水岭。</b> 解锁与开局信号要在 2 阶段确认完；之后换线成本陡增，你已经把经济结构锁在那条线上了。
+  </div>
+</section>
+
+<section id="tk">
+  <h2>游戏思路总结</h2>
+  <ol class="tk">
+    <li><b>先解锁，再谈阵容。</b> S19 的 32 个可解锁棋子会直接决定部分阵容能否成立；史密奇 7 套阵的前置最硬（9 级 + ≥9 非专属羁绊 + 纳什男爵人口 2）。没解锁就换线，而不是硬等。</li>
+    <li><b>阵容池是 19.1c 的新快照。</b> 本页 38 套的名次、数值与 19.1b 页面不可直接比较；旧页面的评级与强弱结论都不要带进来。</li>
+    <li><b>出场率极低仍是常态。</b> 每局平均最高 0.64 人（份额 8.0%），S 档头名 0.07 人/局（份额 0.875%）——没有“版本答案”，定阵靠开局信号与空位，不靠跟风。</li>
+    <li><b>纹章样本在 19.1c 进一步塌缩。</b> 聚合 365 行里 99.5% 的 count&lt;50；明细 1,922 行里 96.9% count&lt;50、37.3% 的组合 delta&gt;0（合了反而更差）。先看 count，再看 delta；本轮没有可发布的纹章提升结论。</li>
+    <li><b>评级与数值会背离。</b> 娑娜挂在 S 档但数据异常；5 套每局出场为 0 的阵容显示「-」（如赌卡特琳娜均名 4.63）。评级只说明“上限被认可”，别当稳分。</li>
+    <li><b>数据是 API 可得子集。</b> 纹章组合被每弈子 200 条截断，未出现的组合 ≠ 不适用；本页宁可标“未出现 / 被截断”，也不猜一个值。</li>
+  </ol>
+</section>
+
+<section id="tools">
+  <h2>配套工具：GameShot 对局截图</h2>
+  <p class="sub">Windows 托盘小工具，对局里一键截取鼠标所在屏幕的整屏，自动按「日期 / 对局号 / 时分秒」命名存档，复盘找图不用翻相册。</p>
+  <div class="tool-card">
+    <div class="tool-info">
+      <div class="tool-head">GameShot.exe <span class="tool-tag">Windows 10 / 11 · 约 30 MB</span></div>
+      <ul class="tool-points">
+        <li><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>T</kbd>：截鼠标所在屏幕的整屏，按「日期 / 对局号 / 时分秒」存图</li>
+        <li><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>N</kbd>：开启下一局，对局号自动 +1（窗口按钮等效）</li>
+        <li>热键可在工具内自定义；启动需要管理员权限，会弹 UAC 确认</li>
+      </ul>
+    </div>
+    <div class="tool-actions">
+      <a class="tool-btn" href="https://github.com/m-9521/tft-s18-guide/releases/download/gameshot-v1.0/GameShot.exe" download="GameShot.exe">下载截图工具 GameShot.exe</a>
+      <a class="tool-mirror" href="https://gh-proxy.com/https://github.com/m-9521/tft-s18-guide/releases/download/gameshot-v1.0/GameShot.exe">镜像下载（网络受限时用）</a>
+      <span class="tool-note">Windows 专用 · 约 30 MB · 启动需管理员权限（UAC）</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <b>数据源与授权</b><br>
+  阵容统计数值取自云顶大数据 datatft.com 的 <code>api.datatft.com/team/list</code>，请求体与站点 /comps 前端完全一致：<code>{"version":"19.1c","season":"19","tier":"emerald","time":5}</code>（版本 19.1c · 翡翠及以上 · 近 5 天 · 快照 2026-12-10T16:54:42+08:00 · data.count 419,136 · 38 套）。<b>榜单名次</b>取 <code>api.datatft.com/team/rank</code> 的 2026-12-10T16:08:45 快照显示顺序（该接口的 version 字段滞后显示 19.1b，但 38 行阵容集合与统计口径一致；统计数值仍全部来自 19.1c 的 team/list）。<code>data.count</code> 据证据推定为窗口内对局数（extra.base.count ≈ playRate×data.count/8），不是源站声明的样本量。<br>
+  「出场率」列显示源站 <code>playRate</code> 原值（每局平均登场人数 0–8），「份额%」= playRate/8×100。「开局信号」列由 <code>team/strategy</code> 的 <code>open</code> / <code>earlyDesc</code> 归纳改写（非原文）；门票羁绊筛选取自 <code>conditions</code> 结构化字段；「需解锁」标记按阵容完整棋子名单与 32 个可解锁棋子取交集；纹章三件套与差值取自 <code>team/strategy/extra</code> 的 <code>explorerDataList / unitEquips</code>（每弈子上限 200 条、按 count 降序截断，数据为 API 可得子集；组合层明细 1,922 行、聚合 365 行，base 回退 77 行）；棋子解锁原文取自站点<b>游戏基础数据</b>（h5-data-cn-19，2026-12-10 更新），史密奇结构化规则取自 <code>desktop-shell-20261210.json</code> 的 <code>seasonRules["19"].unlock</code>。羁绊 / 装备 / 棋子中文名按已验证的 key / id 目录映射，不按英文 key 猜译。19.1b 的 extra.base 是更宽的过滤口径，与 19.1c 的 comp 级局数不可比，本页不做跨补丁差值对比。<br>
+  图标已本地化自托管，原始来源 <code>static.datatft.com/images/equips/</code>，版权归原作者。<br>
+  <b>站内攻略行文的引用边界</b>：<code>core / midDesc / finalDesc / tips[].description</code> 等站内攻略行文未出现在本页；<code>open / earlyDesc</code> 仅作开局信号的归纳素材、未原样引用；<code>unlockDesc</code> 是游戏机制规则文本，原样展示并已标注来源。<b>未收录原站攻略原文。</b><br>
+  免责声明：非商用、个人学习笔记，不含任何官方或站点背书；阵容名称、羁绊、装备与数值归属 Riot Games / 腾讯。生成于 2026-12-11。
+</footer>
+
+</div>
+
+<script>
+const META={"version":"19.1c","tier":"emerald","time":5,"snapshot":"2026-12-10T16:54:42+08:00","count":"419136","teams":38,"caliber":"与站点 /comps 前端同 body：{version:\"19.1c\",season:\"19\",tier:\"emerald\",time:5}"};
+const DATA=[
+{"rank":1,"id":16415,"tier":"S","name":"合奏十七 娑娜","pr":0.07,"top4":73,"wn":45.9,"pl":2.9619,"line":"速升8级","diff":"困难","games":3848,"lowSample":false,"code":"0240142d4114004123fb42a3e941942cTFTSet19","codeReason":null,"gate":"娑娜 3装 / 合奏 3+层","openSignal":"开局两三个合奏棋，拿到经济强化","unlock":["史密奇","娑娜"],"smeech":true,"anomaly":"源站 playRate 0.07（每局平均 0.07 人，份额 0.875%）却对应前四 73.0% / 登顶 45.9% / 均名 2.96；2026-12-07 快照同套曾为 0.01 / 95.8 / 80.1 / 1.42，跨快照摆动极大，疑似极小样本，不可当作强度依据"},
+{"rank":2,"id":16418,"tier":"S","name":"阿狸 拉露恩","pr":0.36,"top4":58.7,"wn":12.4,"pl":4.0823,"line":"速升8级","diff":"适中","games":19160,"lowSample":false,"code":"024014114123fb43943e3ee4183e9000TFTSet19","codeReason":null,"gate":"阿狸 3装 / 编舞师 2+层 / 拉露恩 / 天才 2层 / 经纪人 2+层 / 盖伦 3装 / 心之钢 3层","openSignal":"开局女神泪/大棒，能打法系过渡","unlock":["拉露恩"],"smeech":false,"anomaly":null},
+{"rank":3,"id":16377,"tier":"A","name":"爵士乐泽丽","pr":0.17,"top4":65.1,"wn":32.4,"pl":3.5077,"line":"速升8级","diff":"困难","games":9045,"lowSample":false,"code":"024124114004223fb41e3f442a443000TFTSet19","codeReason":null,"gate":"泽丽 / 史密奇 / 爵士乐 2+层","openSignal":"开局高质量AD装多，配经济强化","unlock":["史密奇"],"smeech":true,"anomaly":null},
+{"rank":4,"id":16371,"tier":"A","name":"主宰格雷福斯","pr":0.47,"top4":60.2,"wn":10.7,"pl":4.0486,"line":"速升8级","diff":"适中","games":25116,"lowSample":false,"code":"0243f442449430420437435447000000TFTSet19","codeReason":null,"gate":"薇恩 / 格雷福斯 3装 / 扎克 / 主宰 4层 / 约里克","openSignal":"格雷福斯专属神器或主宰纹章强化","unlock":["扎克","派克","薇恩"],"smeech":false,"anomaly":null},
+{"rank":5,"id":16408,"tier":"A","name":"拼多多阿狸梅尔","pr":0.04,"top4":59.3,"wn":15.3,"pl":4.016,"line":"速升8级","diff":"适中","games":1943,"lowSample":false,"code":"0240141241140042d3fb42a4193e9000TFTSet19","codeReason":null,"gate":"阿狸 3装 / 梅尔 3装 / 盖伦 3装 / 编舞师 2+层","openSignal":"开局法系装为主，打不了九五的迫降局","unlock":["史密奇"],"smeech":true,"anomaly":null},
+{"rank":6,"id":16409,"tier":"A","name":"爵士乐猫咪金克丝","pr":0.28,"top4":55.8,"wn":9.1,"pl":4.2361,"line":"速升8级","diff":"适中","games":14805,"lowSample":false,"code":"024294003f03f644141942a409415000TFTSet19","codeReason":null,"gate":"悠米 / 希瓦娜 3装 / 金克丝 3装 / 音乐制作人 2层 / 爵士乐 2+层","openSignal":"野怪掉羊刀，两星低费可过渡","unlock":["史密奇","金克丝"],"smeech":true,"anomaly":null},
+{"rank":7,"id":16413,"tier":"A","name":"牛头阿萝拉","pr":0.31,"top4":59.7,"wn":12.4,"pl":4.0704,"line":"速升8级","diff":"适中","games":16732,"lowSample":false,"code":"0242d4004143ed4203f44193f3000000TFTSet19","codeReason":null,"gate":"阿利斯塔 / 阿萝拉 3装 / 派克","openSignal":"开局法系装为主，拿经济强化","unlock":["阿利斯塔","派克"],"smeech":false,"anomaly":null},
+{"rank":8,"id":16362,"tier":"A","name":"艾克玛尔扎哈","pr":0.09,"top4":50.5,"wn":12.8,"pl":4.4632,"line":"7/8级追三星","diff":"适中","games":4533,"lowSample":false,"code":"023ef3fc3f641241c4413ee418000000TFTSet19","codeReason":null,"gate":"阿木木 / 玛尔扎哈 2+星 3装 / 艾克 / 拉露恩 / 天才 3+层","openSignal":"前期早来玛尔扎哈，大棒多","unlock":["拉露恩"],"smeech":false,"anomaly":null},
+{"rank":9,"id":16352,"tier":"A","name":"kda妮蔻","pr":0.13,"top4":60.3,"wn":18.8,"pl":3.9133,"line":"4/5级追三星","diff":"适中","games":6808,"lowSample":false,"code":"024033fc3fe41341241c4273ec000000TFTSet19","codeReason":null,"gate":"妮蔻 2+星 3装 / 萨勒芬妮 2+星 3装 / 古拉加斯 2+星 3装 / K/DA 10+层","openSignal":"妮蔻多、法系装多或强经济强化","unlock":["伊芙琳","萨勒芬妮","阿卡丽（K/DA）"],"smeech":false,"anomaly":null},
+{"rank":10,"id":16350,"tier":"A","name":"凯南强化","pr":0.03,"top4":55.8,"wn":15.8,"pl":4.1698,"line":"4/5级追三星","diff":"适中","games":1333,"lowSample":false,"code":"0244a3fc41341241140f407426000000TFTSet19","codeReason":null,"gate":"护卫 4+层 / 凯南 3星 3装 / 内瑟斯 2+星 / 贾克斯 2+星","openSignal":"凯南专属强化且凯南多","unlock":[],"smeech":false,"anomaly":null},
+{"rank":11,"id":16355,"tier":"A","name":"雷克顿专属强化","pr":0.05,"top4":53.4,"wn":5.8,"pl":4.4153,"line":"6级追三星","diff":"适中","games":2654,"lowSample":false,"code":"0242d4004294244453f23f4000000000TFTSet19","codeReason":null,"gate":"雷克顿 2+星 3装 / 艾希 2+星 / 迅击鼓手 2层 / 主唱 2+层 / 海之歌 3+层","openSignal":"首个强化为雷克顿专属","unlock":["艾希"],"smeech":false,"anomaly":null},
+{"rank":12,"id":16365,"tier":"A","name":"四射德莱文","pr":0.01,"top4":60.2,"wn":22.6,"pl":3.8892,"line":"7/8级追三星","diff":"适中","games":789,"lowSample":false,"code":"023f64034053fa43540a402000000000TFTSet19","codeReason":null,"gate":"花式射手 4层 / 德莱文 2+星 / 卡莎 2+星 / 布隆 2+星 / 主宰 2层 / 阿木木 2+星","openSignal":"开局物理装为主，或早来德莱文","unlock":[],"smeech":false,"anomaly":null},
+{"rank":13,"id":16422,"tier":"A","name":"4主宰 薇恩","pr":0.08,"top4":60.6,"wn":10.3,"pl":4.0414,"line":"速升8级","diff":"简单","games":3958,"lowSample":false,"code":"0243f4424473f64204023fa435437000TFTSet19","codeReason":null,"gate":"薇恩 3装 / 花式射手 4层 / 主宰 4层 / 约里克 / 德莱文 2-星","openSignal":"野怪掉羊刀加经济强化，走九五","unlock":["扎克","派克","薇恩"],"smeech":false,"anomaly":null},
+{"rank":14,"id":16402,"tier":"A","name":"爵士乐凯尔","pr":0.02,"top4":49.1,"wn":10.8,"pl":4.4896,"line":"速升8级","diff":"适中","games":852,"lowSample":false,"code":"0243f40044742d40d41942a3f83f4000TFTSet19","codeReason":null,"gate":"五杀乐队 3层 / 凯尔 3装 / 迅击鼓手 2层 / 约里克 / 主宰 2层 / 爵士乐 2层","openSignal":"五杀棋多，开局羊刀加经济强化","unlock":["凯尔","史密奇"],"smeech":true,"anomaly":null},
+{"rank":15,"id":16423,"tier":"A","name":"非主流 伊芙琳 琪亚娜","pr":0.28,"top4":60.3,"wn":14.4,"pl":3.9775,"line":"6/7级追三星","diff":"适中","games":14732,"lowSample":false,"code":"023fc3fe4214034494253f3000000000TFTSet19","codeReason":null,"gate":"奇亚娜 2+星 3装 / 非主流 3+层 / 伊芙琳 2+星 / 艾克 2+星","openSignal":"开局三张K/DA先解锁伊芙琳","unlock":["伊芙琳","莎弥拉"],"smeech":false,"anomaly":null},
+{"rank":16,"id":16367,"tier":"A","name":"国风霞","pr":0.13,"top4":50.9,"wn":15.4,"pl":4.3532,"line":"速升8级","diff":"适中","games":7158,"lowSample":false,"code":"0243b4124223fb3ee41a44f40643c000TFTSet19","codeReason":null,"gate":"国风 2+层 / 孙悟空 2-星 3装 / 霞 2-星 3装 / 音乐制作人 2层","openSignal":"经济强化且物理装多","unlock":["孙悟空","拉露恩","李青","迦娜"],"smeech":false,"anomaly":null},
+{"rank":17,"id":16414,"tier":"B","name":"爵士乐薇恩","pr":0.03,"top4":54,"wn":17.1,"pl":4.1708,"line":"速升8级","diff":"适中","games":1661,"lowSample":false,"code":"0242242d40042042a43a437435425000TFTSet19","codeReason":null,"gate":"薇恩 3装 / 花式射手 2+层 / 摇滚恶魔 3层 / 派克 / 爵士乐 2+层","openSignal":"野怪掉羊刀，可直接进","unlock":["派克","史密奇","弗拉基米尔","薇恩","莎弥拉"],"smeech":true,"anomaly":null},
+{"rank":18,"id":16366,"tier":"B","name":"舞者佛耶戈阿木木","pr":0.1,"top4":53.6,"wn":13.4,"pl":4.2651,"line":"7/8级追三星","diff":"困难","games":5331,"lowSample":false,"code":"023ef4014393f743f3f844743e000000TFTSet19","codeReason":null,"gate":"佛耶戈 3装 / 阿木木 / 贝蕾亚 / 舞者 2+层","openSignal":"野怪掉佛耶戈或贝蕾亚","unlock":[],"smeech":false,"anomaly":null},
+{"rank":19,"id":16372,"tier":"B","name":"古典乐 烬","pr":0.64,"top4":55.5,"wn":14.8,"pl":4.1622,"line":"速升8级","diff":"适中","games":34076,"lowSample":false,"code":"0243240043a44a41142a408415419000TFTSet19","codeReason":null,"gate":"古典乐 4层 / 烬 / 锤石 3装 / 主唱 2层 / 爵士乐 2+层","openSignal":"开局两个古典乐，叠沉醉解锁锤石","unlock":["锤石","弗拉基米尔","史密奇"],"smeech":true,"anomaly":null},
+{"rank":20,"id":16396,"tier":"B","name":"7离子火花金克丝","pr":0.13,"top4":49.7,"wn":11.1,"pl":4.4435,"line":"速升8级","diff":"适中","games":6803,"lowSample":false,"code":"024294124334043fd3fb3f03f341a409TFTSet19","codeReason":null,"gate":"离子火花 7层 / 金克丝 3装 / 希瓦娜 / 主唱 2层 / 格温","openSignal":"离子火花棋多，开局物理装","unlock":["提伯斯","格温","金克丝"],"smeech":false,"anomaly":null},
+{"rank":21,"id":16407,"tier":"B","name":"德莱文佛耶戈","pr":0.01,"top4":53.3,"wn":14.3,"pl":4.3322,"line":"7/8级追三星","diff":"适中","games":684,"lowSample":false,"code":"023f640143f3fa43943e402000000000TFTSet19","codeReason":null,"gate":"德莱文 3装 / 佛耶戈 / 布隆 3装 / 大触打击乐 2层 / 主宰 2层 / 五杀乐队 3层","openSignal":"野怪掉佛耶戈叠击杀，或物理装多","unlock":[],"smeech":false,"anomaly":null},
+{"rank":22,"id":16398,"tier":"B","name":"6护卫烈娜塔","pr":0.04,"top4":53.6,"wn":10.5,"pl":4.3309,"line":"6级追三星","diff":"简单","games":1852,"lowSample":false,"code":"0244a41340f412401411423407000000TFTSet19","codeReason":null,"gate":"护卫 4+层 / 烈娜塔·戈拉斯克 2+星 3装 / 内瑟斯 2+星 3装 / 贾克斯","openSignal":"护卫棋多，早来烈娜塔或法杖强化","unlock":[],"smeech":false,"anomaly":null},
+{"rank":23,"id":16399,"tier":"B","name":"4安可伊泽瑞尔","pr":0.02,"top4":41.4,"wn":6.2,"pl":4.8734,"line":"6级追三星","diff":"简单","games":904,"lowSample":false,"code":"0244a4004284113ff41540841c000000TFTSet19","codeReason":null,"gate":"伊泽瑞尔 2+星 3装 / 安可 2+层 / 心之钢 3层 / 内瑟斯 2+星","openSignal":"野怪掉伊泽瑞尔，物理装多","unlock":[],"smeech":false,"anomaly":null},
+{"rank":24,"id":16416,"tier":"B","name":"冰甲专属 俄洛伊","pr":0.01,"top4":48.4,"wn":11.8,"pl":4.4365,"line":"6/7级追三星","diff":"适中","games":456,"lowSample":false,"code":"024054324214204254354373fa000000TFTSet19","codeReason":null,"gate":"俄洛伊 3装 / 德莱文 / 莎弥拉 3装 / 非主流 2+层 / 花式射手 4层","openSignal":"首个强化拿专属「誓约保护」","unlock":["锤石","派克","莎弥拉","薇恩"],"smeech":false,"anomaly":null},
+{"rank":25,"id":16351,"tier":"B","name":"高能流行吉格斯","pr":0.19,"top4":53,"wn":18.8,"pl":4.2819,"line":"4/5级追三星","diff":"简单","games":9857,"lowSample":false,"code":"0241042d401434416427431444000000TFTSet19","codeReason":null,"gate":"吉格斯 3星 3装 / 可酷伯 3星 3装 / 高能流行 4+层 / 萨勒芬妮","openSignal":"开局送两星吉格斯，法系装多","unlock":["可酷伯","崔丝塔娜","璐璐","萨勒芬妮","提莫"],"smeech":false,"anomaly":null},
+{"rank":26,"id":16424,"tier":"B","name":"贾克斯 璐璐","pr":0,"top4":42.9,"wn":28.6,"pl":4.7143,"line":"6级追三星","diff":"适中","games":8,"lowSample":true,"code":"0241240f41344a407411416000000000TFTSet19","codeReason":null,"gate":"贾克斯 3装 / 护卫 4+层 / 内瑟斯 / 璐璐","openSignal":"开局两星炸弹人，或强化给神器","unlock":["璐璐"],"smeech":false,"anomaly":null},
+{"rank":27,"id":16347,"tier":"C","name":"爆梗重拳瑟提","pr":0,"top4":42.2,"wn":6.7,"pl":4.8667,"line":"4/5级追三星","diff":"适中","games":105,"lowSample":false,"code":"023fd41141243e3ee42840e000000000TFTSet19","codeReason":null,"gate":"瑟提 3星 3装 / 凯隐 / 心之钢 3+层 / 主唱 2层 / 伊莉丝 3星","openSignal":"瑟提多且拿到爆梗重拳强化","unlock":["拉露恩"],"smeech":false,"anomaly":null},
+{"rank":28,"id":16346,"tier":"C","name":"狂斧渐强音 奥拉夫","pr":0.01,"top4":52.4,"wn":6.8,"pl":4.416,"line":"4/5级追三星","diff":"适中","games":674,"lowSample":false,"code":"023f043f4423fc3f6447402000000000TFTSet19","codeReason":null,"gate":"奥拉夫 2+星 3装 / 主宰 4+层 / 安妮 / 五杀乐队 3层","openSignal":"物理装多、奥拉夫多，拿到狂斧强化","unlock":["扎克"],"smeech":false,"anomaly":null},
+{"rank":29,"id":16356,"tier":"C","name":"安妮专属强化","pr":0.01,"top4":52.4,"wn":6.6,"pl":4.3456,"line":"6级追三星","diff":"适中","games":596,"lowSample":false,"code":"024334293fd4044123f04093f3000000TFTSet19","codeReason":null,"gate":"安妮 3星 3装 / 离子火花 5+层 / 提伯斯 2+星 3装","openSignal":"首个强化拿安妮专属","unlock":["提伯斯","格温","金克丝"],"smeech":false,"anomaly":null},
+{"rank":30,"id":16363,"tier":"C","name":"赌卡莎伊芙琳","pr":0.01,"top4":50.1,"wn":15.3,"pl":4.4023,"line":"6/7级追三星","diff":"适中","games":407,"lowSample":false,"code":"024033fc4134123fe3ec41c40a000000TFTSet19","codeReason":null,"gate":"卡莎 2+星 3装 / 伊芙琳 2+星 / 古拉加斯 2+星 / K/DA 10+层","openSignal":"野怪掉卡莎，或K/DA棋多","unlock":["伊芙琳","阿卡丽（K/DA）"],"smeech":false,"anomaly":null},
+{"rank":31,"id":16353,"tier":"C","name":"赌卡特琳娜","pr":0,"top4":45.3,"wn":2.1,"pl":4.8947,"line":"4/5级追三星","diff":"适中","games":106,"lowSample":false,"code":"0244a41143240c43e40e439423000000TFTSet19","codeReason":null,"gate":"凯隐 2+星 / 卡特琳娜 2+星 3装 / 舞者 4-层 / 内瑟斯 2+星 / 古典乐 2+层","openSignal":"卡特琳娜/凯隐多，配经济或锁阵强化","unlock":["锤石"],"smeech":false,"anomaly":null},
+{"rank":32,"id":16348,"tier":"D","name":"莉莉娅强化","pr":0.05,"top4":38.2,"wn":9.1,"pl":5.1952,"line":"4/5级追三星","diff":"适中","games":2548,"lowSample":false,"code":"024034133fc4123fe3ec41c40a000000TFTSet19","codeReason":null,"gate":"莉莉娅 3星 3装 / 妮蔻 3星 / K/DA 10+层 / 古拉加斯","openSignal":"莉莉娅多，首个强化是莉莉娅专属","unlock":["伊芙琳","阿卡丽（K/DA）"],"smeech":false,"anomaly":null},
+{"rank":33,"id":16349,"tier":"D","name":"伊莉丝强化","pr":0,"top4":40.4,"wn":4.3,"pl":4.9149,"line":"4/5级追三星","diff":"适中","games":54,"lowSample":false,"code":"023f04053fd40442842942d400000000TFTSet19","codeReason":null,"gate":"伊莉丝 3星 3装 / 主唱 4+层 / 离子火花 3层","openSignal":"伊莉丝多、法系装多，拿蜘蛛牙强化","unlock":["格温"],"smeech":false,"anomaly":null},
+{"rank":34,"id":16360,"tier":"D","name":"爵士专属卢锡安","pr":0,"top4":35.5,"wn":9.7,"pl":5.1613,"line":"6级追三星","diff":"适中","games":41,"lowSample":true,"code":"0240042841144a4153f43ff000000000TFTSet19","codeReason":null,"gate":"卢锡安 2+星 3装 / 加里奥 3装 / 爵士乐 2+层 / 巴德","openSignal":"野怪掉卢锡安，或拿到爵士专属强化","unlock":[],"smeech":false,"anomaly":null},
+{"rank":35,"id":16370,"tier":"D","name":"心之钢厄斐琉斯","pr":0.07,"top4":52.5,"wn":9.8,"pl":4.3712,"line":"速升8级","diff":"困难","games":3679,"lowSample":false,"code":"023fb41240e43e41e4114283ff3ee3f1TFTSet19","codeReason":null,"gate":"心之钢 5+层 / 厄斐琉斯 3装 / 拉露恩 / 蕾欧娜 / 经纪人 2+层","openSignal":"大经济强化，或心之钢纹章开局","unlock":["拉露恩","厄斐琉斯"],"smeech":false,"anomaly":null},
+{"rank":36,"id":16397,"tier":"D","name":"7五杀凯尔","pr":0.1,"top4":54.2,"wn":12.1,"pl":4.2405,"line":"速升8级","diff":"适中","games":5432,"lowSample":false,"code":"0243f42d44b41443940d40b402447000TFTSet19","codeReason":null,"gate":"五杀乐队 5+层 / 凯尔 3装 / 约里克 / 莫德凯撒 / 迅击鼓手 2层","openSignal":"开局羊刀，或五杀棋多","unlock":["莫德凯撒","凯尔"],"smeech":false,"anomaly":null},
+{"rank":37,"id":16373,"tier":"D","name":"真实伤害 亚索","pr":0.01,"top4":44.5,"wn":13,"pl":4.7199,"line":"速升8级","diff":"适中","games":616,"lowSample":false,"code":"024123fc40f43d3ea42043842143e000TFTSet19","codeReason":null,"gate":"亚索 2-星 3装 / 舞者 2层 / 真实伤害 3+层 / 护卫 2层 / 蕾欧娜","openSignal":"野怪掉真实伤害低费，或纹章强化","unlock":["亚索","阿卡丽（真实伤害）","派克"],"smeech":false,"anomaly":null},
+{"rank":38,"id":16417,"tier":"D","name":"寒冰露露","pr":0.06,"top4":39.8,"wn":3.3,"pl":4.9629,"line":"6级追三星","diff":"简单","games":3486,"lowSample":false,"code":"023f04244304493f241642e444000000TFTSet19","codeReason":null,"gate":"艾希 3装 / 璐璐 / 海之歌 3+层 / 安妮 3装 / 主宰 2层","openSignal":"开局送两星吉格斯","unlock":["艾希","璐璐"],"smeech":false,"anomaly":null}
+];
+const EMBROWS=[
+["33068",16346,"奥拉夫",3.6667,3,-0.7547,["539","31010"],4.4214],
+["33067",16346,"奥拉夫",3,1,-1.4214,["535","551"],4.4214],
+["33058",16346,"奥拉夫",4,1,-0.4214,["616","597"],4.4214],
+["33075",16346,"奥拉夫",4,1,-0.4214,["611","618"],4.4214],
+["33060",16346,"安妮",6,1,1.5786,["623","616"],4.4214],
+["33073",16346,"奥拉夫",1,1,-3.4214,["539","535"],4.4214],
+["33063",16346,"安妮",5,1,0.5786,["621","581"],4.4214],
+["33059",16347,"凯隐",3,1,-1.8095,["577","535"],4.8095],
+["33073",16347,"瑟提",3,1,-1.8095,["623","583"],4.8095],
+["33077",16347,"凯隐",5,1,0.1905,["535","551"],4.8095],
+["33057",16347,"伊莉丝",2,1,-2.8095,["581","31012"],4.8095],
+["33056",16347,"伊莉丝",4,1,-0.8095,["623","581"],4.8095],
+["33059",16348,"古拉加斯",1.5,2,-3.7009,["620","597"],5.2009],
+["33077",16348,"古拉加斯",2.5,8,-2.7009,["581","597"],5.2009],
+["33058",16348,"妮蔻",1,1,-4.2009,["565","617"],5.2009],
+["33063",16348,"妮蔻",1,1,-4.2009,["621","565"],5.2009],
+["33068",16348,"妮蔻",1,1,-4.2009,["555","565"],5.2009],
+["33072",16348,"妮蔻",3,1,-2.2009,["555","33083"],5.2009],
+["33060",16348,"妮蔻",8,1,2.7991,["33058","502"],5.2009],
+["33066",16348,"妮蔻",1,1,-4.2009,["555","539"],5.2009],
+["33071",16348,"莉莉娅",5.5,2,0.2991,["621","581"],5.2009],
+["33071",16349,"伊莉丝",7,1,2.1481,["609","33067"],4.8519],
+["33067",16349,"伊莉丝",7,1,2.1481,["609","33071"],4.8519],
+["33069",16349,"伊莉丝",8,1,3.1481,["521","539"],4.8519],
+["33060",16349,"伊莉丝",2,1,-2.8519,["583","613"],4.8519],
+["33071",16350,"贾克斯",2.5,2,-1.6718,["529","525"],4.1718],
+["33057",16350,"凯南",2,2,-2.1718,["611","583"],4.1718],
+["33067",16350,"凯南",2,2,-2.1718,["611","583"],4.1718],
+["33063",16350,"凯南",4,1,-0.1718,["621","505"],4.1718],
+["33069",16350,"贾克斯",1,1,-3.1718,["529","525"],4.1718],
+["33056",16350,"凯南",3,1,-1.1718,["621","618"],4.1718],
+["33072",16350,"凯南",3,1,-1.1718,["621","625"],4.1718],
+["33070",16350,"内瑟斯",1,1,-3.1718,["581","31012"],4.1718],
+["33075",16350,"内瑟斯",2,1,-2.1718,["620","597"],4.1718],
+["33066",16350,"贾克斯",1,1,-3.1718,["615","525"],4.1718],
+["33060",16350,"贾克斯",5,1,0.8282,["507","33069"],4.1718],
+["33068",16350,"贾克斯",7,1,2.8282,["539","33071"],4.1718],
+["33067",16351,"提莫",1.25,4,-2.5868,["539","565"],3.8368],
+["33058",16351,"提莫",1,4,-2.8368,["567","553"],3.8368],
+["33070",16351,"提莫",1.1111,9,-2.7257,["565","525"],3.8368],
+["33071",16351,"可酷伯",3.4,5,-0.887,["581","31012"],4.287],
+["33059",16351,"可酷伯",4.6667,3,0.3797,["581","31012"],4.287],
+["33077",16352,null,2.6667,6,-1.2478,["624","31008"],3.9145],
+["33059",16352,"古拉加斯",2,3,-1.9145,["31012","597"],3.9145],
+["33075",16352,"古拉加斯",2.2,5,-1.7145,["581","581"],3.9145],
+["33068",16352,"妮蔻",1.8,5,-2.1145,["619","525"],3.9145],
+["33072",16352,null,2.6667,6,-1.2478,["561","31008"],3.9145],
+["33058",16352,"妮蔻",4,6,0.0855,["565","525"],3.9145],
+["33056",16352,null,1.7857,42,-2.1288,["30016","31008"],3.9145],
+["33057",16353,"卡特琳娜",5,1,0.066,["565","565"],4.934],
+["33070",16353,"内瑟斯",6,1,1.066,["33061","33073"],4.934],
+["33061",16353,"内瑟斯",4,1,-0.934,["623","31008"],4.934],
+["33073",16353,"内瑟斯",6,1,1.066,["33070","33061"],4.934],
+["33075",16353,"内瑟斯",3,1,-1.934,["620","581"],4.934],
+["33067",16355,"雷克顿",3.5,6,-0.9167,["529","535"],4.4167],
+["33060",16355,"雷克顿",4,2,-0.4167,["577","535"],4.4167],
+["33059",16355,"雷克顿",1.5,2,-2.9167,["620","581"],4.4167],
+["33073",16355,"雷克顿",3,2,-1.4167,["577","535"],4.4167],
+["33077",16355,"雷克顿",8,1,3.5833,["621","20011"],4.4167],
+["33063",16355,"斯维因",4,1,-0.9266,["581","616"],4.9266],
+["33075",16355,"艾希",4.3333,3,-0.0834,["539","624"],4.4167],
+["33057",16355,"艾希",4.5,2,0.0833,["539","551"],4.4167],
+["33061",16355,"艾希",3,2,-1.4167,["539","535"],4.4167],
+["33056",16356,"安妮",2,1,-2.2987,["565","525"],4.2987],
+["33077",16356,"安妮",1,1,-3.2987,["567","521"],4.2987],
+["33059",16356,"安妮",2,1,-2.2987,["555","555"],4.2987],
+["33068",16356,"安妮",1,1,-3.2987,["30021","567"],4.2987],
+["33073",16356,"格温",2,1,-2.2581,["33058","33072"],4.2581],
+["33075",16356,"提伯斯",1,1,-3.2987,["581","33071"],4.2987],
+["33071",16356,"提伯斯",1,1,-3.2987,["33075","581"],4.2987],
+["33058",16356,"格温",2,1,-2.2581,["555","555"],4.2581],
+["33057",16356,"提伯斯",4,1,-0.2987,["581","597"],4.2987],
+["33065",16356,"格温",3,1,-1.2581,["33058","577"],4.2581],
+["33072",16356,"格温",2,1,-2.2581,["33058","33073"],4.2581],
+["33074",16356,"格温",6,1,1.7419,["577","553"],4.2581],
+["33063",16356,"格温",5,1,0.7419,["561","31008"],4.2581],
+["33068",16360,"卢锡安",1,1,-4.1707,["567","624"],5.1707],
+["33056",16360,"卢锡安",5,1,-0.1707,["519","535"],5.1707],
+["33067",16360,"卢锡安",4,1,-1.1707,["539","624"],5.1707],
+["33073",16360,"卢锡安",8,1,2.8293,["535","551"],5.1707],
+["33063",16360,"卢锡安",7,1,1.8293,["551","33069"],5.1707],
+["33069",16360,"卢锡安",7,1,1.8293,["551","33063"],5.1707],
+["33077",16360,"巴德",7,1,1.8293,["539","31008"],5.1707],
+["33066",16360,"巴德",8,1,2.8293,["539","561"],5.1707],
+["33077",16362,"阿木木",3,9,-1.4659,["581","31013"],4.4659],
+["33071",16362,"阿木木",3.3158,19,-1.1501,["581","33077"],4.4659],
+["33058",16362,"艾克",4,1,-0.4659,["621","33062"],4.4659],
+["33060",16362,"艾克",2,1,-2.4659,["621","621"],4.4659],
+["33059",16362,"艾克",2,2,-2.4659,["609","581"],4.4659],
+["33061",16362,"艾克",4.5,2,0.0341,["581","597"],4.4659],
+["33065",16362,"艾克",5.5,2,1.0341,["581","31012"],4.4659],
+["33062",16362,"艾克",4,1,-0.4659,["621","33058"],4.4659],
+["33057",16362,"艾克",3,1,-1.4659,["621","30020"],4.4659],
+["33056",16362,"拉露恩",5.5,2,1.0341,["555","565"],4.4659],
+["33059",16363,"古拉加斯",1,2,-3.3808,["581","597"],4.3808],
+["33077",16363,"古拉加斯",1,1,-3.3808,["609","583"],4.3808],
+["33075",16363,"古拉加斯",1,1,-3.3808,["33059","597"],4.3808],
+["33060",16363,"古拉加斯",1,1,-3.3808,["504","583"],4.3808],
+["33061",16363,"古拉加斯",5,1,0.6192,["620","581"],4.3808],
+["33069",16363,"伊芙琳",1,1,-3.3808,["555","553"],4.3808],
+["33072",16363,"伊芙琳",2,1,-2.3808,["33057","565"],4.3808],
+["33068",16363,"卡莎",1,1,-3.3808,["519","624"],4.3808],
+["33062",16363,"伊芙琳",1,1,-3.3808,["529","617"],4.3808],
+["33067",16363,"卡莎",2.5,2,-1.8808,["539","31010"],4.3808],
+["33074",16363,"卡莎",2,1,-2.3808,["529","33064"],4.3808],
+["33064",16363,"卡莎",2,1,-2.3808,["529","33074"],4.3808],
+["33063",16363,"卡莎",7,1,2.6192,["33075","33069"],4.3808],
+["33066",16363,"卡莎",1,1,-3.3808,["521","539"],4.3808],
+["33058",16363,"伊芙琳",1,1,-3.3808,["525","31008"],4.3808],
+["33073",16363,"伊芙琳",1,1,-3.3808,["1577","565"],4.3808],
+["33071",16363,"伊芙琳",6,1,1.6192,["577","617"],4.3808],
+["33057",16363,"伊芙琳",2,1,-2.3808,["565","33072"],4.3808],
+["33060",16365,"卡莎",1,1,-2.8542,["1539","551"],3.8542],
+["33056",16365,"布隆",1,1,-2.8542,["616","31012"],3.8542],
+["33059",16365,"布隆",1,1,-2.8542,["581","597"],3.8542],
+["33071",16365,"阿木木",3,2,-0.8542,["620","31012"],3.8542],
+["33068",16365,"卡莎",2,2,-1.8542,["539","31010"],3.8542],
+["33062",16365,"德莱文",4,1,0.1458,["567","535"],3.8542],
+["33074",16365,"德莱文",3,1,-0.8542,["567","539"],3.8542],
+["33058",16365,"布隆",8,1,4.1458,["581","597"],3.8542],
+["33072",16365,"布隆",1,1,-2.8542,["507","553"],3.8542],
+["33075",16365,"布隆",1,1,-2.8542,["506","611"],3.8542],
+["33057",16365,"布隆",2,1,-1.8542,["609","616"],3.8542],
+["33066",16365,"卡莎",4,1,0.1458,["521","619"],3.8542],
+["33057",16366,"贝蕾亚",2.7143,7,-1.5506,["529","613"],4.2649],
+["33068",16366,"佛耶戈",4,3,-0.2649,["615","577"],4.2649],
+["33073",16366,"阿木木",3.8,5,-0.4649,["620","597"],4.2649],
+["33070",16366,"贝蕾亚",4.8,5,0.5351,["529","618"],4.2649],
+["33066",16367,"霞",3.2,5,-1.1501,["535","551"],4.3501],
+["33061",16367,"霞",3.1667,6,-1.1834,["551","525"],4.3501],
+["33077",16367,"霞",2.6,5,-1.7501,["535","617"],4.3501],
+["33073",16367,"霞",4.1765,17,-0.1736,["535","525"],4.3501],
+["33069",16367,"霞",5.0833,12,0.7332,["535","525"],4.3501],
+["33068",16367,"霞",3.75,4,-0.6001,["525","617"],4.3501],
+["33057",16367,"孙悟空",3.6667,6,-0.6834,["581","597"],4.3501],
+["33060",16367,"霞",5.75,4,1.3999,["535","525"],4.3501],
+["33075",16367,"孙悟空",3.5789,19,-0.7712,["581","597"],4.3501],
+["33059",16367,"孙悟空",3.7778,9,-0.5723,["581","31012"],4.3501],
+["33071",16367,"孙悟空",2.8889,9,-1.4612,["581","31012"],4.3501],
+["33072",16367,"迦娜",1,4,-3.1775,["624","525"],4.1775],
+["33057",16370,"蕾欧娜",2.5,4,-1.8727,["581","33077"],4.3727],
+["33075",16370,"蕾欧娜",2,7,-2.3727,["581","597"],4.3727],
+["33077",16370,"蕾欧娜",2.5,4,-1.8727,["581","33057"],4.3727],
+["33073",16370,"厄斐琉斯",2.6667,3,-1.706,["521","539"],4.3727],
+["33074",16370,"厄斐琉斯",4.25,4,-0.1227,["539","31010"],4.3727],
+["33067",16370,"厄斐琉斯",4.5,6,0.1273,["539","535"],4.3727],
+["33072",16370,"厄斐琉斯",4.3333,3,-0.0394,["539","535"],4.3727],
+["33070",16370,"厄斐琉斯",5.5,2,1.1273,["539","535"],4.3727],
+["33068",16370,"厄斐琉斯",6,2,1.6273,["519","539"],4.3727],
+["33058",16370,"拉露恩",2,1,-2.3727,["621","624"],4.3727],
+["33056",16370,"拉露恩",4,2,-0.3727,["621","561"],4.3727],
+["33071",16371,"格雷福斯",4.6,60,0.5441,["577","618"],4.0559],
+["33062",16371,"格雷福斯",4.2679,56,0.212,["577","618"],4.0559],
+["33067",16371,"格雷福斯",3.1538,26,-0.9021,["577","618"],4.0559],
+["33068",16371,"薇恩",2.5714,7,-1.4845,["539","1551"],4.0559],
+["33063",16371,"薇恩",5.7143,7,1.6584,["539","535"],4.0559],
+["33074",16372,"烬",2.1,10,-2.0657,["551","33073"],4.1657],
+["33073",16372,"弗拉基米尔",1.8276,29,-2.3273,["555","525"],4.1549],
+["33065",16372,"烬",5.5238,21,1.3581,["535","551"],4.1657],
+["33059",16372,"锤石",3.1875,16,-0.9782,["581","597"],4.1657],
+["33071",16372,"锤石",4.5,12,0.3343,["581","31012"],4.1657],
+["33070",16372,"锤石",5,11,0.8343,["581","31012"],4.1657],
+["33074",16373,"亚索",1,2,-3.7386,["529","615"],4.7386],
+["33068",16373,"亚索",1,1,-3.7386,["529","33056"],4.7386],
+["33056",16373,"亚索",1,1,-3.7386,["529","33068"],4.7386],
+["33071",16373,"蕾欧娜",3,1,-1.7386,["620","581"],4.7386],
+["33067",16373,"亚索",3,1,-1.7386,["20004","577"],4.7386],
+["33075",16373,"蕾欧娜",1,1,-3.7386,["623","31012"],4.7386],
+["33057",16373,"亚索",7,1,2.2614,["519","615"],4.7386],
+["33060",16373,"阿卡丽",1,1,-3.2526,["33058","553"],4.2526],
+["33072",16373,"阿卡丽",2,1,-2.2526,["529","33062"],4.2526],
+["33059",16373,"亚索",1,1,-3.7386,["577","618"],4.7386],
+["33066",16373,"蕾欧娜",1,1,-3.7386,["621","625"],4.7386],
+["33070",16373,"蕾欧娜",4,1,-0.7386,["581","33071"],4.7386],
+["33065",16373,"蕾欧娜",2,1,-2.7386,["620","31012"],4.7386],
+["33064",16373,"蕾欧娜",3,1,-1.7386,["623","616"],4.7386],
+["33077",16373,"蕾欧娜",2,1,-2.7386,["1581","608"],4.7386],
+["33073",16373,"阿卡丽",1,1,-3.2526,["577","553"],4.2526],
+["33069",16373,"蕾欧娜",3,1,-1.7386,["611","33073"],4.7386],
+["33058",16373,"阿卡丽",1,1,-3.2526,["33060","553"],4.2526],
+["33062",16373,"阿卡丽",2,1,-2.2526,["529","33072"],4.2526],
+["33073",16377,"努努和威朗普",1,2,-2.3824,["621","565"],3.3824],
+["33074",16377,"史密奇",1.3333,9,-2.1852,["529","613"],3.5185],
+["33067",16377,"史密奇",1.5714,7,-1.9471,["529","33071"],3.5185],
+["33071",16377,"蒙多医生",1,6,-2.4361,["31012","31012"],3.4361],
+["33056",16377,"努努和威朗普",1.25,4,-2.1324,["567","561"],3.3824],
+["33068",16377,"泽丽",2.6,10,-0.9185,["535","525"],3.5185],
+["33072",16377,"努努和威朗普",1,4,-2.3824,["621","561"],3.3824],
+["33075",16377,"蒙多医生",1.5,4,-1.9361,["620","623"],3.4361],
+["33059",16377,"蒙多医生",4,9,0.5639,["581","31012"],3.4361],
+["33070",16377,"努努和威朗普",1.3333,3,-2.0491,["33072","561"],3.3824],
+["33058",16377,"努努和威朗普",1.5,2,-1.8824,["621","624"],3.3824],
+["33057",16377,"努努和威朗普",1.6667,3,-1.7157,["621","624"],3.3824],
+["33066",16377,"努努和威朗普",1.6667,3,-1.7157,["561","553"],3.3824],
+["33065",16377,"努努和威朗普",4,2,0.6176,["621","33067"],3.3824],
+["33068",16396,"金克丝",2.6667,3,-1.7584,["535","31010"],4.4251],
+["33073",16396,"金克丝",2.3333,3,-2.0918,["535","551"],4.4251],
+["33067",16396,"金克丝",3,3,-1.4251,["519","535"],4.4251],
+["33059",16396,"希瓦娜",2.2,5,-2.2251,["620","31012"],4.4251],
+["33071",16396,"希瓦娜",2,4,-2.4251,["581","616"],4.4251],
+["33058",16396,"格温",3,5,-1.4251,["561","31008"],4.4251],
+["33072",16396,"格温",4.3333,3,-0.0918,["529","565"],4.4251],
+["33058",16397,"凯尔",2,4,-2.2382,["624","31008"],4.2382],
+["33062",16397,"凯尔",4.25,4,0.0118,["539","31008"],4.2382],
+["33073",16397,"莫德凯撒",1,6,-3.2382,["539","565"],4.2382],
+["33070",16397,"莫德凯撒",2.6667,9,-1.5715,["615","539"],4.2382],
+["33068",16397,"凯尔",2.6,5,-1.6382,["539","565"],4.2382],
+["33075",16397,"莫德凯撒",2,4,-2.2382,["615","539"],4.2382],
+["33059",16397,"约里克",3,3,-1.2382,["581","597"],4.2382],
+["33071",16397,"莫德凯撒",1.8,5,-2.4382,["615","624"],4.2382],
+["33067",16397,"莫德凯撒",2.6667,6,-1.5715,["615","565"],4.2382],
+["33059",16398,"烈娜塔·戈拉斯克",1.6667,3,-2.6611,["567","561"],4.3278],
+["33067",16398,"烈娜塔·戈拉斯克",3.5,2,-0.8278,["567","610"],4.3278],
+["33070",16398,"贾克斯",1,1,-3.3278,["30017","529"],4.3278],
+["33057",16398,"内瑟斯",4.6667,3,0.3389,["581","597"],4.3278],
+["33056",16398,"内瑟斯",1.5,2,-2.8278,["609","597"],4.3278],
+["33071",16398,"贾克斯",4,2,-0.3278,["525","613"],4.3278],
+["33073",16398,"贾克斯",2.5,2,-1.8278,["525","613"],4.3278],
+["33069",16398,"贾克斯",5.5,2,1.1722,["525","613"],4.3278],
+["33058",16398,"贾克斯",3,1,-1.3278,["525","613"],4.3278],
+["33074",16399,"伊泽瑞尔",2,1,-2.8993,["30012","1567"],4.8993],
+["33069",16399,"伊泽瑞尔",3,2,-1.8993,["535","525"],4.8993],
+["33056",16399,"伊泽瑞尔",3,1,-1.8993,["567","535"],4.8993],
+["33062",16399,"伊泽瑞尔",6,1,1.1007,["33074","551"],4.8993],
+["33065",16399,"伊泽瑞尔",7,1,2.1007,["33074","551"],4.8993],
+["33060",16399,"卢锡安",1,1,-3.8926,["535","551"],4.8926],
+["33075",16399,"内瑟斯",4,1,-0.8993,["620","31012"],4.8993],
+["33057",16399,"卢锡安",2,1,-2.8926,["525","608"],4.8926],
+["33073",16399,"卢锡安",5,1,0.1074,["567","624"],4.8926],
+["33073",16402,"凯尔",1,1,-3.5164,["565","553"],4.5164],
+["33058",16402,"凯尔",3,1,-1.5164,["521","565"],4.5164],
+["33062",16402,"凯尔",3,1,-1.5164,["539","624"],4.5164],
+["33068",16402,"凯尔",3,1,-1.5164,["539","565"],4.5164],
+["33070",16402,"凯尔",1,1,-3.5164,["565","624"],4.5164],
+["33075",16402,"约里克",1,1,-3.5164,["621","623"],4.5164],
+["33057",16402,"凯尔",1,1,-3.5164,["539","565"],4.5164],
+["33069",16402,"约里克",1,1,-3.5164,["620","623"],4.5164],
+["33060",16402,"约里克",2,1,-2.5164,["620","618"],4.5164],
+["33059",16402,"约里克",2,1,-2.5164,["581","583"],4.5164],
+["33077",16402,"约里克",1,1,-3.5164,["609","616"],4.5164],
+["33056",16402,"梅尔",2,1,-2.4667,["565","561"],4.4667],
+["33072",16402,"梅尔",1,1,-3.4667,["504","561"],4.4667],
+["33064",16402,"梅尔",5,1,0.5333,["521","31008"],4.4667],
+["33066",16402,"梅尔",2,1,-2.4667,["33057","624"],4.4667],
+["33070",16407,"布隆",3,2,-1.3538,["581","597"],4.3538],
+["33064",16407,"布隆",5,1,0.6462,["581","581"],4.3538],
+["33065",16407,"布隆",8,1,3.6462,["31012","583"],4.3538],
+["33073",16407,"德莱文",1.5,2,-2.8538,["535","551"],4.3538],
+["33058",16407,"德莱文",6,1,1.6462,["539","551"],4.3538],
+["33056",16407,"德莱文",2,1,-2.3538,["567","519"],4.3538],
+["33068",16407,"德莱文",7,1,2.6462,["539","551"],4.3538],
+["33057",16407,"佛耶戈",2,1,-2.3538,["529","617"],4.3538],
+["33059",16407,"佛耶戈",2,1,-2.3538,["33057","33056"],4.3538],
+["33066",16407,"佛耶戈",8,1,3.6462,["615","619"],4.3538],
+["33075",16408,"盖伦",3.3333,3,-0.7063,["581","581"],4.0396],
+["33059",16408,"盖伦",3.125,8,-0.9146,["581","618"],4.0396],
+["33072",16408,"盖伦",1,2,-3.0396,["620","581"],4.0396],
+["33056",16408,"梅尔",1.5,2,-2.5396,["565","525"],4.0396],
+["33071",16408,"盖伦",5,2,0.9604,["581","618"],4.0396],
+["33073",16408,"梅尔",1,2,-3.0396,["565","561"],4.0396],
+["33058",16408,null,1,1,-3.0396,["553","31008"],4.0396],
+["33060",16408,"盖伦",3,1,-1.0396,["621","33058"],4.0396],
+["33062",16408,"盖伦",2,1,-2.0396,["621","625"],4.0396],
+["33057",16408,"盖伦",6,1,1.9604,["621","581"],4.0396],
+["33068",16408,null,5,3,0.9604,["565","525"],4.0396],
+["33077",16408,null,2.5,2,-1.5396,["565","617"],4.0396],
+["33065",16408,"梅尔",6,2,1.9604,["567","31008"],4.0396],
+["33067",16408,"梅尔",2,6,-2.0396,["561","31008"],4.0396],
+["33070",16408,"梅尔",2.5,2,-1.5396,["33056","31008"],4.0396],
+["33069",16408,"梅尔",4,5,-0.0396,["561","31008"],4.0396],
+["33060",16409,"金克丝",3.5,4,-0.7386,["519","539"],4.2386],
+["33071",16409,"希瓦娜",3.5806,31,-0.658,["581","31012"],4.2386],
+["33059",16409,"希瓦娜",4.2,10,-0.0386,["581","597"],4.2386],
+["33058",16409,"悠米",3,6,-1.2386,["567","561"],4.2386],
+["33061",16409,"悠米",3.5556,9,-0.683,["567","565"],4.2386],
+["33073",16409,"悠米",2.1667,6,-2.0719,["567","565"],4.2386],
+["33065",16409,"悠米",4.1667,6,-0.0719,["565","525"],4.2386],
+["33067",16409,"金克丝",3.6667,9,-0.5719,["539","551"],4.2386],
+["33068",16409,"金克丝",4.625,8,0.3864,["539","535"],4.2386],
+["33062",16413,"阿萝拉",4.3333,9,0.2656,["525","617"],4.0677],
+["33058",16413,"阿萝拉",4.6364,11,0.5687,["553","525"],4.0677],
+["33075",16413,"阿利斯塔",2.8571,7,-1.2106,["616","597"],4.0677],
+["33067",16413,"派克",1.3333,3,-2.7344,["621","529"],4.0677],
+["33073",16413,"派克",1.8571,7,-2.2106,["615","577"],4.0677],
+["33068",16414,"薇恩",1,1,-3.1824,["20009","539"],4.1824],
+["33067",16414,"薇恩",1,1,-3.1824,["519","539"],4.1824],
+["33073",16414,"派克",1,2,-3.1824,["615","618"],4.1824],
+["33074",16414,"薇恩",1,2,-3.1824,["539","31010"],4.1824],
+["33065",16414,"斯维因",2,1,-2.2144,["33059","33057"],4.2144],
+["33064",16414,"薇恩",1.5,2,-2.6824,["539","551"],4.1824],
+["33070",16414,"派克",1,1,-3.1824,["621","567"],4.1824],
+["33069",16414,"薇恩",4,1,-0.1824,["505","33068"],4.1824],
+["33060",16414,"派克",2,1,-2.1824,["501","577"],4.1824],
+["33075",16414,"派克",1,1,-3.1824,["529","623"],4.1824],
+["33072",16414,"斯维因",1,1,-3.2144,["33071","597"],4.2144],
+["33057",16414,"斯维因",1,1,-3.2144,["621","623"],4.2144],
+["33071",16414,"斯维因",1,1,-3.2144,["33072","597"],4.2144],
+["33077",16414,"派克",1,1,-3.1824,["529","616"],4.1824],
+["33059",16414,"斯维因",1,1,-3.2144,["581","597"],4.2144],
+["33061",16414,"斯维因",2,1,-2.2144,["616","625"],4.2144],
+["33063",16414,"斯维因",2,1,-2.2144,["609","581"],4.2144],
+["33056",16414,"派克",4,1,-0.1824,["529","519"],4.1824],
+["33066",16414,"派克",4,1,-0.1824,["502","521"],4.1824],
+["33077",16415,"梅尔",1,1,-2.092,["565","553"],3.092],
+["33063",16415,"梅尔",1,1,-2.092,["561","31008"],3.092],
+["33058",16415,"蒙多医生",1,1,-1.8435,["561","597"],2.8435],
+["33068",16415,"梅尔",1,1,-2.092,["555","624"],3.092],
+["33072",16415,"梅尔",1,2,-2.092,["561","31008"],3.092],
+["33070",16415,"梅尔",1,1,-2.092,["521","31008"],3.092],
+["33060",16415,"梅尔",1,1,-2.092,["561","31008"],3.092],
+["33075",16415,"蒙多医生",1,1,-1.8435,["579","581"],2.8435],
+["33071",16415,"蒙多医生",1,1,-1.8435,["33059","597"],2.8435],
+["33059",16415,"蒙多医生",1,1,-1.8435,["621","31012"],2.8435],
+["33056",16415,"梅尔",1,1,-2.092,["521","624"],3.092],
+["33073",16415,"梅尔",1,3,-2.092,["624","31008"],3.092],
+["33065",16415,"蒙多医生",1,1,-1.8435,["33059","620"],2.8435],
+["33066",16415,"梅尔",3,1,-0.092,["561","31008"],3.092],
+["33061",16415,"梅尔",1,1,-2.092,["33073","624"],3.092],
+["33062",16415,"梅尔",2.5,2,-0.592,["539","561"],3.092],
+["33069",16415,"梅尔",1,1,-2.092,["33083","31008"],3.092],
+["33064",16415,"梅尔",1,1,-2.092,["521","613"],3.092],
+["33057",16415,"梅尔",1,1,-2.092,["624","31008"],3.092],
+["33067",16415,"梅尔",1,1,-2.092,["610","31008"],3.092],
+["33068",16416,"德莱文",1,1,-3.4189,["621","567"],4.4189],
+["33058",16416,"德莱文",2,1,-2.4189,["535","525"],4.4189],
+["33062",16416,"奇亚娜",1,1,-3.5648,["577","33060"],4.5648],
+["33067",16416,"德莱文",2,1,-2.4189,["595","624"],4.4189],
+["33059",16416,"俄洛伊",4,1,-0.4189,["620","31012"],4.4189],
+["33071",16416,"俄洛伊",1,1,-3.4189,["581","31012"],4.4189],
+["33060",16416,"奇亚娜",1,1,-3.5648,["529","577"],4.5648],
+["33066",16416,"莎弥拉",7,1,2.5811,["539","525"],4.4189],
+["33073",16416,"奇亚娜",1,1,-3.5648,["519","617"],4.5648],
+["33075",16416,"奇亚娜",3,1,-1.5648,["577","595"],4.5648],
+["33057",16416,"奇亚娜",6,1,1.4352,["535","33069"],4.5648],
+["33069",16416,"奇亚娜",6,1,1.4352,["33057","535"],4.5648],
+["33072",16416,"奇亚娜",2,1,-2.5648,["551","618"],4.5648],
+["33070",16417,"安妮",2.3333,3,-2.6406,["620","581"],4.9739],
+["33074",16417,"艾希",3.3333,3,-1.6406,["535","551"],4.9739],
+["33063",16417,"璐璐",3,5,-1.9739,["555","539"],4.9739],
+["33075",16417,"安妮",4.5,2,-0.4739,["620","581"],4.9739],
+["33067",16417,"璐璐",2.6667,3,-2.3072,["621","567"],4.9739],
+["33058",16417,"璐璐",5,3,0.0261,["555","567"],4.9739],
+["33072",16418,null,3.1053,19,-0.9815,["565","617"],4.0868],
+["33073",16418,null,3.7097,31,-0.3771,["565","525"],4.0868],
+["33057",16418,null,5,13,0.9132,["565","525"],4.0868],
+["33058",16418,null,4.5,12,0.4132,["565","525"],4.0868],
+["33077",16418,null,4.2,10,0.1132,["565","525"],4.0868],
+["33059",16418,"盖伦",2.9231,13,-1.1637,["618","618"],4.0868],
+["33056",16418,"拉露恩",3.1628,43,-0.924,["561","31008"],4.0868],
+["33075",16418,"盖伦",3.7647,17,-0.3221,["581","618"],4.0868],
+["33070",16418,"拉露恩",2.6897,29,-1.3971,["624","31008"],4.0868],
+["33060",16422,"薇恩",2,1,-2.0568,["32350","539"],4.0568],
+["33068",16422,"薇恩",2.875,8,-1.1818,["539","551"],4.0568],
+["33064",16422,"德莱文",2,1,-2.0568,["33058","33062"],4.0568],
+["33067",16422,"薇恩",4.6667,3,0.6099,["539","535"],4.0568],
+["33062",16422,"德莱文",1,1,-3.0568,["20101","551"],4.0568],
+["33058",16422,"德莱文",2,1,-2.0568,["33062","33064"],4.0568],
+["33061",16422,"德莱文",6,1,1.9432,["33058","539"],4.0568],
+["33056",16423,"艾克",2.5,6,-1.4795,["581","31012"],3.9795],
+["33074",16423,"奇亚娜",4,15,0.0205,["615","577"],3.9795],
+["33073",16423,"奇亚娜",4,8,0.0205,["615","577"],3.9795],
+["33071",16423,"奇亚娜",6,6,2.0205,["615","577"],3.9795],
+["33066",16423,"伊芙琳",2.4,15,-1.5795,["577","619"],3.9795],
+["33068",16423,"艾克",3,4,-0.9795,["620","31012"],3.9795],
+["33059",16423,"艾克",3.75,4,-0.2295,["623","583"],3.9795]
+];
+const EMBNAME={"33056":"K/DA纹章","33057":"心之钢纹章","33058":"法师纹章","33059":"护卫纹章","33060":"大触打击乐纹章","33061":"离子火花纹章","33062":"摇滚恶魔纹章","33063":"海之歌纹章","33064":"五杀乐队纹章","33065":"爵士乐纹章","33066":"真实伤害纹章","33067":"迅击鼓手纹章","33068":"非主流纹章","33069":"古典乐纹章","33070":"编舞师纹章","33071":"主宰纹章","33072":"经纪人纹章","33073":"舞者纹章","33074":"音乐制作人纹章","33075":"主唱纹章","33076":"高能流行纹章","33077":"天才纹章"};
+const ITEMNAME={"501":"暴风大剑","502":"反曲之弓","504":"女神之泪","505":"锁子甲","506":"负极斗篷","507":"巨人腰带","519":"死亡之刃","521":"巨人杀手","525":"朔极之矛","529":"饮血剑","535":"无尽之刃","539":"鬼索的狂暴之刃","551":"最后的轻语","553":"灭世者的死亡之帽","555":"大天使之杖","561":"莫雷洛秘典","565":"珠光护手","567":"蓝霸符","577":"正义之手","579":"棘刺背心","581":"石像鬼石板甲","583":"日炎斗篷","595":"水银","597":"狂徒铠甲","608":"金铲铲冠冕","609":"巨龙之爪","610":"海克斯科技枪刃","611":"离子火花","613":"泰坦的坚决","615":"夜之锋刃","616":"圣盾使的誓约","617":"强袭者的链枷","618":"斯特拉克的挑战护手","619":"纳什之牙","620":"冕卫","621":"适应性头盔","623":"薄暮法袍","624":"红霸符","625":"坚定之心","1539":"光明版鬼索的狂暴之刃","1551":"光明版最后的轻语","1567":"光明版蓝霸符","1577":"光明版正义之手","1581":"光明版石像鬼石板甲","20004":"三相之力","20009":"金币收集者","20011":"碎舰者","20101":"投机者之刃","30012":"密银黎明","30016":"枯萎珠宝","30017":"智慧末刃","30020":"光盾徽章","30021":"探索者的护臂","31008":"虚空之杖","31010":"海妖之怒","31012":"振奋盔甲","31013":"光明版振奋盔甲","32350":"帽子饮品","33056":"K/DA纹章","33057":"心之钢纹章","33058":"法师纹章","33059":"护卫纹章","33060":"大触打击乐纹章","33061":"离子火花纹章","33062":"摇滚恶魔纹章","33063":"海之歌纹章","33064":"五杀乐队纹章","33067":"迅击鼓手纹章","33068":"非主流纹章","33069":"古典乐纹章","33070":"编舞师纹章","33071":"主宰纹章","33072":"经纪人纹章","33073":"舞者纹章","33074":"音乐制作人纹章","33075":"主唱纹章","33077":"天才纹章","33083":"能量圣杯"};
+const EMB_SINGLE={"33076":{"groups":3,"teams":3,"maxCount":11}};
+const TRAITROWS=[
+{"name":"主宰","teams":[[16371,"4"],[16365,"2"],[16422,"4"],[16402,"2"],[16407,"2"],[16346,"4+"],[16417,"2"]]},
+{"name":"爵士乐","teams":[[16377,"2+"],[16409,"2+"],[16402,"2"],[16414,"2+"],[16372,"2+"],[16360,"2+"]]},
+{"name":"主唱","teams":[[16355,"2+"],[16372,"2"],[16396,"2"],[16347,"2"],[16349,"4+"]]},
+{"name":"护卫","teams":[[16350,"4+"],[16398,"4+"],[16424,"4+"],[16373,"2"]]},
+{"name":"花式射手","teams":[[16365,"4"],[16422,"4"],[16414,"2+"],[16416,"4"]]},
+{"name":"五杀乐队","teams":[[16402,"3"],[16407,"3"],[16346,"3"],[16397,"5+"]]},
+{"name":"心之钢","teams":[[16418,"3"],[16399,"3"],[16347,"3+"],[16370,"5+"]]},
+{"name":"离子火花","teams":[[16396,"7"],[16356,"5+"],[16349,"3"]]},
+{"name":"舞者","teams":[[16366,"2+"],[16353,"4-"],[16373,"2"]]},
+{"name":"迅击鼓手","teams":[[16355,"2"],[16402,"2"],[16397,"2"]]},
+{"name":"K/DA","teams":[[16352,"10+"],[16363,"10+"],[16348,"10+"]]},
+{"name":"编舞师","teams":[[16418,"2+"],[16408,"2+"]]},
+{"name":"非主流","teams":[[16423,"3+"],[16416,"2+"]]},
+{"name":"古典乐","teams":[[16372,"4"],[16353,"2+"]]},
+{"name":"海之歌","teams":[[16355,"3+"],[16417,"3+"]]},
+{"name":"经纪人","teams":[[16418,"2+"],[16370,"2+"]]},
+{"name":"天才","teams":[[16418,"2"],[16362,"3+"]]},
+{"name":"音乐制作人","teams":[[16409,"2"],[16367,"2"]]},
+{"name":"安可","teams":[[16399,"2+"]]},
+{"name":"大触打击乐","teams":[[16407,"2"]]},
+{"name":"高能流行","teams":[[16351,"4+"]]},
+{"name":"国风","teams":[[16367,"2+"]]},
+{"name":"合奏","teams":[[16415,"3+"]]},
+{"name":"摇滚恶魔","teams":[[16414,"3"]]},
+{"name":"真实伤害","teams":[[16373,"3+"]]}
+];
+const UNLOCK=[
+{"id":919954,"name":"可酷伯","price":1,"desc":"2星【吉格斯】携带着1件装备。"},
+{"id":919018,"name":"崔丝塔娜","price":2,"desc":"在激活【高能流行】的情况下达成5次击杀。"},
+{"id":919022,"name":"艾希","price":2,"desc":"1个【海之歌】弈子携带着2件装备。"},
+{"id":919117,"name":"璐璐","price":2,"desc":"使你的【高能流行】弈子在该羁绊激活时施放10次技能。"},
+{"id":919147,"name":"萨勒芬妮","price":2,"desc":"在第2阶段选秀前刷新4次。"},
+{"id":919360,"name":"莎弥拉","price":2,"desc":"2件装备配备在1个【古典乐】、【非主流】或【花式射手】弈子身上。"},
+{"id":919028,"name":"伊芙琳","price":3,"desc":"3个不同的【K/DA】或【非主流】弈子。"},
+{"id":919986,"name":"提伯斯","price":3,"desc":"2星【安妮】携带着1件装备。"},
+{"id":919010,"name":"凯尔","price":4,"desc":"达到7级后，4个不同的【五杀乐队】或【迅击鼓手】弈子。"},
+{"id":919012,"name":"阿利斯塔","price":4,"desc":"达到7级后，1件【锁子甲】配备给1个术师或射手弈子。"},
+{"id":919062,"name":"孙悟空","price":4,"desc":"在登场了【霞】的状态下，友军们造成25000伤害。"},
+{"id":919067,"name":"薇恩","price":4,"desc":"达到7级后，不同的【摇滚恶魔】或【花式射手】弈子的星级总和达到5星。"},
+{"id":919154,"name":"扎克","price":4,"desc":"达到7级后，5个不同的【海之歌】或【主宰】弈子。"},
+{"id":919157,"name":"亚索","price":4,"desc":"达到7级后，不同的【真实伤害】或【舞者】弈子的星级总和达到6星。"},
+{"id":919222,"name":"金克丝","price":4,"desc":"达到7级后，3件装备配备在1个【离子火花】或【音乐制作人】弈子身上。"},
+{"id":919412,"name":"锤石","price":4,"desc":"敌人因【古典乐】而【沉醉】275秒。"},
+{"id":919955,"name":"拉露恩","price":4,"desc":"达到7级后，4个不同的【心之钢】或【天才】弈子。"},
+{"id":919008,"name":"弗拉基米尔","price":5,"desc":"达到8级后，仅1个弈子处在战场的前两排。"},
+{"id":919017,"name":"提莫","price":5,"desc":"通过【高能流行】收集900点【热度】。"},
+{"id":919040,"name":"迦娜","price":5,"desc":"在登场了【霞】的状态下赚取25利息。"},
+{"id":919064,"name":"李青","price":5,"desc":"在登场了【霞】的状态下造成40玩家伤害。"},
+{"id":919082,"name":"莫德凯撒","price":5,"desc":"不同的【五杀乐队】弈子的星级总和达到9星。"},
+{"id":919163,"name":"塔莉垭","price":5,"desc":"战斗开始时，5种不同费用的弈子各有至少1名位于【海之歌】格子上。"},
+{"id":919523,"name":"厄斐琉斯","price":5,"desc":"达到8级后，上阵2星【拉露恩】或【永恩】。"},
+{"id":919555,"name":"派克","price":5,"desc":"达到7级后，战斗结束时拥有85或更多金币。"},
+{"id":919887,"name":"格温","price":5,"desc":"【离子火花粉丝】热情应援250次。"},
+{"id":919952,"name":"阿卡丽","price":5,"desc":"尚未解锁阿卡丽（真实伤害）时，不同的【K/DA】弈子的总星级达到12星。"},
+{"id":919953,"name":"阿卡丽","price":5,"desc":"尚未解锁阿卡丽（K/DA）时，通过【真实伤害】获得320点【珠光贵气】。"},
+{"id":919037,"name":"娑娜","price":7,"desc":"达到10级后，【合奏】弈子在玩家对战期间【灵光一闪】20次。"},
+{"id":919497,"name":"洛","price":7,"desc":"达到8级后，连续获胜4场，并连续落败3场。"},
+{"id":919958,"name":"史密奇","price":7,"desc":"达到9级后，激活至少9个非专属羁绊。"},
+{"id":919981,"name":"纳什男爵","price":7,"desc":"集齐男爵乐团的5名成员，并使用你最强大的那个【玛尔扎哈】造成60000伤害。"}
+];
+const SMEECH_TEAMS=[16415,16377,16408,16409,16402,16414,16372];
+const SMEECH_RULE={"heroId":919958,"level":9,"traitCount":9,"population":{"919981":2}};
+const byId = Object.fromEntries(DATA.map(d => [d.id, d]));
+const tb = document.getElementById('tb'), cnt = document.getElementById('count');
+const chips = [...document.querySelectorAll('#list .chip')];
+const q = document.getElementById('q');
+let sortKey = 'rank', sortAsc = true;
+
+const BASE = 'https://www.datatft.com/comp/allinone#';
+const IMG = id => 'assets/images/equips/' + id + '.png';
+// 不设 loading="lazy"：隐藏/零尺寸视口下懒加载可能永不触发。
+const imgTag = (id, cls, title) => '<img class="' + (cls || '') + '" src="' + IMG(id) + '" alt="" width="22" height="22"' +
+  (title ? ' title="' + esc(title) + '"' : '') + ' onerror="this.style.opacity=.25">';
+
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
+function fmtRate(v) { return (v === null || v === undefined || v <= 0) ? '<span class="unlabeled">-</span>' : v.toFixed(2); }
+function fmtNum(v, d) { return (v === null || v === undefined) ? '<span class="unlabeled">-</span>' : Number(v).toFixed(d); }
+
+const TIER_ORDER = ['S', 'A', 'B', 'C', 'D'];
+
+function badgeHTML(d) {
+  let out = '';
+  if (d.unlock && d.unlock.length) {
+    out += '<span class="tag tag-unlock" title="该阵容完整棋子名单中含可解锁棋子：' + esc(d.unlock.join('、')) + '（需先达成各自解锁条件）">需解锁 ' + esc(d.unlock.join('、')) + '</span>';
+  }
+  if (d.smeech) {
+    out += '<span class="tag tag-smeech" title="史密奇（919958）需解锁：9 级 + 至少 9 个非专属羁绊 + 纳什男爵(919981)人口 2">史密奇</span>';
+  }
+  if (d.lowSample) {
+    out += '<span class="tag tag-sample" title="comp 级局数 ' + d.games + ' < 50（extra.base.count），低样本，数值仅参考">小样本 ' + d.games + ' 局</span>';
+  }
+  if (d.anomaly) {
+    out += '<span class="tag tag-anom" title="' + esc(d.anomaly) + '">数据异常</span>';
+  }
+  return out;
+}
+
+function smeechLine(d) {
+  if (!d.smeech) return '';
+  return '<div class="warn-line"><b>解锁前置：</b>含史密奇（919958）——须先达成 9 级 + 至少 9 个非专属羁绊 + 纳什男爵(919981)人口 2；未解锁时该阵容不成立。</div>';
+}
+
+function activeTiers() { return chips.filter(c => c.classList.contains('on')).map(c => c.dataset.tier); }
+
+function cmp(a, b, k, asc) {
+  let x = a[k], y = b[k];
+  if (k === 'tier') {
+    const ix = TIER_ORDER.indexOf(x), iy = TIER_ORDER.indexOf(y);
+    return asc ? ix - iy : iy - ix;
+  }
+  if (k === 'name' || k === 'line' || k === 'diff') {
+    const r = String(x).localeCompare(String(y), 'zh');
+    return asc ? r : -r;
+  }
+  const nx = (x === null || x === undefined) ? null : Number(x);
+  const ny = (y === null || y === undefined) ? null : Number(y);
+  if (nx === null && ny === null) return a.rank - b.rank;
+  if (nx === null) return 1;
+  if (ny === null) return -1;
+  return asc ? nx - ny : ny - nx;
+}
+
+function codeBtnHTML(d) {
+  if (!d.code) {
+    return '<button type="button" class="copybtn" disabled title="' + esc(d.codeReason || '该阵容无可用阵容码') + '">无阵容码</button>';
+  }
+  return '<button type="button" class="copybtn" data-code="' + esc(d.code) + '" title="码按棋子顺序编码，同阵容不同来源的码可能不同；仅含棋子，不含装备/星级/站位（' + d.code.length + ' 位）：' + esc(d.code) + '">复制阵容码</button>';
+}
+
+function copyCode(btn) {
+  const code = btn.dataset.code || '';
+  if (!code) return;
+  const done = ok => {
+    clearTimeout(btn._copyT);
+    btn.classList.remove('ok', 'fail');
+    btn.classList.add(ok ? 'ok' : 'fail');
+    btn.textContent = ok ? '已复制' : '复制失败';
+    btn._copyT = setTimeout(() => {
+      btn.textContent = '复制阵容码';
+      btn.classList.remove('ok', 'fail');
+    }, 1600);
+  };
+  const fallback = () => {
+    const ta = document.createElement('textarea');
+    ta.value = code;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    ta.style.left = '-1000px';
+    document.body.appendChild(ta);
+    ta.select();
+    ta.setSelectionRange(0, code.length);
+    let ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    ta.remove();
+    done(ok);
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(code).then(() => done(true), fallback);
+  } else {
+    fallback();
+  }
+}
+
+function render() {
+  const tiers = activeTiers(), kw = q.value.trim().toLowerCase();
+  let rows = DATA.filter(d => tiers.includes(d.tier))
+    .filter(d => !kw || (d.name + ' ' + d.line + ' ' + d.openSignal + ' ' + d.diff + ' ' + (d.unlock || []).join(' ') + (d.smeech ? ' 史密奇' : '') + (d.unlock && d.unlock.length ? ' 需解锁 可解锁' : '')).toLowerCase().includes(kw));
+  rows.sort((a, b) => cmp(a, b, sortKey, sortAsc));
+  tb.innerHTML = rows.map(d => {
+    const href = BASE + d.id, label = '在新标签页打开 ' + d.name + ' 的 datatft 详情页';
+    return '<tr class="row" data-h="' + esc(href) + '" tabindex="0" role="link" aria-label="' + esc(label) + '" title="' + esc(label) + '">' +
+      '<td class="n rk">' + d.rank + '</td>' +
+      '<td><span class="tier T-' + d.tier + '">' + d.tier + '</span></td>' +
+      '<td class="name"><a class="ext" href="' + esc(href) + '" target="_blank" rel="noopener noreferrer">' + esc(d.name) + '<span class="arrow" aria-hidden="true">↗</span></a></td>' +
+      '<td class="n">' + fmtRate(d.pr) + '</td>' +
+      '<td class="n">' + (d.pr > 0 ? (d.pr / 8 * 100).toFixed(2) : '<span class="unlabeled">-</span>') + '</td>' +
+      '<td class="n">' + fmtNum(d.top4, 1) + '</td>' +
+      '<td class="n">' + fmtNum(d.wn, 1) + '</td>' +
+      '<td class="n hl">' + Number(d.pl).toFixed(2) + '</td>' +
+      '<td class="line-tag">' + esc(d.line) + '</td>' +
+      '<td class="line-tag">' + esc(d.diff) + '</td>' +
+      '<td class="gate">' + esc(d.openSignal) + '</td>' +
+      '<td class="marks">' + codeBtnHTML(d) + badgeHTML(d) + '</td>' +
+      '</tr>';
+  }).join('');
+  cnt.textContent = rows.length + ' / ' + DATA.length + ' 套';
+}
+
+// 整行可点；名称 <a> 是语义/键盘友好的链接，忽略从链接冒泡的点击，避免开两次。
+tb.addEventListener('click', e => {
+  const cb = e.target.closest('.copybtn');
+  if (cb) { e.preventDefault(); e.stopPropagation(); if (!cb.disabled) copyCode(cb); return; }
+  if (e.target.closest('a')) return;
+  const row = e.target.closest('tr.row');
+  if (row) window.open(row.dataset.h, '_blank', 'noopener');
+});
+tb.addEventListener('keydown', e => {
+  if (e.target.closest('.copybtn')) return;
+  const row = e.target.closest('tr.row');
+  if (row && (e.key === 'Enter' || e.key === ' ')) {
+    e.preventDefault();
+    window.open(row.dataset.h, '_blank', 'noopener');
+  }
+});
+
+chips.forEach(c => c.addEventListener('click', () => { c.classList.toggle('on'); render(); }));
+q.addEventListener('input', render);
+document.querySelectorAll('th[data-k]').forEach(th => th.addEventListener('click', () => {
+  const k = th.dataset.k;
+  if (sortKey === k) sortAsc = !sortAsc;
+  else { sortKey = k; sortAsc = (k === 'rank' || k === 'tier' || k === 'name' || k === 'line' || k === 'diff' || k === 'pl'); }
+  render();
+}));
+
+// ---- 纹章 / 门票羁绊 ----
+const pickBox = document.getElementById('pick-result');
+const embCount = document.getElementById('emb-count');
+let minCount = 0;
+let activeChip = null; // {kind:'emblem', id} | {kind:'trait', name}
+
+function teamInline(d) {
+  return '<span class="rk">#' + d.rank + '</span><span class="tier T-' + d.tier + '">' + d.tier + '</span> ' + esc(d.name);
+}
+
+function renderEmblem(embId) {
+  const name = EMBNAME[embId] || embId;
+  if (embId === '33076') {
+    const singles = EMB_SINGLE[embId];
+    pickBox.innerHTML = '<p class="pick-head">开局拿到 <b>' + esc(name) + '</b>（33076）→ <b>三件组合层 0 行</b>，但这不是“不适用”。</p>' +
+      '<div class="callout" style="margin:0"><b>组合层被截断，不是缺失</b>：该纹章的单件统计存在——' +
+      singles.groups + ' 组“阵容×弈子”单件记录、涉及 ' + singles.teams + ' 套阵容、单件 count 最高 ' + singles.maxCount +
+      '。extra 接口按每弈子 200 条、count 降序截断，低登场率的三件组合不会返回，因此组合层看不到它。<br>' +
+      '其余 21 个纹章在组合层有数据；本页只展示三件组合层，单件层不展开。</div>';
+    embCount.textContent = '0 / 0 条';
+    return;
+  }
+  const all = EMBROWS.filter(r => r[0] === embId);
+  const kept = all.filter(r => r[4] >= minCount).sort((a, b) => (a[5] - b[5]) || (b[4] - a[4]));
+  const reliableBest = kept.filter(r => r[4] >= 50 && r[5] < 0).sort((a, b) => (a[5] - b[5]) || (b[4] - a[4]))[0] || null;
+  const hidden = all.length - kept.length;
+  const head = '<p class="pick-head">开局拿到 <b>' + esc(name) + '</b> → 共 <b>' + all.length +
+    '</b> 条「阵容 × 纹章」最优聚合记录，当前门槛下显示 <b>' + kept.length +
+    '</b> 条，按<b>差值</b>从优到劣（差值 = 三件组合平均名次 − 基线平均名次，负数 = 名次被拉高）。' +
+    '<br><span style="color:var(--amber)">小样本行即使差值最优也不标「提升最大」；只有 count≥50 且 delta<0 的行才可能拿金框。本快照聚合层没有这样的行，所以不会出现金框。</span></p>';
+  const body = kept.length ? kept.map((r, i) => {
+    const d = byId[r[1]];
+    if (!d) return '';
+    const good = r[5] < 0;
+    const firstSmall = i === 0 && good && r[4] < 50;
+    const isReliableBest = reliableBest && r === reliableBest;
+    const small = r[4] < 50;
+    const items = (r[6] && r[6].length)
+      ? r[6].map(id => '<span class="itemline">' + imgTag(id, '', ITEMNAME[id] || id) + '<span>' + esc(ITEMNAME[id] || id) + '</span></span>').join('')
+      : '<span class="all-emb">三件全纹章</span>';
+    const note = !good
+      ? '<span class="risk" style="color:var(--red)">差值为正：该纹章在这套配装下反而拉低名次，不建议这样合。</span>'
+      : (firstSmall ? '差值最优，但 count&lt;50，样本过小，不能当结论。'
+        : (isReliableBest ? 'count≥50 的记录里提升最大的一套。' : '同样为正向提升，幅度小于上方记录。'));
+    return '<a class="pick-row ' + (good ? 'neg' : 'pos') + (isReliableBest ? ' best' : '') + '" href="' + esc(BASE + d.id) + '" target="_blank" rel="noopener noreferrer">' +
+      '<div class="pick-flex"><div class="pick-main">' +
+      '<div class="pick-name">' + teamInline(d) + (isReliableBest ? '<span class="pick-flag">' + (i === 0 ? '提升最大' : '≥50 样本最优') + '</span>' : '') + badgeHTML(d) + '</div>' +
+      '<div class="pick-stats">差值 <span class="dl ' + (good ? 'dl-good' : 'dl-bad') + '">' + (good ? '' : '+') + r[5].toFixed(2) + '</span>' +
+      ' · 组合均名 <b>' + r[3].toFixed(2) + '</b>（基线 ' + r[7].toFixed(2) + '）' +
+      ' · count <b>' + r[4] + '</b>' + (small ? ' <span class="cf cf0">小样本</span>' : '') +
+      ' · 佩戴于 <span class="hero-tag">' + esc(r[2]) + '</span></div>' +
+      '<div class="pick-why">' + note + '</div>' + smeechLine(d) + '</div>' +
+      '<div class="itembox"><span class="lbl">另两件装备</span>' + items + '</div>' +
+      '</div></a>';
+  }).join('') : '<p class="pick-empty">当前门槛下没有记录。把 count 门槛调低试试。</p>';
+  const foot = hidden ? '<p class="hidden-note">另有 <b>' + hidden + '</b> 条记录被当前 count 门槛隐藏。</p>' : '';
+  pickBox.innerHTML = head + body + foot;
+  embCount.textContent = kept.length + ' / ' + all.length + ' 条';
+}
+
+function renderTrait(name) {
+  const s = TRAITROWS.find(x => x.name === name);
+  if (!s) { pickBox.innerHTML = '<p class="pick-empty">没有匹配到阵容。</p>'; embCount.textContent = ''; return; }
+  const list = s.teams.map(([id, lv]) => ({ d: byId[id], lv })).filter(o => o.d)
+    .sort((a, b) => a.d.rank - b.d.rank);
+  embCount.textContent = '';
+  if (!list.length) { pickBox.innerHTML = '<p class="pick-empty">没有匹配到阵容。</p>'; return; }
+  const head = '<p class="pick-head">门票羁绊 <b>' + esc(name) + '</b> → 19.1c 的 conditions 里命中 <b>' + list.length +
+    '</b> 套阵，按站点榜单名次排序（层数为源字段 traitLevelText 原样）：</p>';
+  pickBox.innerHTML = head + list.map((o, i) => {
+    const d = o.d;
+    const why = i === 0
+      ? (list.length > 1 ? '同羁绊条件下站点名次最高的一套，优先看它。' : '该羁绊在此门槛下只覆盖这一套阵。')
+      : '同羁绊条件下的次选（站点名次 #' + d.rank + '）；除非前一套被抢或牌型更顺，否则不优先。';
+    return '<a class="pick-row' + (i === 0 ? ' best' : '') + '" href="' + esc(BASE + d.id) + '" target="_blank" rel="noopener noreferrer">' +
+      '<div class="pick-main">' +
+      '<div class="pick-name">' + teamInline(d) + (i === 0 ? '<span class="pick-flag">榜单首选</span>' : '') + badgeHTML(d) + '</div>' +
+      '<div class="pick-stats">均名 <b>' + Number(d.pl).toFixed(2) + '</b> · 前四 ' + fmtNum(d.top4, 1) + '% · 登顶 ' + fmtNum(d.wn, 1) +
+      '% · 出场 ' + fmtRate(d.pr) + ' · 该阵 <b>' + esc(name) + ' ' + esc(o.lv) + ' 层</b></div>' +
+      '<div class="pick-why">' + why + '</div>' + smeechLine(d) +
+      '</div></a>';
+  }).join('');
+}
+
+function renderPick() {
+  if (!activeChip) {
+    pickBox.innerHTML = '<p class="pick-empty">点上面任意一个纹章图标或门票羁绊查看结论。</p>';
+    embCount.textContent = '';
+    return;
+  }
+  if (activeChip.kind === 'emblem') renderEmblem(activeChip.id);
+  else renderTrait(activeChip.name);
+}
+
+const embIds = Object.keys(EMBNAME).sort((a, b) => {
+  if (a === '33076') return 1;
+  if (b === '33076') return -1;
+  return EMBROWS.filter(r => r[0] === b).length - EMBROWS.filter(r => r[0] === a).length;
+});
+document.getElementById('row-emblem').innerHTML = embIds.map(id =>
+  '<button class="iconchip" data-emb="' + id + '" title="' + esc(EMBNAME[id] || id) + '">' +
+  '<img src="' + IMG(id) + '" alt="" width="30" height="30" onerror="this.closest(\'.iconchip\').classList.add(\'noimg\');this.remove()">' +
+  '<span>' + esc(EMBNAME[id] || id) + '</span></button>').join('');
+
+document.getElementById('row-trait').innerHTML = TRAITROWS
+  .map(s => '<button class="textchip" data-trait="' + esc(s.name) + '">' + esc(s.name) + '</button>').join('');
+
+function clearChips() { document.querySelectorAll('#pick .iconchip, #pick .textchip').forEach(b => b.classList.remove('on')); }
+
+document.querySelectorAll('#pick .iconchip').forEach(btn => btn.addEventListener('click', () => {
+  const id = btn.dataset.emb, wasOn = btn.classList.contains('on');
+  clearChips();
+  if (wasOn) { activeChip = null; } else { btn.classList.add('on'); activeChip = { kind: 'emblem', id }; }
+  renderPick();
+}));
+document.querySelectorAll('#pick .textchip').forEach(btn => btn.addEventListener('click', () => {
+  const nm = btn.dataset.trait, wasOn = btn.classList.contains('on');
+  clearChips();
+  if (wasOn) { activeChip = null; } else { btn.classList.add('on'); activeChip = { kind: 'trait', name: nm }; }
+  renderPick();
+}));
+document.querySelectorAll('#pick .chip.sm').forEach(btn => btn.addEventListener('click', () => {
+  document.querySelectorAll('#pick .chip.sm').forEach(b => b.classList.remove('on'));
+  btn.classList.add('on');
+  minCount = parseFloat(btn.dataset.min);
+  renderPick();
+}));
+
+// ---- 史密奇阵容 ----
+document.getElementById('smeech-teams').innerHTML = (function () {
+  const list = SMEECH_TEAMS.map(id => byId[id]).filter(Boolean).sort((a, b) => a.rank - b.rank);
+  return '出现在 <b>' + list.length + '</b> 套榜单阵容：' + list.map(d =>
+    '<a href="' + esc(BASE + d.id) + '" target="_blank" rel="noopener noreferrer">#' + d.rank + ' ' + esc(d.name) + '（' + d.tier + '）</a>'
+  ).join(' · ') + '。';
+})();
+
+// ---- 解锁分组 ----
+(function () {
+  const prices = [...new Set(UNLOCK.map(u => u.price))].sort((a, b) => a - b);
+  document.getElementById('unlock-groups').innerHTML = prices.map(p => {
+    const items = UNLOCK.filter(u => u.price === p);
+    return '<div class="ugroup"><div class="uglabel">' + p + ' 费 <span class="cnt">' + items.length + ' 个</span></div><div class="ugrid">' +
+      items.map(u =>
+        '<div class="ucard' + (u.id === SMEECH_RULE.heroId ? ' smeech' : '') + '">' +
+        '<div class="uc-head"><span class="uc-name">' + esc(u.name) + '</span><span class="ucost">' + u.price + ' 费</span><span class="uc-id">chessId ' + u.id + '</span></div>' +
+        '<p class="udesc">' + esc(u.desc) + '</p>' +
+        (u.id === SMEECH_RULE.heroId
+          ? '<div class="urule">结构化规则：9 级 + 至少 9 个非专属羁绊 + 纳什男爵(919981)人口 2（desktop-shell.json）。</div>'
+          : '') +
+        '<span class="usrc">游戏基础数据原文 · datatft / Riot Games</span>' +
+        '</div>'
+      ).join('') + '</div></div>';
+  }).join('');
+})();
+
+// ---- 节奏线分组 ----
+(function () {
+  const order = ['速升8级', '4/5级追三星', '6级追三星', '7/8级追三星', '6/7级追三星'];
+  const groups = order.map(tag => ({ tag, list: DATA.filter(d => d.line === tag).sort((a, b) => a.rank - b.rank) }))
+    .filter(g => g.list.length);
+  document.getElementById('lines-grid').innerHTML = groups.map(g => {
+    const best = g.list[0];
+    const bestLabel = best.anomaly ? ('站点名次最高 #' + best.rank + '（数据异常）') : ('最优 #' + best.rank);
+    return '<div class="card"><h4>' + esc(g.tag) + ' <span class="line-tag">' + g.list.length + ' 套 · ' + bestLabel + '</span></h4>' +
+      '<p>组内按站点名次：</p><div class="map">' +
+      g.list.map(d => '<a href="' + esc(BASE + d.id) + '" target="_blank" rel="noopener noreferrer"><span class="rk">#' + d.rank + '</span>' + esc(d.name) + '（' + d.tier + '）</a> ' + badgeHTML(d) + '<br>').join('') +
+      '</div></div>';
+  }).join('');
+})();
+
+render();
+</script>
+</body>
+</html>

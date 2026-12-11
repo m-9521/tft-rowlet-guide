@@ -1,0 +1,3217 @@
+{
+  "generated_at": "2026-12-11T05:10:57.073Z",
+  "by_family": [
+    {
+      "family_id": "F001",
+      "display_name": "阿狸 · 编舞师",
+      "variants": [
+        {
+          "variant_id": "F001-V03",
+          "source": "tftlabs",
+          "source_comp_name": "안무가 아리",
+          "augments": [
+            {
+              "name": "흐르는 눈물",
+              "name_ko": "흐르는 눈물",
+              "name_cn": null,
+              "key": "S19_ComponentQuestTear",
+              "class": "经济",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "지팡이 제작자 I",
+              "name_ko": "지팡이 제작자 I",
+              "name_cn": "杖之工匠",
+              "key": "DA_StaffSmith1",
+              "class": "经济",
+              "stage": "4-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "서사적 새로고침",
+              "name_ko": "서사적 새로고침",
+              "name_cn": "8级D干的传说",
+              "key": "DA_EpicRolldown",
+              "class": "装备",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "지팡이 제작자 II",
+              "name_ko": "지팡이 제작자 II",
+              "name_cn": null,
+              "key": "S19_ForgeRod",
+              "class": "装备",
+              "stage": "4-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "유리 대포 II",
+              "name_ko": "유리 대포 II",
+              "name_cn": "玻璃大炮 II",
+              "key": "DA_GlassCannon_Gold",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "어수선한 마음",
+              "name_ko": "어수선한 마음",
+              "name_cn": "纷乱头脑",
+              "key": "DA_ClutteredMind",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "거래 중심지",
+              "name_ko": "거래 중심지",
+              "name_cn": "贸易中心",
+              "key": "DA_CommerceCore",
+              "class": "战力",
+              "stage": "4-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "넘치는 지팡이",
+              "name_ko": "넘치는 지팡이",
+              "name_cn": "法杖溢流",
+              "key": "DA_WandOverflow",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F003",
+      "display_name": "阿狸 · K/DA",
+      "variants": [
+        {
+          "variant_id": "F003-V03",
+          "source": "tftlabs",
+          "source_comp_name": "K/DA 아리",
+          "augments": [
+            {
+              "name": "미래 집중",
+              "name_ko": "미래 집중",
+              "name_cn": "高瞻远瞩",
+              "key": "DA_FutureFocused",
+              "class": "经济",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "빠른 연승 및 연패",
+              "name_ko": "빠른 연승 및 연패",
+              "name_cn": "连败连胜才能连鸡",
+              "key": "DA_QuickStreaks",
+              "class": "经济",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "돈독",
+              "name_ko": "돈독",
+              "name_cn": "贪财",
+              "key": "DA_MoneyHungry_NotBroken",
+              "class": "战力",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "끈질긴 연구",
+              "name_ko": "끈질긴 연구",
+              "name_cn": null,
+              "key": "S19_LearningFromExperience2",
+              "class": "战力",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "서사적 새로고침",
+              "name_ko": "서사적 새로고침",
+              "name_cn": "8级D干的传说",
+              "key": "DA_EpicRolldown",
+              "class": "战力",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "고단수 II",
+              "name_ko": "고단수 II",
+              "name_cn": null,
+              "key": "S19_Verticality2",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "흥청망청",
+              "name_ko": "흥청망청",
+              "name_cn": null,
+              "key": "S19_HighEndSector",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "고단수 III",
+              "name_ko": "고단수 III",
+              "name_cn": null,
+              "key": "S19_Verticality3",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F005",
+      "display_name": "安妮 · 离子火花",
+      "variants": [
+        {
+          "variant_id": "F005-V03",
+          "source": "tftlabs",
+          "source_comp_name": "애니 영증",
+          "augments": [
+            {
+              "name": "Tibbers! I Can't See the Stage",
+              "name_ko": "Tibbers! I Can't See the Stage",
+              "name_cn": "举高点，提伯斯！我看不到舞台",
+              "key": "DA_Annie19_HeroAugment",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F009",
+      "display_name": "艾希 · 海之歌",
+      "variants": [
+        {
+          "variant_id": "F009-V03",
+          "source": "tftlabs",
+          "source_comp_name": "애쉬 룰루 리롤",
+          "augments": [
+            {
+              "name": "판도라의 대기석",
+              "name_ko": "판도라의 대기석",
+              "name_cn": "潘朵拉的备战席",
+              "key": "DA_PandorasBench",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "원거리 딜러 수습생",
+              "name_ko": "원거리 딜러 수습생",
+              "name_cn": "射手学徒",
+              "key": "DA_MarksmanApprentice",
+              "class": "装备",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "S19_pandora1.tft_set6",
+              "name_ko": "S19_pandora1.tft_set6",
+              "name_cn": null,
+              "key": "S19_pandora1.tft_set6",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "마법사 수습생",
+              "name_ko": "마법사 수습생",
+              "name_cn": "法师学徒",
+              "key": "DA_CasterApprentice",
+              "class": "装备",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "계산된 패배",
+              "name_ko": "계산된 패배",
+              "name_cn": "存心失利",
+              "key": "DA_CalculatedLoss",
+              "class": "经济",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "영웅 꾸러미+",
+              "name_ko": "영웅 꾸러미+",
+              "name_cn": "英勇福袋+",
+              "key": "DA_HeroicGrabBagPlus",
+              "class": "经济",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "S19_radiantrelic-iii.tft_set6_stage2",
+              "name_ko": "S19_radiantrelic-iii.tft_set6_stage2",
+              "name_cn": null,
+              "key": "S19_radiantrelic-iii.tft_set6_stage2",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F013",
+      "display_name": "巴德 · 爵士乐",
+      "variants": [
+        {
+          "variant_id": "F013-V02",
+          "source": "tftlabs",
+          "source_comp_name": "바드 리롤",
+          "augments": [
+            {
+              "name": "챔피언 배달+",
+              "name_ko": "챔피언 배달+",
+              "name_cn": "弈子配送+",
+              "key": "DA_ChampDeliveryPlus",
+              "class": "经济",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "새로고침의 날",
+              "name_ko": "새로고침의 날",
+              "name_cn": null,
+              "key": "S19_Commander_RollingForDays",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "이거나 들어봐",
+              "name_ko": "이거나 들어봐",
+              "name_cn": "洗耳恭听",
+              "key": "DA_Jazz19_DigOnThis",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "3단계 군단",
+              "name_ko": "3단계 군단",
+              "name_cn": "三幻神",
+              "key": "DA_LegionOfThrees",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "고독한 방패",
+              "name_ko": "고독한 방패",
+              "name_cn": null,
+              "key": "S19_ItemGargoyleStoneplate",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "지팡이 제작자 II",
+              "name_ko": "지팡이 제작자 II",
+              "name_cn": null,
+              "key": "S19_ForgeRod",
+              "class": "装备",
+              "stage": "4-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "영웅 꾸러미++",
+              "name_ko": "영웅 꾸러미++",
+              "name_cn": "英勇福袋++",
+              "key": "DA_HeroicGrabBagPlusPlus",
+              "class": "装备",
+              "stage": "4-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "자본 이익 II",
+              "name_ko": "자본 이익 II",
+              "name_cn": null,
+              "key": "S19_CapitalGains2",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "프리즘 티켓",
+              "name_ko": "프리즘 티켓",
+              "name_cn": null,
+              "key": "S19_GoldenTicket",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "재즈 머리띠",
+              "name_ko": "재즈 머리띠",
+              "name_cn": "爵士乐之环",
+              "key": "DA_19_JazzCirclet",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F016",
+      "display_name": "德莱文 · K/DA",
+      "variants": [
+        {
+          "variant_id": "F016-V02",
+          "source": "tftlabs",
+          "source_comp_name": "드븐 카이사",
+          "augments": [
+            {
+              "name": "원거리 딜러 수습생",
+              "name_ko": "원거리 딜러 수습생",
+              "name_cn": "射手学徒",
+              "key": "DA_MarksmanApprentice",
+              "class": "装备",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "판도라의 대기석",
+              "name_ko": "판도라의 대기석",
+              "name_cn": "潘朵拉的备战席",
+              "key": "DA_PandorasBench",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "영웅 꾸러미++",
+              "name_ko": "영웅 꾸러미++",
+              "name_cn": "英勇福袋++",
+              "key": "DA_HeroicGrabBagPlusPlus",
+              "class": "经济",
+              "stage": "4-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "S19_cybernetic2.tft_set6",
+              "name_ko": "S19_cybernetic2.tft_set6",
+              "name_cn": null,
+              "key": "S19_cybernetic2.tft_set6",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "자본 이익 II",
+              "name_ko": "자본 이익 II",
+              "name_cn": null,
+              "key": "S19_CapitalGains2",
+              "class": "经济",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "영혼 각성",
+              "name_ko": "영혼 각성",
+              "name_cn": null,
+              "key": "S19_AwakenedSoul",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "남작의 소굴",
+              "name_ko": "남작의 소굴",
+              "name_cn": "男爵幻域",
+              "key": "DA_BaronsLair",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F017",
+      "display_name": "德莱文 · 五杀乐队",
+      "variants": [
+        {
+          "variant_id": "F017-V03",
+          "source": "tftlabs",
+          "source_comp_name": "드븐 비에고",
+          "augments": [
+            {
+              "name": "길을 내라",
+              "name_ko": "길을 내라",
+              "name_cn": null,
+              "key": "S19_ComponentQuestSword",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "검 제작자",
+              "name_ko": "검 제작자",
+              "name_cn": "剑之工匠",
+              "key": "DA_SwordSmith1",
+              "class": "装备",
+              "stage": "4-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "챔피언 배달+",
+              "name_ko": "챔피언 배달+",
+              "name_cn": "弈子配送+",
+              "key": "DA_ChampDeliveryPlus",
+              "class": "装备",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "S19_cybernetic2.tft_set6",
+              "name_ko": "S19_cybernetic2.tft_set6",
+              "name_cn": null,
+              "key": "S19_cybernetic2.tft_set6",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "영웅 꾸러미++",
+              "name_ko": "영웅 꾸러미++",
+              "name_cn": "英勇福袋++",
+              "key": "DA_HeroicGrabBagPlusPlus",
+              "class": "经济",
+              "stage": "4-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "3단계 군단",
+              "name_ko": "3단계 군단",
+              "name_cn": "三幻神",
+              "key": "DA_LegionOfThrees",
+              "class": "经济",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "S19_radiantrelic-iii.tft_set6_stage2",
+              "name_ko": "S19_radiantrelic-iii.tft_set6_stage2",
+              "name_cn": null,
+              "key": "S19_radiantrelic-iii.tft_set6_stage2",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "넘치는 대검",
+              "name_ko": "넘치는 대검",
+              "name_cn": "大剑溢流",
+              "key": "DA_SwordOverflow",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F019",
+      "display_name": "伊莉丝 · 主唱",
+      "variants": [
+        {
+          "variant_id": "F019-V02",
+          "source": "tftlabs",
+          "source_comp_name": "엘리스 영증",
+          "augments": [
+            {
+              "name": "물린 자국",
+              "name_ko": "물린 자국",
+              "name_cn": "齿痕",
+              "key": "DA_Elise19_HeroAugment",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "연결 불가",
+              "name_ko": "연결 불가",
+              "name_cn": "别再错过",
+              "key": "DA_MissedConnections",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "단체 포옹 I",
+              "name_ko": "단체 포옹 I",
+              "name_cn": null,
+              "key": "S19_GroupHug1",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "마법사 수습생",
+              "name_ko": "마법사 수습생",
+              "name_cn": "法师学徒",
+              "key": "DA_CasterApprentice",
+              "class": "装备",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "구원의 영혼",
+              "name_ko": "구원의 영혼",
+              "name_cn": null,
+              "key": "S19_ItemSpiritVisage",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "절정 II",
+              "name_ko": "절정 II",
+              "name_cn": "节拍 II",
+              "key": "DA_TheDropGold",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "S19_cybernetic-uplink-ii.tft_set6_stage2",
+              "name_ko": "S19_cybernetic-uplink-ii.tft_set6_stage2",
+              "name_cn": null,
+              "key": "S19_cybernetic-uplink-ii.tft_set6_stage2",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "고단수 III",
+              "name_ko": "고단수 III",
+              "name_cn": null,
+              "key": "S19_Verticality3",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F020",
+      "display_name": "伊泽瑞尔 · 安可",
+      "variants": [
+        {
+          "variant_id": "F020-V03",
+          "source": "tftlabs",
+          "source_comp_name": "앙코르 리롤",
+          "augments": [
+            {
+              "name": "판도라의 대기석",
+              "name_ko": "판도라의 대기석",
+              "name_cn": "潘朵拉的备战席",
+              "key": "DA_PandorasBench",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "길을 내라",
+              "name_ko": "길을 내라",
+              "name_cn": null,
+              "key": "S19_ComponentQuestSword",
+              "class": "经济",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "끈끈한 우정",
+              "name_ko": "끈끈한 우정",
+              "name_cn": null,
+              "key": "S19_ArmyBuilding",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "탐사",
+              "name_ko": "탐사",
+              "name_cn": "远征",
+              "key": "DA_Expedition",
+              "class": "经济",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "계산된 패배",
+              "name_ko": "계산된 패배",
+              "name_cn": "存心失利",
+              "key": "DA_CalculatedLoss",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "소규모 팀",
+              "name_ko": "소규모 팀",
+              "name_cn": "小分队",
+              "key": "DA_Augment19_Heartsteel_SmallSquad",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "영웅 꾸러미++",
+              "name_ko": "영웅 꾸러미++",
+              "name_cn": "英勇福袋++",
+              "key": "DA_HeroicGrabBagPlusPlus",
+              "class": "装备",
+              "stage": "4-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "S19_cybernetic2.tft_set6",
+              "name_ko": "S19_cybernetic2.tft_set6",
+              "name_cn": null,
+              "key": "S19_cybernetic2.tft_set6",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "S19_radiantrelic-iii.tft_set6_stage2",
+              "name_ko": "S19_radiantrelic-iii.tft_set6_stage2",
+              "name_cn": null,
+              "key": "S19_radiantrelic-iii.tft_set6_stage2",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F022",
+      "display_name": "格雷福斯 · 主宰",
+      "variants": [
+        {
+          "variant_id": "F022-V03",
+          "source": "tftlabs",
+          "source_comp_name": "4전쟁 그브",
+          "augments": [
+            {
+              "name": "돈독",
+              "name_ko": "돈독",
+              "name_cn": "贪财",
+              "key": "DA_MoneyHungry_NotBroken",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "끈질긴 연구",
+              "name_ko": "끈질긴 연구",
+              "name_cn": null,
+              "key": "S19_LearningFromExperience2",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F023",
+      "display_name": "格雷福斯 · 海之歌",
+      "variants": [
+        {
+          "variant_id": "F023-V03",
+          "source": "tftlabs",
+          "source_comp_name": "비치팝 유미",
+          "augments": [
+            {
+              "name": "미래 집중",
+              "name_ko": "미래 집중",
+              "name_cn": "高瞻远瞩",
+              "key": "DA_FutureFocused",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "검 제작자",
+              "name_ko": "검 제작자",
+              "name_cn": "剑之工匠",
+              "key": "DA_SwordSmith1",
+              "class": "装备",
+              "stage": "4-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "약간 신비한 주사위",
+              "name_ko": "약간 신비한 주사위",
+              "name_cn": null,
+              "key": "S19_MagicRollMinus",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "돈독",
+              "name_ko": "돈독",
+              "name_cn": "贪财",
+              "key": "DA_MoneyHungry_NotBroken",
+              "class": "经济",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "U.R.F",
+              "name_ko": "U.R.F",
+              "name_cn": null,
+              "key": "S19_UltraRapidFire",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "지팡이 제작자 II",
+              "name_ko": "지팡이 제작자 II",
+              "name_cn": null,
+              "key": "S19_ForgeRod",
+              "class": "经济",
+              "stage": "4-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "우르프의 꾸러미",
+              "name_ko": "우르프의 꾸러미",
+              "name_cn": null,
+              "key": "S19_UrfsGrabBagII_1653546474",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "비치 팝 머리띠",
+              "name_ko": "비치 팝 머리띠",
+              "name_cn": "海之歌之环",
+              "key": "DA_19_OceanSongCirclet",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F027",
+      "display_name": "贾克斯 · 护卫",
+      "variants": [
+        {
+          "variant_id": "F027-V04",
+          "source": "tftlabs",
+          "source_comp_name": "잭스 리롤",
+          "augments": [
+            {
+              "name": "판도라의 대기석",
+              "name_ko": "판도라의 대기석",
+              "name_cn": "潘朵拉的备战席",
+              "key": "DA_PandorasBench",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "약간 신비한 주사위",
+              "name_ko": "약간 신비한 주사위",
+              "name_cn": null,
+              "key": "S19_MagicRollMinus",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "영웅 꾸러미++",
+              "name_ko": "영웅 꾸러미++",
+              "name_cn": "英勇福袋++",
+              "key": "DA_HeroicGrabBagPlusPlus",
+              "class": "经济",
+              "stage": "4-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "S19_portableforge2.tft_set6",
+              "name_ko": "S19_portableforge2.tft_set6",
+              "name_cn": null,
+              "key": "S19_portableforge2.tft_set6",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "S19_cybernetic-uplink-ii.tft_set6_stage2",
+              "name_ko": "S19_cybernetic-uplink-ii.tft_set6_stage2",
+              "name_cn": null,
+              "key": "S19_cybernetic-uplink-ii.tft_set6_stage2",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "기다림의 미학 II",
+              "name_ko": "기다림의 미학 II",
+              "name_cn": "值得等待 II",
+              "key": "DA_WorththeWaitII",
+              "class": "战力",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F028",
+      "display_name": "烬 · 古典乐",
+      "variants": [
+        {
+          "variant_id": "F028-V04",
+          "source": "tftlabs",
+          "source_comp_name": "재즈 진",
+          "augments": [
+            {
+              "name": "길을 내라",
+              "name_ko": "길을 내라",
+              "name_cn": null,
+              "key": "S19_ComponentQuestSword",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "검 제작자",
+              "name_ko": "검 제작자",
+              "name_cn": "剑之工匠",
+              "key": "DA_SwordSmith1",
+              "class": "装备",
+              "stage": "4-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "원거리 딜러 수습생",
+              "name_ko": "원거리 딜러 수습생",
+              "name_cn": "射手学徒",
+              "key": "DA_MarksmanApprentice",
+              "class": "装备",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "불멸로 남을 무대",
+              "name_ko": "불멸로 남을 무대",
+              "name_cn": "在剧院中永生",
+              "key": "DA_Classical19_CombatAugment",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "서사적 새로고침",
+              "name_ko": "서사적 새로고침",
+              "name_cn": "8级D干的传说",
+              "key": "DA_EpicRolldown",
+              "class": "经济",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "끈질긴 연구",
+              "name_ko": "끈질긴 연구",
+              "name_cn": null,
+              "key": "S19_LearningFromExperience2",
+              "class": "经济",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "반짝이는 것들",
+              "name_ko": "반짝이는 것들",
+              "name_cn": "闪若金鳞+",
+              "key": "DA_AllThatShimmers+",
+              "class": "经济",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "치명적인 칼날",
+              "name_ko": "치명적인 칼날",
+              "name_cn": "更要命的战刃",
+              "key": "DA_DeadlierBlades",
+              "class": "战力",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "넘치는 대검",
+              "name_ko": "넘치는 대검",
+              "name_cn": "大剑溢流",
+              "key": "DA_SwordOverflow",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F030",
+      "display_name": "金克丝 · 离子火花",
+      "variants": [
+        {
+          "variant_id": "F030-V04",
+          "source": "tftlabs",
+          "source_comp_name": "재즈 징크스",
+          "augments": [
+            {
+              "name": "원거리 딜러 수습생",
+              "name_ko": "원거리 딜러 수습생",
+              "name_cn": "射手学徒",
+              "key": "DA_MarksmanApprentice",
+              "class": "经济",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "서사적 새로고침",
+              "name_ko": "서사적 새로고침",
+              "name_cn": "8级D干的传说",
+              "key": "DA_EpicRolldown",
+              "class": "装备",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "어수선한 마음",
+              "name_ko": "어수선한 마음",
+              "name_cn": "纷乱头脑",
+              "key": "DA_ClutteredMind",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "반짝이는 것들",
+              "name_ko": "반짝이는 것들",
+              "name_cn": "闪若金鳞+",
+              "key": "DA_AllThatShimmers+",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "판도라의 아이템 III",
+              "name_ko": "판도라의 아이템 III",
+              "name_cn": null,
+              "key": "S19_PandorasRadiantBox",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "거래 중심지",
+              "name_ko": "거래 중심지",
+              "name_cn": "贸易中心",
+              "key": "DA_CommerceCore",
+              "class": "战力",
+              "stage": "4-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "파묻힌 보물 III",
+              "name_ko": "파묻힌 보물 III",
+              "name_cn": null,
+              "key": "S19_BuriedTreasures3",
+              "class": "战力",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            }
+          ]
+        },
+        {
+          "variant_id": "F030-V05",
+          "source": "tftlabs",
+          "source_comp_name": "Ionic 징크스",
+          "augments": [
+            {
+              "name": "은수저",
+              "name_ko": "은수저",
+              "name_cn": "银汤匙",
+              "key": "DA_SilverSpoon",
+              "class": "经济",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "하늘을 수놓는 불꽃",
+              "name_ko": "하늘을 수놓는 불꽃",
+              "name_cn": "夜空正被点亮",
+              "key": "DA_IonicSpark19_LightUpTheSky",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "돈독",
+              "name_ko": "돈독",
+              "name_cn": "贪财",
+              "key": "DA_MoneyHungry_NotBroken",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "끈질긴 연구",
+              "name_ko": "끈질긴 연구",
+              "name_cn": null,
+              "key": "S19_LearningFromExperience2",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "파묻힌 보물 III",
+              "name_ko": "파묻힌 보물 III",
+              "name_cn": null,
+              "key": "S19_BuriedTreasures3",
+              "class": "战力",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "조합 아이템 퀘스트",
+              "name_ko": "조합 아이템 퀘스트",
+              "name_cn": "基础装备大冒险",
+              "key": "DA_ComponentQuest",
+              "class": "战力",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F032",
+      "display_name": "卡莎 · K/DA",
+      "variants": [
+        {
+          "variant_id": "F032-V02",
+          "source": "tftlabs",
+          "source_comp_name": "카이사 이블린",
+          "augments": [
+            {
+              "name": "판도라의 대기석",
+              "name_ko": "판도라의 대기석",
+              "name_cn": "潘朵拉的备战席",
+              "key": "DA_PandorasBench",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "예비 활",
+              "name_ko": "예비 활",
+              "name_cn": null,
+              "key": "S19_ComponentQuestBow",
+              "class": "经济",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "끈끈한 우정",
+              "name_ko": "끈끈한 우정",
+              "name_cn": null,
+              "key": "S19_ArmyBuilding",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "영웅 꾸러미+",
+              "name_ko": "영웅 꾸러미+",
+              "name_cn": "英勇福袋+",
+              "key": "DA_HeroicGrabBagPlus",
+              "class": "装备",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "3단계 군단",
+              "name_ko": "3단계 군단",
+              "name_cn": "三幻神",
+              "key": "DA_LegionOfThrees",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "반짝이는 것들",
+              "name_ko": "반짝이는 것들",
+              "name_cn": "闪若金鳞+",
+              "key": "DA_AllThatShimmers+",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "넘치는 지팡이",
+              "name_ko": "넘치는 지팡이",
+              "name_cn": "法杖溢流",
+              "key": "DA_WandOverflow",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "치명적인 칼날",
+              "name_ko": "치명적인 칼날",
+              "name_cn": "更要命的战刃",
+              "key": "DA_DeadlierBlades",
+              "class": "战力",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F037",
+      "display_name": "凯尔 · 五杀乐队",
+      "variants": [
+        {
+          "variant_id": "F037-V03",
+          "source": "tftlabs",
+          "source_comp_name": "7펜타킬 케일",
+          "augments": [
+            {
+              "name": "가지 뻗기",
+              "name_ko": "가지 뻗기",
+              "name_cn": "节外生枝+",
+              "key": "DA_BranchingOutPlus",
+              "class": "战力",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "월드 투어",
+              "name_ko": "월드 투어",
+              "name_cn": "世界巡演",
+              "key": "DA_WorldTour",
+              "class": "战力",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "경호대 훈련",
+              "name_ko": "경호대 훈련",
+              "name_cn": "利落保镖",
+              "key": "DA_BodyguardTraining",
+              "class": "经济",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "뻗어가는 뿌리",
+              "name_ko": "뻗어가는 뿌리",
+              "name_cn": "蔓延之根",
+              "key": "DA_SpreadingRoots",
+              "class": "经济",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "폭풍의 결집",
+              "name_ko": "폭풍의 결집",
+              "name_cn": "风暴聚集",
+              "key": "DA_Pentakill19_GatheringStorm",
+              "class": "经济",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "고단수 II",
+              "name_ko": "고단수 II",
+              "name_cn": null,
+              "key": "S19_Verticality2",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "남작의 소굴",
+              "name_ko": "남작의 소굴",
+              "name_cn": "男爵幻域",
+              "key": "DA_BaronsLair",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "펜타킬 왕관",
+              "name_ko": "펜타킬 왕관",
+              "name_cn": "五杀乐队之冕",
+              "key": "DA_19_PentakillCrown",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "고단수 III",
+              "name_ko": "고단수 III",
+              "name_cn": null,
+              "key": "S19_Verticality3",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            }
+          ]
+        },
+        {
+          "variant_id": "F037-V04",
+          "source": "tftlabs",
+          "source_comp_name": "재즈 케일",
+          "augments": [
+            {
+              "name": "가지 뻗기",
+              "name_ko": "가지 뻗기",
+              "name_cn": "节外生枝+",
+              "key": "DA_BranchingOutPlus",
+              "class": "经济",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "미래 집중",
+              "name_ko": "미래 집중",
+              "name_cn": "高瞻远瞩",
+              "key": "DA_FutureFocused",
+              "class": "经济",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "재빠른 더블 킬",
+              "name_ko": "재빠른 더블 킬",
+              "name_cn": "一波带走俩",
+              "key": "DA_SpeedyDoubleKill",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "지팡이 제작자 II",
+              "name_ko": "지팡이 제작자 II",
+              "name_cn": null,
+              "key": "S19_ForgeRod",
+              "class": "装备",
+              "stage": "4-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "끈질긴 연구",
+              "name_ko": "끈질긴 연구",
+              "name_cn": null,
+              "key": "S19_LearningFromExperience2",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "돈독+",
+              "name_ko": "돈독+",
+              "name_cn": "贪财+",
+              "key": "DA_MoneyHungryPlus",
+              "class": "装备",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "생일 선물",
+              "name_ko": "생일 선물",
+              "name_cn": "生日礼物",
+              "key": "DA_BirthdayPresent",
+              "class": "战力",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "전략가의 주방",
+              "name_ko": "전략가의 주방",
+              "name_cn": "锅铲厨房",
+              "key": "DA_TacticiansKitchen",
+              "class": "战力",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "특성 나무",
+              "name_ko": "특성 나무",
+              "name_cn": null,
+              "key": "S19_TraitTree",
+              "class": "战力",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "특성 나무+",
+              "name_ko": "특성 나무+",
+              "name_cn": null,
+              "key": "S19_TraitTreePlus",
+              "class": "战力",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F040",
+      "display_name": "凯南 · 护卫",
+      "variants": [
+        {
+          "variant_id": "F040-V02",
+          "source": "tftlabs",
+          "source_comp_name": "케넨 영증",
+          "augments": [
+            {
+              "name": "짜릿한 사나이",
+              "name_ko": "짜릿한 사나이",
+              "name_cn": "他是电 他是光",
+              "key": "DA_Kennen19_HeroAugment",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "연결 불가",
+              "name_ko": "연결 불가",
+              "name_cn": "别再错过",
+              "key": "DA_MissedConnections",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "불완전한 초월",
+              "name_ko": "불완전한 초월",
+              "name_cn": null,
+              "key": "S19_Commander_PartialAscension",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "판도라의 아이템 II+",
+              "name_ko": "판도라의 아이템 II+",
+              "name_cn": null,
+              "key": "S19_PandorasItems2",
+              "class": "战力",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "S19_cybernetic-uplink-ii.tft_set6_stage2",
+              "name_ko": "S19_cybernetic-uplink-ii.tft_set6_stage2",
+              "name_cn": null,
+              "key": "S19_cybernetic-uplink-ii.tft_set6_stage2",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "초월",
+              "name_ko": "초월",
+              "name_cn": null,
+              "key": "S19_Commander_Ascension",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "미학의 기다림",
+              "name_ko": "미학의 기다림",
+              "name_cn": "等待得值",
+              "key": "DA_18_WeightTheWorth",
+              "class": "战力",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F043",
+      "display_name": "洛克 · 摇滚恶魔",
+      "variants": [
+        {
+          "variant_id": "F043-V01",
+          "source": "tftlabs",
+          "source_comp_name": "로크 오로라",
+          "augments": [
+            {
+              "name": "빠른 연승 및 연패",
+              "name_ko": "빠른 연승 및 연패",
+              "name_cn": "连败连胜才能连鸡",
+              "key": "DA_QuickStreaks",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "은수저",
+              "name_ko": "은수저",
+              "name_cn": "银汤匙",
+              "key": "DA_SilverSpoon",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "돈독+",
+              "name_ko": "돈독+",
+              "name_cn": "贪财+",
+              "key": "DA_MoneyHungryPlus",
+              "class": "经济",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "검 제작자 II",
+              "name_ko": "검 제작자 II",
+              "name_cn": null,
+              "key": "S19_ForgeSword",
+              "class": "经济",
+              "stage": "4-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "지팡이 제작자 II",
+              "name_ko": "지팡이 제작자 II",
+              "name_cn": null,
+              "key": "S19_ForgeRod",
+              "class": "经济",
+              "stage": "4-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "복제",
+              "name_ko": "복제",
+              "name_cn": "反响",
+              "key": "DA_Replication",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "약속된 보호",
+              "name_ko": "약속된 보호",
+              "name_cn": "承诺之护",
+              "key": "DA_PromisedProtection",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "파묻힌 보물 III",
+              "name_ko": "파묻힌 보물 III",
+              "name_cn": null,
+              "key": "S19_BuriedTreasures3",
+              "class": "战力",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "돈 폭풍",
+              "name_ko": "돈 폭풍",
+              "name_cn": "摇钱树",
+              "key": "DA_MoneyMonsoon",
+              "class": "战力",
+              "stage": "4-2",
+              "stage_source": "source",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F044",
+      "display_name": "卢锡安 · 主唱",
+      "variants": [
+        {
+          "variant_id": "F044-V01",
+          "source": "tftlabs",
+          "source_comp_name": "루시안 리롤",
+          "augments": [
+            {
+              "name": "수호자의 친구",
+              "name_ko": "수호자의 친구",
+              "name_cn": null,
+              "key": "S19_BardPlaybook1",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "새로고침의 날",
+              "name_ko": "새로고침의 날",
+              "name_cn": null,
+              "key": "S19_Commander_RollingForDays",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "영웅 꾸러미+",
+              "name_ko": "영웅 꾸러미+",
+              "name_cn": "英勇福袋+",
+              "key": "DA_HeroicGrabBagPlus",
+              "class": "战力",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "S19_cybernetic2.tft_set6",
+              "name_ko": "S19_cybernetic2.tft_set6",
+              "name_cn": null,
+              "key": "S19_cybernetic2.tft_set6",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "검 제작자 II",
+              "name_ko": "검 제작자 II",
+              "name_cn": null,
+              "key": "S19_ForgeSword",
+              "class": "战力",
+              "stage": "4-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "특별 맞춤 설정",
+              "name_ko": "특별 맞춤 설정",
+              "name_cn": null,
+              "key": "S19_PBEExclusiveCustomization",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "기다림의 미학 II",
+              "name_ko": "기다림의 미학 II",
+              "name_cn": "值得等待 II",
+              "key": "DA_WorththeWaitII",
+              "class": "经济",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "넘치는 대검",
+              "name_ko": "넘치는 대검",
+              "name_cn": "大剑溢流",
+              "key": "DA_SwordOverflow",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F046",
+      "display_name": "玛尔扎哈 · 天才",
+      "variants": [
+        {
+          "variant_id": "F046-V06",
+          "source": "tftlabs",
+          "source_comp_name": "신동 말자하",
+          "augments": [
+            {
+              "name": "끈끈한 우정",
+              "name_ko": "끈끈한 우정",
+              "name_cn": null,
+              "key": "S19_ArmyBuilding",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "판도라의 대기석",
+              "name_ko": "판도라의 대기석",
+              "name_cn": "潘朵拉的备战席",
+              "key": "DA_PandorasBench",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "새로고침의 날",
+              "name_ko": "새로고침의 날",
+              "name_cn": null,
+              "key": "S19_Commander_RollingForDays",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "영웅 꾸러미+",
+              "name_ko": "영웅 꾸러미+",
+              "name_cn": "英勇福袋+",
+              "key": "DA_HeroicGrabBagPlus",
+              "class": "装备",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "힘의 성배",
+              "name_ko": "힘의 성배",
+              "name_cn": "能量圣杯",
+              "key": "DA_ChaliceOfPowerAugment",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "끈질긴 연구",
+              "name_ko": "끈질긴 연구",
+              "name_cn": null,
+              "key": "S19_LearningFromExperience2",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "지팡이 제작자 II",
+              "name_ko": "지팡이 제작자 II",
+              "name_cn": null,
+              "key": "S19_ForgeRod",
+              "class": "装备",
+              "stage": "4-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "더욱 치명적인 모자",
+              "name_ko": "더욱 치명적인 모자",
+              "name_cn": "更要命的帽子",
+              "key": "DA_DeadlierCaps",
+              "class": "战力",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "넘치는 지팡이",
+              "name_ko": "넘치는 지팡이",
+              "name_cn": "法杖溢流",
+              "key": "DA_WandOverflow",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "남작의 소굴",
+              "name_ko": "남작의 소굴",
+              "name_cn": "男爵幻域",
+              "key": "DA_BaronsLair",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F048",
+      "display_name": "妮蔻 · K/DA",
+      "variants": [
+        {
+          "variant_id": "F048-V02",
+          "source": "tftlabs",
+          "source_comp_name": "K/DA 리롤",
+          "augments": [
+            {
+              "name": "가지 뻗기",
+              "name_ko": "가지 뻗기",
+              "name_cn": "节外生枝+",
+              "key": "DA_BranchingOutPlus",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "판도라의 대기석",
+              "name_ko": "판도라의 대기석",
+              "name_cn": "潘朵拉的备战席",
+              "key": "DA_PandorasBench",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "S19_trade2.tft_set6",
+              "name_ko": "S19_trade2.tft_set6",
+              "name_cn": null,
+              "key": "S19_trade2.tft_set6",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "지팡이 제작자 II",
+              "name_ko": "지팡이 제작자 II",
+              "name_cn": null,
+              "key": "S19_ForgeRod",
+              "class": "战力",
+              "stage": "4-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "힘의 성배",
+              "name_ko": "힘의 성배",
+              "name_cn": "能量圣杯",
+              "key": "DA_ChaliceOfPowerAugment",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "조기 교육",
+              "name_ko": "조기 교육",
+              "name_cn": null,
+              "key": "S19_EarlyLearning",
+              "class": "战力",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "단일 조합 사수",
+              "name_ko": "단일 조합 사수",
+              "name_cn": "不侦察，不变阵",
+              "key": "DA_NoScoutNoPivot",
+              "class": "战力",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "K/DA 머리띠",
+              "name_ko": "K/DA 머리띠",
+              "name_cn": "K/DA之环",
+              "key": "DA_19_KDACirclet",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "더욱 치명적인 모자",
+              "name_ko": "더욱 치명적인 모자",
+              "name_cn": "更要命的帽子",
+              "key": "DA_DeadlierCaps",
+              "class": "经济",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F049",
+      "display_name": "奥拉夫 · 主宰",
+      "variants": [
+        {
+          "variant_id": "F049-V04",
+          "source": "tftlabs",
+          "source_comp_name": "올라프 영증",
+          "augments": [
+            {
+              "name": "도끼 크레센도",
+              "name_ko": "도끼 크레센도",
+              "name_cn": "狂斧渐强音",
+              "key": "DA_Olaf19_HeroAugment",
+              "class": "经济",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "연결 불가",
+              "name_ko": "연결 불가",
+              "name_cn": "别再错过",
+              "key": "DA_MissedConnections",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "원거리 딜러 수습생",
+              "name_ko": "원거리 딜러 수습생",
+              "name_cn": "射手学徒",
+              "key": "DA_MarksmanApprentice",
+              "class": "经济",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "S19_portableforge2.tft_set6",
+              "name_ko": "S19_portableforge2.tft_set6",
+              "name_cn": null,
+              "key": "S19_portableforge2.tft_set6",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "초월",
+              "name_ko": "초월",
+              "name_cn": null,
+              "key": "S19_Commander_Ascension",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "반짝이는 것들+",
+              "name_ko": "반짝이는 것들+",
+              "name_cn": null,
+              "key": "S19_AllThatShimmersPlus",
+              "class": "装备",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "검 제작자 II",
+              "name_ko": "검 제작자 II",
+              "name_cn": null,
+              "key": "S19_ForgeSword",
+              "class": "装备",
+              "stage": "4-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "남작의 소굴",
+              "name_ko": "남작의 소굴",
+              "name_cn": "男爵幻域",
+              "key": "DA_BaronsLair",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F051",
+      "display_name": "奇亚娜 · 非主流",
+      "variants": [
+        {
+          "variant_id": "F051-V03",
+          "source": "tftlabs",
+          "source_comp_name": "키아나 리롤",
+          "augments": [
+            {
+              "name": "길을 내라",
+              "name_ko": "길을 내라",
+              "name_cn": null,
+              "key": "S19_ComponentQuestSword",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "검 제작자",
+              "name_ko": "검 제작자",
+              "name_cn": "剑之工匠",
+              "key": "DA_SwordSmith1",
+              "class": "装备",
+              "stage": "4-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "S19_portableforge2.tft_set6",
+              "name_ko": "S19_portableforge2.tft_set6",
+              "name_cn": null,
+              "key": "S19_portableforge2.tft_set6",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "반짝이는 것들",
+              "name_ko": "반짝이는 것들",
+              "name_cn": "闪若金鳞+",
+              "key": "DA_AllThatShimmers+",
+              "class": "经济",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "치명적인 칼날",
+              "name_ko": "치명적인 칼날",
+              "name_cn": "更要命的战刃",
+              "key": "DA_DeadlierBlades",
+              "class": "战力",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "넘치는 대검",
+              "name_ko": "넘치는 대검",
+              "name_cn": "大剑溢流",
+              "key": "DA_SwordOverflow",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "남작의 소굴",
+              "name_ko": "남작의 소굴",
+              "name_cn": "男爵幻域",
+              "key": "DA_BaronsLair",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "파묻힌 보물 III",
+              "name_ko": "파묻힌 보물 III",
+              "name_cn": null,
+              "key": "S19_BuriedTreasures3",
+              "class": "战力",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F053",
+      "display_name": "烈娜塔·戈拉斯克 · 护卫",
+      "variants": [
+        {
+          "variant_id": "F053-V02",
+          "source": "tftlabs",
+          "source_comp_name": "레나타 리롤",
+          "augments": [
+            {
+              "name": "끈끈한 우정",
+              "name_ko": "끈끈한 우정",
+              "name_cn": null,
+              "key": "S19_ArmyBuilding",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "수호자의 친구",
+              "name_ko": "수호자의 친구",
+              "name_cn": null,
+              "key": "S19_BardPlaybook1",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "영웅 꾸러미",
+              "name_ko": "영웅 꾸러미",
+              "name_cn": "英勇福袋",
+              "key": "DA_HeroicGrabBag",
+              "class": "经济",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "고위천사의 지팡이",
+              "name_ko": "고위천사의 지팡이",
+              "name_cn": "炽天使之拥",
+              "key": "DA_SeraphimsStaff",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "특별 맞춤 설정",
+              "name_ko": "특별 맞춤 설정",
+              "name_cn": null,
+              "key": "S19_PBEExclusiveCustomization",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "무장한 관대함",
+              "name_ko": "무장한 관대함",
+              "name_cn": "悬枪济世",
+              "key": "DA_ArmedAndGenerous",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "남작의 소굴",
+              "name_ko": "남작의 소굴",
+              "name_cn": "男爵幻域",
+              "key": "DA_BaronsLair",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "기다림의 미학 II",
+              "name_ko": "기다림의 미학 II",
+              "name_cn": "值得等待 II",
+              "key": "DA_WorththeWaitII",
+              "class": "战力",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F055",
+      "display_name": "雷克顿 · 海之歌",
+      "variants": [
+        {
+          "variant_id": "F055-V02",
+          "source": "tftlabs",
+          "source_comp_name": "레넥톤 영증",
+          "augments": [
+            {
+              "name": "끈끈한 우정",
+              "name_ko": "끈끈한 우정",
+              "name_cn": null,
+              "key": "S19_ArmyBuilding",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "안전 요원 근무 중",
+              "name_ko": "안전 요원 근무 중",
+              "name_cn": "救生员值班中",
+              "key": "DA_Renekton19_HeroAugment",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "영웅 꾸러미+",
+              "name_ko": "영웅 꾸러미+",
+              "name_cn": "英勇福袋+",
+              "key": "DA_HeroicGrabBagPlus",
+              "class": "装备",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "S19_portableforge2.tft_set6",
+              "name_ko": "S19_portableforge2.tft_set6",
+              "name_cn": null,
+              "key": "S19_portableforge2.tft_set6",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "S19_radiantrelic-iii.tft_set6_stage2",
+              "name_ko": "S19_radiantrelic-iii.tft_set6_stage2",
+              "name_cn": null,
+              "key": "S19_radiantrelic-iii.tft_set6_stage2",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "경품 추첨+",
+              "name_ko": "경품 추첨+",
+              "name_cn": "黄金赌约+",
+              "key": "DA_GoldenGamblePlus",
+              "class": "战力",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F059",
+      "display_name": "瑟提 · 心之钢",
+      "variants": [
+        {
+          "variant_id": "F059-V02",
+          "source": "tftlabs",
+          "source_comp_name": "세트 영증",
+          "augments": [
+            {
+              "name": "펀치라인",
+              "name_ko": "펀치라인",
+              "name_cn": "爆梗重拳",
+              "key": "DA_Sett19_HeroAugment",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "연결 불가",
+              "name_ko": "연결 불가",
+              "name_cn": "别再错过",
+              "key": "DA_MissedConnections",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "원거리 딜러 수습생",
+              "name_ko": "원거리 딜러 수습생",
+              "name_cn": "射手学徒",
+              "key": "DA_MarksmanApprentice",
+              "class": "装备",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "가지 뻗기+",
+              "name_ko": "가지 뻗기+",
+              "name_cn": "节外生枝+",
+              "key": "DA_BranchingOutPlus",
+              "class": "装备",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "위대한 솔로",
+              "name_ko": "위대한 솔로",
+              "name_cn": "一枝独秀",
+              "key": "DA_Augment19_Heartsteel_BigSolo",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "U.R.F",
+              "name_ko": "U.R.F",
+              "name_cn": null,
+              "key": "S19_UltraRapidFire",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "S19_cybernetic2.tft_set6",
+              "name_ko": "S19_cybernetic2.tft_set6",
+              "name_cn": null,
+              "key": "S19_cybernetic2.tft_set6",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "이 몸 등장",
+              "name_ko": "이 몸 등장",
+              "name_cn": "是我，宝贝！",
+              "key": "DA_ItsMeBaby",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "고단수 III",
+              "name_ko": "고단수 III",
+              "name_cn": null,
+              "key": "S19_Verticality3",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "HEARTSTEEL 머리띠",
+              "name_ko": "HEARTSTEEL 머리띠",
+              "name_cn": "心之钢之环",
+              "key": "DA_19_HeartsteelCirclet",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F062",
+      "display_name": "娑娜 · 爵士乐",
+      "variants": [
+        {
+          "variant_id": "F062-V01",
+          "source": "tftlabs",
+          "source_comp_name": "소나 벨류",
+          "augments": [
+            {
+              "name": "후반 전문가",
+              "name_ko": "후반 전문가",
+              "name_cn": "后期专家",
+              "key": "DA_LateGameSpecialist",
+              "class": "经济",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "부스터 팩++",
+              "name_ko": "부스터 팩++",
+              "name_cn": "扩展包++",
+              "key": "DA_BoosterPackPlusPlus",
+              "class": "装备",
+              "stage": "4-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "S19_levelup3.tft_set6",
+              "name_ko": "S19_levelup3.tft_set6",
+              "name_cn": null,
+              "key": "S19_levelup3.tft_set6",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "돈 폭풍",
+              "name_ko": "돈 폭풍",
+              "name_cn": "摇钱树",
+              "key": "DA_MoneyMonsoon",
+              "class": "战力",
+              "stage": "4-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "생일 선물",
+              "name_ko": "생일 선물",
+              "name_cn": "生日礼物",
+              "key": "DA_BirthdayPresent",
+              "class": "战力",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "투자+",
+              "name_ko": "투자+",
+              "name_cn": "投资+",
+              "key": "DA_InvestedPlus",
+              "class": "战力",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F068",
+      "display_name": "薇恩 · 主宰",
+      "variants": [
+        {
+          "variant_id": "F068-V04",
+          "source": "tftlabs",
+          "source_comp_name": "재주꾼 베인",
+          "augments": [
+            {
+              "name": "원거리 딜러 수습생",
+              "name_ko": "원거리 딜러 수습생",
+              "name_cn": "射手学徒",
+              "key": "DA_MarksmanApprentice",
+              "class": "战力",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "불완전한 초월",
+              "name_ko": "불완전한 초월",
+              "name_cn": null,
+              "key": "S19_Commander_PartialAscension",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "화력 집중",
+              "name_ko": "화력 집중",
+              "name_cn": null,
+              "key": "S19_MarksMan",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "경호대 훈련",
+              "name_ko": "경호대 훈련",
+              "name_cn": "利落保镖",
+              "key": "DA_BodyguardTraining",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "S19_cybernetic2.tft_set6",
+              "name_ko": "S19_cybernetic2.tft_set6",
+              "name_cn": null,
+              "key": "S19_cybernetic2.tft_set6",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "초월",
+              "name_ko": "초월",
+              "name_cn": null,
+              "key": "S19_Commander_Ascension",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "약속된 보호",
+              "name_ko": "약속된 보호",
+              "name_cn": "承诺之护",
+              "key": "DA_PromisedProtection",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "S19_portableforge2.tft_set6",
+              "name_ko": "S19_portableforge2.tft_set6",
+              "name_cn": null,
+              "key": "S19_portableforge2.tft_set6",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "진형 유지",
+              "name_ko": "진형 유지",
+              "name_cn": null,
+              "key": "S19_PBEHoldTheLine",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "남작의 소굴",
+              "name_ko": "남작의 소굴",
+              "name_cn": "男爵幻域",
+              "key": "DA_BaronsLair",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F069",
+      "display_name": "佛耶戈 · 舞者",
+      "variants": [
+        {
+          "variant_id": "F069-V04",
+          "source": "tftlabs",
+          "source_comp_name": "학살자 비에고",
+          "augments": [
+            {
+              "name": "검 제작자",
+              "name_ko": "검 제작자",
+              "name_cn": "剑之工匠",
+              "key": "DA_SwordSmith1",
+              "class": "装备",
+              "stage": "4-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "길을 내라",
+              "name_ko": "길을 내라",
+              "name_cn": null,
+              "key": "S19_ComponentQuestSword",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "영웅 꾸러미++",
+              "name_ko": "영웅 꾸러미++",
+              "name_cn": "英勇福袋++",
+              "key": "DA_HeroicGrabBagPlusPlus",
+              "class": "经济",
+              "stage": "4-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "S19_cybernetic2.tft_set6",
+              "name_ko": "S19_cybernetic2.tft_set6",
+              "name_cn": null,
+              "key": "S19_cybernetic2.tft_set6",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "고독한 방패",
+              "name_ko": "고독한 방패",
+              "name_cn": null,
+              "key": "S19_ItemGargoyleStoneplate",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "넘치는 대검",
+              "name_ko": "넘치는 대검",
+              "name_cn": "大剑溢流",
+              "key": "DA_SwordOverflow",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F071",
+      "display_name": "霞 · 国风",
+      "variants": [
+        {
+          "variant_id": "F071-V04",
+          "source": "tftlabs",
+          "source_comp_name": "Gu Feng 자야",
+          "augments": [
+            {
+              "name": "미래 집중",
+              "name_ko": "미래 집중",
+              "name_cn": "高瞻远瞩",
+              "key": "DA_FutureFocused",
+              "class": "经济",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "부스터 팩+",
+              "name_ko": "부스터 팩+",
+              "name_cn": "扩展包+",
+              "key": "DA_BoosterPackPlus",
+              "class": "装备",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "예상된 예상 밖의 결과",
+              "name_ko": "예상된 예상 밖의 결과",
+              "name_cn": "意料之中的意外",
+              "key": "DA_ExpectedUnexpectedness",
+              "class": "战力",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "불멸의 영웅",
+              "name_ko": "불멸의 영웅",
+              "name_cn": "我欲成仙",
+              "key": "DA_Heavenscale19_TheImmortalJourney",
+              "class": "战力",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F073",
+      "display_name": "永恩 · 心之钢",
+      "variants": [
+        {
+          "variant_id": "F073-V02",
+          "source": "tftlabs",
+          "source_comp_name": "하트스틸",
+          "augments": [
+            {
+              "name": "고단수 I",
+              "name_ko": "고단수 I",
+              "name_cn": null,
+              "key": "S19_Verticality1",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "위대한 솔로",
+              "name_ko": "위대한 솔로",
+              "name_cn": "一枝独秀",
+              "key": "DA_Augment19_Heartsteel_BigSolo",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "경호대 훈련",
+              "name_ko": "경호대 훈련",
+              "name_cn": "利落保镖",
+              "key": "DA_BodyguardTraining",
+              "class": "战力",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "S19_cybernetic2.tft_set6",
+              "name_ko": "S19_cybernetic2.tft_set6",
+              "name_cn": null,
+              "key": "S19_cybernetic2.tft_set6",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "HEARTSTEEL 머리띠",
+              "name_ko": "HEARTSTEEL 머리띠",
+              "name_cn": "心之钢之环",
+              "key": "DA_19_HeartsteelCirclet",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "HEARTSTEEL 왕관",
+              "name_ko": "HEARTSTEEL 왕관",
+              "name_cn": "心之钢之冕",
+              "key": "DA_19_HeartsteelCrown",
+              "class": "经济",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "고단수 III",
+              "name_ko": "고단수 III",
+              "name_cn": null,
+              "key": "S19_Verticality3",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F078",
+      "display_name": "扎克 · 主宰",
+      "variants": [
+        {
+          "variant_id": "F078-V01",
+          "source": "tftlabs",
+          "source_comp_name": "6전쟁기계",
+          "augments": [
+            {
+              "name": "불완전한 초월",
+              "name_ko": "불완전한 초월",
+              "name_cn": null,
+              "key": "S19_Commander_PartialAscension",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "흐르는 눈물",
+              "name_ko": "흐르는 눈물",
+              "name_cn": null,
+              "key": "S19_ComponentQuestTear",
+              "class": "战力",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "경호대 훈련",
+              "name_ko": "경호대 훈련",
+              "name_cn": "利落保镖",
+              "key": "DA_BodyguardTraining",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "S19_electrocharge-ii.tft_set6_stage2",
+              "name_ko": "S19_electrocharge-ii.tft_set6_stage2",
+              "name_cn": "电火花 II",
+              "key": "DA_ElectrochargeII",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "지팡이 제작자 II",
+              "name_ko": "지팡이 제작자 II",
+              "name_cn": null,
+              "key": "S19_ForgeRod",
+              "class": "装备",
+              "stage": "4-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "초월",
+              "name_ko": "초월",
+              "name_cn": null,
+              "key": "S19_Commander_Ascension",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "남작의 소굴",
+              "name_ko": "남작의 소굴",
+              "name_cn": "男爵幻域",
+              "key": "DA_BaronsLair",
+              "class": "经济",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "더욱 치명적인 모자",
+              "name_ko": "더욱 치명적인 모자",
+              "name_cn": "更要命的帽子",
+              "key": "DA_DeadlierCaps",
+              "class": "经济",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F081",
+      "display_name": "泽丽 · 迅击鼓手",
+      "variants": [
+        {
+          "variant_id": "F081-V02",
+          "source": "tftlabs",
+          "source_comp_name": "EDM 제리 벨류",
+          "augments": [
+            {
+              "name": "후반 전문가",
+              "name_ko": "후반 전문가",
+              "name_cn": "后期专家",
+              "key": "DA_LateGameSpecialist",
+              "class": "经济",
+              "stage": "3-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "빠른 연승 및 연패",
+              "name_ko": "빠른 연승 및 연패",
+              "name_cn": "连败连胜才能连鸡",
+              "key": "DA_QuickStreaks",
+              "class": "经济",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "생일 모임",
+              "name_ko": "생일 모임",
+              "name_cn": "生日聚会",
+              "key": "DA_BirthdayReunion",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "후반 성장",
+              "name_ko": "후반 성장",
+              "name_cn": "后期收益",
+              "key": "DA_LateGameScaling",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "검 제작자 II",
+              "name_ko": "검 제작자 II",
+              "name_cn": null,
+              "key": "S19_ForgeSword",
+              "class": "装备",
+              "stage": "4-2",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "시간 건너뛰기",
+              "name_ko": "시간 건너뛰기",
+              "name_cn": null,
+              "key": "S19_PBETimeSkip",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "치트 코드 II",
+              "name_ko": "치트 코드 II",
+              "name_cn": "作弊码 II",
+              "key": "DA_CheatCodeGold",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "S19_levelup3.tft_set6",
+              "name_ko": "S19_levelup3.tft_set6",
+              "name_cn": null,
+              "key": "S19_levelup3.tft_set6",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "생일 선물",
+              "name_ko": "생일 선물",
+              "name_cn": "生日礼物",
+              "key": "DA_BirthdayPresent",
+              "class": "战力",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_id": "F082",
+      "display_name": "吉格斯 · 高能流行",
+      "variants": [
+        {
+          "variant_id": "F082-V03",
+          "source": "tftlabs",
+          "source_comp_name": "하이퍼팝 세라핀",
+          "augments": [
+            {
+              "name": "연결 불가",
+              "name_ko": "연결 불가",
+              "name_cn": "别再错过",
+              "key": "DA_MissedConnections",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "국왕시해자",
+              "name_ko": "국왕시해자",
+              "name_cn": "弑君突刺",
+              "key": "DA_Kingslayer",
+              "class": "战力",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "참는 자에게 복을",
+              "name_ko": "참는 자에게 복을",
+              "name_cn": "耐心是一种美德",
+              "key": "DA_PatienceIsAVirtue",
+              "class": "战力",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "단일 조합 사수",
+              "name_ko": "단일 조합 사수",
+              "name_cn": "不侦察，不变阵",
+              "key": "DA_NoScoutNoPivot",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "조기 교육",
+              "name_ko": "조기 교육",
+              "name_cn": null,
+              "key": "S19_EarlyLearning",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "힘의 성배",
+              "name_ko": "힘의 성배",
+              "name_cn": "能量圣杯",
+              "key": "DA_ChaliceOfPowerAugment",
+              "class": "装备",
+              "stage": null,
+              "stage_source": "none",
+              "basis": "curated"
+            },
+            {
+              "name": "재빠른 더블 킬",
+              "name_ko": "재빠른 더블 킬",
+              "name_cn": "一波带走俩",
+              "key": "DA_SpeedyDoubleKill",
+              "class": "装备",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            },
+            {
+              "name": "빛비늘 정수",
+              "name_ko": "빛비늘 정수",
+              "name_cn": "金鳞精萃",
+              "key": "DA_ShimmerscaleEssence",
+              "class": "经济",
+              "stage": "2-1",
+              "stage_source": "source",
+              "basis": "curated"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "unclassified_variants": [
+    {
+      "variant_id": "U006",
+      "source": "tftlabs",
+      "source_comp_name": "릴리아 영증",
+      "reason": "carry_missing",
+      "augments": [
+        {
+          "name": "춤추고 뛰놀기",
+          "name_ko": "춤추고 뛰놀기",
+          "name_cn": "我又蹦又唱",
+          "key": "DA_Lillia19_HeroAugment",
+          "class": "经济",
+          "stage": "2-1",
+          "stage_source": "source",
+          "basis": "curated"
+        }
+      ]
+    }
+  ],
+  "coverage_note": "tftlabs: 51/51 comps have 3 priority rows; class = source row label (돈→经济 / 아이템→装备 / 전투→战力), stage = augment offered in exactly one round (rounds len==1) else null; basis=curated; names from tftlabs own augment dict (326 keys). 8 legacy augment keys (…tft_set6) have no display name in the dict and fall back to raw key (25 occurrences). tactics: comps API augmentSingles/aug1s/aug2s/aug3s are empty for 39/39 groups — nothing collected. opgg: meta-trends comps expose no augment field; the Challenger-picks page carries TFT Labs augment content but cannot be aligned to OP.GG own comp clusters. No source publishes augment win rates here; nothing is ranked by performance. 中文名映射：本地 h5 hexs19 168/273 次命中（81/123 个 key）；未命中保留韩文原文并进 mapping.unmapped_augments。stage 由 hexs19 单轮补全 0 条（basis 标 +hexs19_round）。",
+  "pending": false,
+  "sources_checked": {
+    "datatft": "empty",
+    "tactics": "not_collected",
+    "opgg": "empty",
+    "tftlabs": "curated+hexs19_cn"
+  },
+  "counts": {
+    "comps_with_augments": 37,
+    "entries": 273,
+    "name_cn_filled": 168,
+    "stage_filled_by_hexs19": 0,
+    "families_with_augments": 34,
+    "unmapped_augment_keys": 42
+  }
+}

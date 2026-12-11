@@ -1,0 +1,33 @@
+{
+  "comps_covered": 38,
+  "entries": 114,
+  "builds_total": 19024,
+  "builds_with_emblem": 1922,
+  "entries_at_200": 70,
+  "max_builds_per_entry": 200,
+  "alias_unit_keys": {
+    "DA_Seraphine19_Indie": 91,
+    "DA_19_Ahri": 45
+  },
+  "other_items_dist": {
+    "0": 9,
+    "1": 102,
+    "2": 1811,
+    "3": 17102
+  },
+  "builds_by_emblem_count": {
+    "1": 1811,
+    "2": 102,
+    "3": 9
+  },
+  "base_fallback_rows": 77,
+  "no_base_rows": 0,
+  "detail_rows": 1922,
+  "aggregate_rows": 365,
+  "delta_positive_rows": 717,
+  "count_lt_50_rows": 1862,
+  "truncation_note": "equipBuilds capped at 200 per unit, sorted by count desc: API result is the obtainable subset, not the page display set. Missing emblem != not applicable.",
+  "base_semantics": "19.1c: explorer base is comp-level games (same count for every entry of a comp; e.g. 16346 base.count=674 ~= playRate/8*data.count). The 19.1b cache base (54,202/35,318/...) was a looser/different filter and is not comparable. The endpoint has no version/tier/time parameters (a probe with all three returned identical numbers). base.count drives the low_sample gate but is NOT promoted to observation.sample_size.",
+  "other_items_note": "other_items_dist = non-emblem items among the 3 slots (0 = all three are emblems).",
+  "sample_file": "derived/sample.json"
+}

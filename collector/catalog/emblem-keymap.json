@@ -1,0 +1,156 @@
+{
+  "DA_KDA19_Emblem": {
+    "equipId": 33056,
+    "name": "K/DA纹章",
+    "traitKey": "DA_KDA19",
+    "traitName": "K/DA",
+    "traitId": "race_15"
+  },
+  "DA_Heartsteel19_Emblem": {
+    "equipId": 33057,
+    "name": "心之钢纹章",
+    "traitKey": "DA_Heartsteel19",
+    "traitName": "心之钢",
+    "traitId": "race_12"
+  },
+  "DA_Arcanist19_Emblem": {
+    "equipId": 33058,
+    "name": "法师纹章",
+    "traitKey": "DA_Arcanist19",
+    "traitName": "法师",
+    "traitId": "job_9"
+  },
+  "DA_Bodyguard19_Emblem": {
+    "equipId": 33059,
+    "name": "护卫纹章",
+    "traitKey": "DA_Bodyguard19",
+    "traitName": "护卫",
+    "traitId": "job_7"
+  },
+  "DA_IllBeats19_Emblem": {
+    "equipId": 33060,
+    "name": "大触打击乐纹章",
+    "traitKey": "DA_Illbeats19",
+    "traitName": "大触打击乐",
+    "traitId": "race_7"
+  },
+  "DA_IonicSpark19_Emblem": {
+    "equipId": 33061,
+    "name": "离子火花纹章",
+    "traitKey": "DA_IonicSpark19",
+    "traitName": "离子火花",
+    "traitId": "race_9"
+  },
+  "DA_DemonVision19_Emblem": {
+    "equipId": 33062,
+    "name": "摇滚恶魔纹章",
+    "traitKey": "DA_DemonVision19",
+    "traitName": "摇滚恶魔",
+    "traitId": "race_14"
+  },
+  "DA_Oceansong19_Emblem": {
+    "equipId": 33063,
+    "name": "海之歌纹章",
+    "traitKey": "DA_OceanSong19",
+    "traitName": "海之歌",
+    "traitId": "race_10"
+  },
+  "DA_Pentakill19_Emblem": {
+    "equipId": 33064,
+    "name": "五杀乐队纹章",
+    "traitKey": "DA_Pentakill19",
+    "traitName": "五杀乐队",
+    "traitId": "race_13"
+  },
+  "DA_Jazz19_Emblem": {
+    "equipId": 33065,
+    "name": "爵士乐纹章",
+    "traitKey": "DA_Jazz19",
+    "traitName": "爵士乐",
+    "traitId": "race_5"
+  },
+  "DA_TrueDamage19_Emblem": {
+    "equipId": 33066,
+    "name": "真实伤害纹章",
+    "traitKey": "DA_TrueDamage19",
+    "traitName": "真实伤害",
+    "traitId": "race_11"
+  },
+  "DA_Swiftstriker19_Emblem": {
+    "equipId": 33067,
+    "name": "迅击鼓手纹章",
+    "traitKey": "DA_Swiftstriker19",
+    "traitName": "迅击鼓手",
+    "traitId": "job_12"
+  },
+  "DA_Renegade19_Emblem": {
+    "equipId": 33068,
+    "name": "非主流纹章",
+    "traitKey": "DA_Renegade19",
+    "traitName": "非主流",
+    "traitId": "job_4"
+  },
+  "DA_Virtuosos19_Emblem": {
+    "equipId": 33069,
+    "name": "古典乐纹章",
+    "traitKey": "DA_Virtuosos19",
+    "traitName": "古典乐",
+    "traitId": "race_8"
+  },
+  "DA_Choreographer19_Emblem": {
+    "equipId": 33070,
+    "name": "编舞师纹章",
+    "traitKey": "DA_Choreographer19",
+    "traitName": "编舞师",
+    "traitId": "job_3"
+  },
+  "DA_Juggernaut19_Emblem": {
+    "equipId": 33071,
+    "name": "主宰纹章",
+    "traitKey": "DA_Juggernaut19",
+    "traitName": "主宰",
+    "traitId": "job_13"
+  },
+  "DA_Manager19_Emblem": {
+    "equipId": 33072,
+    "name": "经纪人纹章",
+    "traitKey": "DA_Manager19",
+    "traitName": "经纪人",
+    "traitId": "job_1"
+  },
+  "DA_Mosher19_Emblem": {
+    "equipId": 33073,
+    "name": "舞者纹章",
+    "traitKey": "DA_Mosher19",
+    "traitName": "舞者",
+    "traitId": "job_8"
+  },
+  "DA_Hitmaker19_Emblem": {
+    "equipId": 33074,
+    "name": "音乐制作人纹章",
+    "traitKey": "DA_Hitmaker19",
+    "traitName": "音乐制作人",
+    "traitId": "job_5"
+  },
+  "DA_Frontman19_Emblem": {
+    "equipId": 33075,
+    "name": "主唱纹章",
+    "traitKey": "DA_Frontman19",
+    "traitName": "主唱",
+    "traitId": "job_10"
+  },
+  "DA_GlitterBomb19_Emblem": {
+    "equipId": 33076,
+    "name": "高能流行纹章",
+    "traitKey": "DA_GlitterBomb19",
+    "traitName": "高能流行",
+    "traitId": "race_6"
+  },
+  "TFT_Emblem_CHANGEME": {
+    "equipId": 33077,
+    "name": "天才纹章",
+    "traitKey": "DA_Prodigy19",
+    "traitName": "天才",
+    "traitId": "job_14"
+  }
+}

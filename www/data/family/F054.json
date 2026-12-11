@@ -1,0 +1,179 @@
+{
+  "family_id": "F054",
+  "variants": [
+    {
+      "variant_id": "F054-V01",
+      "source": "datatft",
+      "source_url": "https://www.datatft.com/comp/rank#16355",
+      "roster": [
+        {
+          "chessId": 919050,
+          "unit_key": "DA_Swain19",
+          "name": "斯维因",
+          "cost": 3,
+          "star": null,
+          "icon": "assets/images/heros/default/919050.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919003,
+          "unit_key": "DA_Galio19",
+          "name": "加里奥",
+          "cost": 3,
+          "star": null,
+          "icon": "assets/images/heros/default/919003.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919102,
+          "unit_key": "DA_Shyvana19",
+          "name": "希瓦娜",
+          "cost": 4,
+          "star": null,
+          "icon": "assets/images/heros/default/919102.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919058,
+          "unit_key": "DA_Renekton19",
+          "name": "雷克顿",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919058.jpg",
+          "items_resolved": [
+            {
+              "raw": "正义之手",
+              "raw_key": "DA_HandOfJustice",
+              "name_cn": "正义之手",
+              "equipId": 577,
+              "icon": "assets/images/equips/577.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "无尽之刃",
+              "raw_key": "DA_InfinityEdge",
+              "name_cn": "无尽之刃",
+              "equipId": 535,
+              "icon": "assets/images/equips/535.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "斯特拉克的挑战护手",
+              "raw_key": "DA_SteraksGage",
+              "name_cn": "斯特拉克的挑战护手",
+              "equipId": 618,
+              "icon": "assets/images/equips/618.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919142,
+          "unit_key": "DA_Zoe19",
+          "name": "佐伊",
+          "cost": 1,
+          "star": null,
+          "icon": "assets/images/heros/default/919142.jpg",
+          "items_resolved": []
+        },
+        {
+          "chessId": 919022,
+          "unit_key": "DA_Ashe19",
+          "name": "艾希",
+          "cost": 2,
+          "star": 3,
+          "icon": "assets/images/heros/default/919022.jpg",
+          "items_resolved": [
+            {
+              "raw": "鬼索的狂暴之刃",
+              "raw_key": "DA_GuinsoosRageblade",
+              "name_cn": "鬼索的狂暴之刃",
+              "equipId": 539,
+              "icon": "assets/images/equips/539.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "最后的轻语",
+              "raw_key": "DA_LastWhisper",
+              "name_cn": "最后的轻语",
+              "equipId": 551,
+              "icon": "assets/images/equips/551.png",
+              "evidence": "confirmed"
+            },
+            {
+              "raw": "红霸符",
+              "raw_key": "DA_RedBuff",
+              "name_cn": "红霸符",
+              "equipId": 624,
+              "icon": "assets/images/equips/624.png",
+              "evidence": "confirmed"
+            }
+          ]
+        },
+        {
+          "chessId": 919432,
+          "unit_key": "DA_Bard19",
+          "name": "巴德",
+          "cost": 3,
+          "star": null,
+          "icon": "assets/images/heros/default/919432.jpg",
+          "items_resolved": [
+            {
+              "raw": "巴德的旅者号角",
+              "raw_key": "DA_Bard19_UniqueItem",
+              "name_cn": "巴德的旅者号角",
+              "equipId": 33078,
+              "icon": "assets/images/equips/33078.png",
+              "evidence": "confirmed"
+            }
+          ]
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Frontman19",
+          "name": "主唱",
+          "name_en": "Frontman",
+          "count": 4
+        },
+        {
+          "key": "DA_OceanSong19",
+          "name": "海之歌",
+          "name_en": "Beach Pop",
+          "count": 3
+        },
+        {
+          "key": "DA_Arcanist19",
+          "name": "法师",
+          "name_en": "Arcanist",
+          "count": 2
+        },
+        {
+          "key": "DA_Jazz19",
+          "name": "爵士乐",
+          "name_en": "Jazz",
+          "count": 2
+        },
+        {
+          "key": "DA_Swiftstriker19",
+          "name": "迅击鼓手",
+          "name_en": "Swiftstriker",
+          "count": 2
+        },
+        {
+          "key": "DA_IonicSpark19",
+          "name": "离子火花",
+          "name_en": "Ionic Spark",
+          "count": 1
+        },
+        {
+          "key": "DA_DemonVision19",
+          "name": "摇滚恶魔",
+          "name_en": "Rock",
+          "count": 1
+        }
+      ],
+      "positioning": null
+    }
+  ]
+}
