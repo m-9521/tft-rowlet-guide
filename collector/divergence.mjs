@@ -193,7 +193,7 @@ export function buildDivergence(familiesDoc, cfg, mapping) {
   // 2) 跨源跨口径：只并列，不出 Δ
   const side_by_side = [];
   for (const fam of families) {
-    const withMetrics = fam.variants.filter((v) => v.metrics?.avg_place != null && ['datatft', 'tactics', 'opgg'].includes(v.source));
+    const withMetrics = fam.variants.filter((v) => v.metrics?.avg_place != null && (cfg.gates?.consensus_sources || ['datatft', 'tactics', 'opgg']).includes(v.source));
     if (withMetrics.length < 2) continue;
     const reps = new Map();
     for (const v of withMetrics) {

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B101B">
+<title>赛季速查 · 云顶之弈 S19 冲分站</title>
+<link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
+<script>(function(){try{var t=localStorage.getItem('tft-theme');document.documentElement.dataset.theme=(t==='light'?'light':'dark');}catch(e){document.documentElement.dataset.theme='dark';}})();</script>
+<link rel="stylesheet" href="assets/site.css?v=20261222e">
+</head>
+<body>
+<a class="skip" href="#main">跳到主内容</a>
+
+<header class="topbar" id="top">
+  <a class="brand" href="index.html">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 21 6.75v10.5L12 22.5 3 17.25V6.75Z" fill="none" stroke="currentColor" stroke-width="1.6" style="color:var(--gold)"/><path d="M12 6.2 16.8 9v6L12 17.8 7.2 15V9Z" fill="var(--gold)" opacity=".85"/></svg>
+    <span class="txt">云顶之弈 <b>S19</b> 冲分站</span>
+  </a>
+  <nav class="topnav" aria-label="主导航">
+    <a href="index.html" data-nav="index">阵容榜</a>
+    <a href="opening.html" data-nav="opening">开局定阵</a>
+    <a href="items.html" data-nav="items">装备查询</a>
+    <a href="augments.html" data-nav="augments">海克斯</a>
+    <a href="diff.html" data-nav="diff">各服风向</a>
+    <a href="emblems.html" data-nav="emblems">转职推荐</a>
+    <a href="mechanics.html" data-nav="mechanics" aria-current="page">赛季速查</a>
+    <a href="editor.html" data-nav="editor">阵容编辑器</a>
+    <a href="patches.html" data-nav="patches">版本更新</a>
+    <a href="smeech.html" data-nav="smeech">史密奇模拟器</a>
+    <a href="sources.html" data-nav="sources">数据说明</a>
+  </nav>
+  <div class="top-right">
+    <span class="src-ver closed" id="src-ver">
+      <button class="ver-pill" id="src-ver-toggle" type="button" aria-expanded="false" aria-controls="src-ver-body"><span id="ver-pill-label">…</span><span class="tri" aria-hidden="true">▾</span></button>
+      <div class="src-ver-body" id="src-ver-body" role="region" aria-label="各数据源当前版本"></div>
+    </span>
+    <button class="theme-btn" id="theme-btn" type="button">浅色</button>
+  </div>
+</header>
+
+<header class="hero">
+  <h1>S19 赛季速查手册<span class="accent">棋子解锁 · 门票 · 节奏 · 定阵</span></h1>
+  <p class="lede">S19 棋子解锁、门票羁绊、D 牌节奏与定阵要点一页速查。</p>
+</header>
+
+<div class="wrap" id="main">
+  <div class="kpi" id="kpi"></div>
+  <details class="caliber-box">
+    <summary><span class="tri" aria-hidden="true">▶</span>数据统计口径说明</summary>
+    <div class="cal-grid" id="cal-grid"></div>
+  </details>
+
+  <nav class="anchor-bar" aria-label="本页目录">
+    <a href="#unlock">01 解锁棋子</a>
+    <a href="#traits">02 门票羁绊</a>
+    <a href="#lines">03 运营节奏</a>
+    <a href="#flow">04 定阵流程</a>
+    <a href="#summary">05 冲分总结</a>
+    <a href="#tools">06 截图工具</a>
+  </nav>
+
+  <section id="unlock">
+    <h2><span class="no">01</span>解锁棋子汇总</h2>
+    <div class="rule" aria-hidden="true"></div>
+    <div id="unlock-body"></div>
+  </section>
+
+  <section id="traits">
+    <h2><span class="no">02</span>门票羁绊</h2>
+    <div class="rule" aria-hidden="true"></div>
+    <div id="trait-cards"></div>
+  </section>
+
+  <section id="lines">
+    <h2><span class="no">03</span>D 牌与运营节奏</h2>
+    <div class="rule" aria-hidden="true"></div>
+    <div id="lines-body"></div>
+  </section>
+
+  <section id="flow">
+    <h2><span class="no">04</span>定阵决策流程</h2>
+    <div class="rule" aria-hidden="true"></div>
+    <div id="flow-body" class="flow-body"></div>
+  </section>
+
+  <section id="summary">
+    <h2><span class="no">05</span>冲分要点总结</h2>
+    <div class="rule" aria-hidden="true"></div>
+    <div id="summary-body"></div>
+  </section>
+
+  <section id="tools">
+    <h2><span class="no">06</span>实用小工具：GameShot 截图</h2>
+    <p class="sub">Windows 托盘小工具，对局里一键截取鼠标所在屏幕的整屏，自动按「日期 / 对局号 / 时分秒」命名存档。</p>
+    <div class="rule" aria-hidden="true"></div>
+    <div class="tool-card">
+      <div class="tool-info">
+        <div class="tool-head">GameShot.exe <span class="tool-tag">Windows 10 / 11 · 约 30 MB</span></div>
+        <ul class="tool-points">
+          <li><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>T</kbd>：截鼠标所在屏幕的整屏，按「日期 / 对局号 / 时分秒」存图</li>
+          <li><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>N</kbd>：开启下一局，对局号自动加一（窗口按钮等效）</li>
+          <li>热键可在工具内自定义；启动需要管理员权限，会弹 UAC 确认</li>
+        </ul>
+      </div>
+      <div class="tool-actions">
+        <a class="tool-btn" href="https://github.com/m-9521/tft-s18-guide/releases/download/gameshot-v1.0/GameShot.exe" download="GameShot.exe">下载截图工具 GameShot.exe</a>
+        <a class="tool-mirror" href="https://gh-proxy.com/https://github.com/m-9521/tft-s18-guide/releases/download/gameshot-v1.0/GameShot.exe">镜像下载（网络受限时用）</a>
+        <span class="tool-note">Windows 专用 · 约 30 MB · 启动需管理员权限（UAC）</span>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<footer class="site">
+  <div class="foot-inner" id="foot-meta"></div>
+  <div class="foot-inner" style="padding-top:0">
+    <b>站内导航</b>：<a href="index.html">版本阵容榜</a> · <a href="opening.html">开局定阵</a> · <a href="items.html">装备查询</a> · <a href="augments.html">海克斯强化</a> · <a href="diff.html">各服风向</a> · <a href="emblems.html">转职推荐</a> · <a href="mechanics.html">赛季速查</a> · <a href="editor.html">阵容编辑器</a> · <a href="patches.html">版本更新</a> · <a href="smeech.html">史密奇模拟器</a> · <a href="sources.html">数据说明</a>
+  </div>
+</footer>
+
+<script src="assets/site.js?v=20261222f"></script>
+<script src="assets/pages.js?v=20261222f"></script>
+<script>TFT.pages.boot('mechanics');</script>
+</body>
+</html>

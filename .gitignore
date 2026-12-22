@@ -1,0 +1,26 @@
+# Binaries & archives
+*.exe
+*.zip
+*.tar.gz
+*.tflite
+
+# Build / runtime caches
+*.gz
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+chrome-profile*/
+
+# Collector raw dumps & local caches
+collector/raw/
+collector/cache/
+*.dryrun.json
+
+# Secrets & local env
+.env
+*.env
+*.pem
+*.key
+id_rsa*
+id_ed25519*

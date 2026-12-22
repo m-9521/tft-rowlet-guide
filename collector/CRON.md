@@ -10,7 +10,7 @@
   且默认**拒绝执行含 headless Chrome 代码的适配器**（除非显式 `TFT_ALLOW_CHROME=1`，正常部署不要设）。
 - 实测：本机跑一次 build（引擎 + ingest + 拆分载荷 + 全站 .gz）约 **1.6 s**，峰值 RSS 约 **95–100 MB**；
   全链主要耗时在网络适配器（datatft 串行限速）。2 GiB 机器余量充足。
-- 用 `flock` 保证**同一时刻只有一份全量**（补丁探测触发的全量与 03:00 定时不会重叠）。
+- 用 `flock` 保证**同一时刻只有一份全量**（补丁探测触发的全量与 12:00 定时不会重叠）。
 - 版本探测每小时只发 4 个 GET（datatft 静态 bootstrap + 3 个入口页），不碰 `api.datatft.com`，很轻。
 - 站点是纯静态：cron 只更新 `www/`，不需要重启任何服务。
 - build 之后会执行可选的攻略页重建 `collector/guide/build_guide.mjs`（E 维护）：存在才跑并立即刷新 `.gz`；
@@ -25,7 +25,7 @@ SHELL=/bin/bash
 PATH=/usr/local/bin:/usr/bin:/bin
 # 日志目录先建好：mkdir -p /var/log/tft
 
-# 每日 03:00 全量：版本探测 → 4 源适配器 → build/ingest/拆分载荷/.gz → raw 轮转
+# 每日 12:00 全量：版本探测 → 4 源适配器 → build/ingest/拆分载荷/.gz → raw 轮转
 0 3 * * * cd /srv/tft-site && flock -n /tmp/tft-daily.lock \
   node --max-old-space-size=512 collector/run_daily.mjs --prune >> /var/log/tft/daily.log 2>&1
 
@@ -35,8 +35,8 @@ PATH=/usr/local/bin:/usr/bin:/bin
 ```
 
 注意：
-- `probe_version.mjs` 退出码 `0`=无变化/成功、`2`=PATCH_CHANGED、`1`=探测失败（失败不会触发全量，次日 03:00 兜底）。
-- `run_daily.mjs --prune` 才会真正移动超期快照；不加 `--prune` 只把清单写进 `collector/last_run.json`。
+- `probe_version.mjs` 退出码 `0`=无变化/成功、`2`=PATCH_CHANGED、`1`=探测失败（失败不会触发全量，次日 12:00 兜底）。
+- `run_daily.mjs` 每次真实运行结束会把本轮更新过的 raw 文件复制到 `collector/raw/_daily/YYYY-MM-DD/`（Asia/Shanghai，含 `_snapshot_manifest.json`），默认保留今天+前 2 天共 **3 天**；`--prune` 时删除第 4 天及更早的 `_daily` 目录（以及超期的 `raw/.../YYYY-MM-DD` 旧布局日期目录），不加 `--prune` 只把清单写进 `collector/last_run.json` 不删除。
 - cron 的 `;` 分隔命令时 `$?` 取的是上一个命令的退出码；若你的 crontab 对多行命令处理异常，
   把这两条包成 `/usr/local/bin/tft-probe.sh` 再调用（内容同上，加 `#!/bin/bash`）。
 - 日志轮转（可选）：
@@ -71,10 +71,10 @@ CPUQuota=150%
 `/etc/systemd/system/tft-daily.timer`
 ```ini
 [Unit]
-Description=Daily TFT collect at 03:00 Asia/Shanghai
+Description=Daily TFT collect at 12:00 Asia/Shanghai
 
 [Timer]
-OnCalendar=*-*-* 03:00:00 Asia/Shanghai
+OnCalendar=*-*-* 12:00:00 Asia/Shanghai
 Persistent=true
 RandomizedDelaySec=600
 

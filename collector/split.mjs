@@ -13,19 +13,21 @@ import path from 'node:path';
 import zlib from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 import { openDb } from './db.mjs';
+import { deriveAll } from './derive.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 export const SITE_ROOT = path.resolve(HERE, '..');
 const WWW = path.join(SITE_ROOT, 'www');
 const WWW_DATA = path.join(WWW, 'data');
 const FAMILY_DIR = path.join(WWW_DATA, 'family');
-const writeJson = (p, obj) => { fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, JSON.stringify(obj, null, 2) + '\n', 'utf8'); };
+const writeJson = (p, obj) => { fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, JSON.stringify(obj), 'utf8'); };
 const parse = (s, dflt = null) => { try { return s == null ? dflt : JSON.parse(s); } catch { return dflt; } };
 
 const VARIANT_COLS = `v.variant_id, v.source, v.source_comp_id, v.source_comp_name, v.name_cn,
   v.patch, v.region, v.tier, v.window, v.cohort, v.queue, v.sample_size,
   v.pick_rate_basis, v.curated_tier, v.team_code, v.team_code_basis, v.team_code_note,
   v.flags_json, v.snapshot_at, v.reason,
+  v.is_situational, v.situational_reason, v.has_duplicate_units, v.adj_avg_place, v.effective_n, v.effective_n_basis,
   m.avg_place, m.top4_rate, m.win_rate, m.pick_rate`;
 
 function variantObj(r) {
@@ -49,6 +51,12 @@ function variantObj(r) {
     team_code_basis: r.team_code_basis,
     team_code_note: r.team_code_note,
     flags: parse(r.flags_json, []),
+    is_situational: !!r.is_situational,
+    situational_reason: r.situational_reason || null,
+    has_duplicate_units: !!r.has_duplicate_units,
+    adj_avg_place: r.adj_avg_place ?? null,
+    effective_n: r.effective_n ?? null,
+    effective_n_basis: r.effective_n_basis || null,
     snapshot_at: r.snapshot_at,
   };
 }
@@ -101,13 +109,15 @@ export function buildSplit({ db, stamp }) {
   const expected = new Set(['UNCLASSIFIED.json']);
   const writeFamily = (familyId, rows) => {
     const variants = rows.map((r) => {
-      const roster = parse(r.roster_json, []).map((u) => ({
+      const roster = parse(r.roster_json, []).map((u, idx) => ({
         chessId: u.chessId ?? null,
         unit_key: u.unit_key ?? null,
         name: u.name ?? null,
         cost: u.cost ?? null,
         star: u.star ?? null,
+        slot_index: Number.isInteger(u.slot_index) ? u.slot_index : idx,
         icon: u.unit_key ? (unitIcon.get(u.unit_key) ?? null) : null,
+        items: (u.items || []).slice(),
         items_resolved: (u.items_resolved || []).map((it) => ({
           raw: it.raw ?? null, raw_key: it.raw_key ?? null, name_cn: it.name_cn ?? null,
           equipId: it.equipId ?? null, icon: it.icon ?? null, evidence: it.evidence ?? null,
@@ -116,6 +126,11 @@ export function buildSplit({ db, stamp }) {
       const traits = parse(r.traits_json, []).map((t) => ({ key: t.key, name: t.name, name_en: t.name_en, count: t.count }));
       return {
         variant_id: r.variant_id, source: r.source, source_url: r.source_url,
+        patch: r.patch ?? null,
+        is_situational: !!r.is_situational, situational_reason: r.situational_reason || null,
+        has_duplicate_units: !!r.has_duplicate_units,
+        team_code: r.team_code ?? null, team_code_basis: r.team_code_basis ?? null, team_code_note: r.team_code_note ?? null,
+        adj_avg_place: r.adj_avg_place ?? null, effective_n: r.effective_n ?? null,
         roster, traits, positioning: parse(r.positioning_json, null),
       };
     });
@@ -140,6 +155,22 @@ export function buildSplit({ db, stamp }) {
     if (f.endsWith('.json') && !expected.has(f)) fs.unlinkSync(path.join(FAMILY_DIR, f));
   }
 
+  // 派生数据（每晚 build 自动生成）：原站深链 + 强化→阵容反向索引 + 开局定阵多源树
+  let deriveRes = null;
+  try {
+    deriveRes = deriveAll({ wwwData: WWW_DATA, collectorDir: HERE, stamp, log: () => {} });
+    const dl = deriveRes.links || {}, da = deriveRes.augment_lineups || {}, ot = deriveRes.opening_tree || {};
+    console.log('derive ok', JSON.stringify({
+      links: dl.error ? { error: dl.error } : { opgg: dl.opgg, metatft: dl.metatft, patched: (dl.familiesPatched || 0) + (dl.detailPatched || 0), files: dl.detailFiles, skipped: dl.metatftSkipped, notes: dl.notes },
+      augment_lineups: da.error ? { error: da.error } : (da.counts ? { total: da.counts.augments_total, with_lineups: da.counts.with_lineups, entries: da.counts.recommendation_entries, families: da.counts.recommendation_families } : { skipped: da.skipped }),
+      opening_tree: ot.error ? { error: ot.error } : { branches: ot.branches, conditions: ot.conditions, comps: ot.comps, families: ot.families, multi_source_comps: ot.multi_source_comps, comps_by_source: ot.comps_by_source },
+      validation: deriveRes.validation && !deriveRes.validation.skipped ? { ok: deriveRes.validation.ok, errors: (deriveRes.validation.errors || []).length } : deriveRes.validation,
+    }));
+  } catch (e) {
+    deriveRes = { error: String((e && e.stack) || e) };
+    console.error('deriveAll failed:', deriveRes.error);
+  }
+
   const indexPath = path.join(WWW_DATA, 'families-index.json');
   return {
     index_bytes: fs.statSync(indexPath).size,
@@ -147,6 +178,7 @@ export function buildSplit({ db, stamp }) {
     family_files: familyFiles,
     family_avg_bytes: Math.round(familyBytes / familyFiles),
     counts,
+    derive: deriveRes,
   };
 }
 
@@ -165,8 +197,8 @@ export function gzipWww() {
   const targets = [
     ...walkJson(WWW_DATA),
     ...fs.readdirSync(WWW).filter((f) => f.endsWith('.html')).map((f) => path.join(WWW, f)),
-    path.join(WWW, 'assets', 'site.js'),
-    path.join(WWW, 'assets', 'site.css'),
+    ...fs.readdirSync(path.join(WWW, 'assets')).filter((f) => f.endsWith('.js') || f.endsWith('.css')).map((f) => path.join(WWW, 'assets', f)),
+    path.join(WWW, 'favicon.svg'),
   ].filter((p) => fs.existsSync(p));
   const generated = [], skipped = [];
   let gzBytes = 0, srcBytes = 0;
@@ -177,9 +209,9 @@ export function gzipWww() {
     let fresh = false;
     if (fs.existsSync(gz)) {
       const g = fs.statSync(gz);
-      fresh = g.size > 0 && g.mtimeMs >= st.mtimeMs;
+      fresh = false;
     }
-    if (!fresh) fs.writeFileSync(gz, zlib.gzipSync(fs.readFileSync(src), { level: 6 }));
+    if (!fresh) fs.writeFileSync(gz, zlib.gzipSync(fs.readFileSync(src), { level: 9 }));
     gzBytes += fs.statSync(gz).size;
     (fresh ? skipped : generated).push(path.relative(SITE_ROOT, src).replace(/\\/g, '/'));
   }

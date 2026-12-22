@@ -15,6 +15,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { findLatestH5Path, createAugmentRegistry } from './augment_registry.mjs';
 
 export const HERE = path.dirname(fileURLToPath(import.meta.url));
 export const SITE_ROOT = path.resolve(HERE, '..'); // tft-site-v2
@@ -32,13 +33,14 @@ const catalogEquips = readJson(path.join(HERE, 'catalog', 'equips.json'));
 const aliasMap = readJson(path.join(HERE, 'catalog', 'alias-map.json'));
 const emblemKeymap = readJson(path.join(HERE, 'catalog', 'emblem-keymap.json'));
 const iconManifest = readJson(path.join(HERE, 'icons-overseas', 'manifest.json'));
-const H5_PATH = path.join(HERE, 'raw', 'datatft', '_source', 'h5-data-cn-19-BDFwoaet.json');
+const H5_PATH = findLatestH5Path(HERE);
+const H5_FILE = path.basename(H5_PATH);
 const H5 = readJson(H5_PATH);
 const H5_EQUIPS = H5.equips19 || [];
 const H5_HEXES = (H5.hexs19 || []).flat();
 
 const normalized = (name) => readJson(path.join(HERE, 'normalized', name));
-const SOURCE_FILES = ['datatft.json', 'tactics.json', 'opgg.json', 'tftlabs.json'];
+const SOURCE_FILES = ['datatft.json', 'tactics.json', 'opgg.json', 'metatft.json', 'tftlabs.json', 'lolchess.json', 'tftacademy.json'].filter((f) => exists(path.join(HERE, 'normalized', f)));
 
 // ---------- 基础索引 ----------
 const unitByKey = new Map(catalogUnits.map((u) => [u.key, u]));
@@ -53,36 +55,11 @@ for (const [k, v] of Object.entries(emblemKeymap)) {
 const h5EquipByKey = new Map(H5_EQUIPS.map((e) => [e.key, e]));
 const h5EquipById = new Map(H5_EQUIPS.map((e) => [e.equipId, e]));
 
-// h5 hexs19：357 条强化（银/金/棱彩），hexId + 中英文检索名 + 单轮阶段
-const augmentByKey = new Map();
-const augmentByHexId = new Map();
-const augmentAlias = new Map();
-const normAugKey = (k) => String(k)
-  .replace(/^S19_/i, '')
-  .replace(/^DA_/i, '')
-  .replace(/\.tft_set6.*$/i, '')
-  .replace(/_tft_set6.*$/i, '')
-  .replace(/_\d{6,}$/, '')
-  .toLowerCase().replace(/[^a-z0-9]/g, '');
-for (const h of H5_HEXES) {
-  const entry = {
-    hexId: h.hexId, name_cn: h.name || null, name_en: (h.searchNames?.US || [])[0] || null,
-    round: Array.isArray(h.round) ? h.round.slice() : [], type: Array.isArray(h.type) ? h.type.slice() : [],
-    img: h.img || null, code: h.code || null,
-  };
-  augmentByHexId.set(h.hexId, entry);
-  augmentByKey.set(h.hexId, entry);
-  const idn = normAugKey(h.hexId);
-  if (!augmentAlias.has(idn)) augmentAlias.set(idn, h.hexId);
-  for (const u of h.searchNames?.US || []) {
-    const n = normAugKey(u);
-    if (n && !augmentAlias.has(n)) augmentAlias.set(n, h.hexId);
-  }
-}
+// 海克斯强化统一走 augment_registry.mjs（动态最新 h5 hexs19 + ssszhutft 27 条补充档案）
+const AUG_REGISTRY = createAugmentRegistry(H5);
+const augmentByHexId = AUG_REGISTRY.byHexId;
 export function matchAugment(rawKey) {
-  if (rawKey == null) return null;
-  const hexId = augmentAlias.get(normAugKey(rawKey));
-  return hexId ? augmentByHexId.get(hexId) : null;
+  return AUG_REGISTRY.match(rawKey);
 }
 
 const htmlDecode = (s) => s == null ? s : String(s).replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'");
@@ -591,7 +568,8 @@ export function buildMapping() {
       special_traits: SPECIAL_TRAITS,
       special_items: SPECIAL_ITEMS,
       icon_note: 'icon 为空表示 www 本地暂无文件；icon_status=needs_merge 表示 icons-overseas 有源文件待 C2 合并到 www/assets/。',
-      augment_source: 'collector/raw/datatft/_source/h5-data-cn-19-BDFwoaet.json → hexs19（本地静态文件，非 API）',
+      h5_file: `collector/raw/datatft/_source/${H5_FILE}`,
+      augment_source: `collector/raw/datatft/_source/${H5_FILE} → hexs19（最新本地快照） + ssszhutft.com 27 条核实档案`,
       item_source: 'h5 equips19 searchNames.US 优先；未命中走 catalog/item-key-bridge.json（equips16.5 key→equipId）→ S19 中文名/equipId',
       item_bridge: { file: 'collector/catalog/item-key-bridge.json', items: (ITEM_BRIDGE.items || []).length, source: ITEM_BRIDGE.source || null },
     },

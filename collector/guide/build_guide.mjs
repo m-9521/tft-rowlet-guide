@@ -5,14 +5,16 @@
 // Exit 0 always when the page is written; prints SIGNALS_PENDING when signals for the patch are missing.
 import fs from 'node:fs';
 import path from 'node:path';
+import zlib from 'node:zlib';
 import { fileURLToPath } from 'node:url';
+import { buildEmblemsMulti } from './build_emblems_multi.mjs';
 
 const GUIDE = path.dirname(fileURLToPath(import.meta.url));
 const COLLECTOR = path.resolve(GUIDE, '..');
 const SITE = path.resolve(COLLECTOR, '..');
 const RAW = path.join(COLLECTOR, 'raw', 'datatft');
 const CATALOG = path.join(COLLECTOR, 'catalog');
-const DEFAULT_OUT = path.join(SITE, 'www', 'index.html');
+const DEFAULT_OUT = path.join(SITE, 'www', 'data', 'mechanics.json');
 
 const j = p => JSON.parse(fs.readFileSync(p, 'utf8'));
 const exists = p => { try { return fs.existsSync(p); } catch { return false; } };
@@ -37,9 +39,49 @@ const SIGNALS_FILE = path.resolve(process.cwd(), arg('--signals') || path.join(G
 const TPL = path.join(GUIDE, 'page_template.html');
 
 const listDoc = j(path.join(R, 'list.json'));
-const list = listDoc.data.list;
+const rawListRows = Array.isArray(listDoc.data.list) ? listDoc.data.list : [];
+const list = rawListRows.filter(x => x && !x.rosterGroup);
 const listById = Object.fromEntries(list.map(x => [x.id, x]));
+const totalCount = Number(
+  listDoc.data.count || (listDoc.data.rosterSnapshot && listDoc.data.rosterSnapshot.total) || 0
+);
+const DETAIL_DIR = path.join(R, 'details');
+const detailFor = (id) => {
+  try {
+    const p = path.join(DETAIL_DIR, `${id}.json`);
+    return exists(p) ? j(p).data : null;
+  } catch { return null; }
+};
+// 19.2+: /team/list omits per-comp stats and roster stars/equips; overlay from /team/detail base + normalized fallback
+const normPath = path.join(COLLECTOR, 'normalized', 'datatft.json');
+const normRows = exists(normPath) ? j(normPath) : [];
+const normById = Object.fromEntries(normRows.map(r => [String(r.source_comp_id), r]));
+for (const c of list) {
+  const hasStats = ['place', 'top4', 'won', 'playRate'].every(k => typeof c[k] === 'number' && Number.isFinite(c[k]));
+  if (!hasStats) {
+    const det = detailFor(c.id);
+    const b = det && det.base;
+    if (b && totalCount > 0 && ['place', 'top4', 'won', 'count'].every(k => typeof b[k] === 'number' && Number.isFinite(b[k]))) {
+      if (typeof c.place !== 'number' || !Number.isFinite(c.place)) c.place = b.place;
+      if (typeof c.top4 !== 'number' || !Number.isFinite(c.top4)) c.top4 = b.top4;
+      if (typeof c.won !== 'number' || !Number.isFinite(c.won)) c.won = b.won;
+      if (typeof c.playRate !== 'number' || !Number.isFinite(c.playRate)) c.playRate = b.count / totalCount * 8;
+      c._detail_count = b.count;
+    } else if (normById[String(c.id)]) {
+      const m = normById[String(c.id)].metrics || {};
+      if ((typeof c.place !== 'number' || !Number.isFinite(c.place)) && m.avg_place != null) c.place = m.avg_place;
+      if ((typeof c.top4 !== 'number' || !Number.isFinite(c.top4)) && m.top4_rate != null) c.top4 = m.top4_rate;
+      if ((typeof c.won !== 'number' || !Number.isFinite(c.won)) && m.win_rate != null) c.won = m.win_rate;
+      if ((typeof c.playRate !== 'number' || !Number.isFinite(c.playRate)) && m.pick_rate != null) c.playRate = m.pick_rate * 8 / 100;
+    }
+  }
+  if (!Array.isArray(c.heros) || !c.heros.length) {
+    const nr = normById[String(c.id)];
+    if (nr && Array.isArray(nr.roster)) c.heros = nr.roster.map(u => ({ id: String(u.chessId), key: u.unit_key }));
+  }
+}
 const units = j(path.join(CATALOG, 'units.json'));
+const catTraits = j(path.join(CATALOG, 'traits.json'));
 const equips = j(path.join(CATALOG, 'equips.json'));
 const keymap = j(path.join(CATALOG, 'emblem-keymap.json'));
 const detail = j(path.join(R, 'derived', 'emblem-detail.json'));
@@ -56,9 +98,48 @@ const pending = !sigMap || !Object.keys(sigMap).length;
 
 const errs = [];
 const ok = (c, m) => { if (!c) errs.push(m); };
-const h5Files = exists(path.join(RAW, '_source')) ? fs.readdirSync(path.join(RAW, '_source')).filter(f => /^h5-data-cn-\d+-.*\.json$/.test(f)) : [];
-if (!h5Files.length) throw new Error('no h5-data-cn-*.json in raw/datatft/_source');
-const h5 = j(path.join(RAW, '_source', h5Files.sort().pop()));
+function pickLatestH5(srcDir = path.join(RAW, '_source')) {
+  if (!exists(srcDir)) throw new Error('no raw/datatft/_source directory');
+  const all = fs.readdirSync(srcDir).filter(f => /^h5-data-cn-\d+-.*\.json$/.test(f));
+  const s19 = all.filter(f => /^h5-data-cn-19-.*\.json$/.test(f));
+  const candidates = (s19.length ? s19 : all).map(file => {
+    const full = path.join(srcDir, file);
+    return { file, full, mtimeMs: fs.statSync(full).mtimeMs };
+  });
+  if (!candidates.length) throw new Error('no h5-data-cn-*.json in raw/datatft/_source');
+  const cache = new Map();
+  const readCand = (item) => {
+    if (cache.has(item.file)) return cache.get(item.file);
+    let res;
+    try {
+      const data = j(item.full);
+      res = { ok: true, data, dbTime: Number(data && data.databaseUpdateTime) || 0 };
+    } catch {
+      res = { ok: false, data: null, dbTime: 0 };
+    }
+    cache.set(item.file, res);
+    return res;
+  };
+  candidates.sort((a, b) => {
+    if (b.mtimeMs !== a.mtimeMs) return b.mtimeMs - a.mtimeMs;
+    const tb = readCand(b).dbTime;
+    const ta = readCand(a).dbTime;
+    if (tb !== ta) return tb - ta;
+    return b.file.localeCompare(a.file);
+  });
+  for (const item of candidates) {
+    const r = readCand(item);
+    const d = r.data;
+    if (r.ok && d && Array.isArray(d.heros19) && d.heros19.length > 0 && Array.isArray(d.races19) && Array.isArray(d.jobs19)) {
+      return { file: item.file, full: item.full, mtimeMs: item.mtimeMs, data: d };
+    }
+  }
+  throw new Error('no valid h5-data-cn-*.json in raw/datatft/_source');
+}
+const h5Picked = pickLatestH5();
+const h5File = h5Picked.file;
+const h5 = h5Picked.data;
+console.log('guide h5 selected:', h5File, 'mtime=' + new Date(h5Picked.mtimeMs).toISOString(), 'databaseUpdateTime=' + (h5.databaseUpdateTime ?? 'null'));
 
 // ---------- catalogs ----------
 const unitByChess = Object.fromEntries(units.map(u => [String(u.chessId), u]));
@@ -112,11 +193,17 @@ const rankVersion = rankProbe ? rankProbe.doc.version : null;
 // ---------- per comp ----------
 const compGames = {};
 Object.values(sampleDoc).forEach(c => { compGames[Number(c.comp_id)] = Math.max(...c.entries.map(e => e.base_count)); });
+for (const c of list) {
+  const det = detailFor(c.id);
+  const cnt = det && det.base ? Number(det.base.count) : NaN;
+  if (Number.isFinite(cnt) && cnt > 0) compGames[Number(c.id)] = cnt;
+  else if (Number.isFinite(c._detail_count)) compGames[Number(c.id)] = c._detail_count;
+}
 const DATA = rankIds.map((id, i) => {
   const c = listById[id];
   const s = stratById[id];
   ok(!!c && !!s, 'missing comp/strategy ' + id);
-  const conds = JSON.parse(s.conditions).filterOptionResults;
+  const conds = s && s.conditions ? JSON.parse(s.conditions).filterOptionResults : [];
   const parts = [];
   conds.forEach(x => {
     if (x.type === 'hero') {
@@ -237,6 +324,7 @@ fs.readdirSync(path.join(R, 'extra')).forEach(f => {
 // ---------- traits / unlock / smeech ----------
 const traitTeams = {};
 Object.values(stratById).forEach(s => {
+  if (!s || !s.conditions) return;
   JSON.parse(s.conditions).filterOptionResults.filter(x => x.type === 'trait').forEach(x => {
     const nm = traitNameByKey[x.key] || traitNameByKey[x.id];
     (traitTeams[nm] = traitTeams[nm] || []).push([Number(s.id), x.traitLevelText]);
@@ -266,7 +354,7 @@ if (exists(metaFile) && j(metaFile).version === PATCH && j(metaFile).snapshot_at
   snapISO = fs.statSync(path.join(R, 'list.json')).mtime.toISOString();
 }
 const snapDisplay = snapISO.slice(0, 16).replace('T', ' ');
-const countRaw = String(listDoc.data.count);
+const countRaw = String(totalCount || listDoc.data.count);
 const countDisplay = Number(countRaw).toLocaleString('en-US');
 const teams = DATA.length;
 const tierDist = DATA.reduce((a, d) => { a[d.tier] = (a[d.tier] || 0) + 1; return a; }, {});
@@ -308,229 +396,280 @@ const rankText = rankProbe
   : '按 tier 降序 → score 降序 → place 升序的比较器复算（无匹配的 rank 快照；统计数值来自 ' + patch + ' 的 team/list）';
 function rankCount() { return rankIds.length; }
 
-// ---------- page sections ----------
-const pendingCallout = pendingAny
-  ? '<div class="callout" style="border-left-color:var(--red)"><b style="color:var(--red)">SIGNALS_PENDING</b>：当前补丁 <b>' + patch + '</b> 还有 <b>' + pendingCount + '</b> 套没有开局信号归纳，榜单/纹章/解锁照常重建；开局信号列显示「待归纳（补丁已变）」，未沿用任何旧补丁信号。</div>'
-  : '';
-
-const title = '云顶之弈 S19 / ' + patch + ' · 强势阵容、纹章与棋子解锁';
-const badges = `<div class="badges">
-      <span class="badge gold">赛季 S19</span>
-      <span class="badge gold">版本 ${patch}</span>
-      <span class="badge">翡翠及以上 · 近 5 天</span>
-      <span class="badge">榜单快照 ${snapDisplay}</span>
-      <span class="badge">对局数 ${countDisplay}</span>
-      <span class="badge">${teams} 套阵容</span>
-    </div>`;
-const h1 = `<h1>云顶之弈 <span class="accent">S19 · ${patch}</span><br>强势阵容、纹章与棋子解锁</h1>`;
-const lede = `<p class="lede">个人学习笔记。数值取自云顶大数据 datatft.com 与站点 /comps 完全同口径的公开接口（版本 ${patch} · 翡翠及以上 · 近 5 天 · ${teams} 套 · 快照 ${snapDisplay} · data.count ${countDisplay}）。出场率一列保留源站 playRate 原值——它是每局平均登场人数（0–8），不是份额百分比；旁边另列按 playRate/8×100 换算的份额。优先级与结论是我自己归纳的，不代表原站观点。页面只保留可核实的条件、数字与游戏机制原文，不复述原站攻略行文。</p>`;
-
-const metaSection = `<section id="meta">
-  <h2>版本前提：${patch} 的口径与异常值</h2>
-  <p class="sub">这一页所有数字的唯一口径如下；跨段位、跨补丁的数据不可直接比较，本页也不提供 19.1b→${patch} 的涨跌对比。</p>
-  <div class="callout">
-    <ul>
-      <li><b>口径</b>：版本 <b>${patch}</b> · 段位 <b>翡翠及以上（emerald）</b> · 近 <b>5</b> 天 · 快照 <b>${snapISO}</b> · <code>data.count = ${countDisplay}</code>。完整请求体 <code>{"version":"${patch}","season":"19","tier":"emerald","time":5}</code>。data.count 据证据推定为窗口内对局数（extra.base.count ≈ playRate×data.count/8，中位比值 1.013），<b>不是源站声明的样本量</b>；源站不公开单套样本数。</li>
-      <li><b>出场率口径</b>：源站 <code>playRate</code> 原值 = <b>每局平均登场人数（0–8）</b>，不是份额百分比。榜单保留原值，另列 <b>份额% = playRate / 8 × 100</b>。证据：站点卡片「出场率」显示裸值、无百分号（37/38 标题精确匹配）。</li>
-      <li><b>规模</b>：<b>${teams}</b> 套阵容，tier 五档 S/A/B/C/D（<b>${tierText}</b>）。每局平均登场人数最高的一套「${maxComp.name}」为 <b>${maxComp.pr} 人/局</b>（份额 ${maxShareText}%）——没有“人人抢”的公共选择，开局仍是读开局信号、认领空位。</li>
-      <li><b>异常值与小样本</b>：${anomalyMeta}${lowSentence}</li>
-      <li><b>棋子解锁</b>：S19 有 <b>${unlockables.length}</b> 个棋子带解锁条件。其中史密奇出现在 <b>${smeechTeams.length}</b> 套榜单阵容里，定阵前必须先确认解锁前置，见<a href="#unlock">棋子解锁</a>一节。</li>
-    </ul>
-  </div>
-</section>`;
-
-const listSection = `<section id="list">
-  <h2>完整阵容榜单</h2>
-  <p class="sub">${teams} 套全部显示，默认按站点榜单名次（${rankProbe ? '直接采用 <code>/team/rank</code> 快照的显示顺序' : '按 tier → score → place 比较器复算'}，不按均名重排）。点表头改排序、点档位筛选、搜索框支持阵容名 / 开局信号 / 解锁棋子；点整行在新标签页打开该阵容的 datatft 详情页。</p>
-${pendingCallout ? '  ' + pendingCallout + '\n' : ''}
-  <div class="controls">
-    <button class="chip on" data-tier="S">S</button>
-    <button class="chip on" data-tier="A">A</button>
-    <button class="chip on" data-tier="B">B</button>
-    <button class="chip on" data-tier="C">C</button>
-    <button class="chip on" data-tier="D">D</button>
-    <input id="q" type="search" placeholder="筛选：阵容名 / 开局信号 / 解锁棋子，如 羊刀、法系、史密奇">
-    <span class="count" id="count"></span>
-  </div>
-
-  <div class="tablewrap">
-    <table>
-      <thead><tr>
-        <th class="n" data-k="rank" title="站点榜单名次">#</th>
-        <th data-k="tier">级</th>
-        <th data-k="name">阵容</th>
-        <th class="n" data-k="pr" title="源站 playRate 原值：每局平均登场人数（0–8），不是份额百分比">场均人数</th>
-        <th class="n" data-k="share" title="份额% = playRate / 8 × 100">份额%</th>
-        <th class="n" data-k="top4">前四%</th>
-        <th class="n" data-k="wn">登顶%</th>
-        <th class="n" data-k="pl">均名</th>
-        <th data-k="line">节奏线</th>
-        <th data-k="diff">难度</th>
-        <th>开局定阵信号</th>
-        <th>标记 / 阵容码</th>
-      </tr></thead>
-      <tbody id="tb"></tbody>
-    </table>
-  </div>
-  <p class="hint">点阵容名或整行 → 在<a href="https://www.datatft.com/comp/allinone" target="_blank" rel="noopener noreferrer">云顶大数据</a>新标签页打开完整详情页。<br>
-  <b>出场率</b>：源站 <code>playRate</code> 原值为每局平均登场人数（0–8），「份额%」= 原值 ÷ 8 × 100；源站卡片上的「出场率」也是这个裸值、没有百分号，不要当成 0.07% 这样的份额。<br>
-  <b>开局信号</b>取自 <code>team/strategy</code> 的 <code>open</code>（开局条件）与 <code>earlyDesc</code>（前期思路），由本页自行归纳成“开局出现 X 就选这套”的短语：保留关键强化名 / 英雄 / 装备类型 / 羁绊，去掉运营细节；不是原站原文，完整攻略以原站为准。open 缺失的阵容标「未标注」，不猜。<br>
-  <b>标记</b>：「需解锁」按该套阵容的完整棋子名单（roster）与 ${unlockables.length} 个可解锁棋子取交集，列出最终阵容里需要解锁的弈子名（同名的阿卡丽双形态按「阿卡丽（K/DA）」「阿卡丽（真实伤害）」区分）；「史密奇」按阵容棋子名单判定（${smeechTeams.length} 套）并强制提示解锁前置；「小样本」按 comp 级局数（<code>extra.base.count</code>）&lt;50 判定（${lowListHint}）；「数据异常」只标已知的${anomalyComp ? anomalyComp.name.split(/\s+/).pop() : '异常'}一套。纹章相关内容只出现在下面的<a href="#pick">纹章筛选</a>里。</p>
-</section>`;
-
-const pickSection = `<section id="pick">
-  <h2>纹章筛选：拿到纹章 → 哪套阵容的名次被拉高</h2>
-  <p class="sub">点纹章图标，看它在哪些阵容的三件套里能提升名次、以及另外两件要配什么。数据换为 S19 ${patch}（${Object.keys(EMBNAME).length} 个纹章、${EMBROWS.length} 条阵容×纹章聚合记录）。</p>
-
-  <div class="callout">
-    <b>推理链</b>：数据取自每套阵容详情页的「三神装 → 纹章」栏（<code>team/strategy/extra</code>）。每行是一个「纹章 + 另两件装备」的三件组合，带登场次数 count 与组合平均名次。
-    <b>差值 delta = 该组合平均名次 − 该弈子/条目基线的平均名次</b>，<u>负数代表名次被拉高，绝对值越大提升越多</u>。
-    同一「阵容 × 纹章」只保留 delta 最优的一条；每行右侧标出另两件装备。<b>delta 为正会标红</b>：这个纹章在这套配装下反而更差，别这么合。<b>本快照截断很重，绝大多数最优行的 count 极小，结论必须先看 count。</b>
-  </div>
-
-  <div class="sig-groups">
-    <div class="sig-group">
-      <div class="sig-label">转职纹章 · ${Object.keys(EMBNAME).length} 种 <span>（33056–33077；${embIdsInRows.length} 种在三件组合层有数据，33076 只有单件统计，见下）</span></div>
-      <div class="chiprow" id="row-emblem"></div>
-      <div class="controls" style="margin-top:12px">
-        <span class="mini-label">样本门槛（count）</span>
-        <button class="chip sm on" data-min="0">全部</button>
-        <button class="chip sm" data-min="50">≥50</button>
-        <button class="chip sm" data-min="100">≥100</button>
-        <button class="chip sm" data-min="200">≥200</button>
-        <span class="count" id="emb-count"></span>
-      </div>
-    </div>
-    <div class="sig-group">
-      <div class="sig-label">门票羁绊 · ${TRAITROWS.length} 种 <span>（只覆盖 conditions 里带层数门槛的羁绊与 ${traitCoverTeams.size} 套阵容，不是完整羁绊构成）</span></div>
-      <div class="chiprow" id="row-trait"></div>
-    </div>
-  </div>
-
-  <div id="pick-result" class="pick-result"><p class="pick-empty">点上面任意一个纹章图标或门票羁绊查看结论。</p></div>
-
-  <p class="covnote">
-    <b>口径与边界（务必看）</b><br>
-    · <b>这是 API 可得子集，不等于站点展示集。</b>已实证 extra 接口每弈子上限 <b>200 条</b>、按 count 降序截断：${teams} 套的 <b>${estats.entries}</b> 个条目里 <b>${estats.entries_at_200}</b> 个恰好 200 条。组合层共 <b>${detail.length.toLocaleString('en-US')}</b> 行明细、聚合 <b>${EMBROWS.length}</b> 行；单件纹章记录 <b>${singleEmbRows.toLocaleString('en-US')}</b> 条中有 <b>${singleMissingPct}%</b> 在该阵容的组合层找不到对应记录。所以「某纹章没出现在某阵容的三件组合里」≠ 不适用，可能只是被截断。<br>
-    · <b>33076 高能流行纹章</b>在三件组合层 0 行，但单件统计存在（${g76} 组“阵容×弈子”单件记录、涉及 ${teams76.size} 套阵容、单件 count 最高 ${max76}）——组合层被截断，不是不适用；点它的图标可看专门说明。其余 ${embIdsInRows.length} 个纹章在组合层有数据。<br>
-    · <b>33077 的 key 是占位符</b> <code>TFT_Emblem_CHANGEME</code>，实为<b>天才纹章</b>，已计入，不是脏数据。<br>
-    · <b>样本分级</b>：聚合 ${EMBROWS.length} 行中 <b>${smallAggRows} 行（${(smallAggRows / EMBROWS.length * 100).toFixed(1)}%）count&lt;50</b>，这些行标「小样本」；全量明细 ${detail.length.toLocaleString('en-US')} 行中 count&lt;50 占 <b>${(estats.count_lt_50_rows / estats.detail_rows * 100).toFixed(1)}%</b>（${estats.count_lt_50_rows.toLocaleString('en-US')} 行）、delta&gt;0 占 <b>${(estats.delta_positive_rows / estats.detail_rows * 100).toFixed(1)}%</b>（${estats.delta_positive_rows} 行）、base 回退 ${estats.base_fallback_rows} 行。默认显示全部，可用上方 count 门槛收紧。<br>
-    · <b>差值最优 ≠ 可靠结论</b>：${embIdsInRows.length} 个有数据的纹章里，<b>${bestSmall} 个</b>的差值最优行 count&lt;50；${eligText}明细层 count≥50 的 ${detailHigh.length} 行中有 ${detailHighNeg.length} 行 delta&lt;0，但它们是同一阵容×纹章下的具体配装，不能替代聚合最优。<br>
-    · <b>另两件装备</b>：聚合 ${EMBROWS.length} 行全部为 2 件（最优行均来自单纹章组合）；明细层 0 / 1 / 2 件分别为 ${detailOtherDist['0'] || 0} / ${detailOtherDist['1'] || 0} / ${(detailOtherDist['2'] || 0).toLocaleString('en-US')} 行（0 件 = 三件全纹章）。<br>
-    · 佩戴者里的两个别名已按源数据 name+id 配对还原：<code>DA_Seraphine19_Indie</code> = 萨勒芬妮、<code>DA_19_Ahri</code> = 阿狸。<br>
-    · 羁绊名：${patch} 的 conditions 已改用目录名（旧 titleApi 仍可能带旧串），本页按已验证的 key→目录名统一；纹章图标已本地化自托管，原始来源 <code>static.datatft.com/images/equips/</code>，版权归原作者。
-  </p>
-</section>`;
-
-const smeechCost = (unitByChess[String(rule.heroId)] || {}).cost;
-const smeechDesc = (unitByChess[String(rule.heroId)] || {}).unlockDesc || '';
-const unlockSection = `<section id="unlock">
-  <h2>棋子解锁：S19 新增的 ${unlockables.length} 道前置条件</h2>
-  <p class="sub">S19 里 ${unlockables.length} 个棋子带 <code>unlockDesc</code>（${Object.keys(priceDist).map(Number).sort((a, b) => a - b).join('/')} 费全覆盖）。除史密奇外，其余 ${unlockables.length - 1} 条都是自由文本，没有结构化前置字段——本页原样展示并标注来源，<b>不尝试解析成“等级/羁绊”硬字段</b>（会大量误判）。</p>
-
-  <div class="smeech-card">
-    <h3>史密奇（${smeechCost} 费 · chessId ${rule.heroId}）：唯一可计算的结构化规则</h3>
-    <p style="margin:0;font-size:14.5px;color:var(--fg);line-height:1.8">unlockDesc 原文：「${smeechDesc}」</p>
-    <div class="urule">
-      站点 <code>seasonRules["19"].unlock</code> 结构化配置（${smeechDoc.source_file}）：<b>heroId ${rule.heroId} · level ${rule.level} · traitCount ≥ ${rule.traitCount} · population {${Object.keys(rule.population)[0]}: ${rule.population[Object.keys(rule.population)[0]]}}</b><br>
-      即：<b>达到 ${rule.level} 级 + 激活至少 ${rule.traitCount} 个非专属羁绊 + 纳什男爵（${Object.keys(rule.population)[0]}）人口 ${rule.population[Object.keys(rule.population)[0]]}</b>。前两条与 unlockDesc 一致；「纳什男爵人口 2」只在结构化配置里出现，原文未提，但它是可计算的门槛。
-    </div>
-    <div class="steams" id="smeech-teams"></div>
-    <p class="warn-line" style="margin-top:8px"><b>这些阵容的定阵建议必须挂解锁前置警示</b>：未达成史密奇解锁条件时，该棋子无法上场，阵容不成立。上面 ${smeechTeams.length} 套阵在榜单里的标记列也标了「史密奇」。</p>
-  </div>
-
-  <div id="unlock-groups"></div>
-
-  <p class="covnote">
-    <b>来源与边界</b>：<code>unlockDesc</code> 原样取自 datatft.com 的<b>游戏基础数据</b>（h5-data-cn-19，database_update_time ${h5Update}），并与本页 ${patch} 棋子目录逐条核对一致；它是游戏机制规则文本、版权归 Riot Games，不是站内攻略行文，未做改写或翻译。<br>
-    · ${unlockables.length} 条中价格分布：${priceText}。<br>
-    · <b>阿卡丽有两个同名单位</b>（919952 K/DA、919953 真实伤害），按 chessId 区分，不能按名反查唯一。<br>
-    · <b>娑娜（919037）</b>的解锁描述同样原样展示；她的条件羁绊只在携带对应纹章时计入，本页既不按 conditions 反推，也不把自由文本解析成硬字段。<br>
-    · 6 个乐器召唤物（砂槌 / 邦戈鼓 / 雨棍 / 尤克里里 / 钢鼓 / 排箫）没有 unlockDesc，不属于可解锁棋子。<br>
-    · 除史密奇外，本页不对任何一条自由文本做机读解析；游戏内实际判定以客户端为准。
-  </p>
-</section>`;
-
-const linesSection = `<section id="lines">
-  <h2>节奏线：五类 tags 的分组</h2>
-  <p class="sub">直接用源站 <code>tags</code> 分组。${teams} 套全部有标注。组内按榜单名次排序；同组不代表同强度，数值分化很大。</p>
-  <div class="grid" id="lines-grid"></div>
-  <p class="hint">组内「最优」指<b>站点名次最高</b>，不代表数值可靠：速升8级组的名次最高者${anomalyComp ? '「' + anomalyComp.name + '」是' : ''}<b>数据异常</b>样本（见版本前提），不能作为强度依据。</p>
-</section>`;
-
-const flowSection = `<section id="flow">
-  <h2>定阵判断流程（我的归纳）</h2>
-  <p class="sub">把榜单、纹章与解锁合成一条线；每一步都先确认“开局信号成立”，再谈评级。</p>
-  <ol class="flow">
+// ---------- 机制节 HTML（供根页 #flow-body / #summary-body 渲染） ----------
+const flowHtml = `<ol class="flow">
     <li><b>先查解锁。</b> 核心棋子是否在 ${unlockables.length} 个可解锁名单里？史密奇出现在 ${smeechTeams.length} 套阵中，前置最硬（9 级 + ≥9 非专属羁绊 + 纳什男爵人口 2）；没达成直接换线，不要硬等。→ <a href="#unlock">棋子解锁</a></li>
-    <li><b>拿到纹章？</b> → 用<a href="#pick">纹章筛选</a>查它在哪些阵容里 delta&lt;0 且 count 不过小；delta&gt;0 或 count&lt;50 的组合不要当理由。${patch} 聚合层只有 ${eligibleAgg.length} 行 count≥50${allEligPos ? '，且都为正向 delta，本轮没有可靠的纹章提升结论' : ''}。</li>
+    <li><b>拿到纹章？</b> → 用<a href="#emblem">纹章筛选</a>查它在哪些阵容里 delta&lt;0 且 count 不过小；delta&gt;0 或 count&lt;50 的组合不要当理由。${patch} 聚合层只有 ${eligibleAgg.length} 行 count≥50${allEligPos ? '，且都为正向 delta，本轮没有可靠的纹章提升结论' : ''}。</li>
     <li><b>有门票羁绊层数</b>（如 7 离子火花、4 主宰、3+ 爵士乐）→ 用「门票羁绊」筛出同羁绊的阵，优先站点名次靠前的一套。</li>
     <li><b>2 阶段低费体系牌重复度高</b>（3+星核心，如 奥拉夫 / 卡特琳娜 / 妮蔻 / 凯南）→ 走 4/5 级或 6 级追三星；否则默认走速升 8 级，8 级再 D。</li>
     <li><b>评级只作参考。</b> 每局平均登场人数最高 ${maxComp.pr} 人（份额 ${maxShareText}%），样本天然稀薄；先确认开局信号与解锁，再比较均名与前四。</li>
   </ol>
   <div class="callout" style="border-left-color:var(--red)">
     <b style="color:var(--red)">3-2 是分水岭。</b> 解锁与开局信号要在 2 阶段确认完；之后换线成本陡增，你已经把经济结构锁在那条线上了。
-  </div>
-</section>`;
+  </div>`;
 
-const tkSection = `<section id="tk">
-  <h2>游戏思路总结</h2>
-  <ol class="tk">
+const summaryHtml = `<ol class="tk">
     <li><b>先解锁，再谈阵容。</b> S19 的 ${unlockables.length} 个可解锁棋子会直接决定部分阵容能否成立；史密奇 ${smeechTeams.length} 套阵的前置最硬（9 级 + ≥9 非专属羁绊 + 纳什男爵人口 2）。没解锁就换线，而不是硬等。</li>
     <li><b>阵容池是 ${patch} 的新快照。</b> 本页 ${teams} 套的名次、数值与 19.1b 页面不可直接比较；旧页面的评级与强弱结论都不要带进来。</li>
     <li><b>出场率极低仍是常态。</b> 每局平均最高 ${maxComp.pr} 人（份额 ${maxShareText}%），S 档头名 ${anomalyComp ? anomalyComp.pr + ' 人/局（份额 ' + anomShare + '%）' : '未见异常'}——没有“版本答案”，定阵靠开局信号与空位，不靠跟风。</li>
     <li><b>纹章样本在 ${patch} 进一步塌缩。</b> 聚合 ${EMBROWS.length} 行里 ${(smallAggRows / EMBROWS.length * 100).toFixed(1)}% 的 count&lt;50；明细 ${detail.length.toLocaleString('en-US')} 行里 ${(estats.count_lt_50_rows / estats.detail_rows * 100).toFixed(1)}% count&lt;50、${(estats.delta_positive_rows / estats.detail_rows * 100).toFixed(1)}% 的组合 delta&gt;0（合了反而更差）。先看 count，再看 delta；本轮没有可发布的纹章提升结论。</li>
     <li><b>评级与数值会背离。</b> 娑娜挂在 S 档但数据异常；${zeroCount} 套每局出场为 0 的阵容显示「-」（如${zeroComp.name}均名 ${zeroPlaceText}）。评级只说明“上限被认可”，别当稳分。</li>
     <li><b>数据是 API 可得子集。</b> 纹章组合被每弈子 200 条截断，未出现的组合 ≠ 不适用；本页宁可标“未出现 / 被截断”，也不猜一个值。</li>
-  </ol>
-</section>`;
+  </ol>`;
 
-const footer = `<footer>
-  <b>数据源与授权</b><br>
-  阵容统计数值取自云顶大数据 datatft.com 的 <code>api.datatft.com/team/list</code>，请求体与站点 /comps 前端完全一致：<code>{"version":"${patch}","season":"19","tier":"emerald","time":5}</code>（版本 ${patch} · 翡翠及以上 · 近 5 天 · 快照 ${snapISO} · data.count ${countDisplay} · ${teams} 套）。<b>榜单名次</b>${rankText}。<code>data.count</code> 据证据推定为窗口内对局数（extra.base.count ≈ playRate×data.count/8），不是源站声明的样本量。<br>
-  「出场率」列显示源站 <code>playRate</code> 原值（每局平均登场人数 0–8），「份额%」= playRate/8×100。「开局信号」列由 <code>team/strategy</code> 的 <code>open</code> / <code>earlyDesc</code> 归纳改写（非原文）；门票羁绊筛选取自 <code>conditions</code> 结构化字段；「需解锁」标记按阵容完整棋子名单与 ${unlockables.length} 个可解锁棋子取交集；纹章三件套与差值取自 <code>team/strategy/extra</code> 的 <code>explorerDataList / unitEquips</code>（每弈子上限 200 条、按 count 降序截断，数据为 API 可得子集；组合层明细 ${detail.length.toLocaleString('en-US')} 行、聚合 ${EMBROWS.length} 行，base 回退 ${estats.base_fallback_rows} 行）；棋子解锁原文取自站点<b>游戏基础数据</b>（h5-data-cn-19，${h5Update.slice(0, 10)} 更新），史密奇结构化规则取自 <code>${smeechDoc.source_file}</code> 的 <code>seasonRules["19"].unlock</code>。羁绊 / 装备 / 棋子中文名按已验证的 key / id 目录映射，不按英文 key 猜译。19.1b 的 extra.base 是更宽的过滤口径，与 ${patch} 的 comp 级局数不可比，本页不做跨补丁差值对比。<br>
-  图标已本地化自托管，原始来源 <code>static.datatft.com/images/equips/</code>，版权归原作者。<br>
-  <b>站内攻略行文的引用边界</b>：<code>core / midDesc / finalDesc / tips[].description</code> 等站内攻略行文未出现在本页；<code>open / earlyDesc</code> 仅作开局信号的归纳素材、未原样引用；<code>unlockDesc</code> 是游戏机制规则文本，原样展示并已标注来源。<b>未收录原站攻略原文。</b><br>
-  免责声明：非商用、个人学习笔记，不含任何官方或站点背书；阵容名称、羁绊、装备与数值归属 Riot Games / 腾讯。生成于 ${generatedDate}。
-</footer>`;
+const tplText = fs.readFileSync(TPL, 'utf8');
+const toolsMatch = tplText.match(/<section id="tools">[\s\S]*?<\/section>/);
+ok(!!toolsMatch, 'page_template missing <section id="tools">');
+const gameshotHtml = toolsMatch ? toolsMatch[0] : '';
 
-// ---------- serialize constants ----------
-const line = (name, val) => 'const ' + name + '=' + val + ';';
-const dataJs = 'const DATA=[\n' + DATA.map(d => JSON.stringify(d)).join(',\n') + '\n];';
-const embJs = 'const EMBROWS=[\n' + EMBROWS.map(r => JSON.stringify(r)).join(',\n') + '\n];';
-const embNameJs = line('EMBNAME', JSON.stringify(EMBNAME));
+// ---------- 数据块（不含 DATA：datatft 单源榜单不再进根页） ----------
 const itemIdSet = new Set();
 EMBROWS.forEach(r => r[6].forEach(id => itemIdSet.add(String(id))));
 const ITEMNAME = {};
 [...itemIdSet].sort((a, b) => Number(a) - Number(b)).forEach(id => { ITEMNAME[id] = equipNameById[id]; });
-const itemNameJs = line('ITEMNAME', JSON.stringify(ITEMNAME));
 const EMB_SINGLE = { '33076': { groups: g76, teams: teams76.size, maxCount: max76 } };
-const embSingleJs = line('EMB_SINGLE', JSON.stringify(EMB_SINGLE));
-const traitJs = 'const TRAITROWS=[\n' + TRAITROWS.map(t => JSON.stringify(t)).join(',\n') + '\n];';
-const unlockJs = 'const UNLOCK=[\n' + UNLOCK.map(u => JSON.stringify(u)).join(',\n') + '\n];';
-const META = { version: patch, tier: 'emerald', time: 5, snapshot: snapISO, count: countRaw, teams: DATA.length, caliber: '与站点 /comps 前端同 body：{version:"' + patch + '",season:"19",tier:"emerald",time:5}' };
-const smeechJs = line('SMEECH_TEAMS', JSON.stringify(smeechTeams)) + '\n' + line('SMEECH_RULE', JSON.stringify(rule));
-const dataBlock = [line('META', JSON.stringify(META)), dataJs, embJs, embNameJs, itemNameJs, embSingleJs, traitJs, unlockJs, smeechJs].join('\n');
 
-let html = fs.readFileSync(TPL, 'utf8');
-const put = (token, val) => { if (!html.includes(token)) errs.push('template token missing: ' + token); else html = html.replace(token, () => val); };
-put('<!--__TITLE__-->', '<title>' + title + '</title>');
-put('<!--__BADGES__-->', badges);
-put('<!--__H1__-->', h1);
-put('<!--__LEDE__-->', lede);
-for (const [id, val] of [['META', metaSection], ['LIST', listSection], ['PICK', pickSection], ['UNLOCK', unlockSection], ['LINES', linesSection], ['FLOW', flowSection], ['TK', tkSection]]) {
-  put('<!--__SECTION_' + id + '__-->', val);
+const LINE_ORDER = ['速升8级', '4/5级追三星', '6级追三星', '7/8级追三星', '6/7级追三星'];
+const linesGrouped = LINE_ORDER.map(tag => ({
+  tag,
+  comps: DATA.filter(d => d.line === tag).sort((a, b) => a.rank - b.rank)
+    .map(d => ({ id: d.id, name_cn: d.name, rank: d.rank, tier: d.tier })),
+})).filter(g => g.comps.length);
+
+const openSignals = {};
+let signalMissing = 0;
+for (const c of list) {
+  const id = String(c.id);
+  const sig = sigMap && typeof sigMap[id] === 'string' ? sigMap[id].trim() : '';
+  if (sig) openSignals[id] = sig;
+  else { openSignals[id] = '⚠ 待归纳（补丁已变）'; signalMissing++; }
 }
-put('<!--__FOOTER__-->', footer);
-put('/*__DATA_BLOCK__*/', dataBlock);
-html = html.replace('@@PATCH@@', patch);
+
+// 史密奇阵容：按 19.1c roster 重算（不依赖 DATA 标记）
+const smeechRosterTeams = list.filter(c => (c.heros || []).some(h => String(h.id) === String(rule.heroId))).map(c => Number(c.id));
+{
+  const A = new Set(smeechRosterTeams), B = new Set(smeechTeams);
+  ok(A.size === B.size && [...A].every(x => B.has(x)), 'smeech roster-derived teams != DATA-derived teams');
+}
+
+ok(UNLOCK.length === 32, 'UNLOCK length != 32');
+ok(Object.keys(EMBNAME).length === 22, 'EMBNAME keys != 22');
+ok(smeechTeams.length >= 1, 'SMEECH_TEAMS empty');
+ok(Object.keys(openSignals).length === list.length, 'open_signals count != comps');
+ok(linesGrouped.reduce((s, g) => s + g.comps.length, 0) === list.length, 'lines coverage != comps');
+
+const generatedAt = snapISO;
+const counts = {
+  unlock: UNLOCK.length,
+  emblems: Object.keys(EMBNAME).length,
+  emblem_rows: EMBROWS.length,
+  trait_rows: TRAITROWS.length,
+  smeech_teams: smeechTeams.length,
+  signals: Object.keys(openSignals).length,
+  signals_missing: signalMissing,
+  lines_groups: linesGrouped.length,
+  item_names: Object.keys(ITEMNAME).length,
+};
+const mechanics = {
+  schema_version: 1,
+  generated_at: generatedAt,
+  patch,
+  set: 19,
+  counts,
+  unlock: UNLOCK,
+  smeech_rule: rule,
+  smeech_teams: smeechTeams,
+  emblem_names: EMBNAME,
+  emblem_rows: EMBROWS,
+  emblem_single: EMB_SINGLE,
+  item_names: ITEMNAME,
+  trait_rows: TRAITROWS,
+  lines: linesGrouped,
+  open_signals: openSignals,
+  signals_pending: pendingAny,
+  flow_html: flowHtml,
+  summary_html: summaryHtml,
+  gameshot_html: gameshotHtml,
+};
+ok(!('DATA' in mechanics), 'mechanics must not contain DATA');
 
 if (errs.length) {
   console.error('ASSERTION FAILURES (' + errs.length + '):');
   errs.forEach(e => console.error(' - ' + e));
   process.exit(1);
 }
+
+// ---------- 史密奇解锁模拟器轻量数据（与 mechanics.json 同一份 S19 源数据） ----------
+function buildSmeechData(picked = pickLatestH5()) {
+  // 最新 h5（统一按 mtimeMs 降序，其次 databaseUpdateTime、文件名兜底）；与主流程严格同源
+  const h5Fresh = picked.data;
+  const freshFile = picked.file;
+  const raceById = Object.fromEntries((h5Fresh.races19 || []).map(t => [String(t.raceId), t.key]));
+  const jobById = Object.fromEntries((h5Fresh.jobs19 || []).map(t => [String(t.jobId), t.key]));
+  const h5TraitByKey = Object.fromEntries([...(h5Fresh.races19 || []), ...(h5Fresh.jobs19 || [])].map(t => [t.key, t]));
+  const heroBaseKeys = {};
+  for (const h of h5Fresh.heros19 || []) {
+    const rids = String(h.raceIds == null ? '' : h.raceIds).split(',').map(x => x.trim()).filter(Boolean);
+    const jids = String(h.jobIds == null ? '' : h.jobIds).split(',').map(x => x.trim()).filter(Boolean);
+    let keys = [...rids.map(id => raceById[id]), ...jids.map(id => jobById[id])].filter(Boolean);
+    if (!keys.length) {
+      // 回退：h5 英雄的 base races/jobs 名称
+      const nameToKey = {};
+      for (const t of [...(h5Fresh.races19 || []), ...(h5Fresh.jobs19 || [])]) nameToKey[(t.name || '') + '|' + (t.raceId ? 'race' : 'job')] = t.key;
+      const n2k = {};
+      for (const t of h5Fresh.races19 || []) n2k['race:' + t.name] = t.key;
+      for (const t of h5Fresh.jobs19 || []) n2k['job:' + t.name] = t.key;
+      keys = [...(h.races || []).map(n => n2k['race:' + n]), ...(h.jobs || []).map(n => n2k['job:' + n])].filter(Boolean);
+      void nameToKey;
+    }
+    heroBaseKeys[h.chessId] = [...new Set(keys)];
+  }
+  const catTraitByKey = Object.fromEntries((catTraits || []).map(t => [t.key, t]));
+  const baseHeroCount = {};
+  for (const ks of Object.values(heroBaseKeys)) for (const k of ks) baseHeroCount[k] = (baseHeroCount[k] || 0) + 1;
+  const allTraitKeys = new Set([...(catTraits || []).map(t => t.key), ...Object.keys(h5TraitByKey)]);
+  const traitsOut = {};
+  for (const key of [...allTraitKeys].sort()) {
+    const h5t = h5TraitByKey[key] || {};
+    const ct = catTraitByKey[key] || {};
+    const levelsRaw = (ct.levels && ct.levels.length ? ct.levels.map(l => l.level) : (h5t.level || []).map(l => l.level)).map(Number).filter(Number.isFinite);
+    const thresholds = [...new Set(levelsRaw)].sort((a, b) => a - b);
+    const min_threshold = thresholds.length ? thresholds[0] : 1;
+    const hero_count = baseHeroCount[key] || 0;
+    const is_unique = hero_count <= 1;
+    const row = {
+      key,
+      name_cn: ct.name || h5t.name || key,
+      kind: ct.kind || (h5t.raceId != null ? 'race' : 'job'),
+      min_threshold,
+      thresholds,
+      is_unique,
+      hero_count,
+      icon: 'assets/images/traits/' + key + '.svg',
+    };
+    const en = h5t.searchNames && h5t.searchNames.US && h5t.searchNames.US[0];
+    if (en) row.name_en = en;
+    if (ct.conditionalHero != null) row.conditional_hero = ct.conditionalHero;
+    if (ct.dynamicCollab) row.dynamic_collab = true;
+    traitsOut[key] = row;
+  }
+  const unlockIds = new Set(unlockables.map(u => String(u.chessId)));
+  const conditionalByHero = {};
+  for (const t of catTraits || []) {
+    if (t.conditionalHero != null) {
+      const hid = Number(t.conditionalHero);
+      (conditionalByHero[hid] = conditionalByHero[hid] || []).push(t.key);
+    }
+  }
+  const unitByChess = Object.fromEntries(units.map(u => [String(u.chessId), u]));
+  const heroesOut = (h5Fresh.heros19 || []).map(h => {
+    const cid = Number(h.chessId);
+    const cat = unitByChess[String(cid)] || {};
+    const h5hero = (h5.heros19 || []).find(x => x.chessId === cid) || {};
+    const baseKeys = heroBaseKeys[cid] || [];
+    const cond = conditionalByHero[cid] || [];
+    const row = {
+      chessId: cid,
+      key: cat.key || h.key || null,
+      tftCode: String(cat.tftCode || h.tftCode || '').padStart(3, '0'),
+      name_cn: cat.name || h.displayName || h5hero.displayName || String(cid),
+      cost: Number(cat.cost ?? h.price ?? h5hero.price ?? 1),
+      pop: Number((rule.population && rule.population[String(cid)]) || 1),
+      unlockable: unlockIds.has(String(cid)) || !!h.unlockDesc,
+      traits: baseKeys,
+      selectable: cid !== Number(rule.heroId),
+    };
+    if (cond.length) row.conditional_traits = cond.slice();
+    if (h.unlockDesc) row.unlock_desc = h.unlockDesc;
+    const en = h5hero.searchNames && h5hero.searchNames.US && h5hero.searchNames.US[0];
+    if (en) row.name_en = en;
+    return row;
+  });
+  const eligibleKeys = Object.keys(traitsOut).filter(k => !traitsOut[k].is_unique);
+  const out = {
+    schema_version: 1,
+    generated_at: new Date().toISOString(),
+    patch,
+    set: 19,
+    source_file: freshFile || h5File || null,
+    rule: { heroId: Number(rule.heroId), level: Number(rule.level), traitCount: Number(rule.traitCount), population: rule.population || {} },
+    counts: {
+      heroes: heroesOut.length,
+      selectable: heroesOut.filter(h => h.selectable).length,
+      unlockable: heroesOut.filter(h => h.unlockable).length,
+      traits_total: Object.keys(traitsOut).length,
+      traits_eligible: eligibleKeys.length,
+      traits_unique: Object.keys(traitsOut).length - eligibleKeys.length,
+    },
+    eligible_traits: eligibleKeys,
+    traits: traitsOut,
+    heroes: heroesOut,
+  };
+  out.counts.heroes_with_eligible_traits = heroesOut.filter(h => h.traits.some(k => traitsOut[k] && !traitsOut[k].is_unique)).length;
+  return out;
+}
+const smeechData = buildSmeechData(h5Picked);
+
+// ---------- 输出 mechanics.json + .gz（内容不变则不重写，保证幂等） ----------
+const text = JSON.stringify(mechanics, null, 2) + '\n';
+const buf = Buffer.from(text, 'utf8');
 fs.mkdirSync(path.dirname(OUT), { recursive: true });
-fs.writeFileSync(OUT, html, 'utf8');
+let prevText = null;
+try { prevText = fs.readFileSync(OUT, 'utf8'); } catch { /* 首次生成 */ }
+if (prevText !== text) fs.writeFileSync(OUT, buf);
+const gzPath = OUT + '.gz';
+const gzFresh = exists(gzPath) && fs.statSync(gzPath).mtimeMs >= fs.statSync(OUT).mtimeMs && fs.statSync(gzPath).size > 0;
+if (!gzFresh) fs.writeFileSync(gzPath, zlib.gzipSync(buf, { level: 6 }));
+
+// ---------- 输出 smeech-data.json + .gz（与 mechanics.json 同目录，内容不变则不重写） ----------
+const SM_PATH = path.join(path.dirname(OUT), 'smeech-data.json');
+const smText = JSON.stringify(smeechData) + '\n';
+const smBuf = Buffer.from(smText, 'utf8');
+let smPrev = null;
+try { smPrev = fs.readFileSync(SM_PATH, 'utf8'); } catch { /* 首次生成 */ }
+// generated_at 变动不影响幂等判断：比较其余字段
+try {
+  if (smPrev && smPrev !== smText) {
+    const a = JSON.parse(smPrev), b = JSON.parse(smText);
+    delete a.generated_at; delete b.generated_at;
+    if (JSON.stringify(a) === JSON.stringify(b)) smPrev = smText;
+  }
+} catch { /* 按原文比较 */ }
+if (smPrev !== smText) fs.writeFileSync(SM_PATH, smBuf);
+const smGz = SM_PATH + '.gz';
+const smGzFresh = exists(smGz) && fs.statSync(smGz).mtimeMs >= fs.statSync(SM_PATH).mtimeMs && fs.statSync(smGz).size > 0;
+if (!smGzFresh) fs.writeFileSync(smGz, zlib.gzipSync(smBuf, { level: 6 }));
+
+// 登记到 manifest（根页据此判断机制节可渲染；只对默认输出路径生效）
+if (path.resolve(OUT) === path.resolve(DEFAULT_OUT)) {
+  const mfPath = path.join(SITE, 'www', 'data', 'manifest.json');
+  if (exists(mfPath)) {
+    const man = j(mfPath);
+    if (Array.isArray(man.outputs)) {
+      if (!man.outputs.includes('mechanics.json')) man.outputs.push('mechanics.json');
+    } else {
+      man.outputs = man.outputs || {};
+      man.outputs['mechanics.json'] = { bytes: buf.length };
+    }
+    man.mechanics = { patch, generated_at: generatedAt, counts };
+    if (!Array.isArray(man.outputs) && man.outputs) man.outputs['smeech-data.json'] = { bytes: smBuf.length };
+    else if (Array.isArray(man.outputs) && !man.outputs.includes('smeech-data.json')) man.outputs.push('smeech-data.json');
+    man.smeech_data = { patch, generated_at: smeechData.generated_at, counts: smeechData.counts };
+    const manText = JSON.stringify(man, null, 2) + '\n';
+    if (fs.readFileSync(mfPath, 'utf8') !== manText) fs.writeFileSync(mfPath, manText, 'utf8');
+  }
+}
+
 if (pendingAny) console.log('SIGNALS_PENDING patch=' + patch + ' missing=' + pendingCount + ' comps; placeholder rendered');
-console.log('guide built:', OUT, Buffer.byteLength(html, 'utf8'), 'bytes, patch', patch, 'comps', DATA.length, 'signals', pendingAny ? 'PENDING' : 'ok');
+console.log('mechanics built:', OUT, buf.length, 'bytes, patch', patch,
+  'unlock', counts.unlock, 'embrows', counts.emblem_rows, 'embname', counts.emblems,
+  'smeech', counts.smeech_teams, 'traits', counts.trait_rows, 'signals', pendingAny ? 'PENDING' : counts.signals);
+console.log('smeech-data built:', SM_PATH, smBuf.length, 'bytes, heroes', smeechData.counts.heroes, 'selectable', smeechData.counts.selectable, 'eligible_traits', smeechData.counts.traits_eligible, 'h5', h5File);
+
+// ---------- 多源纹章/转职推荐（独立文件 emblems-multi.json；失败仅告警不阻塞 mechanics/smeech） ----------
+try {
+  const wwwDataDir = path.dirname(OUT);
+  buildEmblemsMulti({ collectorDir: COLLECTOR, wwwData: wwwDataDir, mechanics, write: true });
+} catch (e) {
+  console.warn('emblems-multi build skipped:', (e && e.message) || e);
+}

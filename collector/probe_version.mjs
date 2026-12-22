@@ -8,7 +8,8 @@
 // 退出码: 0=无变化/成功, 2=PATCH_CHANGED（可触发额外全量）, 1=探测失败
 //
 // datatft 只读静态资源（bootstrap 版本数组，不受 API 限流）；失败时回退已落盘快照。
-// tactics/opgg/tftlabs 轻量 GET 入口页取 patch；失败时回退已落盘快照并标注 fallback_snapshot。
+// tactics/opgg/tftlabs/lolchess/tftacademy 轻量 GET 入口页按各站定向规则取 patch（允许 19.2 无字母后缀）；
+// metatft 读 comps_stats 小包接口的 resolved_patch；失败时回退已落盘快照并标注 fallback_snapshot。
 // 不访问 api.datatft.com。
 
 import fs from 'node:fs';
@@ -26,10 +27,13 @@ const readJson = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
 const exists = (p) => { try { return fs.existsSync(p); } catch { return false; } };
 
 const SOURCES = [
-  { name: 'datatft', url: 'https://www.datatft.com/assets/bootstrap-BNNc-Fh_.js', kind: 'datatft_bootstrap' },
-  { name: 'tactics', url: 'https://tactics.tools/team-compositions', kind: 'page' },
-  { name: 'opgg', url: 'https://op.gg/tft/meta-trends/comps', kind: 'page' },
-  { name: 'tftlabs', url: 'https://www.tftlabs.cc/en', kind: 'page' },
+  { name: 'datatft', url: 'https://www.datatft.com/', kind: 'datatft_bootstrap' },
+  { name: 'tactics', url: 'https://tactics.tools/team-compositions', kind: 'tactics_title' },
+  { name: 'opgg', url: 'https://op.gg/tft/meta-trends/comps', kind: 'opgg_title' },
+  { name: 'tftlabs', url: 'https://www.tftlabs.cc/en', kind: 'tftlabs_curated' },
+  { name: 'metatft', url: 'https://api-hc.metatft.com/tft-comps-api/comps_stats?queue=1100&patch=current&days=2&rank=CHALLENGER,DIAMOND,GRANDMASTER,MASTER&permit_filter_adjustment=true', kind: 'metatft_resolved_patch' },
+  { name: 'lolchess', url: 'https://lolchess.gg/meta', kind: 'lolchess_patch_version' },
+  { name: 'tftacademy', url: 'https://tftacademy.com/tierlist/comps', kind: 'tftacademy_title' },
 ];
 
 function snapshotPatch(name) {
@@ -39,21 +43,78 @@ function snapshotPatch(name) {
   return rows.length ? { patch: rows[0].patch ?? null, snapshot_at: rows[0].snapshot_at ?? null } : null;
 }
 
-const PATCH_RE = /\b(19\.\d+[a-z]?)\b/gi;
+// 严格补丁格式：19.<1-2位小版本><a-f字母后缀>。必须带字母后缀，
+// 避免把 CSS 浮点（19.7、19.952）和 ISO 时间戳（19.432Z）误判为补丁号。
+const PATCH_RE = /\b(19\.\d{1,2}[a-f])\b/gi;
+function rankPatch(p) {
+  const m = String(p).match(/^(\d+)\.(\d+)([a-z]?)$/i);
+  return m ? [Number(m[1]), Number(m[2]), (m[3] || '').toLowerCase()] : [0, 0, ''];
+}
+function maxPatch(list) {
+  const all = (list || []).filter(Boolean).slice().sort((a, b) => {
+    const A = rankPatch(a), B = rankPatch(b);
+    return A[0] - B[0] || A[1] - B[1] || A[2].localeCompare(B[2]);
+  });
+  return all.length ? all[all.length - 1].toLowerCase() : null;
+}
 function pickPatch(text, kind) {
   if (kind === 'datatft_bootstrap') {
-    const m = text.match(/value\s*:\s*"(19\.\d+[a-z]?)"/i) || text.match(/"(19\.\d+[a-z]?)"/i);
+    const m = text.match(/value\s*:\s*"(19\.\d{1,2}[a-f])"/i) || text.match(/"(19\.\d{1,2}[a-f])"/i);
     return m ? m[1] : null;
   }
+  if (kind === 'metatft_resolved_patch') {
+    const rp = text.match(/"resolved_patch"\s*:\s*\{([^}]*)\}/i);
+    if (rp) {
+      const p = rp[1].match(/"patch"\s*:\s*"(19\.\d{1,2}[a-z]?)"/i);
+      const b = rp[1].match(/"b_patch_version"\s*:\s*"([a-z]?)"/i);
+      if (p) return (p[1] + (b ? b[1] : '')).toLowerCase();
+    }
+  }
+  if (kind === 'tactics_title') {
+    const m = text.match(/<title>[^<]*?Patch\s*(19\.\d{1,2}[a-z]?)/i)
+      || text.match(/patch-notes\/(19\.\d{1,2}[a-z]?)/i);
+    if (m) return m[1].toLowerCase();
+  }
+  if (kind === 'opgg_title') {
+    const m = text.match(/\(patch\s+(19\.\d{1,2}[a-z]?)\)/i);
+    if (m) return m[1].toLowerCase();
+    const vers = [...text.matchAll(/"patchVersion"\s*:\s*"(19\.\d{1,2}[a-z]?)"/gi)].map((x) => x[1]);
+    const best = maxPatch(vers);
+    if (best) return best;
+  }
+  if (kind === 'tftlabs_curated') {
+    const m = text.match(/for patch\s+(19\.\d{1,2}[a-z]?)/i);
+    if (m) return m[1].toLowerCase();
+  }
+  if (kind === 'lolchess_patch_version') {
+    const vers = [...text.matchAll(/patchVersion\\*"\s*:\s*\\*"(19\.\d{1,2}[a-z]?)\\*"/gi)].map((x) => x[1]);
+    const best = maxPatch(vers);
+    if (best) return best;
+  }
+  if (kind === 'tftacademy_title') {
+    const m = text.match(/<meta[^>]+name=["']title["'][^>]*content=["'][^"']*?Patch\s*(\d+\.\d+[a-z]?)/i)
+      || text.match(/\(Patch\s*(\d+\.\d+[a-z]?)\)/i);
+    if (m) return m[1].toLowerCase();
+  }
+  if (kind === 'opgg') {
+    const m = text.match(/"patchVersion"\s*:\s*"(19\.\d{1,2}[a-f]?)"/i)
+      || text.match(/"version"\s*:\s*"(19\.\d{1,2}[a-f]?)"/i);
+    if (m) return m[1];
+  }
   const all = [...text.matchAll(PATCH_RE)].map((m) => m[1]);
-  if (!all.length) return null;
-  // 页面可能同时出现旧补丁；取排序后的最大值（19.1d > 19.1c）
-  const rank = (p) => {
-    const m = p.match(/^(\d+)\.(\d+)([a-z]?)$/i);
-    return m ? [Number(m[1]), Number(m[2]), (m[3] || '').toLowerCase()] : [0, 0, ''];
-  };
-  all.sort((a, b) => { const A = rank(a), B = rank(b); return A[0] - B[0] || A[1] - B[1] || A[2].localeCompare(B[2]); });
-  return all[all.length - 1];
+  const best = maxPatch(all);
+  return best || null;
+}
+function evidenceOf(kind) {
+  return ({
+    datatft_bootstrap: 'static_bootstrap_version_array',
+    metatft_resolved_patch: 'comps_stats_resolved_patch',
+    tactics_title: 'entry_page_title',
+    opgg_title: 'entry_page_title',
+    tftlabs_curated: 'entry_page_curated_patch',
+    lolchess_patch_version: 'entry_page_patchVersion_json',
+    tftacademy_title: 'entry_page_meta_title',
+  })[kind] || 'entry_page_regex';
 }
 
 async function getText(url) {
@@ -70,6 +131,25 @@ async function getText(url) {
   } finally { clearTimeout(timer); }
 }
 
+async function probeDatatftBootstrap() {
+  const site = 'https://www.datatft.com';
+  let requests = 0;
+  const home = await getText(site + '/'); requests++;
+  const idx = (home.match(/assets\/index-[A-Za-z0-9_-]+\.js/) || [])[0];
+  let boot = null;
+  if (idx) {
+    const idxSrc = await getText(site + '/' + idx); requests++;
+    boot = (idxSrc.match(/assets\/bootstrap-[A-Za-z0-9_-]+\.js/) || [])[0] || null;
+  }
+  if (!boot) boot = (home.match(/assets\/bootstrap-[A-Za-z0-9_-]+\.js/) || [])[0] || null;
+  if (!boot) throw new Error('datatft bootstrap asset not found');
+  const bs = await getText(site + '/' + boot); requests++;
+  const vers = [...bs.matchAll(/value\s*:\s*"(19\.\d{1,2}[a-f]?)"/gi)].map((m) => m[1]);
+  const best = maxPatch(vers);
+  if (!best) throw new Error('datatft version array not found');
+  return { patch: best, requests, asset: boot };
+}
+
 const prevPath = DRY
   ? (exists(path.join(HERE, 'version_state.json')) ? path.join(HERE, 'version_state.json') : STATE)
   : STATE;
@@ -84,11 +164,18 @@ for (const s of SOURCES) {
     continue;
   }
   try {
-    const text = await getText(s.url);
-    requests++;
-    const p = pickPatch(text, s.kind);
+    let p;
+    if (s.kind === 'datatft_bootstrap') {
+      const r = await probeDatatftBootstrap();
+      requests += r.requests;
+      p = r.patch;
+    } else {
+      const text = await getText(s.url);
+      requests++;
+      p = pickPatch(text, s.kind);
+    }
     if (!p) throw new Error('patch not found in page');
-    patches[s.name] = { patch: p, status: 'live', evidence: s.kind === 'datatft_bootstrap' ? 'static_bootstrap_version_array' : 'entry_page_regex', snapshot_at: snap?.snapshot_at ?? null };
+    patches[s.name] = { patch: p, status: 'live', evidence: evidenceOf(s.kind), snapshot_at: snap?.snapshot_at ?? null };
   } catch (e) {
     requests++;
     errors++;

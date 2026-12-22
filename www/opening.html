@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B101B">
+<title>开局定阵 · 云顶之弈 S19 冲分站</title>
+<link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
+<script>(function(){try{var t=localStorage.getItem('tft-theme');document.documentElement.dataset.theme=(t==='light'?'light':'dark');}catch(e){document.documentElement.dataset.theme='dark';}})();</script>
+<link rel="stylesheet" href="assets/site.css?v=20261222e">
+<link rel="stylesheet" href="assets/opening.css?v=20261222b">
+</head>
+<body class="opening-page">
+<a class="skip" href="#main">跳到主内容</a>
+
+<header class="topbar" id="top">
+  <a class="brand" href="index.html">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 21 6.75v10.5L12 22.5 3 17.25V6.75Z" fill="none" stroke="currentColor" stroke-width="1.6" style="color:var(--gold)"/><path d="M12 6.2 16.8 9v6L12 17.8 7.2 15V9Z" fill="var(--gold)" opacity=".85"/></svg>
+    <span class="txt">云顶之弈 <b>S19</b> 冲分站</span>
+  </a>
+  <nav class="topnav" aria-label="主导航">
+    <a href="index.html" data-nav="index">阵容榜</a>
+    <a href="opening.html" data-nav="opening" aria-current="page">开局定阵</a>
+    <a href="items.html" data-nav="items">装备查询</a>
+    <a href="augments.html" data-nav="augments">海克斯</a>
+    <a href="diff.html" data-nav="diff">各服风向</a>
+    <a href="emblems.html" data-nav="emblems">转职推荐</a>
+    <a href="mechanics.html" data-nav="mechanics">赛季速查</a>
+    <a href="editor.html" data-nav="editor">阵容编辑器</a>
+    <a href="patches.html" data-nav="patches">版本更新</a>
+    <a href="smeech.html" data-nav="smeech">史密奇模拟器</a>
+    <a href="sources.html" data-nav="sources">数据说明</a>
+  </nav>
+  <div class="top-right">
+    <span class="src-ver closed" id="src-ver">
+      <button class="ver-pill" id="src-ver-toggle" type="button" aria-expanded="false" aria-controls="src-ver-body"><span id="ver-pill-label">…</span><span class="tri" aria-hidden="true">▾</span></button>
+      <div class="src-ver-body" id="src-ver-body" role="region" aria-label="各数据源当前版本"></div>
+    </span>
+    <button class="theme-btn" id="theme-btn" type="button">浅色</button>
+  </div>
+</header>
+
+<header class="hero opening-hero">
+  <h1>开局定阵<span class="accent">装备 · 海克斯 · 羁绊三段定阵</span></h1>
+  <p class="lede">从开局装备、海克斯或羁绊出发，沿决策链直达当前版本主流阵容与站位。</p>
+</header>
+
+<div class="wrap opening-wrap" id="main">
+  <div class="opening-tool-row">
+    <aside class="page-guide-bar" aria-label="页面定位与导流提示">
+      <svg class="pgb-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6.25"/><path d="M10.4 5.6 9.1 9.1 5.6 10.4 6.9 6.9Z"/></svg>
+      <div class="pgb-row">
+        <div class="pgb-copy">
+          <span class="pgb-text">本页按开局装备、海克斯、来牌、专属强化和刚需转职定阵<span class="pgb-sep">；</span>阵容/纹章适配度查询 <a class="pgb-link" href="emblems.html">转职推荐<span class="pgb-arr" aria-hidden="true">→</span></a></span>
+        </div>
+      </div>
+    </aside>
+    <div class="opening-view-bar" id="opening-view-bar">
+      <span class="opening-view-label">视图</span>
+      <div class="open-seg opening-view-switch" id="opening-view-switch" role="group" aria-label="视图切换">
+        <button type="button" data-view-mode="graph" aria-pressed="false">全景网图</button>
+        <button type="button" data-view-mode="grid" aria-pressed="false">逐步定阵</button>
+        <button type="button" data-view-mode="table" aria-pressed="false">一图速查</button>
+      </div>
+    </div>
+  </div>
+  <section class="opening-shell" aria-label="开局定阵">
+    <div class="opening-canvas-wrap" id="opening-canvas-wrap" aria-label="开局定阵星盘画布">
+      <svg class="opening-bg-fixed" aria-hidden="true">
+        <defs>
+          <pattern id="opHexPattern" width="56" height="64" patternUnits="userSpaceOnUse">
+            <path d="M28 2 L52 16 L52 44 L28 58 L4 44 L4 16 Z M28 58 L28 62 M0 30 L4 32 M52 32 L56 30" fill="none" stroke="currentColor" stroke-width="1"/>
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#opHexPattern)"/>
+      </svg>
+      <div class="opening-topbar">
+        <div class="opening-crumbs" id="opening-crumbs" role="navigation" aria-label="当前定阵路径"></div>
+        <div class="opening-quicknav" id="opening-quicknav" role="group" aria-label="一级分支快捷定位"></div>
+      </div>
+      <div class="opening-stage" id="opening-stage" tabindex="-1">
+        <div class="opening-world" id="opening-world">
+          <svg class="opening-edges" id="opening-edges" width="2800" height="2000" viewBox="0 0 2800 2000" aria-hidden="true"></svg>
+          <div class="opening-nodes" id="opening-nodes"></div>
+          <div class="opening-clusters" id="opening-clusters"></div>
+        </div>
+      </div>
+      <div class="opening-controls" role="group" aria-label="画布控制">
+        <button type="button" class="open-ctrl" id="open-zoom-in" title="放大" aria-label="放大">+</button>
+        <button type="button" class="open-ctrl" id="open-zoom-out" title="缩小" aria-label="缩小">−</button>
+        <button type="button" class="open-ctrl wide" id="open-fit" title="居中适应全图">适应</button>
+        <button type="button" class="open-ctrl wide" id="open-legend-btn" title="图例说明" aria-expanded="false" aria-controls="open-legend">图例</button>
+        <div class="open-legend" id="open-legend" hidden>
+          <b>图例</b>
+          <div><span class="lg-dot" style="--bc:var(--gold)"></span>物理装</div>
+          <div><span class="lg-dot" style="--bc:var(--violet)"></span>法装</div>
+          <div><span class="lg-dot" style="--bc:var(--cyan)"></span>海克斯开局</div>
+          <div><span class="lg-dot" style="--bc:var(--green)"></span>特定羁绊开局</div>
+          <div><span class="lg-dot" style="--bc:var(--danger)"></span>开局来牌 / 神器</div>
+          <div class="small">拖拽平移 · 滚轮缩放 · 悬停/点击高亮路径 · 点击阵容卡看详情</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="opening-mobile" id="opening-mobile" hidden>
+      <div class="open-mobile-bar">
+        <div class="open-mobile-top">
+          <div class="open-chips" id="opening-chips" aria-label="已选路径"></div>
+          <div class="open-mobile-actions">
+            <button type="button" class="open-mini" id="open-back">返回上一级</button>
+            <button type="button" class="open-mini" id="open-reset">重置</button>
+          </div>
+        </div>
+        <div class="open-filter" id="opening-filter-wrap" hidden>
+          <input id="opening-filter" type="search" placeholder="搜索条件 / 阵容 / 标签…" aria-label="搜索开局条件或阵容">
+          <span class="small" id="opening-filter-count"></span>
+        </div>
+      </div>
+      <div class="open-step" id="opening-step"></div>
+      <div class="open-list" id="opening-list" hidden></div>
+    </div>
+  </section>
+</div>
+
+<aside class="opening-drawer" id="opening-drawer" hidden role="dialog" aria-modal="true" aria-labelledby="opening-drawer-title">
+  <div class="open-drawer-mask" id="opening-drawer-mask"></div>
+  <div class="open-drawer-panel" role="document">
+    <header class="open-drawer-head">
+      <div>
+        <span class="small" id="opening-drawer-kicker">定阵详情</span>
+        <h2 id="opening-drawer-title">…</h2>
+      </div>
+      <button type="button" class="open-drawer-close" id="opening-drawer-close" aria-label="关闭详情">×</button>
+    </header>
+    <div class="open-drawer-body" id="opening-drawer-body"></div>
+  </div>
+</aside>
+
+<footer class="site">
+  <div class="foot-inner" id="foot-meta"></div>
+  <div class="foot-inner" style="padding-top:0">
+    <b>站内导航</b>：<a href="index.html">版本阵容榜</a> · <a href="opening.html">开局定阵</a> · <a href="items.html">装备查询</a> · <a href="augments.html">海克斯强化</a> · <a href="diff.html">各服风向</a> · <a href="emblems.html">转职推荐</a> · <a href="mechanics.html">赛季速查</a> · <a href="editor.html">阵容编辑器</a> · <a href="patches.html">版本更新</a> · <a href="smeech.html">史密奇模拟器</a> · <a href="sources.html">数据说明</a>
+  </div>
+</footer>
+
+<script src="assets/site.js?v=20261222f"></script>
+<script src="assets/opening.js?v=20261221a"></script>
+</body>
+</html>

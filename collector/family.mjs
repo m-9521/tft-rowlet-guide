@@ -28,7 +28,7 @@ import { canonUnitKey, canonTraitKey, traitKeyByName, buildMapping, matchAugment
 
 export const HERE = path.dirname(fileURLToPath(import.meta.url));
 const readJson = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
-const SOURCE_ORDER = ['datatft', 'tactics', 'opgg', 'tftlabs'];
+const SOURCE_ORDER = ['datatft', 'tactics', 'opgg', 'metatft', 'tftlabs', 'lolchess', 'tftacademy'];
 export const CLUSTER_RULE = {
   traitJaccard: 0.70,
   unitJaccard: 0.55,
@@ -115,6 +115,39 @@ function buildNameParser(mapping) {
   };
 }
 
+function duplicateUnitKey(u) {
+  if (!u) return null;
+  if (u.unit_key) return 'unit:' + String(u.unit_key);
+  if (u.chessId != null) return 'chessId:' + String(u.chessId);
+  if (u.name) return 'name:' + String(u.name);
+  return null;
+}
+
+function hasDuplicateUnits(roster) {
+  const seen = new Set();
+  const seenCid = new Set();
+  const seenName = new Set();
+  for (const u of roster || []) {
+    const key = duplicateUnitKey(u);
+    if (key) {
+      if (seen.has(key)) return true;
+      seen.add(key);
+    }
+    if (u && u.chessId != null) {
+      const ck = String(u.chessId);
+      if (seenCid.has(ck)) return true;
+      seenCid.add(ck);
+    }
+    if (u && u.name) {
+      if (seenName.has(u.name)) return true;
+      seenName.add(u.name);
+    }
+  }
+  return false;
+}
+
+const TEAM_CODE_DUPLICATE_NOTE = '该阵容含同名重复棋子（如好事成双），导入码已自动去重以兼容游戏粘贴';
+
 function variantOf(source, o, mapping, ctx) {
   const roster = (o.roster || []).map((u, uid) => {
     const key = canonUnitKey(u.unit_key);
@@ -125,6 +158,7 @@ function variantOf(source, o, mapping, ctx) {
       name: meta?.name_cn ?? u.name ?? null,
       cost: u.cost ?? meta?.cost ?? null,
       star: u.star ?? null,
+      slot_index: Number.isInteger(u.slot_index) ? u.slot_index : uid,
       items: (u.items || []).slice(),
       items_resolved: (u.items || []).map((raw, idx) => {
         let rawKey = null, res = null, evidencePath = null;
@@ -176,12 +210,41 @@ function variantOf(source, o, mapping, ctx) {
     pick_rate_basis: o.pick_rate_basis ?? ctx.pickRateBasis[source] ?? null,
     roster,
     traits,
-    curated_tier: source === 'tftlabs' ? ctx.tftlabsRaw.get(String(o.source_comp_id))?.curated_tier ?? null : null,
+    curated_tier: o.curated_tier ?? (source === 'tftlabs' ? ctx.tftlabsRaw.get(String(o.source_comp_id))?.curated_tier ?? null : null),
+    positioning: o.positioning ?? null,
     augments: (() => {
-      if (source !== 'tftlabs') return (o.augments || []).slice();
+      // 同变体内按规范化 hexId 去重，避免不同原始别名指向同一海克斯时重复出现
+      const dedupeAugs = (arr) => {
+        const seen = new Set();
+        const out = [];
+        for (const item of arr) {
+          const dk = item.key || item.name_cn || item.name;
+          if (dk && seen.has(dk)) continue;
+          if (dk) seen.add(dk);
+          out.push(item);
+        }
+        return out;
+      };
+      if (['metatft', 'lolchess', 'tftacademy'].includes(source)) {
+        return dedupeAugs((o.augments || []).map((a) => {
+          const hex = a.key != null ? matchAugment(a.key) : null;
+          let stage = a.stage ?? null;
+          let stageSource = stage != null ? 'source' : 'none';
+          if (hex && stage == null && Array.isArray(hex.round) && hex.round.length === 1) { stage = hex.round[0]; stageSource = 'hexs19_round'; }
+          return {
+            ...a,
+            name_cn: hex?.name_cn ?? a.name_cn ?? null,
+            key: hex ? hex.hexId : (a.key ?? null),
+            stage,
+            stage_source: stageSource,
+            basis: stageSource === 'hexs19_round' ? `${a.basis || 'curated'}+hexs19_round` : (a.basis ?? null),
+          };
+        }));
+      }
+      if (source !== 'tftlabs') return dedupeAugs((o.augments || []).slice());
       const list = ctx.augmentByComp.get(`${source}|${String(o.source_comp_id)}`) || o.augments || [];
       const rawKeys = ctx.tftlabsRaw.get(String(o.source_comp_id))?.augmentKeys || [];
-      return list.map((a, i) => {
+      return dedupeAugs(list.map((a, i) => {
         const rawKey = rawKeys[i] || (a.name && /^S19_/i.test(a.name) ? a.name : null);
         const hex = rawKey ? matchAugment(rawKey) : null;
         let stage = a.stage ?? null;
@@ -197,10 +260,17 @@ function variantOf(source, o, mapping, ctx) {
           stage_source: stageSource,
           basis: stageSource === 'hexs19_round' ? `${a.basis || 'curated'}+hexs19_round` : (a.basis ?? null),
         };
-      });
+      }));
     })(),
     source_url: o.source_url ?? null,
     flags: (o.flags || []).slice(),
+    is_situational: o.is_situational === true,
+    situational_reason: o.situational_reason ?? null,
+    hero_augment: o.hero_augment === true,
+    hero_augment_key: o.hero_augment_key ?? null,
+    required_emblems: Array.isArray(o.required_emblems) ? o.required_emblems.slice() : [],
+    has_duplicate_units: hasDuplicateUnits(roster),
+    hidden_empty: o.hidden_empty === true,
     snapshot_at: o.snapshot_at ?? null,
   };
 }
@@ -209,9 +279,10 @@ function buildNameCn(source, o, carry, primaryTrait, mapping) {
   if (source === 'datatft') return { name_cn: o.source_comp_name ?? null, partial: false };
   const traitCn = primaryTrait ? mapping.traits[primaryTrait]?.name_cn ?? null : null;
   const carryCn = carry ? mapping.units[carry]?.name_cn ?? null : null;
-  if (source === 'tftlabs') {
+  if (['tftlabs', 'metatft', 'lolchess', 'tftacademy'].includes(source)) {
     if (traitCn && carryCn) return { name_cn: `${traitCn} ${carryCn}`, partial: false };
     if (traitCn) return { name_cn: `${traitCn} 阵容（部分未映射）`, partial: true };
+    if (!traitCn && carryCn) return { name_cn: carryCn, partial: true };
     return { name_cn: null, partial: true };
   }
   // tactics/opgg：源名 = 主羁绊 + 前两位 carry；逐段替换为中文
@@ -240,26 +311,36 @@ function buildNameCn(source, o, carry, primaryTrait, mapping) {
 }
 
 function generateTeamCode(roster, mapping, chessIdToTft) {
-  const ids = [];
+  const best = new Map(); // chessId -> { idx, itemCount, star }
   let unmapped = false, missingTft = false;
-  for (const u of roster) {
+  let validCount = 0;
+  (roster || []).forEach((u, idx) => {
     const meta = u.unit_key ? mapping.units[u.unit_key] : null;
     const cid = u.chessId ?? meta?.chessId ?? null;
-    if (cid == null) { unmapped = true; continue; }
-    if (!ids.includes(cid)) ids.push(cid);
-  }
-  if (unmapped) return { code: null, uniqueCount: ids.length, note: 'roster 有未映射单位' };
-  if (ids.length > 10) return { code: null, uniqueCount: ids.length, note: `唯一棋子 ${ids.length} > 10` };
+    if (cid == null) { unmapped = true; return; }
+    validCount++;
+    const itemCount = Array.isArray(u.items) ? u.items.length : (Array.isArray(u.items_resolved) ? u.items_resolved.length : 0);
+    const star = Number(u.star) || 0;
+    const prev = best.get(cid);
+    if (!prev || itemCount > prev.itemCount || (itemCount === prev.itemCount && star > prev.star)) {
+      best.set(cid, { idx, itemCount, star });
+    }
+  });
+  const chosen = [...best.entries()].sort((a, b) => a[1].idx - b[1].idx);
+  const order = chosen.map(([cid]) => cid);
+  if (unmapped) return { code: null, uniqueCount: order.length, note: 'roster 有未映射单位' };
+  if (order.length > 10) return { code: null, uniqueCount: order.length, note: `唯一棋子 ${order.length} > 10` };
   const parts = [];
-  for (const cid of ids) {
+  for (const cid of order) {
     const t = chessIdToTft.get(cid);
     if (!t) { missingTft = true; break; }
     parts.push(String(t).padStart(3, '0'));
   }
-  if (missingTft) return { code: null, uniqueCount: ids.length, note: '有棋子缺 tftCode' };
+  if (missingTft) return { code: null, uniqueCount: order.length, note: '有棋子缺 tftCode' };
   const code = '02' + parts.join('').padEnd(30, '0') + 'TFTSet19';
-  if (code.length !== 40) return { code: null, uniqueCount: ids.length, note: `code 长度 ${code.length} ≠ 40` };
-  return { code, uniqueCount: ids.length, note: null };
+  if (code.length !== 40) return { code: null, uniqueCount: order.length, note: `code 长度 ${code.length} ≠ 40` };
+  const hadDup = validCount > order.length || hasDuplicateUnits(roster);
+  return { code, uniqueCount: order.length, note: hadDup ? TEAM_CODE_DUPLICATE_NOTE : null };
 }
 
 function loadDatatftCodes() {
@@ -344,7 +425,7 @@ export function cluster(mapping, opts = {}) {
   const ctx = { pickRateBasis, tftlabsRaw, augmentByComp, datatftCodes, datatftItems, tacticsItemMap, opggItemMap, chessIdToTft };
   const observations = [];
   const perSource = {};
-  for (const f of ['datatft.json', 'tactics.json', 'opgg.json', 'tftlabs.json']) {
+  for (const f of ['datatft.json', 'tactics.json', 'opgg.json', 'metatft.json', 'tftlabs.json', 'lolchess.json', 'tftacademy.json'].filter((x) => fs.existsSync(path.join(HERE, 'normalized', x)))) {
     const source = f.replace('.json', '');
     let rows = readJson(path.join(HERE, 'normalized', f));
     // 家族树只吃 opgg global 36 条；分区 528 条只进差异榜
@@ -371,6 +452,10 @@ export function cluster(mapping, opts = {}) {
     } else if (source === 'tftlabs') {
       const t = tftlabsRaw.get(String(o.source_comp_id));
       if (t && t.carry) { carry = canonUnitKey(t.carry); carryBasis = t.carryBasis; }
+    } else if (o.declared_carry || o.declared_trait) {
+      carry = canonUnitKey(o.declared_carry);
+      declaredTrait = canonTraitKey(o.declared_trait);
+      carryBasis = 'adapter_declared';
     } else {
       const rosterNames = (o.roster || []).map((u) => u.name).filter(Boolean);
       const parsed = parseName(o.source_comp_name, rosterNames);
@@ -395,6 +480,7 @@ export function cluster(mapping, opts = {}) {
     variant.name_cn = nameInfo.name_cn;
     variant.name_cn_partial = nameInfo.partial;
     const tc = generateTeamCode(variant.roster, mapping, ctx.chessIdToTft);
+    const dupNote = variant.has_duplicate_units ? TEAM_CODE_DUPLICATE_NOTE : null;
     if (source === 'datatft') {
       teamCodeCheck.datatft_total++;
       const srcCode = ctx.datatftCodes.get(String(o.source_comp_id)) || null;
@@ -408,11 +494,11 @@ export function cluster(mapping, opts = {}) {
       }
       variant.team_code = srcCode || tc.code;
       variant.team_code_basis = srcCode ? 'source' : (tc.code ? 'generated' : 'unavailable');
-      variant.team_code_note = variant.team_code ? null : tc.note;
+      variant.team_code_note = variant.team_code ? (dupNote || (tc.note && !srcCode ? tc.note : null)) : (tc.note || dupNote || null);
     } else {
       variant.team_code = tc.code;
       variant.team_code_basis = tc.code ? 'generated' : 'unavailable';
-      variant.team_code_note = tc.note;
+      variant.team_code_note = tc.note || dupNote;
     }
     const sig = new Set(traitsCanon.filter((t) => (t.count ?? 0) >= CLUSTER_RULE.significantTraitMinCount).map((t) => t.key));
     const units = new Set(variant.roster.map((u) => u.unit_key).filter(Boolean));
@@ -468,6 +554,43 @@ export function cluster(mapping, opts = {}) {
     return pick(primaryCount) || pick(dominantCount) || null;
   }
 
+  // 家族级去重：同主C家族若存在完全相同的 roster（各源主羁绊表述不同导致拆族）则合并
+  {
+    const rosterKeyOf = (m) => [...new Set((m.variant.roster || []).map((u) => u.unit_key).filter(Boolean))].sort().join(',');
+    const infos = clusters.map((cl) => {
+      const sets = new Set();
+      for (const m of cl.members) {
+        const k = rosterKeyOf(m);
+        if (k) sets.add(k);
+      }
+      return { cl, sets };
+    });
+    const parent = clusters.map((_, i) => i);
+    const find = (x) => { while (parent[x] !== x) { parent[x] = parent[parent[x]]; x = parent[x]; } return x; };
+    const unite = (a, b) => { a = find(a); b = find(b); if (a !== b) parent[b] = a; };
+    for (let i = 0; i < infos.length; i++) {
+      for (let j = i + 1; j < infos.length; j++) {
+        if (infos[i].cl.carry !== infos[j].cl.carry) continue;
+        let shared = false;
+        const small = infos[i].sets.size <= infos[j].sets.size ? infos[i].sets : infos[j].sets;
+        const big = small === infos[i].sets ? infos[j].sets : infos[i].sets;
+        for (const k of small) if (big.has(k)) { shared = true; break; }
+        if (shared) unite(i, j);
+      }
+    }
+    const merged = new Map();
+    infos.forEach((x, i) => {
+      const root = find(i);
+      if (!merged.has(root)) merged.set(root, []);
+      merged.get(root).push(x.cl);
+    });
+    clusters.length = 0;
+    for (const group of merged.values()) {
+      if (group.length === 1) { clusters.push(group[0]); continue; }
+      clusters.push({ carry: group[0].carry, members: group.flatMap((c) => c.members) });
+    }
+  }
+
   clusters.sort((a, b) => a.carry.localeCompare(b.carry) || (shellTrait(a.members) || '').localeCompare(shellTrait(b.members) || ''));
   const families = clusters.map((cl, idx) => {
     const family_id = `F${String(idx + 1).padStart(3, '0')}`;
@@ -483,6 +606,12 @@ export function cluster(mapping, opts = {}) {
     const sources = [...new Set(variants.map((v) => v.source))].sort((a, b) => SOURCE_ORDER.indexOf(a) - SOURCE_ORDER.indexOf(b));
     const dtMember = cl.members.find((m) => m.variant.source === 'datatft');
     const dtKey = dtMember ? dtDraft.get(dtMember.variant.source_comp_id)?.source_family_key || '' : '';
+    const sitTokens = [];
+    for (const v of variants) {
+      if (!v.is_situational) continue;
+      for (const tok of String(v.situational_reason || '需满足特定前置条件').split('；')) if (tok && !sitTokens.includes(tok)) sitTokens.push(tok);
+    }
+    const familySit = sitTokens.length > 0;
     return {
       family_id,
       display_name: `${meta.name_cn || meta.name_en || cl.carry} · ${shell.name_cn || shellKey}`,
@@ -491,6 +620,8 @@ export function cluster(mapping, opts = {}) {
       source_family_key: dtKey,
       sources,
       variant_count: variants.length,
+      is_situational: familySit,
+      situational_reason: familySit ? sitTokens.join('；') : null,
       variants,
     };
   });

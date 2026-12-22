@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B101B">
+<title>史密奇解锁模拟器 · 云顶之弈 S19 冲分站</title>
+<link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
+<script>(function(){try{var t=localStorage.getItem('tft-theme');document.documentElement.dataset.theme=(t==='light'?'light':'dark');}catch(e){document.documentElement.dataset.theme='dark';}})();</script>
+<link rel="stylesheet" href="assets/site.css?v=20261222e">
+<link rel="stylesheet" href="assets/smeech.css?v=20261221a">
+</head>
+<body>
+<a class="skip" href="#main">跳到主内容</a>
+
+<header class="topbar" id="top">
+  <a class="brand" href="index.html">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 21 6.75v10.5L12 22.5 3 17.25V6.75Z" fill="none" stroke="currentColor" stroke-width="1.6" style="color:var(--gold)"/><path d="M12 6.2 16.8 9v6L12 17.8 7.2 15V9Z" fill="var(--gold)" opacity=".85"/></svg>
+    <span class="txt">云顶之弈 <b>S19</b> 冲分站</span>
+  </a>
+  <nav class="topnav" aria-label="主导航">
+    <a href="index.html" data-nav="index">阵容榜</a>
+    <a href="opening.html" data-nav="opening">开局定阵</a>
+    <a href="items.html" data-nav="items">装备查询</a>
+    <a href="augments.html" data-nav="augments">海克斯</a>
+    <a href="diff.html" data-nav="diff">各服风向</a>
+    <a href="emblems.html" data-nav="emblems">转职推荐</a>
+    <a href="mechanics.html" data-nav="mechanics">赛季速查</a>
+    <a href="editor.html" data-nav="editor">阵容编辑器</a>
+    <a href="patches.html" data-nav="patches">版本更新</a>
+    <a href="smeech.html" data-nav="smeech" aria-current="page">史密奇模拟器</a>
+    <a href="sources.html" data-nav="sources">数据说明</a>
+  </nav>
+  <div class="top-right">
+    <span class="src-ver closed" id="src-ver">
+      <button class="ver-pill" id="src-ver-toggle" type="button" aria-expanded="false" aria-controls="src-ver-body"><span id="ver-pill-label">…</span><span class="tri" aria-hidden="true">▾</span></button>
+      <div class="src-ver-body" id="src-ver-body" role="region" aria-label="各数据源当前版本"></div>
+    </span>
+    <button class="theme-btn" id="theme-btn" type="button">浅色</button>
+  </div>
+</header>
+
+<header class="hero">
+  <h1>史密奇解锁模拟器<span class="accent">9 级 · ≥ 9 非专属羁绊 · 人口 ≤ 9</span></h1>
+  <p class="lede">在「当前已有棋子」中挑选你的棋子，并最多锁定 3 个 C 位；系统在浏览器本地实时求解 9 级史密奇解锁阵容。全部保留可行时进入完全保留模式，否则自动切换为最大保留优化，并始终强制保留已锁定的 C 位。</p>
+  <div class="sm-rule-kpis" id="sm-rule-kpis" aria-label="解锁规则"></div>
+</header>
+
+<div class="wrap" id="main">
+  <section class="sm-panel" id="sm-selected-panel">
+    <div class="sm-sec-head">
+      <h2><span class="no">01</span>当前已有棋子</h2>
+      <div class="sm-examples" role="group" aria-label="快捷示例">
+        <button type="button" class="sm-btn ghost" id="sm-example-a">示例：完全保留</button>
+        <button type="button" class="sm-btn ghost" id="sm-example-b">示例：锁C位最大保留</button>
+        <button type="button" class="sm-btn ghost" id="sm-clear">清空</button>
+      </div>
+    </div>
+    <div class="rule" aria-hidden="true"></div>
+    <div class="sm-sel-stats" id="sm-sel-stats"></div>
+    <div class="sm-hint" id="sm-hint" role="status" aria-live="polite" hidden></div>
+    <div class="sm-selected-list" id="sm-selected"></div>
+  </section>
+
+  <section class="sm-panel" id="sm-picker-panel">
+    <div class="sm-sec-head">
+      <h2><span class="no">02</span>选择已有棋子</h2>
+      <span class="sm-picker-meta" id="sm-picker-meta"></span>
+    </div>
+    <div class="rule" aria-hidden="true"></div>
+    <div class="sm-toolbar">
+      <span class="search sm-search">
+        <input id="sm-q" type="search" placeholder="搜索英雄名称 / 英文名 / 羁绊…" aria-label="搜索英雄">
+      </span>
+      <div class="sm-costs" id="sm-costs" role="group" aria-label="按费用筛选"></div>
+      <select id="sm-trait-filter" class="ctl sm-trait-select" aria-label="按羁绊筛选"></select>
+      <label class="sm-unlock-toggle" title="关闭后，需解锁英雄不可选，也不会被推荐补入阵容">
+        <input type="checkbox" id="sm-allow-unlock" checked>
+        <span>允许推荐解锁英雄（需先完成解锁任务）</span>
+      </label>
+    </div>
+    <div class="sm-hero-grid" id="sm-hero-grid"></div>
+  </section>
+
+  <section class="sm-panel sm-rec-sec" id="sm-rec-panel">
+    <div class="sm-sec-head">
+      <h2><span class="no">03</span>推荐解锁阵容</h2>
+      <span class="sm-rec-note" id="sm-rec-note"></span>
+    </div>
+    <div class="rule" aria-hidden="true"></div>
+    <div class="sm-legend" id="sm-legend" aria-label="推荐阵容棋子高亮图例">
+      <span class="sm-legend-title">图例</span>
+      <span class="sm-legend-item"><span class="sm-legend-chip lg-locked"><i>C</i><span class="sm-triangle"></span><span class="sm-underline"></span></span>已锁定 C 位（绝对保留）</span>
+      <span class="sm-legend-item"><span class="sm-legend-chip lg-kept"><span class="sm-triangle"></span><span class="sm-underline"></span></span>已保留的已有棋子</span>
+      <span class="sm-legend-item"><span class="sm-legend-chip lg-new"></span>新补充的凑羁绊棋子</span>
+      <span class="sm-legend-item"><span class="sm-legend-lock">需解锁</span>需先完成解锁任务</span>
+    </div>
+    <div id="sm-rec" aria-live="polite"></div>
+  </section>
+</div>
+
+<footer class="site">
+  <div class="foot-inner" id="foot-meta"></div>
+  <div class="foot-inner" style="padding-top:0">
+    <b>站内导航</b>：<a href="index.html">版本阵容榜</a> · <a href="opening.html">开局定阵</a> · <a href="items.html">装备查询</a> · <a href="augments.html">海克斯强化</a> · <a href="diff.html">各服风向</a> · <a href="emblems.html">转职推荐</a> · <a href="mechanics.html">赛季速查</a> · <a href="editor.html">阵容编辑器</a> · <a href="patches.html">版本更新</a> · <a href="smeech.html">史密奇模拟器</a> · <a href="sources.html">数据说明</a>
+  </div>
+</footer>
+
+<script src="assets/site.js?v=20261222f"></script>
+<script src="assets/smeech.js?v=20261221a"></script>
+</body>
+</html>

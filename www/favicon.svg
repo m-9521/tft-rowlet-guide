@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#18253D"/>
+      <stop offset="1" stop-color="#090E18"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8DC88"/>
+      <stop offset="0.5" stop-color="#E2B75B"/>
+      <stop offset="1" stop-color="#B88228"/>
+    </linearGradient>
+    <linearGradient id="topFacet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FEF0B8"/>
+      <stop offset="1" stop-color="#E2B75B"/>
+    </linearGradient>
+    <linearGradient id="blFacet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="brFacet" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D9A441"/>
+      <stop offset="1" stop-color="#8F6218"/>
+    </linearGradient>
+  </defs>
+
+  <polygon points="32,3 57.1,17.5 57.1,46.5 32,61 6.9,46.5 6.9,17.5"
+           fill="url(#bgGrad)" stroke="url(#goldGrad)" stroke-width="4.2" stroke-linejoin="round"/>
+
+  <polygon points="32,16.5 45.4,24.25 32,32 18.6,24.25" fill="url(#topFacet)"/>
+  <polygon points="18.6,24.25 32,32 32,47.5 18.6,39.75" fill="url(#blFacet)"/>
+  <polygon points="45.4,24.25 45.4,39.75 32,47.5 32,32" fill="url(#brFacet)"/>
+
+  <polygon points="32,27.5 36.2,32 32,36.5 27.8,32" fill="#FFFFFF" opacity="0.95"/>
+</svg>

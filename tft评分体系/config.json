@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "normalization": "percentile",
+  "resolve_degenerate": "redistribute",
+  "grading": {
+    "method": "threshold",
+    "thresholds": {"S": 0.75, "A": 0.58, "B": 0.40, "C": 0.22},
+    "rank_quota": ["S", "A", "A", "B", "B", "C", "C", "D"],
+    "tie_policy": "same_score_same_grade"
+  },
+  "postmatch": {
+    "dimensions": [
+      {
+        "key": "result", "label": "结果", "weight": 0.40,
+        "metrics": [
+          {"key": "placement", "label": "最终名次", "weight": 0.75, "higher_better": false, "source": "official"},
+          {"key": "survival_time", "label": "存活时长(秒,退化时回退last_round)", "weight": 0.25, "higher_better": true, "source": "official"}
+        ]
+      },
+      {
+        "key": "combat", "label": "战斗", "weight": 0.22,
+        "metrics": [
+          {"key": "damage_to_players", "label": "对玩家总伤害", "weight": 0.65, "higher_better": true, "source": "official"},
+          {"key": "players_eliminated", "label": "淘汰人数", "weight": 0.35, "higher_better": true, "source": "official"}
+        ]
+      },
+      {
+        "key": "economy", "label": "运营", "weight": 0.16,
+        "metrics": [
+          {"key": "level", "label": "终局等级", "weight": 0.55, "higher_better": true, "source": "official"},
+          {"key": "gold_left", "label": "残币", "weight": 0.45, "higher_better": true, "source": "official"}
+        ]
+      },
+      {
+        "key": "comp", "label": "阵容", "weight": 0.22,
+        "metrics": [
+          {"key": "trait_quality", "label": "羁绊质量(Σ tier_current×style权重)", "weight": 0.45, "higher_better": true, "source": "official"},
+          {"key": "board_value", "label": "棋盘价值(Σ 费用×3^(星级-1))", "weight": 0.40, "higher_better": true, "source": "official"},
+          {"key": "item_count", "label": "成型装备数", "weight": 0.15, "higher_better": true, "source": "official"}
+        ]
+      },
+      {
+        "key": "augment", "label": "强化(默认不计分)", "weight": 0.0,
+        "metrics": [
+          {"key": "augment_count", "label": "强化数量(占位,无强度基线)", "weight": 1.0, "higher_better": true, "source": "official", "policy_sensitive": true}
+        ]
+      }
+    ]
+  },
+  "realtime": {
+    "dimensions": [
+      {
+        "key": "result", "label": "结果", "weight": 0.40,
+        "metrics": [
+          {"key": "final_standing", "label": "最终名次(ffaStanding,局末才准)", "weight": 1.0, "higher_better": false, "source": "overwolf"}
+        ]
+      },
+      {
+        "key": "tempo", "label": "节奏", "weight": 0.27,
+        "metrics": [
+          {"key": "avg_health", "label": "平均血量(时间线均值)", "weight": 0.55, "higher_better": true, "source": "overwolf"},
+          {"key": "round_win_rate", "label": "PVP回合胜率", "weight": 0.45, "higher_better": true, "source": "overwolf"}
+        ]
+      },
+      {
+        "key": "growth", "label": "成长", "weight": 0.18,
+        "metrics": [
+          {"key": "max_level", "label": "终局等级", "weight": 1.0, "higher_better": true, "source": "overwolf"}
+        ]
+      },
+      {
+        "key": "board", "label": "棋盘", "weight": 0.15,
+        "metrics": [
+          {"key": "board_value", "label": "末次快照棋盘价值", "weight": 1.0, "higher_better": true, "source": "overwolf"}
+        ]
+      }
+    ],
+    "local_combat_profile": {
+      "include_in_lobby_score": false,
+      "gold_income": {"start_gold": 2, "base_income_per_round": 5},
+      "weights": {
+        "damage_per_round": 0.35,
+        "damage_conversion": 0.25,
+        "healing_per_round": 0.20,
+        "mitigation_per_round": 0.20
+      },
+      "reference_full_score": {
+        "damage_per_round": 2400,
+        "damage_conversion": 300,
+        "healing_per_round": 120,
+        "mitigation_per_round": 700
+      }
+    }
+  }
+}

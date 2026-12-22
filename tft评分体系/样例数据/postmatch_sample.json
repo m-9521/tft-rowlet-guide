@@ -1,0 +1,249 @@
+{
+  "metadata": {
+    "data_version": "24",
+    "match_id": "TFT19_4535342565",
+    "participants": [
+      "taco0001-aaaa-bbbb-cccc-000000000001",
+      "shad0002-aaaa-bbbb-cccc-000000000002",
+      "neon0003-aaaa-bbbb-cccc-000000000003",
+      "glit0004-aaaa-bbbb-cccc-000000000004",
+      "arca0005-aaaa-bbbb-cccc-000000000005",
+      "pixe0006-aaaa-bbbb-cccc-000000000006",
+      "cybe0007-aaaa-bbbb-cccc-000000000007",
+      "quan0008-aaaa-bbbb-cccc-000000000008"
+    ]
+  },
+  "info": {
+    "endOfGameResult": "GameComplete",
+    "game_variation": "TFT19",
+    "game_version": "Version 15.24.312.1234 (Dec 9 2026)",
+    "tft_game_type": "standard",
+    "tft_set_core_name": "TFTSet19",
+    "tft_set_number": 19,
+    "gameCreation": 1797000000000,
+    "game_datetime": 1797002310500,
+    "gameId": 4535342565,
+    "game_length": 2310.5,
+    "mapId": 22,
+    "queueId": 1100,
+    "participants": [
+      {
+        "puuid": "taco0001-aaaa-bbbb-cccc-000000000001",
+        "partner_group_id": 0,
+        "placement": 1,
+        "level": 10,
+        "last_round": 42,
+        "time_eliminated": 2310.0,
+        "gold_left": 4,
+        "players_eliminated": 3,
+        "total_damage_to_players": 156,
+        "augments": ["TFT19_Augment_ElectrochargeII", "TFT19_Augment_SalvageBinPlus", "TFT19_Augment_ComponentGrabBag"],
+        "companion": {"content_ID": "5897ad9f-4665-4372-8f3e-6c878adb8918", "item_ID": 0, "skin_ID": 2, "species": "Whisker"},
+        "missions": {},
+        "traits": [
+          {"name": "TFT19_Collab", "num_units": 5, "style": 4, "tier_current": 2, "tier_total": 2},
+          {"name": "TFT19_Encore", "num_units": 4, "style": 3, "tier_current": 2, "tier_total": 3},
+          {"name": "TFT19_Frontman", "num_units": 3, "style": 1, "tier_current": 2, "tier_total": 3},
+          {"name": "TFT19_Prodigy", "num_units": 2, "style": 0, "tier_current": 0, "tier_total": 4}
+        ],
+        "units": [
+          {"character_id": "TFT19_Gragas", "name": "Gragas", "rarity": 4, "tier": 2, "chosen": null, "items": [1042, 3001], "itemNames": ["TFT_Item_GuinsoosRageblade", "TFT_Item_RedBuff"]},
+          {"character_id": "TFT19_Yuumi", "name": "Yuumi", "rarity": 4, "tier": 2, "chosen": null, "items": [3002, 3004], "itemNames": ["TFT_Item_BlueBuff", "TFT_Item_RabadonsDeathcap"]},
+          {"character_id": "TFT19_Ekko", "name": "Ekko", "rarity": 3, "tier": 2, "chosen": null, "items": [3003], "itemNames": ["TFT_Item_WarmogsArmor"]},
+          {"character_id": "TFT19_Illaoi", "name": "Illaoi", "rarity": 3, "tier": 2, "chosen": null, "items": [3005], "itemNames": ["TFT_Item_GargoyleStoneplate"]},
+          {"character_id": "TFT19_Rakan", "name": "Rakan", "rarity": 2, "tier": 2, "chosen": null, "items": [3006], "itemNames": ["TFT_Item_SpearOfShojin"]},
+          {"character_id": "TFT19_Sentry", "name": "Sentry", "rarity": 2, "tier": 2, "chosen": null, "items": [3007], "itemNames": ["TFT_Item_BrambleVest"]},
+          {"character_id": "TFT19_Xayah", "name": "Xayah", "rarity": 1, "tier": 3, "chosen": null, "items": [3008], "itemNames": ["TFT_Item_LastWhisper"]},
+          {"character_id": "TFT19_Kobuko", "name": "Kobuko", "rarity": 0, "tier": 3, "chosen": null, "items": [3009], "itemNames": ["TFT_Item_DragonsClaw"]}
+        ]
+      },
+      {
+        "puuid": "shad0002-aaaa-bbbb-cccc-000000000002",
+        "partner_group_id": 0,
+        "placement": 2,
+        "level": 10,
+        "last_round": 40,
+        "time_eliminated": 2210.0,
+        "gold_left": 23,
+        "players_eliminated": 1,
+        "total_damage_to_players": 88,
+        "augments": ["TFT19_Augment_CyberneticUplinkII", "TFT19_Augment_TinyTitans", "TFT19_Augment_InvestmentStrategy"],
+        "companion": {"content_ID": "0a6f3c21-9c11-4a5e-b3a2-1c2d3e4f5a6b", "item_ID": 0, "skin_ID": 0, "species": "Molediver"},
+        "traits": [
+          {"name": "TFT19_DemonVision", "num_units": 6, "style": 3, "tier_current": 3, "tier_total": 4},
+          {"name": "TFT19_Arcanist", "num_units": 4, "style": 2, "tier_current": 3, "tier_total": 4},
+          {"name": "TFT19_Frontman", "num_units": 2, "style": 1, "tier_current": 1, "tier_total": 3}
+        ],
+        "units": [
+          {"character_id": "TFT19_Gragas", "name": "Gragas", "rarity": 4, "tier": 2, "chosen": null, "items": [1042, 3001], "itemNames": ["TFT_Item_GuinsoosRageblade", "TFT_Item_RedBuff"]},
+          {"character_id": "TFT19_Ekko", "name": "Ekko", "rarity": 3, "tier": 2, "chosen": null, "items": [3002, 3004], "itemNames": ["TFT_Item_BlueBuff", "TFT_Item_RabadonsDeathcap"]},
+          {"character_id": "TFT19_Illaoi", "name": "Illaoi", "rarity": 3, "tier": 2, "chosen": null, "items": [3005], "itemNames": ["TFT_Item_GargoyleStoneplate"]},
+          {"character_id": "TFT19_Sentry", "name": "Sentry", "rarity": 2, "tier": 2, "chosen": null, "items": [3006], "itemNames": ["TFT_Item_SpearOfShojin"]},
+          {"character_id": "TFT19_Rakan", "name": "Rakan", "rarity": 2, "tier": 2, "chosen": null, "items": [3007], "itemNames": ["TFT_Item_BrambleVest"]},
+          {"character_id": "TFT19_Karma", "name": "Karma", "rarity": 1, "tier": 2, "chosen": null, "items": [3008], "itemNames": ["TFT_Item_LastWhisper"]},
+          {"character_id": "TFT19_Kobuko", "name": "Kobuko", "rarity": 0, "tier": 2, "chosen": null, "items": [3009], "itemNames": ["TFT_Item_DragonsClaw"]},
+          {"character_id": "TFT19_Shen", "name": "Shen", "rarity": 0, "tier": 2, "chosen": null, "items": [], "itemNames": []}
+        ]
+      },
+      {
+        "puuid": "neon0003-aaaa-bbbb-cccc-000000000003",
+        "partner_group_id": 0,
+        "placement": 3,
+        "level": 9,
+        "last_round": 38,
+        "time_eliminated": 2105.0,
+        "gold_left": 2,
+        "players_eliminated": 2,
+        "total_damage_to_players": 132,
+        "augments": ["TFT19_Augment_PandorasItems", "TFT19_Augment_CombatBandage", "TFT19_Augment_PrismaticTicket"],
+        "companion": {"content_ID": "1b7d4e32-8d22-4b6f-c4b3-2d3e4f5a6b7c", "item_ID": 0, "skin_ID": 1, "species": "Nimblefoot"},
+        "missions": {},
+        "traits": [
+          {"name": "TFT19_Illbeats", "num_units": 5, "style": 2, "tier_current": 3, "tier_total": 3},
+          {"name": "TFT19_OceanSong", "num_units": 4, "style": 2, "tier_current": 2, "tier_total": 4},
+          {"name": "TFT19_Juggernaut", "num_units": 2, "style": 0, "tier_current": 0, "tier_total": 2}
+        ],
+        "units": [
+          {"character_id": "TFT19_Akali", "name": "Akali", "rarity": 3, "tier": 2, "chosen": null, "items": [3001, 3002, 3003], "itemNames": ["TFT_Item_RedBuff", "TFT_Item_BlueBuff", "TFT_Item_WarmogsArmor"]},
+          {"character_id": "TFT19_Sentry", "name": "Sentry", "rarity": 2, "tier": 2, "chosen": null, "items": [3004, 3005], "itemNames": ["TFT_Item_RabadonsDeathcap", "TFT_Item_GargoyleStoneplate"]},
+          {"character_id": "TFT19_Renekton", "name": "Renekton", "rarity": 2, "tier": 1, "chosen": null, "items": [3006], "itemNames": ["TFT_Item_SpearOfShojin"]},
+          {"character_id": "TFT19_Rakan", "name": "Rakan", "rarity": 2, "tier": 2, "chosen": null, "items": [3007, 3008], "itemNames": ["TFT_Item_BrambleVest", "TFT_Item_LastWhisper"]},
+          {"character_id": "TFT19_Xayah", "name": "Xayah", "rarity": 1, "tier": 2, "chosen": null, "items": [3009], "itemNames": ["TFT_Item_DragonsClaw"]},
+          {"character_id": "TFT19_Kobuko", "name": "Kobuko", "rarity": 0, "tier": 3, "chosen": null, "items": [3010, 3011], "itemNames": ["TFT_Item_WarmogsArmor", "TFT_Item_BrambleVest"]},
+          {"character_id": "TFT19_Shen", "name": "Shen", "rarity": 0, "tier": 2, "chosen": null, "items": [], "itemNames": []}
+        ]
+      },
+      {
+        "puuid": "glit0004-aaaa-bbbb-cccc-000000000004",
+        "partner_group_id": 0,
+        "placement": 4,
+        "level": 9,
+        "last_round": 35,
+        "time_eliminated": 1980.0,
+        "gold_left": 11,
+        "players_eliminated": 1,
+        "total_damage_to_players": 120,
+        "augments": ["TFT19_Augment_RollingThunder", "TFT19_Augment_EscapeVelocity", "TFT19_Augment_MagicRoll"],
+        "companion": {"content_ID": "2c8e5f43-9e33-4c70-d5c4-3e4f5a6b7c8d", "item_ID": 0, "skin_ID": 0, "species": "Featherknight"},
+        "missions": {},
+        "traits": [
+          {"name": "TFT19_TrueDamage", "num_units": 5, "style": 2, "tier_current": 3, "tier_total": 3},
+          {"name": "TFT19_Frontman", "num_units": 3, "style": 1, "tier_current": 2, "tier_total": 3}
+        ],
+        "units": [
+          {"character_id": "TFT19_Varus", "name": "Varus", "rarity": 3, "tier": 2, "chosen": null, "items": [1042, 3001], "itemNames": ["TFT_Item_GuinsoosRageblade", "TFT_Item_RedBuff"]},
+          {"character_id": "TFT19_Malzahar", "name": "Malzahar", "rarity": 3, "tier": 1, "chosen": null, "items": [3002], "itemNames": ["TFT_Item_BlueBuff"]},
+          {"character_id": "TFT19_Camille", "name": "Camille", "rarity": 2, "tier": 2, "chosen": null, "items": [3003, 3004], "itemNames": ["TFT_Item_WarmogsArmor", "TFT_Item_RabadonsDeathcap"]},
+          {"character_id": "TFT19_Renekton", "name": "Renekton", "rarity": 2, "tier": 2, "chosen": null, "items": [3005], "itemNames": ["TFT_Item_GargoyleStoneplate"]},
+          {"character_id": "TFT19_Xayah", "name": "Xayah", "rarity": 1, "tier": 2, "chosen": null, "items": [3006], "itemNames": ["TFT_Item_SpearOfShojin"]},
+          {"character_id": "TFT19_Karma", "name": "Karma", "rarity": 1, "tier": 2, "chosen": null, "items": [], "itemNames": []},
+          {"character_id": "TFT19_Shen", "name": "Shen", "rarity": 0, "tier": 3, "chosen": null, "items": [3007], "itemNames": ["TFT_Item_BrambleVest"]},
+          {"character_id": "TFT19_Kobuko", "name": "Kobuko", "rarity": 0, "tier": 2, "chosen": null, "items": [], "itemNames": []}
+        ]
+      },
+      {
+        "puuid": "arca0005-aaaa-bbbb-cccc-000000000005",
+        "partner_group_id": 0,
+        "placement": 5,
+        "level": 9,
+        "last_round": 33,
+        "time_eliminated": 1810.0,
+        "gold_left": 0,
+        "players_eliminated": 2,
+        "total_damage_to_players": 141,
+        "augments": ["TFT19_Augment_BronzeForLife", "TFT19_Augment_HeavyHitters", "TFT19_Augment_ArcaneVandal"],
+        "companion": {"content_ID": "3d9f6044-af44-4d81-e6d5-4f5a6b7c8d9e", "item_ID": 0, "skin_ID": 3, "species": "Shisa"},
+        "missions": {},
+        "traits": [
+          {"name": "TFT19_Prodigy", "num_units": 6, "style": 3, "tier_current": 3, "tier_total": 4},
+          {"name": "TFT19_Juggernaut", "num_units": 3, "style": 1, "tier_current": 3, "tier_total": 3}
+        ],
+        "units": [
+          {"character_id": "TFT19_Karthus", "name": "Karthus", "rarity": 4, "tier": 1, "chosen": null, "items": [3001], "itemNames": ["TFT_Item_RedBuff"]},
+          {"character_id": "TFT19_Sett", "name": "Sett", "rarity": 4, "tier": 2, "chosen": null, "items": [1042, 3002], "itemNames": ["TFT_Item_GuinsoosRageblade", "TFT_Item_BlueBuff"]},
+          {"character_id": "TFT19_Varus", "name": "Varus", "rarity": 3, "tier": 2, "chosen": null, "items": [3003], "itemNames": ["TFT_Item_WarmogsArmor"]},
+          {"character_id": "TFT19_Malzahar", "name": "Malzahar", "rarity": 3, "tier": 2, "chosen": null, "items": [3004], "itemNames": ["TFT_Item_RabadonsDeathcap"]},
+          {"character_id": "TFT19_Akali", "name": "Akali", "rarity": 3, "tier": 2, "chosen": null, "items": [3005], "itemNames": ["TFT_Item_GargoyleStoneplate"]},
+          {"character_id": "TFT19_Renekton", "name": "Renekton", "rarity": 2, "tier": 2, "chosen": null, "items": [3006], "itemNames": ["TFT_Item_SpearOfShojin"]},
+          {"character_id": "TFT19_Camille", "name": "Camille", "rarity": 2, "tier": 2, "chosen": null, "items": [], "itemNames": []},
+          {"character_id": "TFT19_Rakan", "name": "Rakan", "rarity": 2, "tier": 2, "chosen": null, "items": [], "itemNames": []},
+          {"character_id": "TFT19_Shen", "name": "Shen", "rarity": 0, "tier": 2, "chosen": null, "items": [], "itemNames": []}
+        ]
+      },
+      {
+        "puuid": "pixe0006-aaaa-bbbb-cccc-000000000006",
+        "partner_group_id": 0,
+        "placement": 6,
+        "level": 8,
+        "last_round": 29,
+        "time_eliminated": 1605.0,
+        "gold_left": 6,
+        "players_eliminated": 0,
+        "total_damage_to_players": 95,
+        "augments": ["TFT19_Augment_CombatBandage", "TFT19_Augment_ItemGrabBag", "TFT19_Augment_WanderingTrainer"],
+        "companion": {"content_ID": "4ea07155-b055-4e92-f7e6-5a6b7c8d9e0f", "item_ID": 0, "skin_ID": 0, "species": "Hushtail"},
+        "missions": {},
+        "traits": [
+          {"name": "TFT19_Arcanist", "num_units": 4, "style": 2, "tier_current": 2, "tier_total": 4},
+          {"name": "TFT19_Juggernaut", "num_units": 2, "style": 1, "tier_current": 2, "tier_total": 2}
+        ],
+        "units": [
+          {"character_id": "TFT19_Camille", "name": "Camille", "rarity": 2, "tier": 2, "chosen": null, "items": [3001, 3002], "itemNames": ["TFT_Item_RedBuff", "TFT_Item_BlueBuff"]},
+          {"character_id": "TFT19_Renekton", "name": "Renekton", "rarity": 2, "tier": 1, "chosen": null, "items": [3003], "itemNames": ["TFT_Item_WarmogsArmor"]},
+          {"character_id": "TFT19_Karma", "name": "Karma", "rarity": 1, "tier": 2, "chosen": null, "items": [3004], "itemNames": ["TFT_Item_RabadonsDeathcap"]},
+          {"character_id": "TFT19_Xayah", "name": "Xayah", "rarity": 1, "tier": 2, "chosen": null, "items": [3005], "itemNames": ["TFT_Item_GargoyleStoneplate"]},
+          {"character_id": "TFT19_Shen", "name": "Shen", "rarity": 0, "tier": 2, "chosen": null, "items": [3006], "itemNames": ["TFT_Item_SpearOfShojin"]},
+          {"character_id": "TFT19_Kobuko", "name": "Kobuko", "rarity": 0, "tier": 2, "chosen": null, "items": [], "itemNames": []}
+        ]
+      },
+      {
+        "puuid": "cybe0007-aaaa-bbbb-cccc-000000000007",
+        "partner_group_id": 0,
+        "placement": 7,
+        "level": 8,
+        "last_round": 23,
+        "time_eliminated": 1240.0,
+        "gold_left": 14,
+        "players_eliminated": 0,
+        "total_damage_to_players": 97,
+        "augments": ["TFT19_Augment_ElectrochargeI", "TFT19_Augment_FinalAscension", "TFT19_Augment_ClockworkAccelerator"],
+        "companion": {"content_ID": "5fb18266-c166-4fa3-a8f7-6b7c8d9e0f1a", "item_ID": 0, "skin_ID": 1, "species": "Lightcharger"},
+        "missions": {},
+        "traits": [
+          {"name": "TFT19_Encore", "num_units": 2, "style": 2, "tier_current": 1, "tier_total": 3},
+          {"name": "TFT19_Frontman", "num_units": 2, "style": 1, "tier_current": 2, "tier_total": 2}
+        ],
+        "units": [
+          {"character_id": "TFT19_Sentry", "name": "Sentry", "rarity": 2, "tier": 2, "chosen": null, "items": [3001, 3002], "itemNames": ["TFT_Item_RedBuff", "TFT_Item_BlueBuff"]},
+          {"character_id": "TFT19_Xayah", "name": "Xayah", "rarity": 1, "tier": 1, "chosen": null, "items": [3003], "itemNames": ["TFT_Item_WarmogsArmor"]},
+          {"character_id": "TFT19_Karma", "name": "Karma", "rarity": 1, "tier": 2, "chosen": null, "items": [3004], "itemNames": ["TFT_Item_RabadonsDeathcap"]},
+          {"character_id": "TFT19_Shen", "name": "Shen", "rarity": 0, "tier": 2, "chosen": null, "items": [3005], "itemNames": ["TFT_Item_GargoyleStoneplate"]},
+          {"character_id": "TFT19_Kobuko", "name": "Kobuko", "rarity": 0, "tier": 2, "chosen": null, "items": [], "itemNames": []}
+        ]
+      },
+      {
+        "puuid": "quan0008-aaaa-bbbb-cccc-000000000008",
+        "partner_group_id": 0,
+        "placement": 8,
+        "level": 7,
+        "last_round": 18,
+        "time_eliminated": 902.0,
+        "gold_left": 31,
+        "players_eliminated": 0,
+        "total_damage_to_players": 41,
+        "augments": ["TFT19_Augment_TinyTitans", "TFT19_Augment_InvestmentStrategy", "TFT19_Augment_MagicRoll"],
+        "companion": {"content_ID": "60c29377-d277-4ab4-b908-7c8d9e0f1a2b", "item_ID": 0, "skin_ID": 0, "species": "Blazeborn"},
+        "missions": {},
+        "traits": [
+          {"name": "TFT19_Frontman", "num_units": 2, "style": 1, "tier_current": 2, "tier_total": 3}
+        ],
+        "units": [
+          {"character_id": "TFT19_Rakan", "name": "Rakan", "rarity": 2, "tier": 2, "chosen": null, "items": [3001], "itemNames": ["TFT_Item_RedBuff"]},
+          {"character_id": "TFT19_Xayah", "name": "Xayah", "rarity": 1, "tier": 1, "chosen": {"trait": "TFT19_Encore", "stars": 1}, "items": [3002], "itemNames": ["TFT_Item_BlueBuff"]},
+          {"character_id": "TFT19_Shen", "name": "Shen", "rarity": 0, "tier": 2, "chosen": null, "items": [3003], "itemNames": ["TFT_Item_WarmogsArmor"]},
+          {"character_id": "TFT19_Kobuko", "name": "Kobuko", "rarity": 0, "tier": 2, "chosen": null, "items": [3004], "itemNames": ["TFT_Item_RabadonsDeathcap"]}
+        ]
+      }
+    ]
+  }
+}

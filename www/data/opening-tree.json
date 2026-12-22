@@ -1,0 +1,3329 @@
+{
+  "schema_version": 3,
+  "set": 19,
+  "title": "开局定阵决策树",
+  "updated_at": "2026-12-22T03:31:43.776Z",
+  "generated_from": {
+    "source": "DataTFT strategies + TFT Academy tips/augmentTypes/carousel + TFT Labs gameplan/priority + MetaTFT Pro Augments/levelling + OP.GG requirement badges + Tactics core items/levels + LoLCHESS curated augments + 7-source families/consensus/catalog",
+    "strategies_dir": "../collector/raw/datatft/19.2/emerald/5d/strategies",
+    "datatft_strategies": 41,
+    "mapped_strategies": 37,
+    "sources": [
+      "datatft",
+      "tactics",
+      "opgg",
+      "metatft",
+      "tftlabs",
+      "lolchess",
+      "tftacademy"
+    ],
+    "source_coverage": {
+      "datatft": {
+        "raw": "tft-site-v2/collector/raw/datatft/19.2/emerald/5d/strategies",
+        "records": 41,
+        "matched": 37,
+        "fields": "strategies.open/core/earlyDesc/midDesc/finalDesc/tags/titleApi"
+      },
+      "tftacademy": {
+        "raw": "tft-site-v2/collector/raw/tftacademy/comps.json",
+        "records": 56,
+        "matched": 56,
+        "fields": "tips(Stage 2)/augmentsTip/augmentTypes/carousel/earlyComp/style"
+      },
+      "tftlabs": {
+        "raw": "tft-site-v2/collector/raw/tftlabs/comps.json",
+        "records": 51,
+        "matched": 43,
+        "fields": "deck_detail_json/augment_guide/augment_priority_json/item_priority_json"
+      },
+      "metatft": {
+        "raw": "tft-site-v2/collector/raw/metatft/comps_data.json",
+        "records": 68,
+        "matched": 68,
+        "pro_augments": 38,
+        "pro_augments_matched": 38,
+        "fields": "levelling/top_itemNames/builds + pro_augments S 梯队"
+      },
+      "opgg": {
+        "raw": "tft-site-v2/collector/raw/opgg/meta-trends-comps.html",
+        "records": 45,
+        "matched": 26,
+        "badges_matched": 0,
+        "fields": "requirementBadges(augment/emblem) + roster 核心装备（无开局文字）"
+      },
+      "tactics": {
+        "raw": "tft-site-v2/collector/raw/tactics/api_team-compositions_1_16250.json",
+        "records": 99,
+        "matched": 17,
+        "unit_items_hits": 0,
+        "fields": "levels/unitItems（augments 为空，无开局文字）"
+      },
+      "lolchess": {
+        "raw": "tft-site-v2/collector/raw/lolchess/meta.json",
+        "records": 40,
+        "variants": 40,
+        "fields": "guideDecks 仅 tier/slots/augments（无开局文字/条件）；采用推荐强化 + 核心装备名单"
+      }
+    },
+    "variant_counts_by_source": {
+      "datatft": 41,
+      "tactics": 34,
+      "opgg": 42,
+      "metatft": 68,
+      "tftlabs": 46,
+      "lolchess": 40,
+      "tftacademy": 57
+    },
+    "specific_conditions": {
+      "hero": [
+        {
+          "id": "hero-DA_Elise19_HeroAugment",
+          "label": "伊莉丝 · 齿痕",
+          "iconRef": "DA_Elise19_HeroAugment",
+          "comps": 2
+        },
+        {
+          "id": "hero-DA_Renekton19_HeroAugment",
+          "label": "雷克顿 · 救生员值班中",
+          "iconRef": "DA_Renekton19_HeroAugment",
+          "comps": 2
+        },
+        {
+          "id": "hero-DA_Kennen19_HeroAugment",
+          "label": "凯南 · 专属强化",
+          "iconRef": "DA_Kennen19_HeroAugment",
+          "comps": 1
+        },
+        {
+          "id": "hero-DA_Sett19_HeroAugment",
+          "label": "瑟提 · 爆梗重拳",
+          "iconRef": "DA_Sett19_HeroAugment",
+          "comps": 1
+        },
+        {
+          "id": "hero-DA_Olaf19_HeroAugment",
+          "label": "奥拉夫 · 狂斧渐强音",
+          "iconRef": "DA_Olaf19_HeroAugment",
+          "comps": 1
+        },
+        {
+          "id": "hero-DA_Lillia19_HeroAugment",
+          "label": "莉莉娅 · 我又蹦又唱",
+          "iconRef": "DA_Lillia19_HeroAugment",
+          "comps": 1
+        },
+        {
+          "id": "hero-DA_Annie19_HeroAugment",
+          "label": "安妮 · 专属强化",
+          "iconRef": "DA_Annie19_HeroAugment",
+          "comps": 1
+        }
+      ],
+      "emblem": [
+        {
+          "id": "emblem-DA_OceanSong19",
+          "label": "海之歌转职",
+          "iconRef": "DA_Oceansong19_Emblem",
+          "comps": 4
+        },
+        {
+          "id": "emblem-DA_KDA19",
+          "label": "K/DA 转职",
+          "iconRef": "DA_KDA19_Emblem",
+          "comps": 4
+        },
+        {
+          "id": "emblem-DA_Heartsteel19",
+          "label": "心之钢转职",
+          "iconRef": "DA_Heartsteel19_Emblem",
+          "comps": 3
+        },
+        {
+          "id": "emblem-DA_Pentakill19",
+          "label": "五杀转职",
+          "iconRef": "DA_Pentakill19_Emblem",
+          "comps": 2
+        },
+        {
+          "id": "emblem-DA_Hitmaker19",
+          "label": "音乐制作人转职",
+          "iconRef": "DA_Hitmaker19_Emblem",
+          "comps": 2
+        },
+        {
+          "id": "emblem-DA_Manager19",
+          "label": "经纪人转职",
+          "iconRef": "DA_Manager19_Emblem",
+          "comps": 2
+        },
+        {
+          "id": "emblem-DA_Mosher19",
+          "label": "舞者转职",
+          "iconRef": "DA_Mosher19_Emblem",
+          "comps": 2
+        },
+        {
+          "id": "emblem-DA_IonicSpark19",
+          "label": "离子火花转职",
+          "iconRef": "DA_IonicSpark19_Emblem",
+          "comps": 2
+        },
+        {
+          "id": "emblem-DA_Swiftstriker19",
+          "label": "迅击鼓手转职",
+          "iconRef": "DA_Swiftstriker19_Emblem",
+          "comps": 2
+        },
+        {
+          "id": "emblem-DA_TrueDamage19",
+          "label": "真实伤害转职",
+          "iconRef": "DA_TrueDamage19_Emblem",
+          "comps": 2
+        },
+        {
+          "id": "emblem-DA_Frontman19",
+          "label": "主唱转职",
+          "iconRef": "DA_Frontman19_Emblem",
+          "comps": 1
+        },
+        {
+          "id": "emblem-DA_Prodigy19",
+          "label": "天才转职",
+          "iconRef": "TFT_Emblem_CHANGEME",
+          "comps": 1
+        },
+        {
+          "id": "emblem-DA_Juggernaut19",
+          "label": "主宰转职",
+          "iconRef": "DA_Juggernaut19_Emblem",
+          "comps": 1
+        },
+        {
+          "id": "emblem-DA_DemonVision19",
+          "label": "摇滚恶魔转职",
+          "iconRef": "DA_DemonVision19_Emblem",
+          "comps": 1
+        },
+        {
+          "id": "emblem-DA_Bodyguard19",
+          "label": "护卫转职",
+          "iconRef": "DA_Bodyguard19_Emblem",
+          "comps": 1
+        }
+      ],
+      "unmatched_hero_signals": 7,
+      "unmatched_emblem_signals": 0
+    },
+    "note": "由 collector/opening_tree.mjs 每日随阵容数据自动生成；多源开局条件/强化/核心装备信号按 family_id 合并去重，说明为中文信号提炼，不复述源站攻略全文；未提供开局文字的源不编造文字条件。"
+  },
+  "root": {
+    "type": "root",
+    "id": "start",
+    "label": "开局",
+    "sublabel": "装备 · 海克斯 · 羁绊 · 来牌/神器",
+    "iconType": "svg",
+    "iconRef": "root-compass",
+    "children": [
+      {
+        "type": "condition",
+        "id": "phys",
+        "label": "物理装",
+        "sublabel": "大剑 / 攻速 / 羊刀起手",
+        "branch": "gold",
+        "iconType": "equip",
+        "iconRef": "DA_Component_BFSword",
+        "children": [
+          {
+            "type": "condition",
+            "id": "phys-bf",
+            "label": "大剑 / 攻速起手",
+            "sublabel": "物理散件或反曲弓开局",
+            "branch": "gold",
+            "iconType": "equip",
+            "iconRef": "DA_Component_BFSword",
+            "children": [
+              {
+                "type": "comp",
+                "id": "phys-bf__F074",
+                "family_id": "F074",
+                "variant_id": "F074-V06",
+                "title": "5 非主流 · 奇亚娜",
+                "note": "主C核心装备偏物理：夜之锋刃、正义之手（8级成型） 主C核心装备偏物理：正义之手、夜之锋刃",
+                "tags": [
+                  "6/7级慢D追三"
+                ],
+                "sources": [
+                  "tactics",
+                  "opgg",
+                  "metatft",
+                  "tftlabs",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "tactics",
+                    "text": "主C核心装备偏物理：夜之锋刃、正义之手（8级成型）"
+                  },
+                  {
+                    "source": "opgg",
+                    "text": "主C核心装备偏物理：正义之手、夜之锋刃"
+                  },
+                  {
+                    "source": "metatft",
+                    "text": "主C核心装备偏物理：夜之锋刃、正义之手（6级慢D）"
+                  },
+                  {
+                    "source": "tftlabs",
+                    "text": "起手装备优先大剑 / 反曲弓"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "2 阶段用物理散件争取连胜，优先大剑 / 反曲弓（2费 追三 / 难度中等）"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "phys-bf__F036",
+                "family_id": "F036",
+                "variant_id": "F036-V07",
+                "title": "6 护卫 · 贾克斯",
+                "note": "主C核心装备偏物理：泰坦的坚决、朔极之矛（8级成型） 主C核心装备偏物理：泰坦的坚决、朔极之矛",
+                "tags": [
+                  "6级慢D追三"
+                ],
+                "sources": [
+                  "tactics",
+                  "opgg",
+                  "metatft",
+                  "tftlabs",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "tactics",
+                    "text": "主C核心装备偏物理：泰坦的坚决、朔极之矛（8级成型）"
+                  },
+                  {
+                    "source": "opgg",
+                    "text": "主C核心装备偏物理：泰坦的坚决、朔极之矛"
+                  },
+                  {
+                    "source": "metatft",
+                    "text": "主C核心装备偏物理：饮血剑、朔极之矛（6级慢D）"
+                  },
+                  {
+                    "source": "tftlabs",
+                    "text": "主C核心装备偏物理：泰坦的坚决、朔极之矛"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "主C核心装备偏物理：泰坦的坚决、饮血剑"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "phys-bf__F021",
+                "family_id": "F021",
+                "variant_id": "F021-V10",
+                "title": "德莱文 · 花式射手",
+                "note": "开局描述：大剑/攻速等物理散件起手。 主C核心装备偏物理：无尽之刃、朔极之矛（7级成型）",
+                "tags": [
+                  "7/8级慢D追三"
+                ],
+                "sources": [
+                  "datatft",
+                  "tactics",
+                  "opgg",
+                  "metatft",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "开局描述：大剑/攻速等物理散件起手。"
+                  },
+                  {
+                    "source": "tactics",
+                    "text": "主C核心装备偏物理：无尽之刃、朔极之矛（7级成型）"
+                  },
+                  {
+                    "source": "opgg",
+                    "text": "主C核心装备偏物理：无尽之刃、朔极之矛"
+                  },
+                  {
+                    "source": "metatft",
+                    "text": "主C核心装备偏物理：无尽之刃、朔极之矛（7级D牌）"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "2 阶段用物理散件争取连胜，优先大剑 / 反曲弓（3费 追三 / 难度中等）"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft",
+              "tactics",
+              "opgg",
+              "metatft",
+              "tftlabs",
+              "tftacademy"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "phys-guinsoo",
+            "label": "野怪掉鬼索的狂暴之刃",
+            "sublabel": "羊刀起手直接定阵",
+            "branch": "gold",
+            "iconType": "equip",
+            "iconRef": "DA_GuinsoosRageblade",
+            "children": [
+              {
+                "type": "comp",
+                "id": "phys-guinsoo__F045",
+                "family_id": "F045",
+                "variant_id": "F045-V02",
+                "title": "凯尔 · 迅击鼓手",
+                "note": "开局描述：鬼索的狂暴之刃起手可直接定阵。",
+                "tags": [
+                  "速8运营"
+                ],
+                "sources": [
+                  "datatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "开局描述：鬼索的狂暴之刃起手可直接定阵。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "phys-guinsoo__F097",
+                "family_id": "F097",
+                "variant_id": "F097-V07",
+                "title": "薇恩 · 主宰",
+                "note": "开局描述：鬼索的狂暴之刃起手可直接定阵。 羊刀（鬼索的狂暴之刃）起手优先（4费 速8 / 难度中等）",
+                "tags": [
+                  "速8运营"
+                ],
+                "sources": [
+                  "datatft",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "开局描述：鬼索的狂暴之刃起手可直接定阵。"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "羊刀（鬼索的狂暴之刃）起手优先（4费 速8 / 难度中等）"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "phys-guinsoo__F040",
+                "family_id": "F040",
+                "variant_id": "F040-V04",
+                "title": "K/DA · 卡莎",
+                "note": "羊刀（鬼索的狂暴之刃）起手优先（3费 追三 / 难度简单）",
+                "tags": [
+                  "6/7级慢D追三"
+                ],
+                "sources": [
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "tftacademy",
+                    "text": "羊刀（鬼索的狂暴之刃）起手优先（3费 追三 / 难度简单）"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft",
+              "tftacademy"
+            ]
+          }
+        ],
+        "sources": [
+          "datatft",
+          "tactics",
+          "opgg",
+          "metatft",
+          "tftlabs",
+          "tftacademy"
+        ]
+      },
+      {
+        "type": "condition",
+        "id": "ap",
+        "label": "法装",
+        "sublabel": "眼泪 / 大棒起手",
+        "branch": "violet",
+        "iconType": "equip",
+        "iconRef": "DA_Component_NeedlesslyLargeRod",
+        "children": [
+          {
+            "type": "condition",
+            "id": "ap-tear",
+            "label": "眼泪 / 大棒起手",
+            "sublabel": "法系散件或 AP 过渡开局",
+            "branch": "violet",
+            "iconType": "equip",
+            "iconRef": "DA_Component_TearOfTheGoddess",
+            "children": [
+              {
+                "type": "comp",
+                "id": "ap-tear__F021",
+                "family_id": "F021",
+                "variant_id": "F021-V10",
+                "title": "德莱文 · 花式射手",
+                "note": "起手优先眼泪 / 大棒，法系散件可定阵（3费 追三 / 难度中等）",
+                "tags": [
+                  "7/8级慢D追三"
+                ],
+                "sources": [
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "tftacademy",
+                    "text": "起手优先眼泪 / 大棒，法系散件可定阵（3费 追三 / 难度中等）"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "ap-tear__F058",
+                "family_id": "F058",
+                "variant_id": "F058-V08",
+                "title": "5 天才 · 玛尔扎哈",
+                "note": "开局描述：眼泪/大棒起手，适合法系散件开局。 起手装备优先眼泪 / 大棒",
+                "tags": [
+                  "7/8级慢D追三"
+                ],
+                "sources": [
+                  "datatft",
+                  "tftlabs",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "开局描述：眼泪/大棒起手，适合法系散件开局。"
+                  },
+                  {
+                    "source": "tftlabs",
+                    "text": "起手装备优先眼泪 / 大棒"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "起手优先眼泪 / 大棒，法系散件可定阵（3费 追三 / 难度中等）"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "ap-tear__F016",
+                "family_id": "F016",
+                "variant_id": "F016-V05",
+                "title": "巴德 · 爵士乐",
+                "note": "起手装备优先眼泪 / 大棒",
+                "tags": [
+                  "爵士乐",
+                  "7级D牌"
+                ],
+                "sources": [
+                  "tftlabs"
+                ],
+                "source_notes": [
+                  {
+                    "source": "tftlabs",
+                    "text": "起手装备优先眼泪 / 大棒"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "ap-tear__F042",
+                "family_id": "F042",
+                "variant_id": "F042-V05",
+                "title": "6 主宰 · 卡尔萨斯",
+                "note": "起手优先眼泪 / 大棒，法系散件可定阵（2费 追三 / 难度简单）",
+                "tags": [
+                  "主宰",
+                  "6级慢D"
+                ],
+                "sources": [
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "tftacademy",
+                    "text": "起手优先眼泪 / 大棒，法系散件可定阵（2费 追三 / 难度简单）"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft",
+              "tftlabs",
+              "tftacademy"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "ap-magic",
+            "label": "法系装备多 / 2星法核",
+            "sublabel": "AP 装备多，前后排都能稳血",
+            "branch": "violet",
+            "iconType": "equip",
+            "iconRef": "DA_RabadonsDeathcap",
+            "children": [
+              {
+                "type": "comp",
+                "id": "ap-magic__F015",
+                "family_id": "F015",
+                "variant_id": "F015-V05",
+                "title": "阿萝拉 · 摇滚恶魔",
+                "note": "开局描述：法系装备多或 AP 过渡，拿到法系散件可考虑。 2 阶段用法系 / AP 过渡，优先法系装备（4费 速8 / 难度中等）",
+                "tags": [
+                  "速8运营"
+                ],
+                "sources": [
+                  "datatft",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "开局描述：法系装备多或 AP 过渡，拿到法系散件可考虑。"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "2 阶段用法系 / AP 过渡，优先法系装备（4费 速8 / 难度中等）"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "ap-magic__F109",
+                "family_id": "F109",
+                "variant_id": "F109-V01",
+                "title": "6 主宰 · 悠米",
+                "note": "主C核心装备偏法系：珠光护手、大天使之杖",
+                "tags": [
+                  "主宰"
+                ],
+                "sources": [
+                  "opgg"
+                ],
+                "source_notes": [
+                  {
+                    "source": "opgg",
+                    "text": "主C核心装备偏法系：珠光护手、大天使之杖"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "ap-magic__F061",
+                "family_id": "F061",
+                "variant_id": "F061-V01",
+                "title": "梅尔 · 编舞师",
+                "note": "主C核心装备偏法系：虚空之杖、莫雷洛秘典",
+                "tags": [
+                  "编舞师"
+                ],
+                "sources": [
+                  "opgg"
+                ],
+                "source_notes": [
+                  {
+                    "source": "opgg",
+                    "text": "主C核心装备偏法系：虚空之杖、莫雷洛秘典"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "ap-magic__F091",
+                "family_id": "F091",
+                "variant_id": "F091-V02",
+                "title": "7 海之歌 · 塔莉垭",
+                "note": "主C核心装备偏法系：珠光护手、灭世者的死亡之帽",
+                "tags": [
+                  "速8运营"
+                ],
+                "sources": [
+                  "opgg"
+                ],
+                "source_notes": [
+                  {
+                    "source": "opgg",
+                    "text": "主C核心装备偏法系：珠光护手、灭世者的死亡之帽"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft",
+              "opgg",
+              "tftacademy"
+            ]
+          }
+        ],
+        "sources": [
+          "datatft",
+          "opgg",
+          "tftlabs",
+          "tftacademy"
+        ]
+      },
+      {
+        "type": "condition",
+        "id": "hex",
+        "label": "海克斯开局",
+        "sublabel": "经济 / 战力 / 具体英雄专属强化",
+        "branch": "cyan",
+        "iconType": "svg",
+        "iconRef": "hex-prism",
+        "children": [
+          {
+            "type": "condition",
+            "id": "hex-econ",
+            "label": "经济海克斯",
+            "sublabel": "经济、升级或快速上人口",
+            "branch": "cyan",
+            "iconType": "augment",
+            "iconRef": "DA_MoneyHungry_NotBroken",
+            "children": [
+              {
+                "type": "comp",
+                "id": "hex-econ__F009",
+                "family_id": "F009",
+                "variant_id": "F009-V02",
+                "title": "6 舞者 · 阿木木",
+                "note": "推荐强化含经济类「英勇福袋+」。",
+                "tags": [
+                  "舞者"
+                ],
+                "sources": [
+                  "lolchess"
+                ],
+                "source_notes": [
+                  {
+                    "source": "lolchess",
+                    "text": "推荐强化含经济类「英勇福袋+」。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "hex-econ__F037",
+                "family_id": "F037",
+                "variant_id": "F037-V05",
+                "title": "烬 · 古典乐",
+                "note": "海克斯优先级首位：经济（经济 > 装备 > 战力） 推荐经济类海克斯，适合运营提速（4费 速8 / 难度中等）",
+                "tags": [
+                  "速8运营"
+                ],
+                "sources": [
+                  "tftlabs",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "tftlabs",
+                    "text": "海克斯优先级首位：经济（经济 > 装备 > 战力）"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "推荐经济类海克斯，适合运营提速（4费 速8 / 难度中等）"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "hex-econ__F083",
+                "family_id": "F083",
+                "variant_id": "F083-V04",
+                "title": "7 心之钢 · 瑟提",
+                "note": "推荐强化含经济类「DD街区+」。 推荐强化含经济类「纵深 III、心之钢之环」。",
+                "tags": [
+                  "5级慢D追三"
+                ],
+                "sources": [
+                  "datatft",
+                  "tftlabs",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "推荐强化含经济类「DD街区+」。"
+                  },
+                  {
+                    "source": "tftlabs",
+                    "text": "推荐强化含经济类「纵深 III、心之钢之环」。"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "2-1 拿到经济海克斯且连胜优先考虑（1费 追三 / 难度简单）"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "hex-econ__F100",
+                "family_id": "F100",
+                "variant_id": "F100-V05",
+                "title": "6 舞者 · 佛耶戈",
+                "note": "推荐强化含经济类「英勇福袋++」。 推荐强化含经济类「英勇福袋++、源计划植入」。",
+                "tags": [
+                  "7/8级慢D追三"
+                ],
+                "sources": [
+                  "datatft",
+                  "tftlabs",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "推荐强化含经济类「英勇福袋++」。"
+                  },
+                  {
+                    "source": "tftlabs",
+                    "text": "推荐强化含经济类「英勇福袋++、源计划植入」。"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "2-1 拿到经济海克斯且连胜优先考虑（3费 追三 / 难度中等）"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "hex-econ__F015",
+                "family_id": "F015",
+                "variant_id": "F015-V05",
+                "title": "阿萝拉 · 摇滚恶魔",
+                "note": "开局描述：拿到经济海克斯 / 经济好时作为备选方向。 2-1 拿到经济海克斯且连胜优先考虑（4费 速8 / 难度中等）",
+                "tags": [
+                  "速8运营"
+                ],
+                "sources": [
+                  "datatft",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "开局描述：拿到经济海克斯 / 经济好时作为备选方向。"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "2-1 拿到经济海克斯且连胜优先考虑（4费 速8 / 难度中等）"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft",
+              "tftlabs",
+              "lolchess",
+              "tftacademy"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "hex-combat",
+            "label": "战力 / 装备海克斯",
+            "sublabel": "战力强化、装备强化或神器",
+            "branch": "cyan",
+            "iconType": "augment",
+            "iconRef": "DA_DeadlierBlades",
+            "children": [
+              {
+                "type": "comp",
+                "id": "hex-combat__F074",
+                "family_id": "F074",
+                "variant_id": "F074-V06",
+                "title": "5 非主流 · 奇亚娜",
+                "note": "推荐强化含战力 / 装备类「三幻神、意料之中的意外」。 Pro Augments S 级推荐战力/装备类强化：克隆（6级慢D）",
+                "tags": [
+                  "6/7级慢D追三"
+                ],
+                "sources": [
+                  "datatft",
+                  "metatft",
+                  "tftlabs",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "推荐强化含战力 / 装备类「三幻神、意料之中的意外」。"
+                  },
+                  {
+                    "source": "metatft",
+                    "text": "Pro Augments S 级推荐战力/装备类强化：克隆（6级慢D）"
+                  },
+                  {
+                    "source": "tftlabs",
+                    "text": "海克斯优先级首位：装备（装备 > 经济 > 战力）"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "推荐装备 / 战力类海克斯强化（2费 追三 / 难度中等）"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "hex-combat__F014",
+                "family_id": "F014",
+                "variant_id": "F014-V10",
+                "title": "7 海之歌 · 艾希",
+                "note": "推荐强化含战力 / 装备类「部分飞升、单身板甲」。 海克斯优先级首位：装备（装备 > 经济 > 战力）",
+                "tags": [
+                  "6级慢D追三"
+                ],
+                "sources": [
+                  "datatft",
+                  "tftlabs",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "推荐强化含战力 / 装备类「部分飞升、单身板甲」。"
+                  },
+                  {
+                    "source": "tftlabs",
+                    "text": "海克斯优先级首位：装备（装备 > 经济 > 战力）"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "推荐装备 / 战力类海克斯强化（2费 追三 / 难度中等）"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "hex-combat__F101",
+                "family_id": "F101",
+                "variant_id": "F101-V08",
+                "title": "霞 · 国风",
+                "note": "推荐强化含战力 / 装备类「资本利得、8级D干的传说」。 Pro Augments S 级推荐战力/装备类强化：夜空正被点亮、纵深（速9）",
+                "tags": [
+                  "速8运营"
+                ],
+                "sources": [
+                  "datatft",
+                  "metatft",
+                  "tftlabs",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "推荐强化含战力 / 装备类「资本利得、8级D干的传说」。"
+                  },
+                  {
+                    "source": "metatft",
+                    "text": "Pro Augments S 级推荐战力/装备类强化：夜空正被点亮、纵深（速9）"
+                  },
+                  {
+                    "source": "tftlabs",
+                    "text": "推荐强化含战力 / 装备类「扩展包+、意料之中的意外」。"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "推荐装备 / 战力类海克斯强化（速9 / 难度困难）"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "hex-combat__F093",
+                "family_id": "F093",
+                "variant_id": "F093-V01",
+                "title": "6 古典乐 · 锤石",
+                "note": "Pro Augments S 级推荐战力/装备类强化：远征（速8）",
+                "tags": [
+                  "古典乐",
+                  "速8"
+                ],
+                "sources": [
+                  "metatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "metatft",
+                    "text": "Pro Augments S 级推荐战力/装备类强化：远征（速8）"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "hex-combat__F045",
+                "family_id": "F045",
+                "variant_id": "F045-V02",
+                "title": "凯尔 · 迅击鼓手",
+                "note": "推荐强化含战力 / 装备类「白银命运+、玻璃大炮」。 Pro Augments S 级推荐战力/装备类强化：8级D干的传说、大百宝袋（速8）",
+                "tags": [
+                  "速8运营"
+                ],
+                "sources": [
+                  "datatft",
+                  "metatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "推荐强化含战力 / 装备类「白银命运+、玻璃大炮」。"
+                  },
+                  {
+                    "source": "metatft",
+                    "text": "Pro Augments S 级推荐战力/装备类强化：8级D干的传说、大百宝袋（速8）"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft",
+              "metatft",
+              "tftlabs",
+              "tftacademy"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "hero-DA_Elise19_HeroAugment",
+            "label": "伊莉丝 · 齿痕",
+            "sublabel": "需要英雄专属强化「齿痕」",
+            "branch": "cyan",
+            "iconType": "augment",
+            "iconRef": "DA_Elise19_HeroAugment",
+            "children": [
+              {
+                "type": "comp",
+                "id": "hero-DA_Elise19_HeroAugment__F024",
+                "family_id": "F024",
+                "variant_id": "F024-V02",
+                "title": "7 离子火花 · 伊莉丝",
+                "note": "阵容依赖英雄专属强化「齿痕」（伊莉丝专属）。（5级慢D） 阵容依赖英雄专属强化「齿痕」（伊莉丝专属）。",
+                "tags": [
+                  "专属：齿痕",
+                  "5级慢D"
+                ],
+                "sources": [
+                  "metatft",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "metatft",
+                    "text": "阵容依赖英雄专属强化「齿痕」（伊莉丝专属）。（5级慢D）"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "阵容依赖英雄专属强化「齿痕」（伊莉丝专属）。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "hero-DA_Elise19_HeroAugment__F023",
+                "family_id": "F023",
+                "variant_id": "F023-V02",
+                "title": "6 主唱 · 伊莉丝",
+                "note": "阵容依赖英雄专属强化「齿痕」（伊莉丝专属）。",
+                "tags": [
+                  "5级慢D追三",
+                  "专属：齿痕"
+                ],
+                "sources": [
+                  "datatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "阵容依赖英雄专属强化「齿痕」（伊莉丝专属）。"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft",
+              "metatft",
+              "tftacademy"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "hero-DA_Renekton19_HeroAugment",
+            "label": "雷克顿 · 救生员值班中",
+            "sublabel": "需要英雄专属强化「救生员值班中」",
+            "branch": "cyan",
+            "iconType": "augment",
+            "iconRef": "DA_Renekton19_HeroAugment",
+            "children": [
+              {
+                "type": "comp",
+                "id": "hero-DA_Renekton19_HeroAugment__F079",
+                "family_id": "F079",
+                "variant_id": "F079-V05",
+                "title": "7 海之歌 · 雷克顿",
+                "note": "阵容依赖英雄专属强化「救生员值班中」（雷克顿专属）。（6级慢D） 阵容依赖英雄专属强化「救生员值班中」（雷克顿专属）。",
+                "tags": [
+                  "专属：救生员值班中",
+                  "6级慢D"
+                ],
+                "sources": [
+                  "metatft",
+                  "tftlabs",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "metatft",
+                    "text": "阵容依赖英雄专属强化「救生员值班中」（雷克顿专属）。（6级慢D）"
+                  },
+                  {
+                    "source": "tftlabs",
+                    "text": "阵容依赖英雄专属强化「救生员值班中」（雷克顿专属）。"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "阵容依赖英雄专属强化「救生员值班中」（雷克顿专属）。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "hero-DA_Renekton19_HeroAugment__F078",
+                "family_id": "F078",
+                "variant_id": "F078-V02",
+                "title": "雷克顿 · 主唱",
+                "note": "阵容依赖英雄专属强化「救生员值班中」（雷克顿专属）。 阵容依赖英雄专属强化「救生员值班中」（雷克顿专属）。（6级慢D）",
+                "tags": [
+                  "6级慢D追三",
+                  "专属：救生员值班中"
+                ],
+                "sources": [
+                  "datatft",
+                  "metatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "阵容依赖英雄专属强化「救生员值班中」（雷克顿专属）。"
+                  },
+                  {
+                    "source": "metatft",
+                    "text": "阵容依赖英雄专属强化「救生员值班中」（雷克顿专属）。（6级慢D）"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft",
+              "metatft",
+              "tftlabs",
+              "tftacademy"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "hero-DA_Kennen19_HeroAugment",
+            "label": "凯南 · 专属强化",
+            "sublabel": "需要英雄专属强化「他是电 他是光」",
+            "branch": "cyan",
+            "iconType": "augment",
+            "iconRef": "DA_Kennen19_HeroAugment",
+            "children": [
+              {
+                "type": "comp",
+                "id": "hero-DA_Kennen19_HeroAugment__F048",
+                "family_id": "F048",
+                "variant_id": "F048-V05",
+                "title": "6 护卫 · 凯南",
+                "note": "阵容依赖英雄专属强化「他是电 他是光」（凯南专属）。 阵容依赖英雄专属强化「他是电 他是光」（凯南专属）。（5级慢D）",
+                "tags": [
+                  "5级慢D追三",
+                  "专属：他是电 他是光"
+                ],
+                "sources": [
+                  "datatft",
+                  "metatft",
+                  "tftlabs",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "阵容依赖英雄专属强化「他是电 他是光」（凯南专属）。"
+                  },
+                  {
+                    "source": "metatft",
+                    "text": "阵容依赖英雄专属强化「他是电 他是光」（凯南专属）。（5级慢D）"
+                  },
+                  {
+                    "source": "tftlabs",
+                    "text": "阵容依赖英雄专属强化「他是电 他是光」（凯南专属）。"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "阵容依赖英雄专属强化「他是电 他是光」（凯南专属）。"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft",
+              "metatft",
+              "tftlabs",
+              "tftacademy"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "hero-DA_Sett19_HeroAugment",
+            "label": "瑟提 · 爆梗重拳",
+            "sublabel": "需要英雄专属强化「爆梗重拳」",
+            "branch": "cyan",
+            "iconType": "augment",
+            "iconRef": "DA_Sett19_HeroAugment",
+            "children": [
+              {
+                "type": "comp",
+                "id": "hero-DA_Sett19_HeroAugment__F083",
+                "family_id": "F083",
+                "variant_id": "F083-V04",
+                "title": "7 心之钢 · 瑟提",
+                "note": "阵容依赖英雄专属强化「爆梗重拳」（瑟提专属）。 阵容依赖英雄专属强化「爆梗重拳」（瑟提专属）。（5级慢D）",
+                "tags": [
+                  "5级慢D追三",
+                  "专属：爆梗重拳"
+                ],
+                "sources": [
+                  "datatft",
+                  "metatft",
+                  "tftlabs",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "阵容依赖英雄专属强化「爆梗重拳」（瑟提专属）。"
+                  },
+                  {
+                    "source": "metatft",
+                    "text": "阵容依赖英雄专属强化「爆梗重拳」（瑟提专属）。（5级慢D）"
+                  },
+                  {
+                    "source": "tftlabs",
+                    "text": "阵容依赖英雄专属强化「爆梗重拳」（瑟提专属）。"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "阵容依赖英雄专属强化「爆梗重拳」（瑟提专属）。"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft",
+              "metatft",
+              "tftlabs",
+              "tftacademy"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "hero-DA_Olaf19_HeroAugment",
+            "label": "奥拉夫 · 狂斧渐强音",
+            "sublabel": "需要英雄专属强化「狂斧渐强音」",
+            "branch": "cyan",
+            "iconType": "augment",
+            "iconRef": "DA_Olaf19_HeroAugment",
+            "children": [
+              {
+                "type": "comp",
+                "id": "hero-DA_Olaf19_HeroAugment__F069",
+                "family_id": "F069",
+                "variant_id": "F069-V05",
+                "title": "6 主宰 · 奥拉夫",
+                "note": "阵容依赖英雄专属强化「狂斧渐强音」（奥拉夫专属）。 阵容依赖英雄专属强化「狂斧渐强音」（奥拉夫专属）。（5级慢D）",
+                "tags": [
+                  "5级慢D追三",
+                  "专属：狂斧渐强音"
+                ],
+                "sources": [
+                  "datatft",
+                  "metatft",
+                  "tftlabs",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "阵容依赖英雄专属强化「狂斧渐强音」（奥拉夫专属）。"
+                  },
+                  {
+                    "source": "metatft",
+                    "text": "阵容依赖英雄专属强化「狂斧渐强音」（奥拉夫专属）。（5级慢D）"
+                  },
+                  {
+                    "source": "tftlabs",
+                    "text": "阵容依赖英雄专属强化「狂斧渐强音」（奥拉夫专属）。"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "阵容依赖英雄专属强化「狂斧渐强音」（奥拉夫专属）。"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft",
+              "metatft",
+              "tftlabs",
+              "tftacademy"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "hero-DA_Lillia19_HeroAugment",
+            "label": "莉莉娅 · 我又蹦又唱",
+            "sublabel": "需要英雄专属强化「我又蹦又唱」",
+            "branch": "cyan",
+            "iconType": "augment",
+            "iconRef": "DA_Lillia19_HeroAugment",
+            "children": [
+              {
+                "type": "comp",
+                "id": "hero-DA_Lillia19_HeroAugment__F052",
+                "family_id": "F052",
+                "variant_id": "F052-V03",
+                "title": "K/DA · 莉莉娅",
+                "note": "阵容依赖英雄专属强化「我又蹦又唱」（莉莉娅专属）。 阵容依赖英雄专属强化「我又蹦又唱」（莉莉娅专属）。（5级慢D）",
+                "tags": [
+                  "5级慢D追三",
+                  "专属：我又蹦又唱"
+                ],
+                "sources": [
+                  "datatft",
+                  "metatft",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "阵容依赖英雄专属强化「我又蹦又唱」（莉莉娅专属）。"
+                  },
+                  {
+                    "source": "metatft",
+                    "text": "阵容依赖英雄专属强化「我又蹦又唱」（莉莉娅专属）。（5级慢D）"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "阵容依赖英雄专属强化「我又蹦又唱」（莉莉娅专属）。"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft",
+              "metatft",
+              "tftacademy"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "hero-DA_Annie19_HeroAugment",
+            "label": "安妮 · 专属强化",
+            "sublabel": "需要英雄专属强化「举高点，提伯斯！我看不到舞台」",
+            "branch": "cyan",
+            "iconType": "augment",
+            "iconRef": "DA_Annie19_HeroAugment",
+            "children": [
+              {
+                "type": "comp",
+                "id": "hero-DA_Annie19_HeroAugment__F011",
+                "family_id": "F011",
+                "variant_id": "F011-V05",
+                "title": "7 离子火花 · 安妮",
+                "note": "阵容依赖英雄专属强化「举高点，提伯斯！我看不到舞台」（安妮专属）。 阵容依赖英雄专属强化「举高点，提伯斯！我看不到舞台」（安妮专属）。（6级慢D）",
+                "tags": [
+                  "6级慢D追三",
+                  "专属：举高点，提伯斯！我看不到舞台"
+                ],
+                "sources": [
+                  "datatft",
+                  "metatft",
+                  "tftlabs",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "阵容依赖英雄专属强化「举高点，提伯斯！我看不到舞台」（安妮专属）。"
+                  },
+                  {
+                    "source": "metatft",
+                    "text": "阵容依赖英雄专属强化「举高点，提伯斯！我看不到舞台」（安妮专属）。（6级慢D）"
+                  },
+                  {
+                    "source": "tftlabs",
+                    "text": "阵容依赖英雄专属强化「举高点，提伯斯！我看不到舞台」（安妮专属）。"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "阵容依赖英雄专属强化「举高点，提伯斯！我看不到舞台」（安妮专属）。"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft",
+              "metatft",
+              "tftlabs",
+              "tftacademy"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "special-other",
+            "label": "特殊条件限定",
+            "sublabel": "TFT Academy X 级等情境限定",
+            "branch": "cyan",
+            "iconType": "svg",
+            "iconRef": "hex-prism",
+            "children": [
+              {
+                "type": "comp",
+                "id": "special-other__F101",
+                "family_id": "F101",
+                "variant_id": "F101-V08",
+                "title": "霞 · 国风",
+                "note": "特殊条件（情境限定（TFT Academy X 级））：满足前置条件时再考虑。",
+                "tags": [
+                  "速8运营",
+                  "特殊条件"
+                ],
+                "sources": [
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "tftacademy",
+                    "text": "特殊条件（情境限定（TFT Academy X 级））：满足前置条件时再考虑。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "special-other__F027",
+                "family_id": "F027",
+                "variant_id": "F027-V03",
+                "title": "加里奥 · 爵士乐",
+                "note": "特殊条件（情境限定（TFT Academy X 级））：满足前置条件时再考虑。",
+                "tags": [
+                  "特殊条件",
+                  "速8"
+                ],
+                "sources": [
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "tftacademy",
+                    "text": "特殊条件（情境限定（TFT Academy X 级））：满足前置条件时再考虑。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "special-other__F087",
+                "family_id": "F087",
+                "variant_id": "F087-V01",
+                "title": "娑娜 · 编舞师",
+                "note": "特殊条件（情境限定（TFT Academy X 级））：满足前置条件时再考虑。",
+                "tags": [
+                  "特殊条件"
+                ],
+                "sources": [
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "tftacademy",
+                    "text": "特殊条件（情境限定（TFT Academy X 级））：满足前置条件时再考虑。"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "tftacademy"
+            ]
+          }
+        ],
+        "sources": [
+          "datatft",
+          "metatft",
+          "tftlabs",
+          "lolchess",
+          "tftacademy"
+        ]
+      },
+      {
+        "type": "condition",
+        "id": "trait",
+        "label": "特定羁绊开局",
+        "sublabel": "开局羁绊牌多 / 具体转职起手",
+        "branch": "green",
+        "iconType": "trait",
+        "iconRef": "DA_IonicSpark19",
+        "children": [
+          {
+            "type": "condition",
+            "id": "trait-ionic",
+            "label": "离子火花开局",
+            "sublabel": "3 离子过渡 / 7 离子成型",
+            "branch": "green",
+            "iconType": "trait",
+            "iconRef": "DA_IonicSpark19",
+            "children": [
+              {
+                "type": "comp",
+                "id": "trait-ionic__F039",
+                "family_id": "F039",
+                "variant_id": "F039-V11",
+                "title": "7 离子火花 · 金克丝",
+                "note": "DataTFT 体系归类：主羁绊/竖羁绊为「离子火花」。 阵容归类为「离子火花」体系，可作开局过渡参考。（8级成型）",
+                "tags": [
+                  "速8运营",
+                  "离子火花"
+                ],
+                "sources": [
+                  "datatft",
+                  "tactics",
+                  "opgg",
+                  "metatft",
+                  "tftlabs",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "DataTFT 体系归类：主羁绊/竖羁绊为「离子火花」。"
+                  },
+                  {
+                    "source": "tactics",
+                    "text": "阵容归类为「离子火花」体系，可作开局过渡参考。（8级成型）"
+                  },
+                  {
+                    "source": "opgg",
+                    "text": "阵容归类为「离子火花」体系，可作开局过渡参考。"
+                  },
+                  {
+                    "source": "metatft",
+                    "text": "阵容归类为「离子火花」体系，可作开局过渡参考。（速8）"
+                  },
+                  {
+                    "source": "tftlabs",
+                    "text": "有对应转职 / 纹章时优先考虑"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "阵容归类为「离子火花」体系，可作开局过渡参考。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "trait-ionic__F024",
+                "family_id": "F024",
+                "variant_id": "F024-V02",
+                "title": "7 离子火花 · 伊莉丝",
+                "note": "阵容归类为「离子火花」体系，可作开局过渡参考。（5级慢D） 阵容归类为「离子火花」体系，可作开局过渡参考。",
+                "tags": [
+                  "离子火花"
+                ],
+                "sources": [
+                  "metatft",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "metatft",
+                    "text": "阵容归类为「离子火花」体系，可作开局过渡参考。（5级慢D）"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "阵容归类为「离子火花」体系，可作开局过渡参考。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "trait-ionic__F011",
+                "family_id": "F011",
+                "variant_id": "F011-V05",
+                "title": "7 离子火花 · 安妮",
+                "note": "DataTFT 体系归类：主羁绊/竖羁绊为「离子火花」。 阵容归类为「离子火花」体系，可作开局过渡参考。",
+                "tags": [
+                  "6级慢D追三",
+                  "离子火花"
+                ],
+                "sources": [
+                  "datatft",
+                  "tactics",
+                  "metatft",
+                  "tftlabs",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "DataTFT 体系归类：主羁绊/竖羁绊为「离子火花」。"
+                  },
+                  {
+                    "source": "tactics",
+                    "text": "阵容归类为「离子火花」体系，可作开局过渡参考。"
+                  },
+                  {
+                    "source": "metatft",
+                    "text": "阵容归类为「离子火花」体系，可作开局过渡参考。（6级慢D）"
+                  },
+                  {
+                    "source": "tftlabs",
+                    "text": "阵容归类为「离子火花」体系，可作开局过渡参考。"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "阵容归类为「离子火花」体系，可作开局过渡参考。"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft",
+              "tactics",
+              "opgg",
+              "metatft",
+              "tftlabs",
+              "tftacademy"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "trait-penta",
+            "label": "五杀乐队开局",
+            "sublabel": "3 五杀过渡 / 7 五杀成型",
+            "branch": "green",
+            "iconType": "trait",
+            "iconRef": "DA_Pentakill19",
+            "children": [
+              {
+                "type": "comp",
+                "id": "trait-penta__F064",
+                "family_id": "F064",
+                "variant_id": "F064-V07",
+                "title": "7 五杀乐队 · 莫德凯撒",
+                "note": "DataTFT 体系归类：主羁绊/竖羁绊为「五杀乐队」。 阵容归类为「五杀乐队」体系，可作开局过渡参考。",
+                "tags": [
+                  "速8运营",
+                  "五杀乐队"
+                ],
+                "sources": [
+                  "datatft",
+                  "tactics",
+                  "opgg",
+                  "metatft",
+                  "lolchess",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "DataTFT 体系归类：主羁绊/竖羁绊为「五杀乐队」。"
+                  },
+                  {
+                    "source": "tactics",
+                    "text": "阵容归类为「五杀乐队」体系，可作开局过渡参考。"
+                  },
+                  {
+                    "source": "opgg",
+                    "text": "阵容归类为「五杀乐队」体系，可作开局过渡参考。"
+                  },
+                  {
+                    "source": "metatft",
+                    "text": "阵容归类为「五杀乐队」体系，可作开局过渡参考。（速9）"
+                  },
+                  {
+                    "source": "lolchess",
+                    "text": "阵容归类为「五杀乐队」体系，可作开局过渡参考。"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "阵容归类为「五杀乐队」体系，可作开局过渡参考。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "trait-penta__F044",
+                "family_id": "F044",
+                "variant_id": "F044-V06",
+                "title": "7 五杀乐队 · 凯尔",
+                "note": "阵容归类为「五杀乐队」体系，可作开局过渡参考。（8级成型） 阵容归类为「五杀乐队」体系，可作开局过渡参考。",
+                "tags": [
+                  "五杀乐队"
+                ],
+                "sources": [
+                  "tactics",
+                  "opgg",
+                  "metatft",
+                  "tftlabs",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "tactics",
+                    "text": "阵容归类为「五杀乐队」体系，可作开局过渡参考。（8级成型）"
+                  },
+                  {
+                    "source": "opgg",
+                    "text": "阵容归类为「五杀乐队」体系，可作开局过渡参考。"
+                  },
+                  {
+                    "source": "metatft",
+                    "text": "阵容归类为「五杀乐队」体系，可作开局过渡参考。（速8）"
+                  },
+                  {
+                    "source": "tftlabs",
+                    "text": "有对应转职 / 纹章时优先考虑"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "有对应转职 / 纹章时优先考虑（4费 速8 / 难度简单）"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft",
+              "tactics",
+              "opgg",
+              "metatft",
+              "tftlabs",
+              "lolchess",
+              "tftacademy"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "trait-bodyguard",
+            "label": "护卫开局",
+            "sublabel": "护卫牌多或有护卫转",
+            "branch": "green",
+            "iconType": "trait",
+            "iconRef": "DA_Bodyguard19",
+            "children": [
+              {
+                "type": "comp",
+                "id": "trait-bodyguard__F036",
+                "family_id": "F036",
+                "variant_id": "F036-V07",
+                "title": "6 护卫 · 贾克斯",
+                "note": "DataTFT 体系归类：主羁绊/竖羁绊为「护卫」。 阵容归类为「护卫」体系，可作开局过渡参考。（8级成型）",
+                "tags": [
+                  "6级慢D追三",
+                  "护卫"
+                ],
+                "sources": [
+                  "datatft",
+                  "tactics",
+                  "opgg",
+                  "metatft",
+                  "tftlabs",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "DataTFT 体系归类：主羁绊/竖羁绊为「护卫」。"
+                  },
+                  {
+                    "source": "tactics",
+                    "text": "阵容归类为「护卫」体系，可作开局过渡参考。（8级成型）"
+                  },
+                  {
+                    "source": "opgg",
+                    "text": "阵容归类为「护卫」体系，可作开局过渡参考。"
+                  },
+                  {
+                    "source": "metatft",
+                    "text": "阵容归类为「护卫」体系，可作开局过渡参考。（6级慢D）"
+                  },
+                  {
+                    "source": "tftlabs",
+                    "text": "装备 / 纹章优先级含对应转职"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "阵容归类为「护卫」体系，可作开局过渡参考。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "trait-bodyguard__F048",
+                "family_id": "F048",
+                "variant_id": "F048-V05",
+                "title": "6 护卫 · 凯南",
+                "note": "DataTFT 体系归类：主羁绊/竖羁绊为「护卫」。 阵容归类为「护卫」体系，可作开局过渡参考。（5级慢D）",
+                "tags": [
+                  "5级慢D追三",
+                  "护卫"
+                ],
+                "sources": [
+                  "datatft",
+                  "metatft",
+                  "tftlabs",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "DataTFT 体系归类：主羁绊/竖羁绊为「护卫」。"
+                  },
+                  {
+                    "source": "metatft",
+                    "text": "阵容归类为「护卫」体系，可作开局过渡参考。（5级慢D）"
+                  },
+                  {
+                    "source": "tftlabs",
+                    "text": "装备 / 纹章优先级含对应转职"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "阵容归类为「护卫」体系，可作开局过渡参考。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "trait-bodyguard__F077",
+                "family_id": "F077",
+                "variant_id": "F077-V03",
+                "title": "6 护卫 · 烈娜塔·戈拉斯克",
+                "note": "阵容归类为「护卫」体系，可作开局过渡参考。（6级慢D） 装备 / 纹章优先级含对应转职",
+                "tags": [
+                  "护卫"
+                ],
+                "sources": [
+                  "metatft",
+                  "tftlabs",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "metatft",
+                    "text": "阵容归类为「护卫」体系，可作开局过渡参考。（6级慢D）"
+                  },
+                  {
+                    "source": "tftlabs",
+                    "text": "装备 / 纹章优先级含对应转职"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "阵容归类为「护卫」体系，可作开局过渡参考。"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft",
+              "tactics",
+              "opgg",
+              "metatft",
+              "tftlabs",
+              "tftacademy"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "trait-juggernaut",
+            "label": "主宰开局",
+            "sublabel": "主宰牌多或有主宰转",
+            "branch": "green",
+            "iconType": "trait",
+            "iconRef": "DA_Juggernaut19",
+            "children": [
+              {
+                "type": "comp",
+                "id": "trait-juggernaut__F097",
+                "family_id": "F097",
+                "variant_id": "F097-V07",
+                "title": "薇恩 · 主宰",
+                "note": "DataTFT 体系归类：主羁绊/竖羁绊为「主宰」。 阵容归类为「主宰」体系，可作开局过渡参考。（9级成型）",
+                "tags": [
+                  "速8运营",
+                  "主宰"
+                ],
+                "sources": [
+                  "datatft",
+                  "tactics",
+                  "opgg",
+                  "metatft",
+                  "tftlabs",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "DataTFT 体系归类：主羁绊/竖羁绊为「主宰」。"
+                  },
+                  {
+                    "source": "tactics",
+                    "text": "阵容归类为「主宰」体系，可作开局过渡参考。（9级成型）"
+                  },
+                  {
+                    "source": "opgg",
+                    "text": "阵容归类为「主宰」体系，可作开局过渡参考。"
+                  },
+                  {
+                    "source": "metatft",
+                    "text": "阵容归类为「主宰」体系，可作开局过渡参考。（速8）"
+                  },
+                  {
+                    "source": "tftlabs",
+                    "text": "装备 / 纹章优先级含对应转职"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "阵容归类为「主宰」体系，可作开局过渡参考。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "trait-juggernaut__F069",
+                "family_id": "F069",
+                "variant_id": "F069-V05",
+                "title": "6 主宰 · 奥拉夫",
+                "note": "DataTFT 体系归类：主羁绊/竖羁绊为「主宰」。 阵容归类为「主宰」体系，可作开局过渡参考。",
+                "tags": [
+                  "5级慢D追三",
+                  "主宰"
+                ],
+                "sources": [
+                  "datatft",
+                  "tactics",
+                  "metatft",
+                  "tftlabs",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "DataTFT 体系归类：主羁绊/竖羁绊为「主宰」。"
+                  },
+                  {
+                    "source": "tactics",
+                    "text": "阵容归类为「主宰」体系，可作开局过渡参考。"
+                  },
+                  {
+                    "source": "metatft",
+                    "text": "阵容归类为「主宰」体系，可作开局过渡参考。（5级慢D）"
+                  },
+                  {
+                    "source": "tftlabs",
+                    "text": "阵容归类为「主宰」体系，可作开局过渡参考。"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "阵容归类为「主宰」体系，可作开局过渡参考。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "trait-juggernaut__F110",
+                "family_id": "F110",
+                "variant_id": "F110-V03",
+                "title": "6 主宰 · 扎克",
+                "note": "阵容归类为「主宰」体系，可作开局过渡参考。（速9） 有对应转职 / 纹章时优先考虑",
+                "tags": [
+                  "主宰"
+                ],
+                "sources": [
+                  "metatft",
+                  "tftlabs",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "metatft",
+                    "text": "阵容归类为「主宰」体系，可作开局过渡参考。（速9）"
+                  },
+                  {
+                    "source": "tftlabs",
+                    "text": "有对应转职 / 纹章时优先考虑"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "阵容归类为「主宰」体系，可作开局过渡参考。"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft",
+              "tactics",
+              "opgg",
+              "metatft",
+              "tftlabs",
+              "tftacademy"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "trait-kda",
+            "label": "K/DA 开局",
+            "sublabel": "KDA 牌多或走 KDA 体系",
+            "branch": "green",
+            "iconType": "trait",
+            "iconRef": "DA_KDA19",
+            "children": [
+              {
+                "type": "comp",
+                "id": "trait-kda__F052",
+                "family_id": "F052",
+                "variant_id": "F052-V03",
+                "title": "K/DA · 莉莉娅",
+                "note": "DataTFT 体系归类：主羁绊/竖羁绊为「K/DA」。 阵容归类为「K/DA」体系，可作开局过渡参考。（5级慢D）",
+                "tags": [
+                  "5级慢D追三",
+                  "K/DA"
+                ],
+                "sources": [
+                  "datatft",
+                  "metatft",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "DataTFT 体系归类：主羁绊/竖羁绊为「K/DA」。"
+                  },
+                  {
+                    "source": "metatft",
+                    "text": "阵容归类为「K/DA」体系，可作开局过渡参考。（5级慢D）"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "阵容归类为「K/DA」体系，可作开局过渡参考。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "trait-kda__F040",
+                "family_id": "F040",
+                "variant_id": "F040-V04",
+                "title": "K/DA · 卡莎",
+                "note": "DataTFT 体系归类：主羁绊/竖羁绊为「K/DA」。 阵容归类为「K/DA」体系，可作开局过渡参考。",
+                "tags": [
+                  "6/7级慢D追三",
+                  "K/DA"
+                ],
+                "sources": [
+                  "datatft",
+                  "tactics",
+                  "tftlabs",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "DataTFT 体系归类：主羁绊/竖羁绊为「K/DA」。"
+                  },
+                  {
+                    "source": "tactics",
+                    "text": "阵容归类为「K/DA」体系，可作开局过渡参考。"
+                  },
+                  {
+                    "source": "tftlabs",
+                    "text": "装备 / 纹章优先级含对应转职"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "阵容归类为「K/DA」体系，可作开局过渡参考。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "trait-kda__F082",
+                "family_id": "F082",
+                "variant_id": "F082-V01",
+                "title": "K/DA · 萨勒芬妮",
+                "note": "阵容归类为「K/DA」体系，可作开局过渡参考。 阵容归类为「K/DA」体系，可作开局过渡参考。（6级慢D）",
+                "tags": [
+                  "K/DA"
+                ],
+                "sources": [
+                  "opgg",
+                  "metatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "opgg",
+                    "text": "阵容归类为「K/DA」体系，可作开局过渡参考。"
+                  },
+                  {
+                    "source": "metatft",
+                    "text": "阵容归类为「K/DA」体系，可作开局过渡参考。（6级慢D）"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft",
+              "tactics",
+              "opgg",
+              "metatft",
+              "tftlabs",
+              "tftacademy"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "emblem-DA_OceanSong19",
+            "label": "海之歌转职",
+            "sublabel": "需要「海之歌」转职纹章（海之歌纹章）",
+            "branch": "green",
+            "iconType": "equip",
+            "iconRef": "DA_Oceansong19_Emblem",
+            "children": [
+              {
+                "type": "comp",
+                "id": "emblem-DA_OceanSong19__F111",
+                "family_id": "F111",
+                "variant_id": "F111-V01",
+                "title": "7 海之歌 · 扎克",
+                "note": "阵容需要「海之歌」转职（海之歌纹章）。（8级成型） 阵容需要「海之歌」转职（海之歌纹章）。（速8）",
+                "tags": [
+                  "海之歌转职",
+                  "速8"
+                ],
+                "sources": [
+                  "tactics",
+                  "metatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "tactics",
+                    "text": "阵容需要「海之歌」转职（海之歌纹章）。（8级成型）"
+                  },
+                  {
+                    "source": "metatft",
+                    "text": "阵容需要「海之歌」转职（海之歌纹章）。（速8）"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "emblem-DA_OceanSong19__F091",
+                "family_id": "F091",
+                "variant_id": "F091-V02",
+                "title": "7 海之歌 · 塔莉垭",
+                "note": "阵容需要「海之歌」转职（海之歌纹章）。",
+                "tags": [
+                  "速8运营",
+                  "海之歌转职"
+                ],
+                "sources": [
+                  "datatft",
+                  "opgg"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "阵容需要「海之歌」转职（海之歌纹章）。"
+                  },
+                  {
+                    "source": "opgg",
+                    "text": "阵容需要「海之歌」转职（海之歌纹章）。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "emblem-DA_OceanSong19__F031",
+                "family_id": "F031",
+                "variant_id": "F031-V03",
+                "title": "7 海之歌 · 格雷福斯",
+                "note": "阵容需要「海之歌」转职（海之歌纹章）。",
+                "tags": [
+                  "海之歌转职",
+                  "速8"
+                ],
+                "sources": [
+                  "tftlabs",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "tftlabs",
+                    "text": "阵容需要「海之歌」转职（海之歌纹章）。"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "阵容需要「海之歌」转职（海之歌纹章）。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "emblem-DA_OceanSong19__F072",
+                "family_id": "F072",
+                "variant_id": "F072-V01",
+                "title": "7 海之歌 · 派克",
+                "note": "阵容需要「海之歌」转职（海之歌纹章）。",
+                "tags": [
+                  "海之歌转职"
+                ],
+                "sources": [
+                  "lolchess"
+                ],
+                "source_notes": [
+                  {
+                    "source": "lolchess",
+                    "text": "阵容需要「海之歌」转职（海之歌纹章）。"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft",
+              "tactics",
+              "opgg",
+              "metatft",
+              "tftlabs",
+              "lolchess",
+              "tftacademy"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "emblem-DA_KDA19",
+            "label": "K/DA 转职",
+            "sublabel": "需要「K/DA」转职纹章（K/DA纹章）",
+            "branch": "green",
+            "iconType": "equip",
+            "iconRef": "DA_KDA19_Emblem",
+            "children": [
+              {
+                "type": "comp",
+                "id": "emblem-DA_KDA19__F052",
+                "family_id": "F052",
+                "variant_id": "F052-V03",
+                "title": "K/DA · 莉莉娅",
+                "note": "阵容需要「K/DA」转职（K/DA纹章）。",
+                "tags": [
+                  "5级慢D追三",
+                  "K/DA 转职"
+                ],
+                "sources": [
+                  "datatft",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "阵容需要「K/DA」转职（K/DA纹章）。"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "阵容需要「K/DA」转职（K/DA纹章）。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "emblem-DA_KDA19__F082",
+                "family_id": "F082",
+                "variant_id": "F082-V02",
+                "title": "K/DA · 萨勒芬妮",
+                "note": "阵容需要「K/DA」转职（K/DA纹章）。（6级慢D）",
+                "tags": [
+                  "K/DA 转职",
+                  "6级慢D"
+                ],
+                "sources": [
+                  "metatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "metatft",
+                    "text": "阵容需要「K/DA」转职（K/DA纹章）。（6级慢D）"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "emblem-DA_KDA19__F067",
+                "family_id": "F067",
+                "variant_id": "F067-V02",
+                "title": "K/DA · 妮蔻",
+                "note": "阵容需要「K/DA」转职（K/DA纹章）。",
+                "tags": [
+                  "5级慢D追三",
+                  "K/DA 转职"
+                ],
+                "sources": [
+                  "datatft",
+                  "tftlabs"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "阵容需要「K/DA」转职（K/DA纹章）。"
+                  },
+                  {
+                    "source": "tftlabs",
+                    "text": "阵容需要「K/DA」转职（K/DA纹章）。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "emblem-DA_KDA19__F005",
+                "family_id": "F005",
+                "variant_id": "F005-V02",
+                "title": "K/DA · 阿卡丽",
+                "note": "阵容需要「K/DA」转职（K/DA纹章）。",
+                "tags": [
+                  "K/DA 转职"
+                ],
+                "sources": [
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "tftacademy",
+                    "text": "阵容需要「K/DA」转职（K/DA纹章）。"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft",
+              "metatft",
+              "tftlabs",
+              "tftacademy"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "emblem-DA_Heartsteel19",
+            "label": "心之钢转职",
+            "sublabel": "需要「心之钢」转职纹章（心之钢纹章）",
+            "branch": "green",
+            "iconType": "equip",
+            "iconRef": "DA_Heartsteel19_Emblem",
+            "children": [
+              {
+                "type": "comp",
+                "id": "emblem-DA_Heartsteel19__F007",
+                "family_id": "F007",
+                "variant_id": "F007-V01",
+                "title": "7 心之钢 · 拉露恩",
+                "note": "阵容需要「心之钢」转职（心之钢纹章）。",
+                "tags": [
+                  "速8运营",
+                  "心之钢转职"
+                ],
+                "sources": [
+                  "datatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "阵容需要「心之钢」转职（心之钢纹章）。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "emblem-DA_Heartsteel19__F105",
+                "family_id": "F105",
+                "variant_id": "F105-V02",
+                "title": "7 心之钢 · 永恩",
+                "note": "阵容需要「心之钢」转职（心之钢纹章）。",
+                "tags": [
+                  "心之钢转职"
+                ],
+                "sources": [
+                  "tftlabs",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "tftlabs",
+                    "text": "阵容需要「心之钢」转职（心之钢纹章）。"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "阵容需要「心之钢」转职（心之钢纹章）。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "emblem-DA_Heartsteel19__F022",
+                "family_id": "F022",
+                "variant_id": "F022-V01",
+                "title": "7 心之钢 · 蒙多医生",
+                "note": "阵容需要「心之钢」转职（心之钢纹章）。",
+                "tags": [
+                  "心之钢转职"
+                ],
+                "sources": [
+                  "lolchess"
+                ],
+                "source_notes": [
+                  {
+                    "source": "lolchess",
+                    "text": "阵容需要「心之钢」转职（心之钢纹章）。"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft",
+              "tftlabs",
+              "lolchess",
+              "tftacademy"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "emblem-DA_Pentakill19",
+            "label": "五杀转职",
+            "sublabel": "需要「五杀乐队」转职纹章（五杀乐队纹章）",
+            "branch": "green",
+            "iconType": "equip",
+            "iconRef": "DA_Pentakill19_Emblem",
+            "children": [
+              {
+                "type": "comp",
+                "id": "emblem-DA_Pentakill19__F064",
+                "family_id": "F064",
+                "variant_id": "F064-V06",
+                "title": "7 五杀乐队 · 莫德凯撒",
+                "note": "阵容需要「五杀乐队」转职（五杀乐队纹章）。",
+                "tags": [
+                  "速8运营",
+                  "五杀转职"
+                ],
+                "sources": [
+                  "datatft",
+                  "lolchess"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "阵容需要「五杀乐队」转职（五杀乐队纹章）。"
+                  },
+                  {
+                    "source": "lolchess",
+                    "text": "阵容需要「五杀乐队」转职（五杀乐队纹章）。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "emblem-DA_Pentakill19__F044",
+                "family_id": "F044",
+                "variant_id": "F044-V07",
+                "title": "7 五杀乐队 · 凯尔",
+                "note": "阵容需要「五杀乐队」转职（五杀乐队纹章）。（速8） 阵容需要「五杀乐队」转职（五杀乐队纹章）。",
+                "tags": [
+                  "五杀转职",
+                  "速8"
+                ],
+                "sources": [
+                  "metatft",
+                  "tftlabs",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "metatft",
+                    "text": "阵容需要「五杀乐队」转职（五杀乐队纹章）。（速8）"
+                  },
+                  {
+                    "source": "tftlabs",
+                    "text": "阵容需要「五杀乐队」转职（五杀乐队纹章）。"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "阵容需要「五杀乐队」转职（五杀乐队纹章）。"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft",
+              "metatft",
+              "tftlabs",
+              "lolchess",
+              "tftacademy"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "emblem-DA_Hitmaker19",
+            "label": "音乐制作人转职",
+            "sublabel": "需要「音乐制作人」转职纹章（音乐制作人纹章）",
+            "branch": "green",
+            "iconType": "equip",
+            "iconRef": "DA_Hitmaker19_Emblem",
+            "children": [
+              {
+                "type": "comp",
+                "id": "emblem-DA_Hitmaker19__F037",
+                "family_id": "F037",
+                "variant_id": "F037-V01",
+                "title": "烬 · 古典乐",
+                "note": "阵容需要「音乐制作人」转职（音乐制作人纹章）。",
+                "tags": [
+                  "速8运营",
+                  "音乐制作人转职"
+                ],
+                "sources": [
+                  "datatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "阵容需要「音乐制作人」转职（音乐制作人纹章）。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "emblem-DA_Hitmaker19__F001",
+                "family_id": "F001",
+                "variant_id": "F001-V03",
+                "title": "阿狸 · 编舞师",
+                "note": "阵容需要「音乐制作人」转职（音乐制作人纹章）。",
+                "tags": [
+                  "速8运营",
+                  "音乐制作人转职"
+                ],
+                "sources": [
+                  "datatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "阵容需要「音乐制作人」转职（音乐制作人纹章）。"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "emblem-DA_Manager19",
+            "label": "经纪人转职",
+            "sublabel": "需要「经纪人」转职纹章（经纪人纹章）",
+            "branch": "green",
+            "iconType": "equip",
+            "iconRef": "DA_Manager19_Emblem",
+            "children": [
+              {
+                "type": "comp",
+                "id": "emblem-DA_Manager19__F001",
+                "family_id": "F001",
+                "variant_id": "F001-V02",
+                "title": "阿狸 · 编舞师",
+                "note": "阵容需要「经纪人」转职（经纪人纹章）。",
+                "tags": [
+                  "速8运营",
+                  "经纪人转职"
+                ],
+                "sources": [
+                  "datatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "阵容需要「经纪人」转职（经纪人纹章）。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "emblem-DA_Manager19__F104",
+                "family_id": "F104",
+                "variant_id": "F104-V01",
+                "title": "5 真实伤害 · 亚索",
+                "note": "阵容需要「经纪人」转职（经纪人纹章）。",
+                "tags": [
+                  "速8运营",
+                  "经纪人转职"
+                ],
+                "sources": [
+                  "datatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "阵容需要「经纪人」转职（经纪人纹章）。"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "emblem-DA_Mosher19",
+            "label": "舞者转职",
+            "sublabel": "需要「舞者」转职纹章（舞者纹章）",
+            "branch": "green",
+            "iconType": "equip",
+            "iconRef": "DA_Mosher19_Emblem",
+            "children": [
+              {
+                "type": "comp",
+                "id": "emblem-DA_Mosher19__F100",
+                "family_id": "F100",
+                "variant_id": "F100-V01",
+                "title": "6 舞者 · 佛耶戈",
+                "note": "阵容需要「舞者」转职（舞者纹章）。",
+                "tags": [
+                  "7/8级慢D追三",
+                  "舞者转职"
+                ],
+                "sources": [
+                  "datatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "阵容需要「舞者」转职（舞者纹章）。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "emblem-DA_Mosher19__F020",
+                "family_id": "F020",
+                "variant_id": "F020-V01",
+                "title": "德莱文 · 五杀乐队",
+                "note": "阵容需要「舞者」转职（舞者纹章）。",
+                "tags": [
+                  "7/8级慢D追三",
+                  "舞者转职"
+                ],
+                "sources": [
+                  "datatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "阵容需要「舞者」转职（舞者纹章）。"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "emblem-DA_IonicSpark19",
+            "label": "离子火花转职",
+            "sublabel": "需要「离子火花」转职纹章（离子火花纹章）",
+            "branch": "green",
+            "iconType": "equip",
+            "iconRef": "DA_IonicSpark19_Emblem",
+            "children": [
+              {
+                "type": "comp",
+                "id": "emblem-DA_IonicSpark19__F039",
+                "family_id": "F039",
+                "variant_id": "F039-V04",
+                "title": "7 离子火花 · 金克丝",
+                "note": "阵容需要「离子火花」转职（离子火花纹章）。 阵容需要「离子火花」转职（离子火花纹章）。（8级成型）",
+                "tags": [
+                  "速8运营",
+                  "离子火花转职"
+                ],
+                "sources": [
+                  "datatft",
+                  "tactics"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "阵容需要「离子火花」转职（离子火花纹章）。"
+                  },
+                  {
+                    "source": "tactics",
+                    "text": "阵容需要「离子火花」转职（离子火花纹章）。（8级成型）"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "emblem-DA_IonicSpark19__F011",
+                "family_id": "F011",
+                "variant_id": "F011-V01",
+                "title": "7 离子火花 · 安妮",
+                "note": "阵容需要「离子火花」转职（离子火花纹章）。",
+                "tags": [
+                  "6级慢D追三",
+                  "离子火花转职"
+                ],
+                "sources": [
+                  "datatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "阵容需要「离子火花」转职（离子火花纹章）。"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft",
+              "tactics"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "emblem-DA_Swiftstriker19",
+            "label": "迅击鼓手转职",
+            "sublabel": "需要「迅击鼓手」转职纹章（迅击鼓手纹章）",
+            "branch": "green",
+            "iconType": "equip",
+            "iconRef": "DA_Swiftstriker19_Emblem",
+            "children": [
+              {
+                "type": "comp",
+                "id": "emblem-DA_Swiftstriker19__F094",
+                "family_id": "F094",
+                "variant_id": "F094-V01",
+                "title": "崔斯特 · 五杀乐队",
+                "note": "阵容需要「迅击鼓手」转职（迅击鼓手纹章）。",
+                "tags": [
+                  "速8运营",
+                  "迅击鼓手转职"
+                ],
+                "sources": [
+                  "datatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "阵容需要「迅击鼓手」转职（迅击鼓手纹章）。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "emblem-DA_Swiftstriker19__F030",
+                "family_id": "F030",
+                "variant_id": "F030-V04",
+                "title": "6 主宰 · 格雷福斯",
+                "note": "阵容需要「迅击鼓手」转职（迅击鼓手纹章）。",
+                "tags": [
+                  "速8运营",
+                  "迅击鼓手转职"
+                ],
+                "sources": [
+                  "opgg",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "opgg",
+                    "text": "阵容需要「迅击鼓手」转职（迅击鼓手纹章）。"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "阵容需要「迅击鼓手」转职（迅击鼓手纹章）。"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft",
+              "opgg",
+              "tftacademy"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "emblem-DA_TrueDamage19",
+            "label": "真实伤害转职",
+            "sublabel": "需要「真实伤害」转职纹章（真实伤害纹章）",
+            "branch": "green",
+            "iconType": "equip",
+            "iconRef": "DA_TrueDamage19_Emblem",
+            "children": [
+              {
+                "type": "comp",
+                "id": "emblem-DA_TrueDamage19__F080",
+                "family_id": "F080",
+                "variant_id": "F080-V01",
+                "title": "5 真实伤害 · 赛娜",
+                "note": "阵容需要「真实伤害」转职（真实伤害纹章）。",
+                "tags": [
+                  "7/8级慢D追三",
+                  "真实伤害转职"
+                ],
+                "sources": [
+                  "datatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "阵容需要「真实伤害」转职（真实伤害纹章）。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "emblem-DA_TrueDamage19__F104",
+                "family_id": "F104",
+                "variant_id": "F104-V01",
+                "title": "5 真实伤害 · 亚索",
+                "note": "阵容需要「真实伤害」转职（真实伤害纹章）。",
+                "tags": [
+                  "速8运营",
+                  "真实伤害转职"
+                ],
+                "sources": [
+                  "datatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "阵容需要「真实伤害」转职（真实伤害纹章）。"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "emblem-DA_Frontman19",
+            "label": "主唱转职",
+            "sublabel": "需要「主唱」转职纹章（主唱纹章）",
+            "branch": "green",
+            "iconType": "equip",
+            "iconRef": "DA_Frontman19_Emblem",
+            "children": [
+              {
+                "type": "comp",
+                "id": "emblem-DA_Frontman19__F014",
+                "family_id": "F014",
+                "variant_id": "F014-V02",
+                "title": "7 海之歌 · 艾希",
+                "note": "阵容需要「主唱」转职（主唱纹章）。",
+                "tags": [
+                  "6级慢D追三",
+                  "主唱转职"
+                ],
+                "sources": [
+                  "datatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "阵容需要「主唱」转职（主唱纹章）。"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "emblem-DA_Prodigy19",
+            "label": "天才转职",
+            "sublabel": "需要「天才」转职纹章（天才纹章）",
+            "branch": "green",
+            "iconType": "equip",
+            "iconRef": "TFT_Emblem_CHANGEME",
+            "children": [
+              {
+                "type": "comp",
+                "id": "emblem-DA_Prodigy19__F058",
+                "family_id": "F058",
+                "variant_id": "F058-V01",
+                "title": "5 天才 · 玛尔扎哈",
+                "note": "阵容需要「天才」转职（天才纹章）。",
+                "tags": [
+                  "7/8级慢D追三",
+                  "天才转职"
+                ],
+                "sources": [
+                  "datatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "阵容需要「天才」转职（天才纹章）。"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "emblem-DA_Juggernaut19",
+            "label": "主宰转职",
+            "sublabel": "需要「主宰」转职纹章（主宰纹章）",
+            "branch": "green",
+            "iconType": "equip",
+            "iconRef": "DA_Juggernaut19_Emblem",
+            "children": [
+              {
+                "type": "comp",
+                "id": "emblem-DA_Juggernaut19__F094",
+                "family_id": "F094",
+                "variant_id": "F094-V01",
+                "title": "崔斯特 · 五杀乐队",
+                "note": "阵容需要「主宰」转职（主宰纹章）。",
+                "tags": [
+                  "速8运营",
+                  "主宰转职"
+                ],
+                "sources": [
+                  "datatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "阵容需要「主宰」转职（主宰纹章）。"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "emblem-DA_DemonVision19",
+            "label": "摇滚恶魔转职",
+            "sublabel": "需要「摇滚恶魔」转职纹章（摇滚恶魔纹章）",
+            "branch": "green",
+            "iconType": "equip",
+            "iconRef": "DA_DemonVision19_Emblem",
+            "children": [
+              {
+                "type": "comp",
+                "id": "emblem-DA_DemonVision19__F096",
+                "family_id": "F096",
+                "variant_id": "F096-V02",
+                "title": "7 摇滚恶魔 · 薇恩",
+                "note": "阵容需要「摇滚恶魔」转职（摇滚恶魔纹章）。（常规运营）",
+                "tags": [
+                  "速8运营",
+                  "摇滚恶魔转职"
+                ],
+                "sources": [
+                  "metatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "metatft",
+                    "text": "阵容需要「摇滚恶魔」转职（摇滚恶魔纹章）。（常规运营）"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "metatft"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "emblem-DA_Bodyguard19",
+            "label": "护卫转职",
+            "sublabel": "需要「护卫」转职纹章（护卫纹章）",
+            "branch": "green",
+            "iconType": "equip",
+            "iconRef": "DA_Bodyguard19_Emblem",
+            "children": [
+              {
+                "type": "comp",
+                "id": "emblem-DA_Bodyguard19__F077",
+                "family_id": "F077",
+                "variant_id": "F077-V03",
+                "title": "6 护卫 · 烈娜塔·戈拉斯克",
+                "note": "阵容需要「护卫」转职（护卫纹章）。",
+                "tags": [
+                  "护卫转职",
+                  "6级慢D"
+                ],
+                "sources": [
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "tftacademy",
+                    "text": "阵容需要「护卫」转职（护卫纹章）。"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "tftacademy"
+            ]
+          }
+        ],
+        "sources": [
+          "datatft",
+          "tactics",
+          "opgg",
+          "metatft",
+          "tftlabs",
+          "lolchess",
+          "tftacademy"
+        ]
+      },
+      {
+        "type": "condition",
+        "id": "entry",
+        "label": "开局来牌 / 神器",
+        "sublabel": "野怪掉落、2星核心与神器",
+        "branch": "crimson",
+        "iconType": "equip",
+        "iconRef": "DA_Artifact_Dawncore",
+        "children": [
+          {
+            "type": "condition",
+            "id": "start-rift",
+            "label": "野怪来牌多 / 2星核心",
+            "sublabel": "野怪或开局来牌多、对子多",
+            "branch": "crimson",
+            "iconType": "svg",
+            "iconRef": "gold-stars",
+            "children": [
+              {
+                "type": "comp",
+                "id": "start-rift__F036",
+                "family_id": "F036",
+                "variant_id": "F036-V07",
+                "title": "6 护卫 · 贾克斯",
+                "note": "开局描述：野怪来牌多或 2 星核心开局。",
+                "tags": [
+                  "6级慢D追三"
+                ],
+                "sources": [
+                  "datatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "开局描述：野怪来牌多或 2 星核心开局。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "start-rift__F014",
+                "family_id": "F014",
+                "variant_id": "F014-V10",
+                "title": "7 海之歌 · 艾希",
+                "note": "开局描述：野怪来牌多或 2 星核心开局。",
+                "tags": [
+                  "6级慢D追三"
+                ],
+                "sources": [
+                  "datatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "开局描述：野怪来牌多或 2 星核心开局。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "start-rift__F097",
+                "family_id": "F097",
+                "variant_id": "F097-V07",
+                "title": "薇恩 · 主宰",
+                "note": "开局描述：野怪来牌多或 2 星核心开局。",
+                "tags": [
+                  "速8运营"
+                ],
+                "sources": [
+                  "datatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "开局描述：野怪来牌多或 2 星核心开局。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "start-rift__F048",
+                "family_id": "F048",
+                "variant_id": "F048-V05",
+                "title": "6 护卫 · 凯南",
+                "note": "开局描述：野怪来牌多或 2 星核心开局。",
+                "tags": [
+                  "5级慢D追三"
+                ],
+                "sources": [
+                  "datatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "开局描述：野怪来牌多或 2 星核心开局。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "start-rift__F064",
+                "family_id": "F064",
+                "variant_id": "F064-V07",
+                "title": "7 五杀乐队 · 莫德凯撒",
+                "note": "开局描述：野怪来牌多或 2 星核心开局。",
+                "tags": [
+                  "速8运营"
+                ],
+                "sources": [
+                  "datatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "开局描述：野怪来牌多或 2 星核心开局。"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft"
+            ]
+          },
+          {
+            "type": "condition",
+            "id": "start-artifact",
+            "label": "开局神器（适配主C）",
+            "sublabel": "海克斯拿到适合的神器可直接定阵",
+            "branch": "crimson",
+            "iconType": "equip",
+            "iconRef": "DA_Artifact_Dawncore",
+            "children": [
+              {
+                "type": "comp",
+                "id": "start-artifact__F083",
+                "family_id": "F083",
+                "variant_id": "F083-V04",
+                "title": "7 心之钢 · 瑟提",
+                "note": "特殊条件（英雄强化专属；神器/海克斯限定）：拿到对应神器再定阵。",
+                "tags": [
+                  "5级慢D追三"
+                ],
+                "sources": [
+                  "datatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "特殊条件（英雄强化专属；神器/海克斯限定）：拿到对应神器再定阵。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "start-artifact__F094",
+                "family_id": "F094",
+                "variant_id": "F094-V01",
+                "title": "崔斯特 · 五杀乐队",
+                "note": "特殊条件（需特定转职；神器/海克斯限定）：拿到对应神器再定阵。",
+                "tags": [
+                  "速8运营"
+                ],
+                "sources": [
+                  "datatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "特殊条件（需特定转职；神器/海克斯限定）：拿到对应神器再定阵。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "start-artifact__F104",
+                "family_id": "F104",
+                "variant_id": "F104-V03",
+                "title": "5 真实伤害 · 亚索",
+                "note": "特殊条件（需特定转职；神器/海克斯限定）：拿到对应神器再定阵。",
+                "tags": [
+                  "速8运营"
+                ],
+                "sources": [
+                  "datatft"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "特殊条件（需特定转职；神器/海克斯限定）：拿到对应神器再定阵。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "start-artifact__F036",
+                "family_id": "F036",
+                "variant_id": "F036-V07",
+                "title": "6 护卫 · 贾克斯",
+                "note": "海克斯拿到适合主C的神器即可定阵。 有合适神器时优先考虑",
+                "tags": [
+                  "6级慢D追三",
+                  "神器：永恒契约/黎明核心"
+                ],
+                "sources": [
+                  "datatft",
+                  "tftlabs",
+                  "tftacademy"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "海克斯拿到适合主C的神器即可定阵。"
+                  },
+                  {
+                    "source": "tftlabs",
+                    "text": "有合适神器时优先考虑"
+                  },
+                  {
+                    "source": "tftacademy",
+                    "text": "推荐强化含神器类「便携锻炉、活体锻炉」。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "start-artifact__F074",
+                "family_id": "F074",
+                "variant_id": "F074-V06",
+                "title": "5 非主流 · 奇亚娜",
+                "note": "推荐强化含神器类「便携锻炉」。",
+                "tags": [
+                  "6/7级慢D追三"
+                ],
+                "sources": [
+                  "tftlabs"
+                ],
+                "source_notes": [
+                  {
+                    "source": "tftlabs",
+                    "text": "推荐强化含神器类「便携锻炉」。"
+                  }
+                ]
+              },
+              {
+                "type": "comp",
+                "id": "start-artifact__F097",
+                "family_id": "F097",
+                "variant_id": "F097-V07",
+                "title": "薇恩 · 主宰",
+                "note": "推荐强化含神器类「休眠锻炉」。 推荐强化含神器类「便携锻炉」。",
+                "tags": [
+                  "速8运营"
+                ],
+                "sources": [
+                  "datatft",
+                  "tftlabs"
+                ],
+                "source_notes": [
+                  {
+                    "source": "datatft",
+                    "text": "推荐强化含神器类「休眠锻炉」。"
+                  },
+                  {
+                    "source": "tftlabs",
+                    "text": "推荐强化含神器类「便携锻炉」。"
+                  }
+                ]
+              }
+            ],
+            "sources": [
+              "datatft",
+              "tftlabs",
+              "tftacademy"
+            ]
+          }
+        ],
+        "sources": [
+          "datatft",
+          "tftlabs",
+          "tftacademy"
+        ]
+      }
+    ],
+    "sources": [
+      "datatft",
+      "tactics",
+      "opgg",
+      "metatft",
+      "tftlabs",
+      "lolchess",
+      "tftacademy"
+    ]
+  }
+}

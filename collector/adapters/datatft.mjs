@@ -62,8 +62,20 @@ function isAnomaly(comp, avgPlace, sharePercent) {
   return false;
 }
 
-function pickRateBasis(rawPlayRate, sharePercent, compGames, dataCount) {
-  return `share_percent=playRate/8*100 (x12.5); raw playRate=${rawPlayRate} avg players per game (0-8); denominator=data.count=${dataCount} games; comp_games(extra.base.count)=${compGames ?? 'null'}`;
+function pickRateBasis(rawPlayRate, sharePercent, compGames, dataCount, opts = {}) {
+  const denomLabel = opts.denomLabel || 'data.count';
+  const gamesLabel = opts.gamesLabel || 'extra.base.count';
+  const rawDisp = opts.rawDisplay != null ? opts.rawDisplay : rawPlayRate;
+  return `share_percent=playRate/8*100 (x12.5); raw playRate=${rawDisp} avg players per game (0-8); denominator=${denomLabel}=${dataCount} games; comp_games(${gamesLabel})=${compGames ?? 'null'}`;
+}
+
+function pickRateOptsFromList(list) {
+  if (!list || !list._detail_mode) return {};
+  return {
+    denomLabel: list.count_source || 'data.count',
+    gamesLabel: 'detail.base.count',
+    rawDisplay: null, // set per row below to keep output compact
+  };
 }
 
 function extractCompGames(extras) {
@@ -84,8 +96,8 @@ const stats = {
   api_requests: 0,
   api_failures: 0,
   static_requests: 0,
-  reused: { list: false, strategy: 0, extra: 0, rank: 0 },
-  fetched: { list: 0, strategy: 0, extra: 0, rank: 0 },
+  reused: { list: false, strategy: 0, extra: 0, detail: 0, rank: 0 },
+  fetched: { list: 0, strategy: 0, extra: 0, detail: 0, rank: 0 },
   blocked: false,
 };
 
@@ -243,17 +255,22 @@ async function detectPatch() {
   return det;
 }
 
+function h5IntegrityOk(j) {
+  // equips19 会随小版本/热修增删（如 19.2b 移除 ProwlersClaw: 156→155），核心单位/羁绊固定、装备数做下限校验
+  return !!j && j.heros19?.length === 94 && j.races19?.length === 35 && j.jobs19?.length === 14 && (j.equips19?.length || 0) >= 150;
+}
+
 async function fetchH5(det) {
   const dir = path.join(RAW_BASE, '_source');
   await fsp.mkdir(dir, { recursive: true });
   const file = path.join(dir, det.h5_file);
   if (exists(file) && !FORCE) {
     const j = readJson(file);
-    if (j.heros19?.length === 94) return { path: file, data: j, reused: true };
+    if (h5IntegrityOk(j)) return { path: file, data: j, reused: true };
   }
   const text = await getStatic(`${SITE}/assets/${det.h5_file}`, { timeout: 180000 });
   const j = JSON.parse(text);
-  if (j.heros19?.length !== 94 || j.races19?.length !== 35 || j.jobs19?.length !== 14 || j.equips19?.length !== 156) {
+  if (!h5IntegrityOk(j)) {
     throw new Error(`h5 data failed integrity check: heros=${j.heros19?.length} races=${j.races19?.length} jobs=${j.jobs19?.length} equips=${j.equips19?.length}`);
   }
   await fsp.writeFile(file, text);
@@ -285,18 +302,58 @@ async function saveManifest(dir, manifest) {
 function validateList(json) {
   if (json.code !== 1 || json.success !== true) throw new Error(`/team/list unexpected code=${json.code} success=${json.success}`);
   const d = json.data || {};
-  const countNum = Number(d.count);
-  if (!Number.isFinite(countNum) || countNum <= 0 || !Array.isArray(d.list) || d.list.length === 0) {
-    throw new Error('/team/list skeleton response (code=1 but missing data.count/list) — treated as failure');
+  if (!Array.isArray(d.list) || d.list.length === 0) {
+    throw new Error('/team/list skeleton response (code=1 but missing data.list) — treated as failure');
+  }
+  const ownCount = Number(d.count);
+  const snapshotTotal = Number(d.rosterSnapshot && d.rosterSnapshot.total);
+  let countNum = NaN, countSource = null;
+  if (Number.isFinite(ownCount) && ownCount > 0) { countNum = ownCount; countSource = 'data.count'; }
+  else if (Number.isFinite(snapshotTotal) && snapshotTotal > 0) { countNum = snapshotTotal; countSource = 'rosterSnapshot.total'; }
+  if (!Number.isFinite(countNum) || countNum <= 0) {
+    throw new Error('/team/list missing data.count and rosterSnapshot.total — treated as failure');
   }
   d.count = countNum; // API sends a numeric string; keep a number downstream but never label it as sample size
+  d.count_source = countSource;
   for (const c of d.list) {
+    if (c && c.rosterGroup) continue; // 19.2 includeRosterGroups: aggregate rows, filtered out later
     if (typeof c.id !== 'number' || typeof c.title !== 'string') throw new Error(`/team/list row invalid id=${c.id}`);
+    // 2026-12-17 upstream /team/list drops playRate/top4/won/place; 2026-12-18 (19.2) list also drops count per row.
     for (const k of ['playRate', 'top4', 'won', 'place']) {
-      if (typeof c[k] !== 'number' || !Number.isFinite(c[k])) throw new Error(`/team/list row ${c.id} missing numeric ${k}`);
+      if (c[k] != null && (typeof c[k] !== 'number' || !Number.isFinite(c[k]))) throw new Error(`/team/list row ${c.id} invalid numeric ${k}`);
     }
   }
   return d;
+}
+
+function validateDetail(json, id) {
+  if (json.code !== 1 || json.success !== true || !json.data || typeof json.data !== 'object') {
+    throw new Error(`/team/detail ${id} invalid response (code=${json.code})`);
+  }
+  const b = json.data.base || {};
+  for (const k of ['place', 'top4', 'won', 'count']) {
+    if (typeof b[k] !== 'number' || !Number.isFinite(b[k])) throw new Error(`/team/detail ${id} base.${k} missing`);
+  }
+  return json.data;
+}
+
+async function pickListVersion(det) {
+  const seen = new Set();
+  const cands = [det.version, ...(det.version_options || [])].filter((v) => v && !seen.has(v) && seen.add(v));
+  const ordered = cands.filter((v) => /^19\./.test(v) && !/^jcc/i.test(v));
+  const errors = [];
+  for (const v of ordered) {
+    try {
+      const body = { version: v, season: SEASON, tier: TIER, time: TIME_DAYS, includeRosterGroups: true };
+      const { json } = await apiPost('/team/list', body);
+      validateList(json);
+      return { version: v, errors };
+    } catch (e) {
+      if (e instanceof StopError) throw e;
+      errors.push(`${v}: ${e.message}`);
+    }
+  }
+  throw new Error(`no usable /team/list version (${errors.join(' | ')})`);
 }
 
 function validateStrategy(json, id) {
@@ -388,10 +445,11 @@ async function fetchAll(version, det, h5) {
   manifest.window = WINDOW;
   manifest.snapshot_at = FORCE || !manifest.snapshot_at ? nowCST() : manifest.snapshot_at;
   manifest.request_bodies = {
-    list: { version, season: SEASON, tier: TIER, time: TIME_DAYS },
+    list: { version, season: SEASON, tier: TIER, time: TIME_DAYS, includeRosterGroups: true },
     rank: { season: Number(SEASON) },
     strategy: { id: '<comp id, number>' },
     extra: { id: '<comp id, number>' },
+    detail: { teamId: '<comp id, number>', season: SEASON, tier: TIER, time: TIME_DAYS, version },
   };
   manifest.detection = det;
   manifest.h5_file = det.h5_file;
@@ -404,20 +462,28 @@ async function fetchAll(version, det, h5) {
     list = validateList(readJson(listFile));
     stats.reused.list = true;
   } else {
-    const body = { version, season: SEASON, tier: TIER, time: TIME_DAYS };
+    const body = { version, season: SEASON, tier: TIER, time: TIME_DAYS, includeRosterGroups: true };
     const { json, http, bytes } = await apiPost('/team/list', body);
     list = validateList(json);
     await fsp.writeFile(listFile, JSON.stringify(json));
     stats.fetched.list++;
     manifest.snapshot_at = nowCST();
-    manifest.files.list = { url: `${API}/team/list`, body, fetched_at: nowCST(), http, bytes, count: list.count, rows: list.list.length };
+    manifest.files.list = { url: `${API}/team/list`, body, fetched_at: nowCST(), http, bytes, count: list.count, count_source: list.count_source || null, rows: list.list.length };
     await saveManifest(dir, manifest);
   }
+  // includeRosterGroups returns extra aggregate rosterGroup rows; only individual comps are normalized
+  const rawListRows = Array.isArray(list.list) ? list.list : [];
+  const compRows = rawListRows.filter((c) => c && !c.rosterGroup);
+  if (!compRows.length) throw new Error('/team/list has no individual comp rows after rosterGroup filter');
+  list.roster_groups_ignored = rawListRows.length - compRows.length;
+  list.list = compRows;
   if (!manifest.files.list) {
     manifest.files.list = { url: `${API}/team/list`, body: manifest.request_bodies.list, fetched_at: null, reused: true, count: list.count, rows: list.list.length };
   }
   manifest.data_count = list.count;
+  manifest.count_source = list.count_source || 'data.count';
   manifest.comp_count = list.list.length;
+  manifest.roster_groups_ignored = list.roster_groups_ignored;
 
   // ---- rank probe (daily source-display order for the guide; +1 request/day)
   // 42000 still stops the whole run; any other rank failure only loses the display
@@ -494,6 +560,32 @@ async function fetchAll(version, det, h5) {
     }
   }
 
+  // ---- 19.2+ API: /team/list omits per-comp stats; fetch /team/detail per comp (stats base + star/equip data)
+  const needsDetail = list.list.some((c) => ['playRate', 'top4', 'won', 'place'].some((k) => typeof c[k] !== 'number' || !Number.isFinite(c[k])));
+  list._detail_mode = !!needsDetail;
+  if (needsDetail) {
+    const detailDir = path.join(dir, 'details');
+    await fsp.mkdir(detailDir, { recursive: true });
+    for (const c of list.list) {
+      const file = path.join(detailDir, `${c.id}.json`);
+      let data = null;
+      if (exists(file) && !FORCE) {
+        try { data = validateDetail(readJson(file), c.id); stats.reused.detail++; } catch { data = null; }
+      }
+      if (!data) {
+        const body = { teamId: c.id, season: SEASON, tier: TIER, time: TIME_DAYS, version };
+        const { json, http, bytes } = await apiPost('/team/detail', body, { timeout: 60000 });
+        data = validateDetail(json, c.id);
+        await fsp.writeFile(file, JSON.stringify(json));
+        stats.fetched.detail++;
+        manifest.files[`detail:${c.id}`] = {
+          url: `${API}/team/detail`, body, fetched_at: nowCST(), http, bytes,
+          base_count: data.base && data.base.count != null ? data.base.count : null,
+          equip_builds: Array.isArray(data.equipBuilds) ? data.equipBuilds.length : null,
+        };
+        await saveManifest(dir, manifest);
+      }
+    }  }
   await saveManifest(dir, manifest);
   return { dir, manifest, list };
 }
@@ -601,6 +693,14 @@ const traits = traitsAll.map((t) => {
     if (h.key !== h.key.trim()) heroesAlias[h.key.trim()] = { chessId: h.chessId, key: h.key };
   }
 
+  const heroAugmentMeta = [];
+  for (const h of (h5.hexs19 || []).flat()) {
+    if (h && /HeroAugment/i.test(String(h.hexId || '')) && h.name) {
+      heroAugmentMeta.push({ key: String(h.hexId), name_cn: String(h.name), name_en: String((h.searchNames && h.searchNames.US && h.searchNames.US[0]) || '') });
+    }
+  }
+  const heroAugmentNames = heroAugmentMeta.map((x) => x.name_cn);
+
   return {
     traitsAll,
     traitByKey,
@@ -614,7 +714,56 @@ const traits = traitsAll.map((t) => {
     heroesAlias,
     heroById: new Map(units.map((u) => [u.chessId, u])),
     heroByKey: new Map(units.map((u) => [u.key, u])),
+    heroAugmentNames,
+    heroAugmentMeta,
+    hexByCode: buildHexCodeMap(h5),
   };
+}
+
+/* DataTFT 阵容详情页「推荐海克斯」：不用额外接口，直接从 strategy.teamUrl 的
+   「|」后 2 字符 hex 代码段还原（与官网 decryptTeam 的 mapHexs 读取逻辑一致）。
+   hex 代码 → hexId/中文名 来自本地 h5 hexs19 的 code 字段；对不上的代码跳过不猜。 */
+function buildHexCodeMap(h5) {
+  const map = new Map();
+  for (const h of (h5 && h5.hexs19 ? h5.hexs19 : []).flat()) {
+    if (h && h.code && h.hexId) map.set(String(h.code), h);
+  }
+  return map;
+}
+
+export function decodeTeamUrlAugments(teamUrl, hexByCode) {
+  const res = { augments: [], failed_codes: [] };
+  if (!teamUrl || typeof teamUrl !== 'string' || !hexByCode) return res;
+  let s = String(teamUrl)
+    .replace(/https:\/\/(?:www|jcc)\.datatft\.com\/team-builder\//i, '')
+    .replace(/https:\/\/(?:www|jcc)\.datatft\.com\/simulator\//i, '')
+    .replace(/%7C/i, '|')
+    .replace(' ', '');
+  if (s.endsWith('.')) s = s.slice(0, -1);
+  const sm = s.match(/s(\d{1,2})$/);
+  if (sm) s = s.slice(0, -(sm[1].length + 1));
+  try { s = decodeURIComponent(s); } catch { /* keep raw */ }
+  const idx = s.indexOf('|');
+  if (idx < 0) return res;
+  const hexPart = s.slice(idx + 1);
+  const seen = new Set();
+  for (let t = 0; t + 1 < hexPart.length; t += 2) {
+    const code = hexPart.substr(t, 2);
+    const h = hexByCode.get(code);
+    if (!h) { res.failed_codes.push(code); continue; }
+    if (seen.has(h.hexId)) continue;
+    seen.add(h.hexId);
+    res.augments.push({
+      key: h.hexId,
+      name: (h.searchNames && Array.isArray(h.searchNames.US) && h.searchNames.US[0]) || h.name || h.hexId,
+      name_cn: h.name || null,
+      class: '特殊',
+      stage: null,
+      stage_source: 'none',
+      basis: 'datatft_teamurl_hex',
+    });
+  }
+  return res;
 }
 
 /* ---------------------------------------------------------- normalize */
@@ -722,12 +871,54 @@ function resolveTraitToken(token, cat, condNameAliases) {
   return null;
 }
 
+function applyDetailToComp(comp, detail, totalCount) {
+  const base = detail && detail.base ? detail.base : {};
+  comp.place = Number(base.place);
+  comp.top4 = Number(base.top4);
+  comp.won = Number(base.won);
+  comp._detail_count = Number(base.count);
+  if (Number.isFinite(comp._detail_count) && totalCount > 0) {
+    // share_percent = count/total*100；等价于 raw playRate(avg players/game)=count/total*8 后 /8*100
+    comp.playRate = (comp._detail_count / totalCount) * SLOTS_PER_GAME;
+  }
+  comp._stats_source = 'detail.base';
+  const starMap = new Map();
+  for (const s of detail.star_units || []) {
+    if (!s || !s.key) continue;
+    const tier = Number(s.tier), cnt = Number(s.count) || 0;
+    if (!Number.isFinite(tier) || tier <= 0 || cnt <= 0) continue;
+    const cur = starMap.get(s.key);
+    if (!cur || cnt > cur.cnt || (cnt === cur.cnt && tier > cur.tier)) starMap.set(s.key, { tier, cnt });
+  }
+  const buildMap = new Map();
+  for (const b of detail.equipBuilds || []) {
+    if (!b || !b.unitKey) continue;
+    const keys = (Array.isArray(b.key) ? b.key : [b.key]).filter(Boolean).slice(0, 3);
+    if (!keys.length) continue;
+    const cnt = Number(b.count) || 0;
+    const cand = { keys, cnt, len: keys.length };
+    const cur = buildMap.get(b.unitKey);
+    const better = !cur || (cand.len === 3 && cur.len !== 3) ||
+      (cand.len === cur.len && (cand.cnt > cur.cnt || (cand.cnt === cur.cnt && cand.len > cur.len)));
+    if (better) buildMap.set(b.unitKey, cand);
+  }
+  for (const h of comp.heros || []) {
+    if (!h || !h.key) continue;
+    const st = starMap.get(h.key);
+    if (st && (h.stars == null || h.stars === undefined)) h.stars = st.tier;
+    const bd = buildMap.get(h.key);
+    if (bd && (!Array.isArray(h.tftEquips) || !h.tftEquips.length)) h.tftEquips = bd.keys;
+  }
+  return comp;
+}
+
 function buildObservations(list, strategies, cat, shellRules, snapshotAt, compGames) {
   const rows = [];
   const perComp = new Map();
   for (const comp of list.list) {
     const strategy = strategies.get(comp.id) || null;
     const conds = parseConditions(strategy);
+    const hexDecoded = decodeTeamUrlAugments(strategy && strategy.teamUrl, cat.hexByCode);
     const { traits, unitCounts, diagnostics } = computeTraitCounts(comp, cat, shellRules, conds);
 
     const roster = [];
@@ -761,6 +952,30 @@ function buildObservations(list, strategies, cat, shellRules, snapshotAt, compGa
     if (games != null ? games < MIN_COMP_GAMES : pickRate < LOW_SAMPLE_SHARE_FALLBACK) flags.push('low_sample');
     if (isAnomaly(comp, avgPlace, pickRate)) flags.push('anomaly');
 
+    const titleStr = String(comp.title || '');
+    const heroMeta = cat.heroAugmentMeta || [];
+    const heroKeyByName = (heroMeta.find((m) => m.name_cn && titleStr.includes(m.name_cn)) || {}).key || null;
+    const carryUnitKey = cat.heroById.get(Number(comp.heroId))?.key || null;
+    const heroKeyByCarry = carryUnitKey ? `DA_${carryUnitKey.replace(/^DA_/, '')}_HeroAugment` : null;
+    const heroKeyValid = heroKeyByCarry && heroMeta.some((m) => m.key === heroKeyByCarry) ? heroKeyByCarry : null;
+    const dtHeroAug = /强化/.test(titleStr) || !!heroKeyByName;
+    const hero_augment_key = heroKeyByName || (dtHeroAug ? heroKeyValid : null);
+    const required_emblems = [];
+    let dtEmblem = false, dtArtifact = false;
+    for (const h of comp.heros || []) {
+      for (const k of h.tftEquips || []) {
+        const eq = cat.equipByKey.get(k);
+        if (cat.emblemKeymap[k] || /_Emblem$/i.test(String(k))) { dtEmblem = true; if (!required_emblems.includes(k)) required_emblems.push(k); }
+        if ((eq && eq.type2 === 'aoen') || /Artifact/i.test(String(k))) dtArtifact = true;
+      }
+    }
+    const dtReasons = [];
+    if (dtHeroAug) dtReasons.push('英雄强化专属');
+    if (dtEmblem) dtReasons.push('需特定转职');
+    if (dtArtifact) dtReasons.push('神器限定');
+    const is_situational = dtReasons.length > 0;
+    const situational_reason = is_situational ? dtReasons.join('；') : null;
+
     rows.push({
       source: 'datatft',
       source_comp_id: String(comp.id),
@@ -783,12 +998,17 @@ function buildObservations(list, strategies, cat, shellRules, snapshotAt, compGa
         win_rate: comp.won,
         pick_rate: pickRate,
       },
-      pick_rate_basis: pickRateBasis(rawPickRate, pickRate, games, list.count),
+      pick_rate_basis: pickRateBasis(rawPickRate, pickRate, games, list.count, list._detail_mode ? { denomLabel: list.count_source || 'data.count', gamesLabel: 'detail.base.count', rawDisplay: Number(Number(rawPickRate).toFixed(4)) } : {}),
       roster,
       traits,
-      augments: [],
+      augments: hexDecoded.augments,
       snapshot_at: snapshotAt,
       source_url: `${SITE}/comp/rank#${comp.id}`,
+      is_situational,
+      situational_reason,
+      required_emblems,
+      hero_augment: dtHeroAug,
+      hero_augment_key,
       flags,
       _diagnostics: {
         unknown_equips: unknownEquips,
@@ -799,6 +1019,8 @@ function buildObservations(list, strategies, cat, shellRules, snapshotAt, compGa
         raw_play_rate: rawPickRate,
         pick_rate_converted: pickRate,
         comp_games_extra_base: games,
+        team_hex_augments: hexDecoded.augments.length,
+        team_hex_failed_codes: hexDecoded.failed_codes,
       },
     });
     perComp.set(comp.id, { comp, strategy, conds, traits, unitCounts, roster });
@@ -918,7 +1140,7 @@ function buildFamilies(list, perComp, cat, shellRules, patch, compGames) {
         tier: r.comp.tier ?? null,
         score: r.comp.score ?? null,
         pick_rate: pickRate,
-        pick_rate_basis: pickRateBasis(r.comp.playRate, pickRate, games, list.count),
+        pick_rate_basis: pickRateBasis(r.comp.playRate, pickRate, games, list.count, list._detail_mode ? { denomLabel: list.count_source || 'data.count', gamesLabel: 'detail.base.count', rawDisplay: Number(Number(r.comp.playRate).toFixed(4)) } : {}),
         avg_place: Number(Number(r.comp.place).toFixed(2)),
         top4_rate: r.comp.top4,
         win_rate: r.comp.won,
@@ -1268,7 +1490,13 @@ async function main() {
   const shellRules = shell?.gameData?.seasonRules?.[SEASON] || null;
   if (!shellRules) throw new Error('desktop-shell.json missing gameData.seasonRules["19"]');
 
-  const version = det.version;
+  const picked = await pickListVersion(det);
+  if (picked.version !== det.version) {
+    console.log(`[version] ${det.version} /team/list incomplete (${picked.errors[0] || 'missing stats'}); fallback to ${picked.version}`);
+    det.version_requested = det.version;
+    det.version_used = picked.version;
+  }
+  const version = picked.version;
   const patchFamily = (version.match(/^(\d+\.\d+)/) || [])[1] || version;
   const { dir, manifest, list } = await fetchAll(version, det, h5);
   console.log(`[list] comps=${list.list.length} data.count=${list.count} dir=${dir}`);
@@ -1281,6 +1509,42 @@ async function main() {
     validateStrategy(readJson(p), c.id);
     strategies.set(c.id, readJson(p).data);
   }
+  // 19.2+: stats/roster stars/equipment come from /team/detail; fallback hydrate from strategy if detail unavailable
+  const details = new Map();
+  if (list._detail_mode) {
+    for (const c of list.list) {
+      const p = path.join(dir, 'details', `${c.id}.json`);
+      if (!exists(p)) throw new Error(`missing detail snapshot ${p}`);
+      details.set(c.id, validateDetail(readJson(p), c.id));
+    }
+  }
+  let hydratedDetail = 0, hydrated = 0;
+  for (const c of list.list) {
+    if (details.has(c.id)) {
+      applyDetailToComp(c, details.get(c.id), list.count);
+      hydratedDetail++;
+    }
+    const miss = ['playRate', 'top4', 'won', 'place'].filter((k) => typeof c[k] !== 'number' || !Number.isFinite(c[k]));
+    if (!miss.length) continue;
+    const st = strategies.get(c.id);
+    if (st) {
+      for (const k of miss) if (typeof st[k] === 'number' && Number.isFinite(st[k])) c[k] = st[k];
+      hydrated++;
+    }
+  }
+  const invalidListRows = [];
+  for (const c of list.list) {
+    const missing = ['playRate', 'top4', 'won', 'place'].filter((k) => typeof c[k] !== 'number' || !Number.isFinite(c[k]));
+    if (missing.length) invalidListRows.push({ id: c.id, missing });
+  }
+  if (invalidListRows.length) {
+    const dropIds = new Set(invalidListRows.map((x) => x.id));
+    list.list = list.list.filter((c) => !dropIds.has(c.id));
+    console.log(`[list] dropped ${invalidListRows.length} row(s) missing numeric metrics after strategy hydration: ${invalidListRows.map((x) => `${x.id}(${x.missing.join('+')})`).join(', ')}`);
+  }
+  if (!list.list.length) throw new Error('/team/list has no rows with numeric metrics even after strategy hydration');
+  if (hydratedDetail) console.log(`[list] hydrated ${hydratedDetail} row(s) stats/roster from /team/detail base+star_units+equipBuilds`);
+  if (hydrated) console.log(`[list] hydrated ${hydrated} row(s) metrics from /team/strategy (upstream list omitted stats)`);
   const extras = new Map();
   if (!SKIP_EXTRA) {
     for (const c of list.list) {
@@ -1292,6 +1556,13 @@ async function main() {
   }
 
   const compGames = extractCompGames(extras);
+  if (details.size) {
+    for (const c of list.list) {
+      const d = details.get(c.id);
+      const cnt = d && d.base ? Number(d.base.count) : NaN;
+      if (Number.isFinite(cnt) && cnt > 0) compGames.set(c.id, cnt);
+    }
+  }
   const cat = buildCatalog(h5.data, shellRules);
 
   // write catalog
@@ -1361,7 +1632,13 @@ async function main() {
           conditional_traits: shellRules?.traits?.conditionalTraits || [],
           collab_key: shellRules?.traits?.collabKey ?? null,
         },
-        pick_rate_semantics: {
+        pick_rate_semantics: list._detail_mode ? {
+          raw_field: 'detail.base.count / rosterSnapshot.total',
+          raw_unit: 'per-comp games / total games',
+          conversion: 'pick_rate(share_percent) = base.count / rosterSnapshot.total * 100 (equivalent to playRate=count/total*8 then /8*100)',
+          denominator: `${list.count_source || 'rosterSnapshot.total'}=${list.count} games`,
+          evidence: '19.2 /team/list omits data.count and per-comp place/top4/won/playRate; /team/detail base provides place/top4/won/count; rosterSnapshot.total provides denominator. Strategy endpoint only used for guide text/conditions/teamUrl.',
+        } : {
           raw_field: 'playRate',
           raw_unit: 'average players per game (0-8)',
           conversion: 'pick_rate(share_percent) = playRate / 8 * 100  (x12.5)',
@@ -1370,7 +1647,7 @@ async function main() {
             'DOM card label 出场率 shows raw value with no % (0.07); 37/38 titles match raw playRate exactly. extra base.count ~= playRate*data.count/8 (n=38, median ratio 1.01). Static Comp2 card renders e.team.playRate.',
         },
         flag_rules: {
-          low_sample: 'comp_games(extra.base.count) < 50; fallback when missing: pick_rate share < 0.25%',
+          low_sample: `${list._detail_mode ? 'comp_games(detail.base.count)' : 'comp_games(extra.base.count)'} < 50; fallback when missing: pick_rate share < 0.25%`,
           anomaly: 'share < 0.25% and (top4>=90 or avg_place<=2), OR win_rate>=40 and share<1.25%',
         },
         raw_dir: path.relative(COLLECTOR, dir),
@@ -1436,6 +1713,10 @@ async function main() {
     version,
     comps: list.list.length,
     data_count: list.count,
+    count_source: list.count_source || 'data.count',
+    detail_mode: !!list._detail_mode,
+    details_fetched: stats.fetched.detail,
+    details_reused: stats.reused.detail,
     observations: cleanRows.length,
     families: familyResult.families.length,
     unclassified: familyResult.unclassified.length,
@@ -1456,12 +1737,14 @@ async function main() {
   console.log('[done]', JSON.stringify(summary, null, 2));
 }
 
-main().catch(async (e) => {
-  if (e instanceof StopError) {
-    console.error(`[STOP] ${e.message}`);
-    process.exitCode = 3;
-    return;
-  }
-  console.error('[FATAL]', e.stack || e.message);
-  process.exitCode = 1;
-});
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  main().catch(async (e) => {
+    if (e instanceof StopError) {
+      console.error(`[STOP] ${e.message}`);
+      process.exitCode = 3;
+      return;
+    }
+    console.error('[FATAL]', e.stack || e.message);
+    process.exitCode = 1;
+  });
+}

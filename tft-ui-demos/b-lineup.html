@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>方向 B：双面唱片 — 云顶 S19 视觉试样</title>
+<style>
+:root{
+  --night:#06231c; --night2:#0a2b23; --night3:#0d342a;
+  --cream:#f1e7d3; --cream2:#e4d6ba; --paper:#f7f0e0;
+  --ink:#102019; --ink2:#43524a; --ink3:#66736a;
+  --coral:#ff6a52; --coral-ink:#2a0c06; --coral-deep:#b23a22;
+  --green-ok:#176a4b;
+  --display:Georgia,"Times New Roman","Songti SC","SimSun",serif;
+  --body:"Segoe UI","Microsoft YaHei","PingFang SC",system-ui,sans-serif;
+  --focus:#ffb3a3;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+#side-a,#side-b,#insert,#flow{scroll-margin-top:84px}
+body{margin:0;background:var(--night);color:var(--cream);font-family:var(--body);font-size:16px;line-height:1.6}
+a{color:var(--coral)}
+button{font:inherit;cursor:pointer;color:inherit}
+svg{display:block}
+.skip{position:absolute;left:12px;top:-70px;background:var(--coral);color:var(--coral-ink);padding:10px 16px;border-radius:8px;font-weight:700;z-index:99;text-decoration:none}
+.skip:focus{top:10px}
+:focus-visible{outline:2px solid var(--focus);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.num{font-variant-numeric:tabular-nums}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* top bar */
+.sitebar{position:sticky;top:0;z-index:60;background:rgba(6,35,28,.92);
+  border-bottom:1px solid rgba(241,231,211,.14);backdrop-filter:blur(12px)}
+.sitebar .wrap{display:flex;align-items:center;gap:16px;min-height:60px}
+.brand{display:flex;align-items:center;gap:9px;color:#d7e2d8;font-size:13px;text-decoration:none;white-space:nowrap}
+.brand svg{width:24px;height:24px;color:var(--coral)}
+.brand b{color:var(--cream)}
+.bnav{display:flex;align-items:center;gap:2px;margin-left:auto}
+.bgroup,.baux{display:flex;align-items:center;gap:2px}
+.bnav::-webkit-scrollbar{display:none}
+.bnav a,.bnav button{white-space:nowrap;background:none;border:0;text-decoration:none;color:#c2d1c4;
+  font-size:14px;padding:7px 12px;border-radius:999px}
+.bnav a:hover,.bnav button:hover{background:rgba(241,231,211,.1);color:var(--cream)}
+.bnav .aux{color:#93a89a;font-size:13px}
+.bnav .div{width:1px;height:18px;background:rgba(241,231,211,.18);margin:0 4px;flex:none}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:52px 0 46px}
+.hero::after{content:"";position:absolute;right:-180px;top:-80px;width:560px;height:560px;border-radius:50%;
+  border:1px solid rgba(241,231,211,.09);box-shadow:0 0 0 40px rgba(241,231,211,.025),0 0 0 120px rgba(241,231,211,.02);pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.04fr .96fr;gap:44px;align-items:center;position:relative}
+.kicker{margin:0;color:#a9bcae;font-size:13.5px}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(44px,6.2vw,86px);line-height:1.02;
+  letter-spacing:-.015em;margin:12px 0 0;color:var(--paper)}
+.lead{max-width:46ch;color:#c3d2c6;font-size:16.5px;line-height:1.8;margin:20px 0 26px}
+.cta-row{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--coral);color:var(--coral-ink);
+  border:0;border-radius:999px;padding:12px 20px;font-weight:700;text-decoration:none;font-size:15px}
+.btn:hover{background:#ff8672}
+.btn-text{color:var(--cream);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px;font-size:14.5px}
+.btn-text:hover{color:#fff}
+
+.stage{position:relative;display:grid;place-items:center;min-height:390px}
+.vinyl{width:clamp(250px,29vw,370px);aspect-ratio:1;border-radius:50%;position:relative;
+  background:repeating-radial-gradient(circle at 50% 50%,#0a2a22 0 2px,#061e19 2px 4px);
+  box-shadow:inset 0 0 0 1px rgba(241,231,211,.22),0 30px 70px rgba(0,0,0,.5);
+  transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.stage:hover .vinyl,.stage:focus-within .vinyl{transform:rotate(18deg)}
+.vlabel{position:absolute;inset:29%;border-radius:50%;background:var(--cream);color:var(--ink);
+  border:5px solid var(--coral);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;text-align:center}
+.vlabel .big{font-family:var(--display);font-size:clamp(24px,3vw,36px);font-weight:700;line-height:1}
+.vlabel .mid{font-size:11px;letter-spacing:.06em}
+.vlabel .small{font-size:9.5px;color:#4f5c50}
+.vhole{position:absolute;left:50%;top:50%;width:9px;height:9px;margin:-4.5px;border-radius:50%;background:var(--night);box-shadow:0 0 0 2px rgba(16,32,25,.35)}
+.ticket{position:absolute;right:2px;bottom:2px;width:212px;background:linear-gradient(180deg,#f6eedd,#eaddc4);
+  color:var(--ink);padding:16px 16px 14px;border-radius:5px;transform:rotate(-5.5deg);
+  box-shadow:0 22px 46px rgba(0,0,0,.45);animation:stamp .7s cubic-bezier(.2,.9,.2,1) both}
+@keyframes stamp{from{opacity:0;transform:rotate(-5.5deg) scale(1.12)}to{opacity:1;transform:rotate(-5.5deg) scale(1)}}
+.ticket .t-k{font-size:10px;color:#56624f;letter-spacing:.08em}
+.ticket .t-t{font-family:var(--display);font-size:19px;font-weight:700;margin:2px 0 10px}
+.ticket dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:3px 10px;font-size:11px}
+.ticket dt{color:#56624f}
+.ticket dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
+.ticket .perf{margin:11px -16px 9px;border-top:1px dashed #b9a98a;position:relative}
+.ticket .perf::before,.ticket .perf::after{content:"";position:absolute;top:-7px;width:12px;height:12px;border-radius:50%;background:var(--night)}
+.ticket .perf::before{left:-6px}
+.ticket .perf::after{right:-6px}
+.ticket .bars{height:20px;background:repeating-linear-gradient(90deg,#132017 0 1.5px,transparent 1.5px 4px,#132017 4px 5px,transparent 5px 9px)}
+.ticket .stamp{position:absolute;right:12px;top:10px;border:1.5px solid var(--coral-deep);color:var(--coral-deep);
+  font-size:9.5px;padding:2px 6px;border-radius:3px;transform:rotate(7deg);font-weight:700}
+
+/* credits strip */
+.credits{border-top:1px solid rgba(241,231,211,.16);border-bottom:1px solid rgba(241,231,211,.16);background:rgba(10,43,35,.55)}
+.credits .wrap{display:flex;flex-wrap:wrap;gap:8px 26px;padding:11px 0;font-size:12.5px;color:#a9bcae}
+.credits b{color:var(--cream);font-weight:600}
+.credits span{display:inline-flex;gap:8px;align-items:baseline}
+
+/* sides */
+.sides{width:min(1180px,100% - 40px);margin:36px auto 0;display:grid;grid-template-columns:1.08fr .92fr;
+  border:1px solid rgba(241,231,211,.2);border-radius:5px;overflow:hidden;background:var(--night2)}
+.sideA{padding:30px 30px 22px;background:linear-gradient(180deg,#0b2f26,#07241d)}
+.sideB{padding:30px 30px 22px;background:var(--cream);color:var(--ink);border-left:1px solid rgba(6,35,28,.16);
+  display:flex;flex-direction:column}
+.b-end{margin-top:auto;padding-top:16px;border-top:1px dashed rgba(16,32,25,.22);color:#56624f;font-size:11.5px;line-height:1.55}
+.b-end b{display:block;color:var(--ink);font-family:var(--display);font-size:15px;margin-bottom:2px}
+.side-head{display:flex;align-items:flex-end;gap:14px;padding-bottom:10px}
+.side-letter{font-family:var(--display);font-size:62px;line-height:.8;color:transparent;-webkit-text-stroke:1px var(--coral);margin-bottom:2px}
+.sideB .side-letter{-webkit-text-stroke:1px var(--coral-deep)}
+.side-head h2{font-family:var(--display);font-size:30px;line-height:1;margin:0;font-weight:700}
+.side-head p{margin:5px 0 0;font-size:12.5px;color:#9fb3a5}
+.sideB .side-head p{color:#56624f}
+
+.tracks{list-style:none;margin:16px 0 0;padding:0;border-top:1px solid rgba(241,231,211,.18)}
+.track{display:grid;grid-template-columns:30px 1fr auto;grid-template-areas:"no main score" "no meta badges";
+  gap:2px 12px;padding:11px 0;border-bottom:1px solid rgba(241,231,211,.12)}
+.track:hover{background:rgba(241,231,211,.035)}
+.track .no{grid-area:no;color:#8ba294;font-size:12.5px;padding-top:4px;font-variant-numeric:tabular-nums}
+.tk-main{grid-area:main;min-width:0}
+.tk-name{font-size:15.5px;font-weight:650;color:var(--paper)}
+.tk-sub{display:block;font-size:12px;color:#9fb3a5;margin-top:1px}
+.tk-score{grid-area:score;text-align:right}
+.tk-score b{font-family:var(--display);font-size:25px;line-height:1;color:var(--paper)}
+.tk-score span{display:block;font-size:10px;color:#8ba294;margin-top:2px}
+.tk-meta{grid-area:meta;font-size:11.5px;color:#a9bcae;margin-top:3px}
+.tk-badges{grid-area:badges;display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end;align-items:flex-start}
+.badge{font-size:10.5px;line-height:1;padding:4px 7px;border-radius:4px;border:1px solid rgba(241,231,211,.28);color:#dbe5dc;white-space:nowrap}
+.badge.hot{border-color:rgba(255,106,82,.6);color:#ffb7a8;background:rgba(255,106,82,.1)}
+.badge.cool{border-color:rgba(155,200,190,.4);color:#bfe0d8}
+.sidenote{margin:12px 0 0;font-size:11.5px;color:#829888;line-height:1.5}
+
+.bhead{display:grid;grid-template-columns:1fr auto auto;gap:12px;font-size:10.5px;color:#56624f;
+  padding:8px 0 6px;border-bottom:1px solid rgba(16,32,25,.25);margin-top:16px}
+.bhead span:nth-child(2),.bhead span:nth-child(3){text-align:right}
+.brow{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:baseline;
+  padding:10px 0;border-bottom:1px dashed rgba(16,32,25,.2)}
+.b-region{font-weight:650;font-size:14px;color:var(--ink)}
+.b-region small{font-weight:400;color:#56624f;font-size:10.5px;margin-left:5px}
+.b-delta{font-family:var(--display);font-size:20px;text-align:right;min-width:4ch}
+.b-delta.better{color:var(--green-ok)}
+.b-delta.worse{color:var(--coral-deep)}
+.b-avg{font-size:12px;color:#56624f;text-align:right;min-width:3ch}
+.brow .b-samp{grid-column:1/-1;font-size:10.5px;color:#56624f;margin-top:-3px}
+.brow.flat{border:1px dashed rgba(178,58,34,.45);border-radius:4px;padding:10px;margin-top:8px;background:rgba(178,58,34,.045)}
+.brow.flat .b-delta{font-family:var(--body);font-size:12px;color:var(--coral-deep);font-weight:700;white-space:nowrap}
+.brow.flat .b-reason{grid-column:1/-1;font-size:11px;color:#6c5a50;margin-top:2px}
+.stamp-flat{display:inline-block;border:1px solid var(--coral-deep);color:var(--coral-deep);border-radius:3px;
+  font-size:9.5px;padding:1px 5px;transform:rotate(-2deg);margin-right:5px;font-weight:700}
+
+/* insert */
+.insert{width:min(1180px,100% - 40px);margin:22px auto 0;background:var(--paper);color:var(--ink);
+  border-radius:5px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.insert-head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 24px;
+  border-bottom:1px solid rgba(16,32,25,.15);flex-wrap:wrap;background:linear-gradient(180deg,#f7f0e0,#f1e7d3)}
+.insert-head .ih-k{font-size:10.5px;color:#56624f;letter-spacing:.08em}
+.insert-head h3{margin:2px 0 0;font-family:var(--display);font-size:24px;font-weight:700}
+.insert-head .ih-note{margin:3px 0 0;font-size:11.5px;color:#56624f}
+.toggle{background:transparent;border:1px solid rgba(16,32,25,.35);border-radius:999px;padding:7px 13px;font-size:12.5px;color:var(--ink)}
+.toggle:hover{background:rgba(16,32,25,.06)}
+.insert-body{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;padding:22px 24px 24px}
+.insert-body[hidden]{display:none}
+.insert h4{margin:0 0 8px;font-size:11px;color:#56624f;font-weight:600;letter-spacing:.05em}
+.board{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;background:#e3d5b9;border:1px solid #cdbb98;border-radius:4px;padding:9px}
+.cell{aspect-ratio:1;border-radius:50%;background:transparent;border:1px solid transparent;display:grid;place-items:center}
+.cell:has(.tok:not(.dim)){background:#efe4cd;border-color:#d8c6a4}
+.cell .tok{width:86%;height:86%;border-radius:50%;display:grid;place-items:center;font-size:10px;line-height:1.05;
+  background:var(--night2);color:var(--cream);border:1px solid #2c5749;text-align:center;padding:1px}
+.cell .tok.carry{background:var(--coral);color:var(--coral-ink);border:2px solid #8f2a15;font-weight:700;font-size:11px}
+.cell .tok.dim{background:transparent;border-color:transparent;color:transparent}
+.leg{display:flex;gap:14px;margin-top:8px;font-size:10.5px;color:#56624f;flex-wrap:wrap}
+.leg i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:4px;vertical-align:-1px}
+.icol{display:flex;flex-direction:column;gap:14px;min-width:0}
+.starrow{display:flex;gap:6px;flex-wrap:wrap}
+.starchip{display:inline-flex;align-items:center;gap:4px;border:1px solid #c9b895;background:#f3ead8;border-radius:4px;
+  padding:3px 8px;font-size:11px;color:var(--ink)}
+.starchip svg{width:12px;height:12px;fill:var(--coral-deep)}
+.starchip.ghost{color:#5f6b5f}
+.starchip.ghost svg{fill:#b9c2b4}
+.items{display:flex;gap:8px;flex-wrap:wrap}
+.item{width:72px;border:1px solid #c9b895;background:#f7efdf;border-radius:4px;padding:7px 4px 6px;
+  display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}
+.item svg{width:22px;height:22px;color:#30513f}
+.item span{font-size:10px;color:#43524a;line-height:1.2}
+.augs{display:flex;gap:5px;flex-wrap:wrap}
+.aug{font-size:11px;border:1px solid rgba(16,32,25,.28);background:#f3ead8;border-radius:4px;padding:4px 8px;color:var(--ink)}
+.aug small{color:#56624f;font-size:9.5px;margin-left:4px}
+.varlist2{border-top:1px solid rgba(16,32,25,.15)}
+.vrow2{display:grid;grid-template-columns:auto 1fr auto;gap:8px;padding:6px 0;border-bottom:1px solid rgba(16,32,25,.12);font-size:11.5px;align-items:baseline}
+.vrow2 .s{color:#56624f;font-size:10.5px}
+.vrow2 b{font-family:var(--display);font-size:15px;text-align:right}
+.vrow2 .m{grid-column:2/-1;color:#56624f;font-size:10px;margin-top:-2px}
+.codewrap{display:flex;align-items:center;gap:8px;background:#14231c;border-radius:4px;padding:9px 10px}
+.codewrap code{font-family:"Cascadia Mono",Consolas,monospace;font-size:10.5px;color:#cfe0d2;flex:1;overflow-wrap:anywhere;line-height:1.4}
+.copy{background:var(--coral);color:var(--coral-ink);border:0;border-radius:999px;padding:8px 13px;font-size:12px;font-weight:700;white-space:nowrap;display:inline-flex;align-items:center;gap:5px}
+.copy svg{width:13px;height:13px}
+.copy.ok{background:#9fe8c8;color:#0d2a1d}
+.copy.err{background:#ffb3a3;color:#3a0d05}
+
+/* flow */
+.flowsec{padding:44px 0 6px}
+.flowsec h2{font-family:var(--display);font-size:32px;margin:0 0 4px;font-weight:700}
+.flowsec .sub{margin:0;color:#a9bcae;font-size:13.5px;max-width:60ch}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:22px;border-top:1px solid rgba(241,231,211,.2)}
+.cue{padding:16px 18px 14px 0;border-right:1px solid rgba(241,231,211,.14);position:relative}
+.cue:last-child{border-right:0}
+.cue::before{content:"";position:absolute;left:0;top:-4px;width:7px;height:7px;border-radius:50%;background:var(--coral)}
+.cue .t{font-family:var(--display);font-size:27px;color:var(--paper);line-height:1}
+.cue .l{margin:4px 0 10px;font-size:11px;color:#8ba294}
+.cue p{margin:0 0 8px;font-size:12px;color:#c3d2c6;line-height:1.5}
+.cue .cl{display:inline-block;font-size:10.5px;border:1px solid rgba(255,106,82,.45);color:#ffb7a8;border-radius:3px;padding:2px 6px}
+.flownote{color:#829888;font-size:12px;margin:14px 0 0;max-width:70ch}
+
+/* footer */
+footer{margin-top:40px;border-top:1px solid rgba(241,231,211,.16);padding:24px 0 30px;color:#8ba294;font-size:12px}
+footer .cols{display:grid;grid-template-columns:1.5fr 1fr;gap:24px}
+footer p{margin:0 0 8px;line-height:1.6;max-width:70ch}
+footer a{color:#c3d2c6}
+footer a:hover{color:var(--cream)}
+footer .links{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+footer .fine{color:#6f8478;margin-top:14px}
+
+/* notes */
+.notes{width:min(1180px,100% - 40px);margin:26px auto 30px;border:1px solid rgba(241,231,211,.18);border-radius:5px;background:rgba(10,43,35,.5)}
+.notes summary{cursor:pointer;list-style:none;padding:12px 16px;font-size:13.5px;font-weight:650;display:flex;gap:8px;align-items:center}
+.notes summary::-webkit-details-marker{display:none}
+.notes summary::before{content:"+";color:var(--coral);width:12px;font-variant-numeric:tabular-nums}
+.notes[open] summary::before{content:"–"}
+.notes .inner{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:0 16px 16px;font-size:12.5px;color:#a9bcae}
+.notes dl{margin:0}
+.notes dt{color:var(--cream);font-weight:600;margin-bottom:2px}
+.notes dd{margin:0 0 10px;line-height:1.55}
+.swatches{display:flex;gap:6px;margin-top:5px}
+.swatches i{width:22px;height:22px;border-radius:50%;border:1px solid rgba(241,231,211,.35)}
+#toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,12px);background:var(--paper);color:var(--ink);
+  padding:10px 16px;border-radius:6px;font-size:13px;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .18s,transform .18s;z-index:80;max-width:calc(100vw - 32px)}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:26px}
+  .stage{min-height:340px}
+  .sides{grid-template-columns:1fr}
+  .sideB{border-left:0;border-top:1px solid rgba(6,35,28,.16)}
+  .insert-body{grid-template-columns:1fr}
+  .flow{grid-template-columns:repeat(2,1fr)}
+  .cue:nth-child(2){border-right:0}
+  .cue:nth-child(-n+2){border-bottom:1px solid rgba(241,231,211,.14);padding-bottom:18px}
+}
+@media (max-width:720px){
+  .wrap,.sides,.insert,.notes{width:calc(100% - 28px)}
+  .sitebar .wrap{flex-wrap:wrap;min-height:0;padding:8px 0 6px;gap:6px}
+  .bnav{order:3;width:100%;margin:0;gap:0;flex-wrap:wrap}
+  .bnav .div{display:none}
+  .baux{margin-left:auto}
+  .bnav a,.bnav button{padding:7px 9px;font-size:12.5px}
+  #side-a,#side-b,#insert,#flow{scroll-margin-top:124px}
+  .hero{padding:30px 0 26px}
+  .hero::after{display:none}
+  .lead{font-size:15.5px}
+  .stage{min-height:0;display:block;margin-top:8px}
+  .vinyl{margin:0 auto}
+  .ticket{position:relative;right:auto;bottom:auto;width:100%;max-width:330px;margin:20px auto 0;transform:rotate(-2deg);animation:none}
+  .sides{margin-top:22px}
+  .sideA,.sideB{padding:20px 16px 16px}
+  .side-letter{font-size:44px}
+  .side-head h2{font-size:24px}
+  .track{grid-template-columns:24px 1fr auto;grid-template-areas:"no main score" "no meta score" "no badges badges";gap:3px 8px}
+  .tk-score b{font-size:21px}
+  .tk-meta{font-size:10.5px}
+  .tk-badges{grid-area:badges;grid-column:auto;justify-content:flex-start;margin-top:2px}
+  .bhead{grid-template-columns:1fr auto}
+  .bhead span:nth-child(3){display:none}
+  .b-avg{display:none}
+  .brow{grid-template-columns:1fr auto}
+  .insert-head{padding:14px 16px}
+  .insert-body{padding:16px;gap:18px}
+  .flow{grid-template-columns:1fr}
+  .cue{border-right:0;border-bottom:1px solid rgba(241,231,211,.14);padding:14px 0}
+  .cue:nth-child(2){border-right:0}
+  .notes .inner,footer .cols{grid-template-columns:1fr}
+  .credits .wrap{gap:6px 16px}
+  #toast{bottom:14px}
+}
+@media (max-width:380px){
+  h1{font-size:40px}
+  .bnav a,.bnav button{padding:6px 8px;font-size:12px}
+  .item{width:64px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
+  .stage:hover .vinyl{transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到主内容</a>
+
+<div class="sitebar">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.4"/><path d="M12 3a9 9 0 0 1 8 5"/></svg>
+      <span>云顶 <b>S19</b> 双面唱片</span>
+    </a>
+    <nav class="bnav" aria-label="页面导航与站点入口">
+      <div class="bgroup">
+        <a href="#side-a">A 面共识</a>
+        <a href="#side-b">B 面差异</a>
+        <a href="#insert">阵容内页</a>
+        <a href="#flow">解锁流程</a>
+      </div>
+      <span class="div" aria-hidden="true"></span>
+      <div class="baux">
+        <button type="button" class="aux" data-demo="editor">编辑器</button>
+        <button type="button" class="aux" data-demo="sources">数据源</button>
+      </div>
+    </nav>
+  </div>
+</div>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="kicker">云顶之弈 S19 音乐赛季 / 四源合辑</p>
+      <h1>双面<br>唱片</h1>
+      <p class="lead">四个源把同一个版本混录成一张专辑：A 面放它们都点头的曲目，B 面放它们各执一词的地方。先听共识，再听差异。</p>
+      <div class="cta-row">
+        <a class="btn" href="#side-a">看 A 面共识</a>
+        <a class="btn-text" href="#side-b">先看 B 面差异</a>
+      </div>
+    </div>
+    <div class="stage" aria-label="唱片与入场券装饰">
+      <div class="vinyl" aria-hidden="true">
+        <div class="vlabel">
+          <span class="mid">云顶 S19</span>
+          <span class="big">双面</span>
+          <span class="small">四源合辑 · 示例</span>
+        </div>
+        <span class="vhole"></span>
+      </div>
+      <div class="ticket" role="note" aria-label="示例快照信息">
+        <span class="stamp">示例</span>
+        <div class="t-k">入场券 / 版本快照</div>
+        <div class="t-t">练习哪个版本</div>
+        <dl>
+          <dt>补丁</dt><dd>19.1c / 19.1d</dd>
+          <dt>快照</dt><dd>12-11 06:57</dd>
+          <dt>计分源</dt><dd>3 个</dd>
+          <dt>家族</dt><dd>82</dd>
+        </dl>
+        <div class="perf" aria-hidden="true"></div>
+        <div class="bars" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="credits">
+  <div class="wrap">
+    <span>源 <b>国服 · 战术 · 全球</b>（策展源仅参考）</span>
+    <span>补丁 <b>19.1c / 19.1d</b></span>
+    <span>快照 <b>12-11 06:57</b></span>
+    <span>覆盖 <b>82 个家族 · 14 个地区</b></span>
+    <span style="color:var(--coral)"><b style="color:var(--coral)">数字为示例</b>，不代表当期榜单</span>
+  </div>
+</div>
+
+<main id="main">
+  <section class="sides" aria-label="唱片双面">
+    <div class="sideA" id="side-a">
+      <div class="side-head">
+        <span class="side-letter" aria-hidden="true">A</span>
+        <div>
+          <h2>共识曲目</h2>
+          <p>排序等于共识分；编号就是曲目顺序。百分位按国服 / 战术 / 全球排列。</p>
+        </div>
+      </div>
+      <ol class="tracks">
+        <li class="track">
+          <span class="no">01</span>
+          <div class="tk-main"><span class="tk-name">烬 · 古典乐</span><span class="tk-sub">烬 · 4 费 · 古典乐 · 4 个变体</span></div>
+          <div class="tk-score"><b>97.1</b><span>共识分</span></div>
+          <div class="tk-meta">分歧 23.6 · 国服 73.5 · 战术 — · 全球 97.1</div>
+          <div class="tk-badges"><span class="badge cool">小样本</span></div>
+        </li>
+        <li class="track">
+          <span class="no">02</span>
+          <div class="tk-main"><span class="tk-name">德莱文 · 花式射手</span><span class="tk-sub">德莱文 · 3 费 · 花式射手 · 3 个变体</span></div>
+          <div class="tk-score"><b>97.1</b><span>共识分</span></div>
+          <div class="tk-meta">分歧 57.1 · 国服 97.1 · 战术 100 · 全球 42.9</div>
+          <div class="tk-badges"><span class="badge hot">补丁不一致</span></div>
+        </li>
+        <li class="track">
+          <span class="no">03</span>
+          <div class="tk-main"><span class="tk-name">凯尔 · 迅击鼓手</span><span class="tk-sub">凯尔 · 4 费 · 迅击鼓手 · 1 个变体</span></div>
+          <div class="tk-score"><b>94.3</b><span>共识分</span></div>
+          <div class="tk-meta">分歧 0 · 国服 — · 战术 — · 全球 94.3</div>
+          <div class="tk-badges"><span class="badge cool">仅单源</span></div>
+        </li>
+        <li class="track">
+          <span class="no">04</span>
+          <div class="tk-main"><span class="tk-name">妮蔻 · K/DA</span><span class="tk-sub">妮蔻 · 1 费 · K/DA · 2 个变体</span></div>
+          <div class="tk-score"><b>94.1</b><span>共识分</span></div>
+          <div class="tk-meta">分歧 0 · 国服 94.1 · 战术 — · 全球 —</div>
+          <div class="tk-badges"><span class="badge cool">仅单源</span></div>
+        </li>
+        <li class="track">
+          <span class="no">05</span>
+          <div class="tk-main"><span class="tk-name">吉格斯 · 高能流行</span><span class="tk-sub">吉格斯 · 1 费 · 高能流行 · 3 个变体</span></div>
+          <div class="tk-score"><b>91.4</b><span>共识分</span></div>
+          <div class="tk-meta">分歧 35.5 · 国服 55.9 · 战术 — · 全球 91.4</div>
+          <div class="tk-badges"><span class="badge hot">异常</span></div>
+        </li>
+        <li class="track">
+          <span class="no">06</span>
+          <div class="tk-main"><span class="tk-name">薇恩 · 主宰</span><span class="tk-sub">薇恩 · 4 费 · 主宰 · 4 个变体</span></div>
+          <div class="tk-score"><b>85.3</b><span>共识分</span></div>
+          <div class="tk-meta">分歧 13.5 · 国服 85.3 · 战术 72.2 · 全球 85.7</div>
+          <div class="tk-badges"><span class="badge hot">补丁不一致</span></div>
+        </li>
+        <li class="track">
+          <span class="no">07</span>
+          <div class="tk-main"><span class="tk-name">阿狸 · 编舞师</span><span class="tk-sub">阿狸 · 4 费 · 编舞师 · 3 个变体</span></div>
+          <div class="tk-score"><b>65.7</b><span>共识分</span></div>
+          <div class="tk-meta">分歧 10.8 · 国服 76.5 · 战术 — · 全球 65.7</div>
+          <div class="tk-badges"><span class="badge cool">小样本</span></div>
+        </li>
+      </ol>
+      <p class="sidenote">策展源只标等级，不带对局指标，因此不进入共识分。徽章含义：小样本＝样本不足 50；仅单源＝只有一个源收录；补丁不一致＝同补丁族、实际补丁不同；异常＝触发源内异常规则。</p>
+    </div>
+
+    <div class="sideB" id="side-b">
+      <div class="side-head">
+        <span class="side-letter" aria-hidden="true">B</span>
+        <div>
+          <h2>分歧现场</h2>
+          <p>以艾希 · 主宰为样本，同源同口径才相减。Δ 为负表示地区平均名次更低。</p>
+        </div>
+      </div>
+      <div class="bhead" aria-hidden="true"><span>地区</span><span>Δ 名次</span><span>地区值</span></div>
+      <div class="brow">
+        <span class="b-region">韩服 <small>kr</small></span>
+        <span class="b-delta better num">−0.07</span>
+        <span class="b-avg num">4.07</span>
+        <span class="b-samp">6,346 局 · 全球源铂金+ 72 小时</span>
+      </div>
+      <div class="brow">
+        <span class="b-region">巴西 <small>br</small></span>
+        <span class="b-delta better num">−0.06</span>
+        <span class="b-avg num">4.08</span>
+        <span class="b-samp">626 局 · 小样本地区，参考为主</span>
+      </div>
+      <div class="brow">
+        <span class="b-region">西欧 <small>euw</small></span>
+        <span class="b-delta worse num">+0.06</span>
+        <span class="b-avg num">4.20</span>
+        <span class="b-samp">1,163 局 · 全球源铂金+ 72 小时</span>
+      </div>
+      <div class="brow">
+        <span class="b-region">日服 <small>jp</small></span>
+        <span class="b-delta worse num">+0.09</span>
+        <span class="b-avg num">4.23</span>
+        <span class="b-samp">1,147 局 · 全球源铂金+ 72 小时</span>
+      </div>
+      <div class="brow flat">
+        <span class="b-region">国服 <small>cn</small></span>
+        <span class="b-delta">只并列</span>
+        <span class="b-avg num">4.02</span>
+        <span class="b-samp">样本不公开（代理 26,418 局）· 国服源翡翠 5 天</span>
+        <span class="b-reason"><span class="stamp-flat">不可比</span>段位与时间窗都不同，跨源不出 Δ；全球值为 4.14，仅作并列展示。</span>
+      </div>
+      <p class="sidenote" style="color:#56624f">快照不同步：全球值 12-11 08:48，地区值同批抓取，国服源 12-10 16:54。全球值不等于各地区之和。</p>
+      <div class="b-end"><b>B 面到此收针</b>其余地区样本不足或口径不同，只并列、不参与 Δ。下拉只为看清“哪边名次更低”，不是推荐地区。</div>
+    </div>
+  </section>
+<article class="insert" id="insert" aria-labelledby="ins-title">
+    <div class="insert-head">
+      <div>
+        <div class="ih-k">内页 / 阵容卡片</div>
+        <h3 id="ins-title">阿狸 · 编舞师</h3>
+        <p class="ih-note">三个源各收一组变体；站位、装备与强化为示例，阵容码可直接在游戏内导入。</p>
+      </div>
+      <button type="button" class="toggle" aria-expanded="true" aria-controls="ins-body">收起内页</button>
+    </div>
+    <div class="insert-body" id="ins-body">
+      <div>
+        <h4>站位：前排在上</h4>
+        <div class="board" role="img" aria-label="阿狸编舞师示例站位：前排艾翁、妮蔻、拉露恩、娑娜、莉莉娅、卡尔玛；二排阿狸主C、辛德拉、安妮">
+          <div class="cell"><span class="tok">艾翁</span></div><div class="cell"><span class="tok">妮蔻</span></div><div class="cell"><span class="tok">拉露恩</span></div><div class="cell"><span class="tok">娑娜</span></div><div class="cell"><span class="tok">莉莉娅</span></div><div class="cell"><span class="tok">卡尔玛</span></div><div class="cell"><span class="tok dim">·</span></div>
+          <div class="cell"><span class="tok dim">·</span></div><div class="cell"><span class="tok carry">阿狸</span></div><div class="cell"><span class="tok">辛德拉</span></div><div class="cell"><span class="tok dim">·</span></div><div class="cell"><span class="tok">安妮</span></div><div class="cell"><span class="tok dim">·</span></div><div class="cell"><span class="tok dim">·</span></div>
+          <div class="cell"><span class="tok dim">·</span></div><div class="cell"><span class="tok dim">·</span></div><div class="cell"><span class="tok dim">·</span></div><div class="cell"><span class="tok dim">·</span></div><div class="cell"><span class="tok dim">·</span></div><div class="cell"><span class="tok dim">·</span></div><div class="cell"><span class="tok dim">·</span></div>
+          <div class="cell"><span class="tok dim">·</span></div><div class="cell"><span class="tok dim">·</span></div><div class="cell"><span class="tok dim">·</span></div><div class="cell"><span class="tok dim">·</span></div><div class="cell"><span class="tok dim">·</span></div><div class="cell"><span class="tok dim">·</span></div><div class="cell"><span class="tok dim">·</span></div>
+        </div>
+        <div class="leg"><span><i style="background:#ff6a52"></i>主C</span><span><i style="background:#0a2b23"></i>前排</span><span><i style="background:#efe4cd;border:1px solid #cdbb98"></i>空位</span></div>
+      </div>
+      <div class="icol">
+        <div>
+          <h4>星级与装备</h4>
+          <div class="starrow" style="margin-bottom:8px">
+            <span class="starchip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 6.6 7 .9-5.1 4.8 1.3 7L12 18l-6.2 3.3 1.3-7L2 9.5l7-.9z"/></svg>阿狸 2 星</span>
+            <span class="starchip ghost"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 6.6 7 .9-5.1 4.8 1.3 7L12 18l-6.2 3.3 1.3-7L2 9.5l7-.9z"/></svg>追 3 星</span>
+          </div>
+          <div class="items">
+            <span class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3c3 4 6 7 6 10a6 6 0 0 1-12 0c0-3 3-6 6-10z"/></svg><span>蓝霸符</span></span>
+            <span class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3v15M8 6h8M9 21h6"/><circle cx="12" cy="4" r="2"/></svg><span>大天使之杖</span></span>
+            <span class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 4h9a3 3 0 0 1 3 3v6H9a3 3 0 0 1-3-3zM9 13v7M6 20h7"/></svg><span>珠光护手</span></span>
+          </div>
+        </div>
+        <div>
+          <h4>适配强化</h4>
+          <div class="augs">
+            <span class="aug">玻璃大炮 II<small>装备 · 3-2</small></span>
+            <span class="aug">杖之工匠<small>经济 · 4-2</small></span>
+            <span class="aug">8 级 D 干的传说<small>经济 · 3-2</small></span>
+          </div>
+        </div>
+        <div>
+          <h4>各源变体</h4>
+          <div class="varlist2">
+            <div class="vrow2"><span class="s" title="DataTFT">国服源</span><span>阿狸 拉露恩 · 19.1c · 翡翠 · 5 天</span><b>76.5</b><span class="m">平均名次 4.08 · 选取 4.5%</span></div>
+            <div class="vrow2"><span class="s" title="OP.GG">全球源</span><span>编舞师 阿狸 · 19.1c · 铂金+ · 72 小时</span><b>65.7</b><span class="m">平均名次 4.45 · 选取 8.49%</span></div>
+            <div class="vrow2"><span class="s" title="TFTLabs">策展源</span><span>编舞师 阿狸 · 19.1C · 无对局指标</span><b>—</b><span class="m">S 级 · 不计入共识</span></div>
+          </div>
+        </div>
+        <div>
+          <h4>阵容码</h4>
+          <div class="codewrap">
+            <code>024014114123fb43943e3ee4183e9000TFTSet19</code>
+            <button type="button" class="copy" data-code="024014114123fb43943e3ee4183e9000TFTSet19">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+              <span>复制阵容码</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <section class="flowsec wrap" id="flow" aria-labelledby="flow-title">
+    <h2 id="flow-title">解锁：演出流程</h2>
+    <p class="sub">强化阶段按通用节奏排；不同家族的变体卡会把对应节点标出来，而不是另造一套时间表。</p>
+    <div class="flow">
+      <div class="cue">
+        <div class="t">2-1</div>
+        <div class="l">开场</div>
+        <p>先拿经济或锻造类，保证 3-2 前手上留有 50 金币。</p>
+        <span class="cl">经济类</span>
+      </div>
+      <div class="cue">
+        <div class="t">3-2</div>
+        <div class="l">第二幕</div>
+        <p>补第二件核心装，主C此时至少有一件成品。</p>
+        <span class="cl">玻璃大炮 II</span>
+      </div>
+      <div class="cue">
+        <div class="t">4-2</div>
+        <div class="l">第三幕</div>
+        <p>上八之前拿装备类，把主C三件套补齐。</p>
+        <span class="cl">杖之工匠</span>
+      </div>
+      <div class="cue">
+        <div class="t">4-5</div>
+        <div class="l">返场</div>
+        <p>八级搜二星；血量健康再考虑存钱上九。</p>
+        <span class="cl">8 级 D 干的传说</span>
+      </div>
+    </div>
+    <p class="flownote">强化出现顺序由当局海克斯池决定，这条线只说明“想要什么”，不等于“一定拿得到”。</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <p><b style="color:#e8f0e9">口径：</b>共识分只取国服源、战术源、全球源三个带对局指标的源；策展源只做交叉参考，不参与计算。最低样本为代理口径，详见数据源页。</p>
+        <p>本站只收录公开榜单的结构化字段，不收录、不复述任何攻略原文。页内数字、阵容码均为样式示例，快照与补丁以线上站为准。</p>
+        <p class="fine">方向 B：音乐节曲目单 / 双面唱片。示例页面不接真实数据。</p>
+      </div>
+      <div class="links">
+        <a href="index.html">返回方向选择</a>
+        <a href="#side-a">回到 A 面</a>
+        <a href="#top">回到顶部</a>
+        <a href="#" data-demo="sources">查看数据源与口径</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<details class="notes">
+  <summary>设计说明</summary>
+  <div class="inner">
+    <dl>
+      <dt>色板</dt>
+      <dd>深墨绿 #06231c / 奶白 #f1e7d3 / 热珊瑚 #ff6a52 / 墨绿字 #102019。A 面深绿、B 面奶白，是唱片的两个面，不是随机反色。<div class="swatches"><i style="background:#06231c"></i><i style="background:#f1e7d3"></i><i style="background:#ff6a52"></i><i style="background:#102019"></i></div></dd>
+      <dt>字体</dt>
+      <dd>标题与分数用 Georgia / 宋体衬线（曲目单与唱片文案的语气），正文与数据用 Segoe UI / 微软雅黑；数字启用 tabular-nums。无外链字体。</dd>
+      <dt>信息架构</dt>
+      <dd>单页锚点：A 面共识（7 条曲目）、B 面差异（5 个地区 + 并列行）、阵容内页、解锁流程。顶部胶囊导航常驻，含编辑器与数据源入口。</dd>
+    </dl>
+    <dl>
+      <dt>记忆点</dt>
+      <dd>唱针落下前的三件套：会随交互缓慢转动的黑胶、旋转的票根、以及 A/B 两面的实体分栏。载入时票根只“盖章”一次。</dd>
+      <dt>避开的默认脸</dt>
+      <dd>不是暖米纸整页打底，深墨绿占主导；珊瑚不是陶土；没有 SaaS 同半径卡片与软灰阴影；没有全大写眉题、没有等宽小标签、没有“词—片段”句式与链接箭头。</dd>
+      <dt>质量</dt>
+      <dd>375 / 768 / 1024 / 1440 实测；焦点环 2px 珊瑚；reduced-motion 下停用票根入场与唱片旋转；表单与按钮均可键盘操作。</dd>
+    </dl>
+  </div>
+</details>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toggle = document.querySelector('.toggle');
+  var body = document.getElementById('ins-body');
+  if(toggle && body){
+    toggle.addEventListener('click', function(){
+      var open = body.hidden;
+      body.hidden = !open;
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.textContent = open ? '收起内页' : '展开内页';
+    });
+  }
+
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch(e) { ok = false; }
+    ta.remove();
+    return ok;
+  }
+  function copyText(text){
+    if(navigator.clipboard && window.isSecureContext){
+      return navigator.clipboard.writeText(text).then(function(){return true;}, function(){return fallbackCopy(text);});
+    }
+    return Promise.resolve(fallbackCopy(text));
+  }
+
+  var toast = document.getElementById('toast');
+  var timer;
+  function say(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 3200);
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('.copy'), function(btn){
+    var span = btn.querySelector('span');
+    var original = span ? span.textContent : '';
+    btn.addEventListener('click', function(){
+      copyText(btn.getAttribute('data-code') || '').then(function(ok){
+        btn.classList.toggle('ok', ok);
+        btn.classList.toggle('err', !ok);
+        if(span) span.textContent = ok ? '已复制阵容码' : '复制失败，请手动选择';
+        setTimeout(function(){
+          btn.classList.remove('ok','err');
+          if(span) span.textContent = original;
+        }, 2200);
+      });
+    });
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll('[data-demo]'), function(el){
+    el.addEventListener('click', function(ev){
+      ev.preventDefault();
+      say('编辑器与数据源在真实站内；本页是样式试样，不接数据。');
+    });
+  });
+})();
+</script>
+</body>
+</html>

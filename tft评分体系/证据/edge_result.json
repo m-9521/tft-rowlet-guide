@@ -1,0 +1,1021 @@
+{
+  "mode": "postmatch",
+  "source": "D:\\opencode_prj\\日常工作\\tft评分体系\\样例数据\\edge_cases.json",
+  "config": "D:\\opencode_prj\\日常工作\\tft评分体系\\config.json",
+  "match_id": "TFT19_EDGE_CASES",
+  "tft_set_number": 19,
+  "queue_id": 1100,
+  "game_length": 2050.0,
+  "lobby": [
+    {
+      "player": "edge0001",
+      "puuid": "edge0001-0000-0000-0000-000000000001",
+      "index": 0,
+      "placement": 1,
+      "composite": 0.73,
+      "grade": "A",
+      "dimensions": {
+        "result": {
+          "score": 1.0,
+          "eff_dim_weight": 0.5128,
+          "metrics": {
+            "placement": {
+              "raw": 1,
+              "norm": 1.0,
+              "weight": 0.75,
+              "effective_weight": 0.75,
+              "flags": []
+            },
+            "survival_time": {
+              "raw": 2050.0,
+              "norm": 1.0,
+              "weight": 0.25,
+              "effective_weight": 0.25,
+              "flags": []
+            }
+          }
+        },
+        "combat": {
+          "score": null,
+          "eff_dim_weight": 0.0,
+          "metrics": {
+            "damage_to_players": {
+              "raw": 0,
+              "norm": null,
+              "weight": 0.65,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            },
+            "players_eliminated": {
+              "raw": 0,
+              "norm": null,
+              "weight": 0.35,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            }
+          }
+        },
+        "economy": {
+          "score": 0.5679,
+          "eff_dim_weight": 0.2051,
+          "metrics": {
+            "level": {
+              "raw": 9,
+              "norm": 0.8571,
+              "weight": 0.55,
+              "effective_weight": 0.55,
+              "flags": []
+            },
+            "gold_left": {
+              "raw": 0,
+              "norm": 0.2143,
+              "weight": 0.45,
+              "effective_weight": 0.45,
+              "flags": []
+            }
+          }
+        },
+        "comp": {
+          "score": 0.3571,
+          "eff_dim_weight": 0.2821,
+          "metrics": {
+            "trait_quality": {
+              "raw": 0.0,
+              "norm": 0.3571,
+              "weight": 0.45,
+              "effective_weight": 0.5294,
+              "flags": []
+            },
+            "board_value": {
+              "raw": 0.0,
+              "norm": 0.3571,
+              "weight": 0.4,
+              "effective_weight": 0.4706,
+              "flags": []
+            },
+            "item_count": {
+              "raw": 0,
+              "norm": null,
+              "weight": 0.15,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            }
+          }
+        },
+        "augment": {
+          "score": null,
+          "eff_dim_weight": 0.0,
+          "metrics": {
+            "augment_count": {
+              "raw": 0,
+              "norm": null,
+              "weight": 1.0,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "player": "edge0002",
+      "puuid": "edge0002-0000-0000-0000-000000000002",
+      "index": 1,
+      "placement": 2,
+      "composite": 0.7813,
+      "grade": "S",
+      "dimensions": {
+        "result": {
+          "score": 0.7857,
+          "eff_dim_weight": 0.5128,
+          "metrics": {
+            "placement": {
+              "raw": 2,
+              "norm": 0.7857,
+              "weight": 0.75,
+              "effective_weight": 0.75,
+              "flags": []
+            },
+            "survival_time": {
+              "raw": 1900.0,
+              "norm": 0.7857,
+              "weight": 0.25,
+              "effective_weight": 0.25,
+              "flags": []
+            }
+          }
+        },
+        "combat": {
+          "score": null,
+          "eff_dim_weight": 0.0,
+          "metrics": {
+            "damage_to_players": {
+              "raw": 0,
+              "norm": null,
+              "weight": 0.65,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            },
+            "players_eliminated": {
+              "raw": 0,
+              "norm": null,
+              "weight": 0.35,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            }
+          }
+        },
+        "economy": {
+          "score": 0.5679,
+          "eff_dim_weight": 0.2051,
+          "metrics": {
+            "level": {
+              "raw": 9,
+              "norm": 0.8571,
+              "weight": 0.55,
+              "effective_weight": 0.55,
+              "flags": []
+            },
+            "gold_left": {
+              "raw": 0,
+              "norm": 0.2143,
+              "weight": 0.45,
+              "effective_weight": 0.45,
+              "flags": []
+            }
+          }
+        },
+        "comp": {
+          "score": 0.9286,
+          "eff_dim_weight": 0.2821,
+          "metrics": {
+            "trait_quality": {
+              "raw": 2.0,
+              "norm": 0.9286,
+              "weight": 0.45,
+              "effective_weight": 0.5294,
+              "flags": []
+            },
+            "board_value": {
+              "raw": 3.0,
+              "norm": 0.9286,
+              "weight": 0.4,
+              "effective_weight": 0.4706,
+              "flags": []
+            },
+            "item_count": {
+              "raw": 0,
+              "norm": null,
+              "weight": 0.15,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            }
+          }
+        },
+        "augment": {
+          "score": null,
+          "eff_dim_weight": 0.0,
+          "metrics": {
+            "augment_count": {
+              "raw": 0,
+              "norm": null,
+              "weight": 1.0,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "player": "edge0003",
+      "puuid": "edge0003-0000-0000-0000-000000000003",
+      "index": 2,
+      "placement": 2,
+      "composite": 0.7813,
+      "grade": "S",
+      "dimensions": {
+        "result": {
+          "score": 0.7857,
+          "eff_dim_weight": 0.5128,
+          "metrics": {
+            "placement": {
+              "raw": 2,
+              "norm": 0.7857,
+              "weight": 0.75,
+              "effective_weight": 0.75,
+              "flags": []
+            },
+            "survival_time": {
+              "raw": 1900.0,
+              "norm": 0.7857,
+              "weight": 0.25,
+              "effective_weight": 0.25,
+              "flags": []
+            }
+          }
+        },
+        "combat": {
+          "score": null,
+          "eff_dim_weight": 0.0,
+          "metrics": {
+            "damage_to_players": {
+              "raw": 0,
+              "norm": null,
+              "weight": 0.65,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            },
+            "players_eliminated": {
+              "raw": 0,
+              "norm": null,
+              "weight": 0.35,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            }
+          }
+        },
+        "economy": {
+          "score": 0.5679,
+          "eff_dim_weight": 0.2051,
+          "metrics": {
+            "level": {
+              "raw": 9,
+              "norm": 0.8571,
+              "weight": 0.55,
+              "effective_weight": 0.55,
+              "flags": []
+            },
+            "gold_left": {
+              "raw": 0,
+              "norm": 0.2143,
+              "weight": 0.45,
+              "effective_weight": 0.45,
+              "flags": []
+            }
+          }
+        },
+        "comp": {
+          "score": 0.9286,
+          "eff_dim_weight": 0.2821,
+          "metrics": {
+            "trait_quality": {
+              "raw": 2.0,
+              "norm": 0.9286,
+              "weight": 0.45,
+              "effective_weight": 0.5294,
+              "flags": []
+            },
+            "board_value": {
+              "raw": 3.0,
+              "norm": 0.9286,
+              "weight": 0.4,
+              "effective_weight": 0.4706,
+              "flags": []
+            },
+            "item_count": {
+              "raw": 0,
+              "norm": null,
+              "weight": 0.15,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            }
+          }
+        },
+        "augment": {
+          "score": null,
+          "eff_dim_weight": 0.0,
+          "metrics": {
+            "augment_count": {
+              "raw": 0,
+              "norm": null,
+              "weight": 1.0,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "player": "edge0004",
+      "puuid": "edge0004-0000-0000-0000-000000000004",
+      "index": 3,
+      "placement": 4,
+      "composite": 0.47,
+      "grade": "B",
+      "dimensions": {
+        "result": {
+          "score": 0.5714,
+          "eff_dim_weight": 0.5128,
+          "metrics": {
+            "placement": {
+              "raw": 4,
+              "norm": 0.5714,
+              "weight": 0.75,
+              "effective_weight": 0.75,
+              "flags": []
+            },
+            "survival_time": {
+              "raw": 1700.0,
+              "norm": 0.5714,
+              "weight": 0.25,
+              "effective_weight": 0.25,
+              "flags": []
+            }
+          }
+        },
+        "combat": {
+          "score": null,
+          "eff_dim_weight": 0.0,
+          "metrics": {
+            "damage_to_players": {
+              "raw": 0,
+              "norm": null,
+              "weight": 0.65,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            },
+            "players_eliminated": {
+              "raw": 0,
+              "norm": null,
+              "weight": 0.35,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            }
+          }
+        },
+        "economy": {
+          "score": 0.3714,
+          "eff_dim_weight": 0.2051,
+          "metrics": {
+            "level": {
+              "raw": 8,
+              "norm": 0.5,
+              "weight": 0.55,
+              "effective_weight": 0.55,
+              "flags": []
+            },
+            "gold_left": {
+              "raw": 0,
+              "norm": 0.2143,
+              "weight": 0.45,
+              "effective_weight": 0.45,
+              "flags": []
+            }
+          }
+        },
+        "comp": {
+          "score": 0.3571,
+          "eff_dim_weight": 0.2821,
+          "metrics": {
+            "trait_quality": {
+              "raw": 0.0,
+              "norm": 0.3571,
+              "weight": 0.45,
+              "effective_weight": 0.5294,
+              "flags": []
+            },
+            "board_value": {
+              "raw": 0.0,
+              "norm": 0.3571,
+              "weight": 0.4,
+              "effective_weight": 0.4706,
+              "flags": []
+            },
+            "item_count": {
+              "raw": 0,
+              "norm": null,
+              "weight": 0.15,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            }
+          }
+        },
+        "augment": {
+          "score": null,
+          "eff_dim_weight": 0.0,
+          "metrics": {
+            "augment_count": {
+              "raw": 0,
+              "norm": null,
+              "weight": 1.0,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "player": "edge0005",
+      "puuid": "edge0005-0000-0000-0000-000000000005",
+      "index": 4,
+      "placement": 5,
+      "composite": 0.4429,
+      "grade": "B",
+      "dimensions": {
+        "result": {
+          "score": 0.4286,
+          "eff_dim_weight": 0.5128,
+          "metrics": {
+            "placement": {
+              "raw": 5,
+              "norm": 0.4286,
+              "weight": 0.75,
+              "effective_weight": 0.75,
+              "flags": []
+            },
+            "survival_time": {
+              "raw": 1500.0,
+              "norm": 0.4286,
+              "weight": 0.25,
+              "effective_weight": 0.25,
+              "flags": []
+            }
+          }
+        },
+        "combat": {
+          "score": null,
+          "eff_dim_weight": 0.0,
+          "metrics": {
+            "damage_to_players": {
+              "raw": 0,
+              "norm": null,
+              "weight": 0.65,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            },
+            "players_eliminated": {
+              "raw": 0,
+              "norm": null,
+              "weight": 0.35,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            }
+          }
+        },
+        "economy": {
+          "score": 0.5964,
+          "eff_dim_weight": 0.2051,
+          "metrics": {
+            "level": {
+              "raw": 8,
+              "norm": 0.5,
+              "weight": 0.55,
+              "effective_weight": 0.55,
+              "flags": []
+            },
+            "gold_left": {
+              "raw": 5,
+              "norm": 0.7143,
+              "weight": 0.45,
+              "effective_weight": 0.45,
+              "flags": []
+            }
+          }
+        },
+        "comp": {
+          "score": 0.3571,
+          "eff_dim_weight": 0.2821,
+          "metrics": {
+            "trait_quality": {
+              "raw": 0.0,
+              "norm": 0.3571,
+              "weight": 0.45,
+              "effective_weight": 0.5294,
+              "flags": []
+            },
+            "board_value": {
+              "raw": 0.0,
+              "norm": 0.3571,
+              "weight": 0.4,
+              "effective_weight": 0.4706,
+              "flags": []
+            },
+            "item_count": {
+              "raw": 0,
+              "norm": null,
+              "weight": 0.15,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            }
+          }
+        },
+        "augment": {
+          "score": null,
+          "eff_dim_weight": 0.0,
+          "metrics": {
+            "augment_count": {
+              "raw": 0,
+              "norm": null,
+              "weight": 1.0,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "player": "edge0006",
+      "puuid": "edge0006-0000-0000-0000-000000000006",
+      "index": 5,
+      "placement": 6,
+      "composite": 0.3505,
+      "grade": "C",
+      "dimensions": {
+        "result": {
+          "score": 0.2857,
+          "eff_dim_weight": 0.5128,
+          "metrics": {
+            "placement": {
+              "raw": 6,
+              "norm": 0.2857,
+              "weight": 0.75,
+              "effective_weight": 0.75,
+              "flags": []
+            },
+            "survival_time": {
+              "raw": 1200.0,
+              "norm": 0.2857,
+              "weight": 0.25,
+              "effective_weight": 0.25,
+              "flags": []
+            }
+          }
+        },
+        "combat": {
+          "score": null,
+          "eff_dim_weight": 0.0,
+          "metrics": {
+            "damage_to_players": {
+              "raw": 0,
+              "norm": null,
+              "weight": 0.65,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            },
+            "players_eliminated": {
+              "raw": 0,
+              "norm": null,
+              "weight": 0.35,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            }
+          }
+        },
+        "economy": {
+          "score": 0.5036,
+          "eff_dim_weight": 0.2051,
+          "metrics": {
+            "level": {
+              "raw": 7,
+              "norm": 0.2143,
+              "weight": 0.55,
+              "effective_weight": 0.55,
+              "flags": []
+            },
+            "gold_left": {
+              "raw": 10,
+              "norm": 0.8571,
+              "weight": 0.45,
+              "effective_weight": 0.45,
+              "flags": []
+            }
+          }
+        },
+        "comp": {
+          "score": 0.3571,
+          "eff_dim_weight": 0.2821,
+          "metrics": {
+            "trait_quality": {
+              "raw": 0.0,
+              "norm": 0.3571,
+              "weight": 0.45,
+              "effective_weight": 0.5294,
+              "flags": []
+            },
+            "board_value": {
+              "raw": 0.0,
+              "norm": 0.3571,
+              "weight": 0.4,
+              "effective_weight": 0.4706,
+              "flags": []
+            },
+            "item_count": {
+              "raw": 0,
+              "norm": null,
+              "weight": 0.15,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            }
+          }
+        },
+        "augment": {
+          "score": null,
+          "eff_dim_weight": 0.0,
+          "metrics": {
+            "augment_count": {
+              "raw": 0,
+              "norm": null,
+              "weight": 1.0,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "player": "edge0007",
+      "puuid": "edge0007-0000-0000-0000-000000000007",
+      "index": 6,
+      "placement": 7,
+      "composite": 0.2509,
+      "grade": "C",
+      "dimensions": {
+        "result": {
+          "score": 0.1429,
+          "eff_dim_weight": 0.5128,
+          "metrics": {
+            "placement": {
+              "raw": 7,
+              "norm": 0.1429,
+              "weight": 0.75,
+              "effective_weight": 0.75,
+              "flags": []
+            },
+            "survival_time": {
+              "raw": 1000.0,
+              "norm": 0.1429,
+              "weight": 0.25,
+              "effective_weight": 0.25,
+              "flags": []
+            }
+          }
+        },
+        "combat": {
+          "score": null,
+          "eff_dim_weight": 0.0,
+          "metrics": {
+            "damage_to_players": {
+              "raw": 0,
+              "norm": null,
+              "weight": 0.65,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            },
+            "players_eliminated": {
+              "raw": 0,
+              "norm": null,
+              "weight": 0.35,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            }
+          }
+        },
+        "economy": {
+          "score": 0.375,
+          "eff_dim_weight": 0.2051,
+          "metrics": {
+            "level": {
+              "raw": 7,
+              "norm": 0.2143,
+              "weight": 0.55,
+              "effective_weight": 0.55,
+              "flags": []
+            },
+            "gold_left": {
+              "raw": 2,
+              "norm": 0.5714,
+              "weight": 0.45,
+              "effective_weight": 0.45,
+              "flags": []
+            }
+          }
+        },
+        "comp": {
+          "score": 0.3571,
+          "eff_dim_weight": 0.2821,
+          "metrics": {
+            "trait_quality": {
+              "raw": 0.0,
+              "norm": 0.3571,
+              "weight": 0.45,
+              "effective_weight": 0.5294,
+              "flags": []
+            },
+            "board_value": {
+              "raw": 0.0,
+              "norm": 0.3571,
+              "weight": 0.4,
+              "effective_weight": 0.4706,
+              "flags": []
+            },
+            "item_count": {
+              "raw": 0,
+              "norm": null,
+              "weight": 0.15,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            }
+          }
+        },
+        "augment": {
+          "score": null,
+          "eff_dim_weight": 0.0,
+          "metrics": {
+            "augment_count": {
+              "raw": 0,
+              "norm": null,
+              "weight": 1.0,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "player": "edge0008",
+      "puuid": "edge0008-0000-0000-0000-000000000008",
+      "index": 7,
+      "placement": 8,
+      "composite": 0.193,
+      "grade": "D",
+      "dimensions": {
+        "result": {
+          "score": 0.0,
+          "eff_dim_weight": 0.5128,
+          "metrics": {
+            "placement": {
+              "raw": 8,
+              "norm": 0.0,
+              "weight": 0.75,
+              "effective_weight": 0.75,
+              "flags": []
+            },
+            "survival_time": {
+              "raw": 800.0,
+              "norm": 0.0,
+              "weight": 0.25,
+              "effective_weight": 0.25,
+              "flags": []
+            }
+          }
+        },
+        "combat": {
+          "score": null,
+          "eff_dim_weight": 0.0,
+          "metrics": {
+            "damage_to_players": {
+              "raw": 0,
+              "norm": null,
+              "weight": 0.65,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            },
+            "players_eliminated": {
+              "raw": 0,
+              "norm": null,
+              "weight": 0.35,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            }
+          }
+        },
+        "economy": {
+          "score": 0.45,
+          "eff_dim_weight": 0.2051,
+          "metrics": {
+            "level": {
+              "raw": 6,
+              "norm": 0.0,
+              "weight": 0.55,
+              "effective_weight": 0.55,
+              "flags": []
+            },
+            "gold_left": {
+              "raw": 20,
+              "norm": 1.0,
+              "weight": 0.45,
+              "effective_weight": 0.45,
+              "flags": []
+            }
+          }
+        },
+        "comp": {
+          "score": 0.3571,
+          "eff_dim_weight": 0.2821,
+          "metrics": {
+            "trait_quality": {
+              "raw": 0.0,
+              "norm": 0.3571,
+              "weight": 0.45,
+              "effective_weight": 0.5294,
+              "flags": []
+            },
+            "board_value": {
+              "raw": 0.0,
+              "norm": 0.3571,
+              "weight": 0.4,
+              "effective_weight": 0.4706,
+              "flags": []
+            },
+            "item_count": {
+              "raw": 0,
+              "norm": null,
+              "weight": 0.15,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            }
+          }
+        },
+        "augment": {
+          "score": null,
+          "eff_dim_weight": 0.0,
+          "metrics": {
+            "augment_count": {
+              "raw": 0,
+              "norm": null,
+              "weight": 1.0,
+              "effective_weight": 0.0,
+              "flags": [
+                "degenerate",
+                "missing_or_excluded"
+              ]
+            }
+          }
+        }
+      }
+    }
+  ],
+  "diagnostics": {
+    "normalization": "percentile",
+    "resolve_degenerate": "redistribute",
+    "degenerate_metrics": [
+      "damage_to_players",
+      "players_eliminated",
+      "item_count",
+      "augment_count"
+    ],
+    "grading": {
+      "method": "threshold",
+      "thresholds": {
+        "S": 0.75,
+        "A": 0.58,
+        "B": 0.4,
+        "C": 0.22
+      },
+      "rank_quota": [
+        "S",
+        "A",
+        "A",
+        "B",
+        "B",
+        "C",
+        "C",
+        "D"
+      ],
+      "tie_policy": "same_score_same_grade"
+    }
+  },
+  "quality_notes": [
+    "total_damage_to_players 全同值/缺失（已知 Set18+ 数据质量问题），该指标将按退化剔除，权重自动重分配"
+  ],
+  "survival_fallback": false
+}

@@ -93,7 +93,7 @@ export function loadSnapshots({ rawDir }) {
   if (!fs.existsSync(tunLocal)) warnings.push(`set190_traits_units.json not in ${rawDir}; using cached ${tunPath}`);
   tun = JSON.parse(fs.readFileSync(tunPath, 'utf8'));
   const pagePath = path.join(rawDir, 'team-compositions.html');
-  const displayPatch = fs.existsSync(pagePath) ? (fs.readFileSync(pagePath, 'utf8').match(/MuiInput-input[^>]*">(19\.\d+[a-z])<\/div>/) || [])[1] : null;
+  const displayPatch = fs.existsSync(pagePath) ? (fs.readFileSync(pagePath, 'utf8').match(/MuiInput-input[^>]*">(19\.\d+[a-z]?)<\/div>/) || [])[1] : null;
   return { api, patchId, data19, tun, displayPatch: displayPatch || null, warnings };
 }
 
@@ -131,7 +131,8 @@ export function normalize({ api, patchId, data19, tun, displayPatch }) {
   for (const g of api.groups) {
     const f = g.full;
     if (!f || !f.count) continue;
-    const board = [...new Set(f.comps[0].units)];
+    // 保留重复棋子（如好事成双）：按源数组槽位，不再用 Set 去重
+    const board = (Array.isArray(f.comps?.[0]?.units) ? f.comps[0].units : []).slice();
 
     const starByUnit = {};
     for (const [u, star, n] of f.units) {
@@ -171,6 +172,9 @@ export function normalize({ api, patchId, data19, tun, displayPatch }) {
     const n = (seenCodes.get(f.code) || 0) + 1;
     seenCodes.set(f.code, n);
     const compId = n === 1 ? f.code : `${f.code}#${n}`;
+    const spatItems = Array.isArray(f.comps?.[0]?.spatItems) ? f.comps[0].spatItems.slice() : [];
+    const is_situational = spatItems.length > 0;
+    const situational_reason = is_situational ? '需特定转职' : null;
 
     rows.push({
       source: SRC,
@@ -192,6 +196,9 @@ export function normalize({ api, patchId, data19, tun, displayPatch }) {
       pick_rate_basis: `percent_of_boards = count/${total}*100 (display Play Rate is players-per-lobby = pick*8/100)`,
       roster,
       traits,
+      required_emblems: spatItems,
+      is_situational,
+      situational_reason,
       augments: [],
       snapshot_at: snapshotAt,
       source_url: SOURCE_URL,
@@ -215,7 +222,7 @@ export async function collect(opts = {}) {
       if (!nd) throw new Error('__NEXT_DATA__ missing');
       const aperture = JSON.parse(nd[1]).props.pageProps.aperture;
       const patchId = Number(aperture.patch._0);
-      const display = (page.text.match(/MuiInput-input[^>]*">(19\.\d+[a-z])<\/div>/) || [])[1];
+      const display = (page.text.match(/MuiInput-input[^>]*">(19\.\d+[a-z]?)<\/div>/) || [])[1];
       if (!patchId || !display) throw new Error('patch id / display patch not found in page');
       fs.writeFileSync(path.join(rawDir, 'team-compositions.html'), page.text, 'utf8');
 

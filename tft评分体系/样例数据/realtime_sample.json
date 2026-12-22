@@ -1,0 +1,242 @@
+{
+  "match_id": "4535342565",
+  "pseudo_match_id": "a4e8fc75-b35e-466f-976c-09f4ee633d95",
+  "game_mode": "TFT",
+  "set": "TFTSet19",
+  "queueId": 1100,
+  "game_length": 2135,
+  "sample_note": "GEP 汇总格式：时间线为 8 个采样回合（真实应用逐回合累积 roster/match_stats/round_outcome）；battle_stats 仅本地玩家可得，采用 GEP 原始字段名",
+  "players": [
+    {
+      "summoner": "NeonRogue",
+      "tag_line": "1155",
+      "localplayer": false,
+      "final_ffa_standing": 1,
+      "timeline": [
+        {"stage": "2-1", "health": 100, "level": 4, "outcome": "victory", "board_value": 18},
+        {"stage": "2-5", "health": 88, "level": 5, "outcome": "victory", "board_value": 42},
+        {"stage": "3-3", "health": 82, "level": 6, "outcome": "victory", "board_value": 76},
+        {"stage": "4-1", "health": 70, "level": 7, "outcome": "defeat", "board_value": 110},
+        {"stage": "4-5", "health": 60, "level": 8, "outcome": "victory", "board_value": 148},
+        {"stage": "5-1", "health": 54, "level": 9, "outcome": "victory", "board_value": 172},
+        {"stage": "5-5", "health": 40, "level": 9, "outcome": "victory", "board_value": 196},
+        {"stage": "6-1", "health": 12, "level": 10, "outcome": "victory", "board_value": 210}
+      ]
+    },
+    {
+      "summoner": "TacoNano",
+      "tag_line": "PBE",
+      "localplayer": false,
+      "final_ffa_standing": 2,
+      "timeline": [
+        {"stage": "2-1", "health": 100, "level": 4, "outcome": "victory", "board_value": 16},
+        {"stage": "2-5", "health": 85, "level": 5, "outcome": "defeat", "board_value": 40},
+        {"stage": "3-3", "health": 74, "level": 6, "outcome": "victory", "board_value": 70},
+        {"stage": "4-1", "health": 55, "level": 7, "outcome": "victory", "board_value": 104},
+        {"stage": "4-5", "health": 42, "level": 8, "outcome": "defeat", "board_value": 140},
+        {"stage": "5-1", "health": 35, "level": 9, "outcome": "victory", "board_value": 164},
+        {"stage": "5-5", "health": 24, "level": 9, "outcome": "victory", "board_value": 184},
+        {"stage": "6-1", "health": 0, "level": 10, "outcome": "defeat", "board_value": 195}
+      ]
+    },
+    {
+      "summoner": "ShadowByte",
+      "tag_line": "6332",
+      "localplayer": true,
+      "final_ffa_standing": 3,
+      "timeline": [
+        {"stage": "2-1", "health": 100, "level": 4, "outcome": "defeat", "board_value": 15, "gold": 8},
+        {"stage": "2-5", "health": 86, "level": 5, "outcome": "victory", "board_value": 36, "gold": 14},
+        {"stage": "3-3", "health": 72, "level": 6, "outcome": "victory", "board_value": 64, "gold": 22},
+        {"stage": "4-1", "health": 58, "level": 7, "outcome": "defeat", "board_value": 92, "gold": 27},
+        {"stage": "4-5", "health": 47, "level": 8, "outcome": "victory", "board_value": 120, "gold": 31},
+        {"stage": "5-1", "health": 28, "level": 9, "outcome": "defeat", "board_value": 144, "gold": 19},
+        {"stage": "5-5", "health": 16, "level": 9, "outcome": "victory", "board_value": 158, "gold": 12},
+        {"stage": "6-1", "health": 0, "level": 9, "outcome": "defeat", "board_value": 168, "gold": 4}
+      ],
+      "battles": [
+        {
+          "stage": "2-1", "outcome": "defeat", "opponent": "QuantumAce",
+          "battle_stats": [
+            {"team": 0, "units": [
+              {"name": "DA_19_Varus", "true_dmg": 0, "phy_dmg": 320, "mag_dmg": 200, "total_dmg": 520, "true_blocked": 0, "mag_blocked": 90, "phy_blocked": 120, "total_blocked": 210, "shielded": 40, "healed": 20},
+              {"name": "DA_19_Rakan", "true_dmg": 0, "phy_dmg": 60, "mag_dmg": 150, "total_dmg": 210, "true_blocked": 0, "mag_blocked": 30, "phy_blocked": 20, "total_blocked": 50, "shielded": 30, "healed": 40},
+              {"name": "DA_19_Sentry", "true_dmg": 0, "phy_dmg": 80, "mag_dmg": 300, "total_dmg": 380, "true_blocked": 0, "mag_blocked": 110, "phy_blocked": 60, "total_blocked": 170, "shielded": 20, "healed": 0},
+              {"name": "DA_19_Xayah", "true_dmg": 0, "phy_dmg": 460, "mag_dmg": 0, "total_dmg": 460, "true_blocked": 0, "mag_blocked": 80, "phy_blocked": 40, "total_blocked": 120, "shielded": 30, "healed": 0},
+              {"name": "DA_19_Kobuko", "true_dmg": 0, "phy_dmg": 180, "mag_dmg": 0, "total_dmg": 180, "true_blocked": 0, "mag_blocked": 40, "phy_blocked": 30, "total_blocked": 70, "shielded": 0, "healed": 0}
+            ]},
+            {"team": 1, "units": [
+              {"name": "DA_19_Karma", "true_dmg": 0, "phy_dmg": 0, "mag_dmg": 520, "total_dmg": 520, "true_blocked": 0, "mag_blocked": 0, "phy_blocked": 0, "total_blocked": 0, "shielded": 0, "healed": 30},
+              {"name": "DA_19_Shen", "true_dmg": 0, "phy_dmg": 260, "mag_dmg": 0, "total_dmg": 260, "true_blocked": 0, "mag_blocked": 0, "phy_blocked": 0, "total_blocked": 0, "shielded": 20, "healed": 0},
+              {"name": "DA_19_Xayah", "true_dmg": 0, "phy_dmg": 410, "mag_dmg": 0, "total_dmg": 410, "true_blocked": 0, "mag_blocked": 0, "phy_blocked": 0, "total_blocked": 0, "shielded": 0, "healed": 0}
+            ]}
+          ]
+        },
+        {
+          "stage": "2-5", "outcome": "victory", "opponent": "CyberFang",
+          "battle_stats": [
+            {"team": 0, "units": [
+              {"name": "DA_19_Varus", "true_dmg": 0, "phy_dmg": 380, "mag_dmg": 260, "total_dmg": 640, "true_blocked": 0, "mag_blocked": 100, "phy_blocked": 140, "total_blocked": 240, "shielded": 60, "healed": 45},
+              {"name": "DA_19_Rakan", "true_dmg": 0, "phy_dmg": 80, "mag_dmg": 180, "total_dmg": 260, "true_blocked": 0, "mag_blocked": 40, "phy_blocked": 30, "total_blocked": 70, "shielded": 40, "healed": 55},
+              {"name": "DA_19_Sentry", "true_dmg": 0, "phy_dmg": 90, "mag_dmg": 320, "total_dmg": 410, "true_blocked": 0, "mag_blocked": 120, "phy_blocked": 70, "total_blocked": 190, "shielded": 30, "healed": 0},
+              {"name": "DA_19_Xayah", "true_dmg": 0, "phy_dmg": 530, "mag_dmg": 0, "total_dmg": 530, "true_blocked": 0, "mag_blocked": 90, "phy_blocked": 50, "total_blocked": 140, "shielded": 40, "healed": 0},
+              {"name": "DA_19_Kobuko", "true_dmg": 0, "phy_dmg": 220, "mag_dmg": 0, "total_dmg": 220, "true_blocked": 0, "mag_blocked": 50, "phy_blocked": 30, "total_blocked": 80, "shielded": 0, "healed": 0},
+              {"name": "DA_19_Karma", "true_dmg": 0, "phy_dmg": 0, "mag_dmg": 150, "total_dmg": 150, "true_blocked": 0, "mag_blocked": 30, "phy_blocked": 0, "total_blocked": 30, "shielded": 30, "healed": 30}
+            ]},
+            {"team": 1, "units": [
+              {"name": "DA_19_Camille", "true_dmg": 0, "phy_dmg": 330, "mag_dmg": 0, "total_dmg": 330, "true_blocked": 0, "mag_blocked": 0, "phy_blocked": 0, "total_blocked": 0, "shielded": 0, "healed": 0},
+              {"name": "DA_19_Renekton", "true_dmg": 0, "phy_dmg": 210, "mag_dmg": 90, "total_dmg": 300, "true_blocked": 0, "mag_blocked": 0, "phy_blocked": 0, "total_blocked": 0, "shielded": 10, "healed": 0}
+            ]}
+          ]
+        },
+        {
+          "stage": "3-3", "outcome": "victory", "opponent": "GlitchFox",
+          "battle_stats": [
+            {"team": 0, "units": [
+              {"name": "DA_19_Varus", "true_dmg": 0, "phy_dmg": 350, "mag_dmg": 240, "total_dmg": 590, "true_blocked": 0, "mag_blocked": 110, "phy_blocked": 130, "total_blocked": 240, "shielded": 70, "healed": 40},
+              {"name": "DA_19_Rakan", "true_dmg": 0, "phy_dmg": 70, "mag_dmg": 160, "total_dmg": 230, "true_blocked": 0, "mag_blocked": 50, "phy_blocked": 35, "total_blocked": 85, "shielded": 45, "healed": 50},
+              {"name": "DA_19_Sentry", "true_dmg": 0, "phy_dmg": 100, "mag_dmg": 290, "total_dmg": 390, "true_blocked": 0, "mag_blocked": 130, "phy_blocked": 80, "total_blocked": 210, "shielded": 35, "healed": 0},
+              {"name": "DA_19_Xayah", "true_dmg": 0, "phy_dmg": 480, "mag_dmg": 0, "total_dmg": 480, "true_blocked": 0, "mag_blocked": 100, "phy_blocked": 60, "total_blocked": 160, "shielded": 45, "healed": 0},
+              {"name": "DA_19_Kobuko", "true_dmg": 0, "phy_dmg": 200, "mag_dmg": 0, "total_dmg": 200, "true_blocked": 0, "mag_blocked": 55, "phy_blocked": 35, "total_blocked": 90, "shielded": 0, "healed": 0},
+              {"name": "DA_19_Karma", "true_dmg": 0, "phy_dmg": 0, "mag_dmg": 90, "total_dmg": 90, "true_blocked": 0, "mag_blocked": 35, "phy_blocked": 0, "total_blocked": 35, "shielded": 35, "healed": 0}
+            ]},
+            {"team": 1, "units": [
+              {"name": "DA_19_Sentry", "true_dmg": 0, "phy_dmg": 300, "mag_dmg": 220, "total_dmg": 520, "true_blocked": 0, "mag_blocked": 0, "phy_blocked": 0, "total_blocked": 0, "shielded": 0, "healed": 20},
+              {"name": "DA_19_Xayah", "true_dmg": 0, "phy_dmg": 290, "mag_dmg": 0, "total_dmg": 290, "true_blocked": 0, "mag_blocked": 0, "phy_blocked": 0, "total_blocked": 0, "shielded": 0, "healed": 0}
+            ]}
+          ]
+        },
+        {
+          "stage": "4-1", "outcome": "victory", "opponent": "PixelNova",
+          "battle_stats": [
+            {"team": 0, "units": [
+              {"name": "DA_19_Varus", "true_dmg": 0, "phy_dmg": 420, "mag_dmg": 310, "total_dmg": 730, "true_blocked": 0, "mag_blocked": 120, "phy_blocked": 150, "total_blocked": 270, "shielded": 80, "healed": 70},
+              {"name": "DA_19_Rakan", "true_dmg": 0, "phy_dmg": 90, "mag_dmg": 200, "total_dmg": 290, "true_blocked": 0, "mag_blocked": 55, "phy_blocked": 40, "total_blocked": 95, "shielded": 55, "healed": 60},
+              {"name": "DA_19_Sentry", "true_dmg": 0, "phy_dmg": 120, "mag_dmg": 360, "total_dmg": 480, "true_blocked": 0, "mag_blocked": 140, "phy_blocked": 90, "total_blocked": 230, "shielded": 40, "healed": 0},
+              {"name": "DA_19_Xayah", "true_dmg": 0, "phy_dmg": 620, "mag_dmg": 0, "total_dmg": 620, "true_blocked": 0, "mag_blocked": 110, "phy_blocked": 70, "total_blocked": 180, "shielded": 50, "healed": 0},
+              {"name": "DA_19_Kobuko", "true_dmg": 0, "phy_dmg": 260, "mag_dmg": 0, "total_dmg": 260, "true_blocked": 0, "mag_blocked": 60, "phy_blocked": 40, "total_blocked": 100, "shielded": 0, "healed": 0},
+              {"name": "DA_19_Karma", "true_dmg": 0, "phy_dmg": 0, "mag_dmg": 270, "total_dmg": 270, "true_blocked": 0, "mag_blocked": 40, "phy_blocked": 0, "total_blocked": 40, "shielded": 45, "healed": 80}
+            ]},
+            {"team": 1, "units": [
+              {"name": "DA_19_Camille", "true_dmg": 0, "phy_dmg": 360, "mag_dmg": 0, "total_dmg": 360, "true_blocked": 0, "mag_blocked": 0, "phy_blocked": 0, "total_blocked": 0, "shielded": 0, "healed": 0},
+              {"name": "DA_19_Xayah", "true_dmg": 0, "phy_dmg": 350, "mag_dmg": 0, "total_dmg": 350, "true_blocked": 0, "mag_blocked": 0, "phy_blocked": 0, "total_blocked": 0, "shielded": 0, "healed": 0},
+              {"name": "DA_19_Shen", "true_dmg": 0, "phy_dmg": 180, "mag_dmg": 0, "total_dmg": 180, "true_blocked": 0, "mag_blocked": 0, "phy_blocked": 0, "total_blocked": 0, "shielded": 15, "healed": 0}
+            ]}
+          ]
+        },
+        {
+          "stage": "4-5", "outcome": "victory", "opponent": "ArcadeWolf",
+          "battle_stats": [
+            {"team": 0, "units": [
+              {"name": "DA_19_Varus", "true_dmg": 0, "phy_dmg": 330, "mag_dmg": 280, "total_dmg": 610, "true_blocked": 0, "mag_blocked": 115, "phy_blocked": 140, "total_blocked": 255, "shielded": 75, "healed": 40},
+              {"name": "DA_19_Rakan", "true_dmg": 0, "phy_dmg": 75, "mag_dmg": 170, "total_dmg": 245, "true_blocked": 0, "mag_blocked": 45, "phy_blocked": 35, "total_blocked": 80, "shielded": 40, "healed": 0},
+              {"name": "DA_19_Sentry", "true_dmg": 0, "phy_dmg": 95, "mag_dmg": 300, "total_dmg": 395, "true_blocked": 0, "mag_blocked": 125, "phy_blocked": 75, "total_blocked": 200, "shielded": 35, "healed": 0},
+              {"name": "DA_19_Xayah", "true_dmg": 0, "phy_dmg": 490, "mag_dmg": 0, "total_dmg": 490, "true_blocked": 0, "mag_blocked": 95, "phy_blocked": 55, "total_blocked": 150, "shielded": 40, "healed": 0},
+              {"name": "DA_19_Kobuko", "true_dmg": 0, "phy_dmg": 210, "mag_dmg": 0, "total_dmg": 210, "true_blocked": 0, "mag_blocked": 55, "phy_blocked": 30, "total_blocked": 85, "shielded": 0, "healed": 0}
+            ]},
+            {"team": 1, "units": [
+              {"name": "DA_19_Malzahar", "true_dmg": 0, "phy_dmg": 0, "mag_dmg": 640, "total_dmg": 640, "true_blocked": 0, "mag_blocked": 0, "phy_blocked": 0, "total_blocked": 0, "shielded": 30, "healed": 50},
+              {"name": "DA_19_Sett", "true_dmg": 0, "phy_dmg": 480, "mag_dmg": 0, "total_dmg": 480, "true_blocked": 0, "mag_blocked": 0, "phy_blocked": 0, "total_blocked": 0, "shielded": 40, "healed": 0}
+            ]}
+          ]
+        },
+        {
+          "stage": "5-1", "outcome": "defeat", "opponent": "NeonRogue",
+          "battle_stats": [
+            {"team": 0, "units": [
+              {"name": "DA_19_Varus", "true_dmg": 0, "phy_dmg": 280, "mag_dmg": 210, "total_dmg": 490, "true_blocked": 0, "mag_blocked": 105, "phy_blocked": 125, "total_blocked": 230, "shielded": 60, "healed": 0},
+              {"name": "DA_19_Rakan", "true_dmg": 0, "phy_dmg": 60, "mag_dmg": 140, "total_dmg": 200, "true_blocked": 0, "mag_blocked": 40, "phy_blocked": 30, "total_blocked": 70, "shielded": 35, "healed": 0},
+              {"name": "DA_19_Sentry", "true_dmg": 0, "phy_dmg": 85, "mag_dmg": 260, "total_dmg": 345, "true_blocked": 0, "mag_blocked": 115, "phy_blocked": 65, "total_blocked": 180, "shielded": 30, "healed": 0},
+              {"name": "DA_19_Xayah", "true_dmg": 0, "phy_dmg": 380, "mag_dmg": 0, "total_dmg": 380, "true_blocked": 0, "mag_blocked": 85, "phy_blocked": 45, "total_blocked": 130, "shielded": 35, "healed": 0},
+              {"name": "DA_19_Kobuko", "true_dmg": 0, "phy_dmg": 75, "mag_dmg": 0, "total_dmg": 75, "true_blocked": 0, "mag_blocked": 45, "phy_blocked": 25, "total_blocked": 70, "shielded": 0, "healed": 0}
+            ]},
+            {"team": 1, "units": [
+              {"name": "DA_19_Gragas", "true_dmg": 0, "phy_dmg": 560, "mag_dmg": 260, "total_dmg": 820, "true_blocked": 0, "mag_blocked": 0, "phy_blocked": 0, "total_blocked": 0, "shielded": 50, "healed": 20},
+              {"name": "DA_19_Yuumi", "true_dmg": 0, "phy_dmg": 0, "mag_dmg": 720, "total_dmg": 720, "true_blocked": 0, "mag_blocked": 0, "phy_blocked": 0, "total_blocked": 0, "shielded": 40, "healed": 90}
+            ]}
+          ]
+        }
+      ]
+    },
+    {
+      "summoner": "GlitchFox",
+      "tag_line": "0815",
+      "localplayer": false,
+      "final_ffa_standing": 4,
+      "timeline": [
+        {"stage": "2-1", "health": 100, "level": 4, "outcome": "defeat", "board_value": 14},
+        {"stage": "2-5", "health": 80, "level": 5, "outcome": "victory", "board_value": 33},
+        {"stage": "3-3", "health": 70, "level": 6, "outcome": "defeat", "board_value": 58},
+        {"stage": "4-1", "health": 52, "level": 7, "outcome": "victory", "board_value": 84},
+        {"stage": "4-5", "health": 40, "level": 8, "outcome": "defeat", "board_value": 108},
+        {"stage": "5-1", "health": 24, "level": 9, "outcome": "victory", "board_value": 128},
+        {"stage": "5-5", "health": 0, "level": 9, "outcome": "defeat", "board_value": 142},
+        {"stage": "6-1", "health": 0, "level": 9, "board_value": 142}
+      ]
+    },
+    {
+      "summoner": "ArcadeWolf",
+      "tag_line": "PBE",
+      "localplayer": false,
+      "final_ffa_standing": 5,
+      "timeline": [
+        {"stage": "2-1", "health": 100, "level": 4, "outcome": "victory", "board_value": 17},
+        {"stage": "2-5", "health": 76, "level": 5, "outcome": "defeat", "board_value": 38},
+        {"stage": "3-3", "health": 64, "level": 6, "outcome": "victory", "board_value": 68},
+        {"stage": "4-1", "health": 40, "level": 7, "outcome": "victory", "board_value": 100},
+        {"stage": "4-5", "health": 30, "level": 8, "outcome": "defeat", "board_value": 134},
+        {"stage": "5-1", "health": 14, "level": 9, "outcome": "victory", "board_value": 158},
+        {"stage": "5-5", "health": 0, "level": 9, "outcome": "defeat", "board_value": 170},
+        {"stage": "6-1", "health": 0, "level": 9, "board_value": 170}
+      ]
+    },
+    {
+      "summoner": "PixelNova",
+      "tag_line": "PBE",
+      "localplayer": false,
+      "final_ffa_standing": 6,
+      "timeline": [
+        {"stage": "2-1", "health": 100, "level": 4, "outcome": "defeat", "board_value": 12},
+        {"stage": "2-5", "health": 72, "level": 5, "outcome": "defeat", "board_value": 28},
+        {"stage": "3-3", "health": 60, "level": 6, "outcome": "victory", "board_value": 48},
+        {"stage": "4-1", "health": 36, "level": 7, "outcome": "defeat", "board_value": 70},
+        {"stage": "4-5", "health": 24, "level": 8, "outcome": "victory", "board_value": 88},
+        {"stage": "5-1", "health": 0, "level": 8, "outcome": "defeat", "board_value": 102},
+        {"stage": "5-5", "health": 0, "level": 8, "board_value": 102},
+        {"stage": "6-1", "health": 0, "level": 8, "board_value": 102}
+      ]
+    },
+    {
+      "summoner": "CyberFang",
+      "tag_line": "111",
+      "localplayer": false,
+      "final_ffa_standing": 7,
+      "timeline": [
+        {"stage": "2-1", "health": 100, "level": 4, "outcome": "defeat", "board_value": 11},
+        {"stage": "2-5", "health": 70, "level": 5, "outcome": "defeat", "board_value": 26},
+        {"stage": "3-3", "health": 56, "level": 6, "outcome": "defeat", "board_value": 44},
+        {"stage": "4-1", "health": 28, "level": 7, "outcome": "victory", "board_value": 62},
+        {"stage": "4-5", "health": 0, "level": 8, "outcome": "defeat", "board_value": 78},
+        {"stage": "5-1", "health": 0, "level": 8, "board_value": 78},
+        {"stage": "5-5", "health": 0, "level": 8, "board_value": 78},
+        {"stage": "6-1", "health": 0, "level": 8, "board_value": 78}
+      ]
+    },
+    {
+      "summoner": "QuantumAce",
+      "tag_line": "euww",
+      "localplayer": false,
+      "final_ffa_standing": 8,
+      "timeline": [
+        {"stage": "2-1", "health": 100, "level": 4, "outcome": "defeat", "board_value": 10},
+        {"stage": "2-5", "health": 64, "level": 5, "outcome": "defeat", "board_value": 24},
+        {"stage": "3-3", "health": 32, "level": 6, "outcome": "defeat", "board_value": 40},
+        {"stage": "4-1", "health": 0, "level": 7, "outcome": "defeat", "board_value": 56},
+        {"stage": "4-5", "health": 0, "level": 7, "board_value": 56},
+        {"stage": "5-1", "health": 0, "level": 7, "board_value": 56},
+        {"stage": "5-5", "health": 0, "level": 7, "board_value": 56},
+        {"stage": "6-1", "health": 0, "level": 7, "board_value": 56}
+      ]
+    }
+  ]
+}

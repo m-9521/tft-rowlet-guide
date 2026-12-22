@@ -81,6 +81,9 @@ CREATE TABLE IF NOT EXISTS variants (
   name_cn TEXT, name_cn_partial INTEGER,
   roster_json TEXT NOT NULL, traits_json TEXT NOT NULL, positioning_json TEXT,
   source_url TEXT, flags_json TEXT NOT NULL, snapshot_at TEXT,
+  is_situational INTEGER DEFAULT 0, situational_reason TEXT,
+  has_duplicate_units INTEGER DEFAULT 0,
+  adj_avg_place REAL, effective_n INTEGER, effective_n_basis TEXT,
   sort_no INTEGER,
   ingested_run TEXT NOT NULL
 );
@@ -153,6 +156,13 @@ export function openDb({ dbPath = DB_PATH } = {}) {
   // 老库迁移：families 增加 primary_trait_icon（CREATE TABLE IF NOT EXISTS 不会补列）
   const famCols = db.prepare('PRAGMA table_info(families)').all().map((c) => c.name);
   if (!famCols.includes('primary_trait_icon')) db.exec('ALTER TABLE families ADD COLUMN primary_trait_icon TEXT');
+  const varCols = db.prepare('PRAGMA table_info(variants)').all().map((c) => c.name);
+  if (!varCols.includes('is_situational')) db.exec('ALTER TABLE variants ADD COLUMN is_situational INTEGER DEFAULT 0');
+  if (!varCols.includes('situational_reason')) db.exec('ALTER TABLE variants ADD COLUMN situational_reason TEXT');
+  if (!varCols.includes('has_duplicate_units')) db.exec('ALTER TABLE variants ADD COLUMN has_duplicate_units INTEGER DEFAULT 0');
+  if (!varCols.includes('adj_avg_place')) db.exec('ALTER TABLE variants ADD COLUMN adj_avg_place REAL');
+  if (!varCols.includes('effective_n')) db.exec('ALTER TABLE variants ADD COLUMN effective_n INTEGER');
+  if (!varCols.includes('effective_n_basis')) db.exec('ALTER TABLE variants ADD COLUMN effective_n_basis TEXT');
   return db;
 }
 

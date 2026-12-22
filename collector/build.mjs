@@ -25,11 +25,40 @@ fs.mkdirSync(WWW_DATA, { recursive: true });
 
 const readJson = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
 const sha256 = (p) => crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
-const writeJson = (p, obj) => { fs.writeFileSync(p, JSON.stringify(obj, null, 2) + '\n', 'utf8'); };
+const writeJson = (p, obj) => { fs.writeFileSync(p, JSON.stringify(obj), 'utf8'); };
 const stamp = new Date().toISOString();
 
 const cfg = readJson(path.join(HERE, 'sources.yaml'));
 const pickRateBasis = Object.fromEntries(Object.entries(cfg.sources).map(([s, v]) => [s, v.pick_rate_basis ?? null]));
+
+// sources.yaml 的 snapshot_at/patch/comp_count 是静态配置；真实抓取时间、补丁与条数以 normalized 逐行快照为准
+const patchFamilyOf = (p) => { const m = String(p || '').match(/^(\d+\.\d+)/); return m ? m[1] : null; };
+const patchRank = (p) => { const m = String(p || '').match(/^(\d+)\.(\d+)([a-z]?)$/i); return m ? [Number(m[1]), Number(m[2]), (m[3] || '').toLowerCase()] : [0, 0, '']; };
+const patchNewer = (a, b) => { const A = patchRank(a), B = patchRank(b); if (A[0] !== B[0]) return A[0] > B[0]; if (A[1] !== B[1]) return A[1] > B[1]; return A[2] > B[2]; };
+const normSnap = {};
+const normFacts = {};
+for (const s of Object.keys(cfg.sources)) {
+  const p = path.join(HERE, 'normalized', s + '.json');
+  if (!fs.existsSync(p)) continue;
+  const doc = readJson(p);
+  const rows = Array.isArray(doc) ? doc : (doc.observations || []);
+  const snaps = rows.map(r => r && r.snapshot_at).filter(Boolean).sort();
+  if (snaps.length) normSnap[s] = snaps[snaps.length - 1];
+  const patchCounts = new Map();
+  for (const r of rows) {
+    const pt = r && r.patch;
+    if (pt) patchCounts.set(pt, (patchCounts.get(pt) || 0) + 1);
+  }
+  let bestPatch = null, bestCount = 0;
+  for (const [pt, cnt] of patchCounts) {
+    if (cnt > bestCount || (cnt === bestCount && patchNewer(pt, bestPatch))) { bestPatch = pt; bestCount = cnt; }
+  }
+  const pf = bestPatch ? patchFamilyOf(bestPatch) : null;
+  normFacts[s] = {
+    ...(bestPatch ? { patch: bestPatch, patch_family: pf || rows.find(r => r && r.patch === bestPatch)?.patch_family || null } : {}),
+    comp_count: rows.length,
+  };
+}
 
 // 1) mapping
 const mapping = buildMapping();
@@ -39,11 +68,11 @@ writeJson(path.join(HERE, 'mapping.json'), mapping);
 // 2) families
 const families = cluster(mapping, { pickRateBasis });
 families.generated_at = stamp;
-writeJson(path.join(WWW_DATA, 'families.json'), families);
 
-// 3) consensus
+// 3) consensus（会就地写入 variant.effective_n / adj_avg_place，因此先于 families.json 落盘）
 const consensus = buildConsensus(families, cfg);
 consensus.generated_at = stamp;
+writeJson(path.join(WWW_DATA, 'families.json'), families);
 writeJson(path.join(WWW_DATA, 'consensus.json'), consensus);
 
 // 4) divergence
@@ -73,7 +102,7 @@ const catalog = {
   unmapped_items: mapping.unmapped_items,
   unmapped_augments: mapping.unmapped_augments,
   icon_note: 'icon 为 www 相对路径；null=本地暂无图标，前端用文字名+费用色占位；icon_status=needs_merge 表示 icons-overseas 已有源文件待合并。禁止外链 CDN。',
-  augment_note: '强化中文名来自本地 h5 hexs19（非 API）；未命中保留韩文原文，不音译、不猜。强化只给适配分类与阶段，不做胜率排名。',
+  augment_note: '强化中文名来自最新本地 h5 hexs19 + ssszhutft.com 核实补充档案（含已停用与 PBE 档案，全站复用 augment_registry.mjs）；未命中保留原文，不音译、不猜。',
 };
 writeJson(path.join(WWW_DATA, 'catalog.json'), catalog);
 
@@ -81,8 +110,18 @@ writeJson(path.join(WWW_DATA, 'catalog.json'), catalog);
 const sourcesDoc = {
   generated_at: stamp,
   set: 19,
-  sources: cfg.sources,
+  sources: Object.fromEntries(Object.entries(cfg.sources).map(([s, v]) => {
+    const nf = normFacts[s] || {};
+    return [s, {
+      ...v,
+      patch: nf.patch ?? v.patch,
+      patch_family: nf.patch_family ?? v.patch_family,
+      comp_count: nf.comp_count ?? v.comp_count,
+      snapshot_at: normSnap[s] ?? v.snapshot_at,
+    }];
+  })),
   weights: cfg.weights,
+  scoring: cfg.scoring || null,
   gates: cfg.gates,
   augments: cfg.augments,
   not_consumed: cfg.not_consumed || [],
@@ -127,7 +166,7 @@ const augments = {
   unclassified_variants: augUnclassified,
   coverage_note: augCoverage,
   pending: augEntries === 0,
-  sources_checked: { datatft: 'empty', tactics: 'not_collected', opgg: 'empty', tftlabs: augComps.size ? 'curated+hexs19_cn' : 'semantics_unconfirmed' },
+  sources_checked: { datatft: 'empty', tactics: 'not_collected', opgg: 'empty', tftlabs: augComps.size ? 'curated+hexs19_cn' : 'semantics_unconfirmed', metatft: 'cluster_top_augments', lolchess: 'curated+hexs19_cn', tftacademy: 'curated+hexs19_cn' },
   counts: {
     comps_with_augments: augComps.size,
     entries: augEntries,
@@ -139,16 +178,49 @@ const augments = {
 };
 writeJson(path.join(WWW_DATA, 'augments.json'), augments);
 
+// 7.5) patch-notes.json（版本更新页）：采集由 adapters/patch_notes.mjs 负责，这里只校验结构与统计
+let patchNotesSummary = null;
+{
+  const pnPath = path.join(WWW_DATA, 'patch-notes.json');
+  if (fs.existsSync(pnPath)) {
+    try {
+      const pn = readJson(pnPath);
+      const nodes = Array.isArray(pn.patches) ? pn.patches : [];
+      const invalid = nodes.filter((n) => !n || !n.patch || !n.published_at || !n.source || !n.source_url || !Array.isArray(n.sections)).map((n) => (n && n.patch) || '?');
+      patchNotesSummary = {
+        file: 'data/patch-notes.json',
+        generated_at: pn.generated_at || null,
+        latest_patch: pn.latest_patch || null,
+        latest_major: pn.latest_major || null,
+        versions: nodes.length,
+        majors: nodes.filter((n) => !n.is_hotfix).length,
+        hotfixes: nodes.filter((n) => n.is_hotfix).length,
+        entries: nodes.reduce((n, x) => n + (Number.isFinite(x.entry_count) ? x.entry_count : (x.sections || []).reduce((m, s) => m + ((s.entries || []).length), 0)), 0),
+        valid: invalid.length === 0,
+        invalid_nodes: invalid.slice(0, 5),
+      };
+      if (invalid.length) console.warn('patch-notes.json schema warnings:', invalid.slice(0, 5).join(','));
+    } catch (e) {
+      patchNotesSummary = { file: 'data/patch-notes.json', error: String(e.message || e), valid: false };
+      console.warn('patch-notes.json read failed:', e.message || e);
+    }
+  } else {
+    patchNotesSummary = { file: 'data/patch-notes.json', present: false, note: '尚未运行 adapters/patch_notes.mjs' };
+  }
+}
+
 // 8) manifest.json
 const inputFiles = [
   'collector/normalized/datatft.json', 'collector/normalized/tactics.json',
   'collector/normalized/opgg.json', 'collector/normalized/tftlabs.json',
+  'collector/normalized/metatft.json', 'collector/normalized/lolchess.json',
+  'collector/normalized/tftacademy.json',
   'collector/normalized/opgg_regions.json', 'collector/normalized/augments.json',
   'collector/families.datatft.json', 'collector/raw/tftlabs/comps.json',
   'collector/catalog/units.json', 'collector/catalog/traits.json',
   'collector/catalog/equips.json', 'collector/catalog/alias-map.json',
   'collector/catalog/emblem-keymap.json', 'collector/icons-overseas/manifest.json',
-  'collector/raw/datatft/_source/h5-data-cn-19-BDFwoaet.json',
+  mapping.evidence.h5_file || 'collector/raw/datatft/_source/h5-data-cn-19-BDFwoaet.json',
   'collector/sources.yaml',
 ];
 const inputs = {};
@@ -157,6 +229,8 @@ for (const rel of inputFiles) {
   if (fs.existsSync(p)) inputs[rel] = { sha256: sha256(p), bytes: fs.statSync(p).size };
 }
 const outputFiles = ['families.json', 'consensus.json', 'divergence.json', 'catalog.json', 'sources.json', 'augments.json'];
+if (fs.existsSync(path.join(WWW_DATA, 'patch-notes.json'))) outputFiles.push('patch-notes.json');
+if (fs.existsSync(path.join(WWW_DATA, 'smeech-data.json'))) outputFiles.push('smeech-data.json');
 const outputs = {};
 for (const f of outputFiles) outputs[f] = { bytes: fs.statSync(path.join(WWW_DATA, f)).size };
 outputs['mapping.json'] = { bytes: fs.statSync(path.join(HERE, 'mapping.json')).size };
@@ -170,29 +244,43 @@ const caveats = [
   '家族→变体树严格只吃 164 条主口径（datatft38+tactics39+opgg global36+tftlabs51）；opgg_regions 的 528 条分区观测只进差异榜，不做变体。',
   '跨服主口径用 opgg_regions.json（15 地区、528 条）以 opgg global 为基准出 Δ（同源同口径）；global 快照 17:10 与分区 17:24 不同刻，global≠各区求和(928,382)，不互推。',
   '地区小样本闸门：me（352 boards，36/37 低样本）整区排除出结论；ru/lan/las/oce 的 Δ 打 low_sample_region 标记，前端应折叠或降序。',
-  'tactics patch=19.1d，datatft/opgg=19.1c（同 patch_family）→ 共识行打 patch_mismatch 并写两边 patch；tactics window 已定案为 patch（补丁累计）。',
+  'tactics/opgg 也走各自 raw 权威 key：tactics 154 个名称→DA key 唯一、opgg 34 个名称→DA key 唯一；items_resolved 分别 159/159、418/418 走 source_raw_key，未回退。装备证据逐件见 mapping.item_evidence / catalog.item_evidence；图标 assets/images/equips/<id>.png 46/46 存在。',
   'tactics 无时间窗口可比性仍与 5d/72h 不同（window=patch vs 5d/72h）→ 跨源只并列不出 Δ。',
   'augments：tftlabs 落盘 37 套/273 条（B 的 coverage_note 写 51/51，与 items 长度不符，按 37 计）；中文名用本地 h5 hexs19 映射命中 168/273 次（61.5%），未命中保留韩文原文；stage 由 hexs19 单轮补全 0 条（匹配到的 null-stage 项均非单轮）；tactics/opgg 为空；不做胜率排名。',
-  'tactics/opgg 也走各自 raw 权威 key：tactics 154 个名称→DA key 唯一、opgg 34 个名称→DA key 唯一；items_resolved 分别 159/159、418/418 走 source_raw_key，未回退。装备证据逐件见 mapping.item_evidence / catalog.item_evidence；图标 assets/images/equips/<id>.png 46/46 存在。',
+  `各源补丁/条数以本次 normalized 实际抓取为准：${Object.keys(cfg.sources).map((s) => `${s}=${(normFacts[s] && normFacts[s].patch) || cfg.sources[s].patch}（${(normFacts[s] && normFacts[s].patch_family) || cfg.sources[s].patch_family}，${(normFacts[s] && normFacts[s].comp_count) ?? cfg.sources[s].comp_count} 条）`).join('；')}。允许各源小版本并存（如 19.1c 与 19.2），variant 保留各自 patch；补丁不一致的共识行仅打 patch_mismatch 客观提示，不扣分、不剔除。`,
+  `MetaTFT 情境/英雄强化判定对齐原站「情境」筛选（name_string 含 Augment / top_itemNames 中 pcnt≥0.5 的转职纹章 / centroid 最大值<1 默认隐藏）；此类阵容在 normalized 标 is_situational/situational_reason，原站默认榜不展示故 source_url 降级为榜单页；其他平台同步标注英雄强化/需特定转职/神器/情境限定。特殊条件阵容保留在主榜正常展示并由前端「特殊条件」徽章标注，开局定阵树归入对应专属条件分支。`,
+  `评分重构：第一层源内经验贝叶斯均名收缩（adj_avg_place=(n*avg_place+m*mu0)/(n+m)，n 优先 sample_size / comp_games，mu0=${cfg.scoring?.eb_shrinkage?.mu0 ?? 4.5}，m 按中位样本量×${cfg.scoring?.eb_shrinkage?.m_median_ratio ?? 0.3} 限制 [${cfg.scoring?.eb_shrinkage?.m_min ?? 300},${cfg.scoring?.eb_shrinkage?.m_max ?? 1200}]）；原始 avg_place 保留展示。第二层跨源加权中位数 raw_score 按平台数置信系数 ${JSON.stringify(cfg.scoring?.confidence_by_n_sources || { 1: 0.78, 2: 0.90, 3: 0.96, 4: 1.00 })} 向 50 收缩得 consensus_score。`,
   '家族数超过 20–40 目标：四源枚举的是不同具体阵容，按真实数据报数（不凑数、不硬合并）。',
   'tftlabs 的 traits 为适配器按棋盘计数（非源声明），仅用于结构聚类。',
   ...(cfg.known_limitations || []),
 ];
+const patchFamilyCounts = new Map();
+for (const s of Object.keys(cfg.sources)) {
+  const pf = (normFacts[s] && normFacts[s].patch_family) || cfg.sources[s].patch_family;
+  if (pf) patchFamilyCounts.set(pf, (patchFamilyCounts.get(pf) || 0) + 1);
+}
+const topPatchFamily = [...patchFamilyCounts.entries()].sort((a, b) => b[1] - a[1] || (patchNewer(a[0], b[0]) ? -1 : 1))[0]?.[0] || '19.1';
+const latestPatch = Object.values(normFacts).map((nf) => nf && nf.patch).filter(Boolean).sort((a, b) => (patchNewer(a, b) ? -1 : patchNewer(b, a) ? 1 : 0))[0] || null;
 const manifest = {
   generated_at: stamp,
   set: 19,
-  patch_family: '19.1',
+  latest_patch: latestPatch,
+  patch_family: topPatchFamily,
   build: 'node collector/build.mjs',
-  sources: Object.fromEntries(Object.entries(cfg.sources).map(([s, v]) => [s, {
-    status: v.status, patch: v.patch, region: v.region, tier: v.tier, window: v.window,
-    window_note: v.window_note ?? null,
-    cohort: v.cohort, queue: v.queue, sample_size_available: v.sample_size_available,
-    sample_size_note: v.sample_size_note ?? null,
-    pick_rate_basis: v.pick_rate_basis, pick_rate_note: v.pick_rate_note ?? null,
-    comp_count: v.comp_count, snapshot_at: v.snapshot_at,
-    regional: v.regional ?? null,
-    known_limits: v.known_limits,
-  }])),
+  sources: Object.fromEntries(Object.entries(cfg.sources).map(([s, v]) => {
+    const nf = normFacts[s] || {};
+    return [s, {
+      status: v.status, patch: nf.patch ?? v.patch, patch_family: nf.patch_family ?? v.patch_family,
+      region: v.region, tier: v.tier, window: v.window,
+      window_note: v.window_note ?? null,
+      cohort: v.cohort, queue: v.queue, sample_size_available: v.sample_size_available,
+      sample_size_note: v.sample_size_note ?? null,
+      pick_rate_basis: v.pick_rate_basis, pick_rate_note: v.pick_rate_note ?? null,
+      comp_count: nf.comp_count ?? v.comp_count, snapshot_at: normSnap[s] ?? v.snapshot_at,
+      regional: v.regional ?? null,
+      known_limits: v.known_limits,
+    }];
+  })),
   family_tree_input: families.input_scope,
   not_consumed: {
     count: (cfg.not_consumed || []).length,
@@ -215,6 +303,10 @@ const manifest = {
     consensus_ranked: consensus.counts.ranked,
     consensus_single_source: consensus.counts.single_source,
     consensus_patch_mismatch: consensus.counts.patch_mismatch,
+    consensus_situational_flagged: consensus.counts.situational_flagged ?? 0,
+    consensus_low_pick_flagged: consensus.counts.low_pick_flagged ?? 0,
+    consensus_excluded_situational: consensus.counts.excluded_situational ?? 0,
+    consensus_excluded_low_pick: consensus.counts.excluded_low_pick ?? 0,
     divergence_pairs: divergence.counts.pairs,
     divergence_side_by_side: divergence.counts.side_by_side,
     augment_comps: augComps.size,
@@ -228,6 +320,7 @@ const manifest = {
     regional_excluded_pairs: divergence.counts.excluded_low_sample_regions,
   },
   mapping_coverage: mapping.counts,
+  scoring: consensus.scoring || null,
   comparability: {
     region_is_grouping_dimension: true,
     comparable_fields: cfg.gates.comparable_fields,
@@ -235,6 +328,7 @@ const manifest = {
   },
   inputs,
   outputs,
+  patch_notes: patchNotesSummary,
   caveats,
 };
 writeJson(path.join(WWW_DATA, 'manifest.json'), manifest);

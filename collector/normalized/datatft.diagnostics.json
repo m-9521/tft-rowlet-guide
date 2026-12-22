@@ -14,9 +14,14 @@
   "conditions_trait_count": 2,
   "conditions_hero_count": 2,
   "has_strategy": true,
-  "raw_play_rate": 0.01,
-  "pick_rate_converted": 0.125,
-  "comp_games_extra_base": 674
+  "raw_play_rate": 0.011093194213896134,
+  "pick_rate_converted": 0.1387,
+  "comp_games_extra_base": 2339,
+  "team_hex_augments": 7,
+  "team_hex_failed_codes": [
+   "BN",
+   "Bl"
+  ]
  },
  {
   "source_comp_id": "16347",
@@ -33,9 +38,14 @@
   "conditions_trait_count": 2,
   "conditions_hero_count": 3,
   "has_strategy": true,
-  "raw_play_rate": 0,
-  "pick_rate_converted": 0,
-  "comp_games_extra_base": 105
+  "raw_play_rate": 0.001569836376571022,
+  "pick_rate_converted": 0.0196,
+  "comp_games_extra_base": 331,
+  "team_hex_augments": 7,
+  "team_hex_failed_codes": [
+   "BO",
+   "CB"
+  ]
  },
  {
   "source_comp_id": "16348",
@@ -43,18 +53,22 @@
   "trait_diagnostics": {
    "sona_conditional_skipped": 0,
    "sona_conditional_applied": 0,
-   "emblem_items": 0,
-   "emblem_added_traits": 0,
+   "emblem_items": 1,
+   "emblem_added_traits": 1,
    "emblem_duplicate_innate": 0,
    "ignored_units": 0,
-   "star_weighted_units": 7
+   "star_weighted_units": 8
   },
   "conditions_trait_count": 1,
   "conditions_hero_count": 3,
   "has_strategy": true,
-  "raw_play_rate": 0.05,
-  "pick_rate_converted": 0.625,
-  "comp_games_extra_base": 2548
+  "raw_play_rate": 0.021650462414038417,
+  "pick_rate_converted": 0.2706,
+  "comp_games_extra_base": 4565,
+  "team_hex_augments": 8,
+  "team_hex_failed_codes": [
+   "BX"
+  ]
  },
  {
   "source_comp_id": "16349",
@@ -71,9 +85,11 @@
   "conditions_trait_count": 2,
   "conditions_hero_count": 1,
   "has_strategy": true,
-  "raw_play_rate": 0,
-  "pick_rate_converted": 0,
-  "comp_games_extra_base": 54
+  "raw_play_rate": 0.0009058572444866019,
+  "pick_rate_converted": 0.0113,
+  "comp_games_extra_base": 191,
+  "team_hex_augments": 8,
+  "team_hex_failed_codes": []
  },
  {
   "source_comp_id": "16350",
@@ -90,9 +106,11 @@
   "conditions_trait_count": 1,
   "conditions_hero_count": 3,
   "has_strategy": true,
-  "raw_play_rate": 0.03,
-  "pick_rate_converted": 0.375,
-  "comp_games_extra_base": 1333
+  "raw_play_rate": 0.03740573867678444,
+  "pick_rate_converted": 0.4676,
+  "comp_games_extra_base": 7887,
+  "team_hex_augments": 9,
+  "team_hex_failed_codes": []
  },
  {
   "source_comp_id": "16351",
@@ -109,9 +127,11 @@
   "conditions_trait_count": 1,
   "conditions_hero_count": 3,
   "has_strategy": true,
-  "raw_play_rate": 0.19,
-  "pick_rate_converted": 2.375,
-  "comp_games_extra_base": 9857
+  "raw_play_rate": 0.11103628171686032,
+  "pick_rate_converted": 1.388,
+  "comp_games_extra_base": 23412,
+  "team_hex_augments": 9,
+  "team_hex_failed_codes": []
  },
  {
   "source_comp_id": "16352",
@@ -128,9 +148,11 @@
   "conditions_trait_count": 1,
   "conditions_hero_count": 3,
   "has_strategy": true,
-  "raw_play_rate": 0.13,
-  "pick_rate_converted": 1.625,
-  "comp_games_extra_base": 6808
+  "raw_play_rate": 0.057832582404553,
+  "pick_rate_converted": 0.7229,
+  "comp_games_extra_base": 12194,
+  "team_hex_augments": 9,
+  "team_hex_failed_codes": []
  },
  {
   "source_comp_id": "16353",
@@ -147,9 +169,11 @@
   "conditions_trait_count": 2,
   "conditions_hero_count": 3,
   "has_strategy": true,
-  "raw_play_rate": 0,
-  "pick_rate_converted": 0,
-  "comp_games_extra_base": 106
+  "raw_play_rate": 0.0018117144889732038,
+  "pick_rate_converted": 0.0226,
+  "comp_games_extra_base": 382,
+  "team_hex_augments": 9,
+  "team_hex_failed_codes": []
  },
  {
   "source_comp_id": "16355",
@@ -166,9 +190,13 @@
   "conditions_trait_count": 3,
   "conditions_hero_count": 2,
   "has_strategy": true,
-  "raw_play_rate": 0.05,
-  "pick_rate_converted": 0.625,
-  "comp_games_extra_base": 2654
+  "raw_play_rate": 0.04094854161726346,
+  "pick_rate_converted": 0.5119,
+  "comp_games_extra_base": 8634,
+  "team_hex_augments": 8,
+  "team_hex_failed_codes": [
+   "Bm"
+  ]
  },
  {
   "source_comp_id": "16356",
@@ -176,8 +204,8 @@
   "trait_diagnostics": {
    "sona_conditional_skipped": 0,
    "sona_conditional_applied": 0,
-   "emblem_items": 0,
-   "emblem_added_traits": 0,
+   "emblem_items": 1,
+   "emblem_added_traits": 1,
    "emblem_duplicate_innate": 0,
    "ignored_units": 0,
    "star_weighted_units": 1
@@ -185,9 +213,13 @@
   "conditions_trait_count": 1,
   "conditions_hero_count": 2,
   "has_strategy": true,
-  "raw_play_rate": 0.01,
-  "pick_rate_converted": 0.125,
-  "comp_games_extra_base": 596
+  "raw_play_rate": 0.011676547308513162,
+  "pick_rate_converted": 0.146,
+  "comp_games_extra_base": 2462,
+  "team_hex_augments": 8,
+  "team_hex_failed_codes": [
+   "Bz"
+  ]
  },
  {
   "source_comp_id": "16360",
@@ -204,9 +236,14 @@
   "conditions_trait_count": 1,
   "conditions_hero_count": 3,
   "has_strategy": true,
-  "raw_play_rate": 0,
-  "pick_rate_converted": 0,
-  "comp_games_extra_base": 41
+  "raw_play_rate": 0.0046146549679867204,
+  "pick_rate_converted": 0.0577,
+  "comp_games_extra_base": 973,
+  "team_hex_augments": 7,
+  "team_hex_failed_codes": [
+   "Bn",
+   "By"
+  ]
  },
  {
   "source_comp_id": "16362",
@@ -214,8 +251,8 @@
   "trait_diagnostics": {
    "sona_conditional_skipped": 0,
    "sona_conditional_applied": 0,
-   "emblem_items": 1,
-   "emblem_added_traits": 1,
+   "emblem_items": 3,
+   "emblem_added_traits": 3,
    "emblem_duplicate_innate": 0,
    "ignored_units": 0,
    "star_weighted_units": 2
@@ -223,9 +260,11 @@
   "conditions_trait_count": 1,
   "conditions_hero_count": 4,
   "has_strategy": true,
-  "raw_play_rate": 0.09,
-  "pick_rate_converted": 1.125,
-  "comp_games_extra_base": 4533
+  "raw_play_rate": 0.10344320607066634,
+  "pick_rate_converted": 1.293,
+  "comp_games_extra_base": 21811,
+  "team_hex_augments": 9,
+  "team_hex_failed_codes": []
  },
  {
   "source_comp_id": "16363",
@@ -242,9 +281,11 @@
   "conditions_trait_count": 1,
   "conditions_hero_count": 3,
   "has_strategy": true,
-  "raw_play_rate": 0.01,
-  "pick_rate_converted": 0.125,
-  "comp_games_extra_base": 407
+  "raw_play_rate": 0.008394593312781598,
+  "pick_rate_converted": 0.1049,
+  "comp_games_extra_base": 1770,
+  "team_hex_augments": 8,
+  "team_hex_failed_codes": []
  },
  {
   "source_comp_id": "16365",
@@ -261,9 +302,11 @@
   "conditions_trait_count": 2,
   "conditions_hero_count": 4,
   "has_strategy": true,
-  "raw_play_rate": 0.01,
-  "pick_rate_converted": 0.125,
-  "comp_games_extra_base": 789
+  "raw_play_rate": 0.02033673227412853,
+  "pick_rate_converted": 0.2542,
+  "comp_games_extra_base": 4288,
+  "team_hex_augments": 8,
+  "team_hex_failed_codes": []
  },
  {
   "source_comp_id": "16366",
@@ -280,9 +323,11 @@
   "conditions_trait_count": 1,
   "conditions_hero_count": 3,
   "has_strategy": true,
-  "raw_play_rate": 0.1,
-  "pick_rate_converted": 1.25,
-  "comp_games_extra_base": 5331
+  "raw_play_rate": 0.0882001422812426,
+  "pick_rate_converted": 1.1025,
+  "comp_games_extra_base": 18597,
+  "team_hex_augments": 9,
+  "team_hex_failed_codes": []
  },
  {
   "source_comp_id": "16367",
@@ -299,9 +344,11 @@
   "conditions_trait_count": 2,
   "conditions_hero_count": 2,
   "has_strategy": true,
-  "raw_play_rate": 0.13,
-  "pick_rate_converted": 1.625,
-  "comp_games_extra_base": 7158
+  "raw_play_rate": 0.17200853687455536,
+  "pick_rate_converted": 2.1501,
+  "comp_games_extra_base": 36268,
+  "team_hex_augments": 9,
+  "team_hex_failed_codes": []
  },
  {
   "source_comp_id": "16370",
@@ -318,9 +365,11 @@
   "conditions_trait_count": 2,
   "conditions_hero_count": 3,
   "has_strategy": true,
-  "raw_play_rate": 0.07,
-  "pick_rate_converted": 0.875,
-  "comp_games_extra_base": 3679
+  "raw_play_rate": 0.20284562485179036,
+  "pick_rate_converted": 2.5356,
+  "comp_games_extra_base": 42770,
+  "team_hex_augments": 9,
+  "team_hex_failed_codes": []
  },
  {
   "source_comp_id": "16371",
@@ -337,31 +386,14 @@
   "conditions_trait_count": 1,
   "conditions_hero_count": 4,
   "has_strategy": true,
-  "raw_play_rate": 0.47,
-  "pick_rate_converted": 5.875,
-  "comp_games_extra_base": 25116
+  "raw_play_rate": 0.3652691486838985,
+  "pick_rate_converted": 4.5659,
+  "comp_games_extra_base": 77017,
+  "team_hex_augments": 9,
+  "team_hex_failed_codes": []
  },
  {
   "source_comp_id": "16372",
-  "unknown_equips": [],
-  "trait_diagnostics": {
-   "sona_conditional_skipped": 0,
-   "sona_conditional_applied": 0,
-   "emblem_items": 0,
-   "emblem_added_traits": 0,
-   "emblem_duplicate_innate": 0,
-   "ignored_units": 0,
-   "star_weighted_units": 0
-  },
-  "conditions_trait_count": 3,
-  "conditions_hero_count": 2,
-  "has_strategy": true,
-  "raw_play_rate": 0.64,
-  "pick_rate_converted": 8,
-  "comp_games_extra_base": 34076
- },
- {
-  "source_comp_id": "16373",
   "unknown_equips": [],
   "trait_diagnostics": {
    "sona_conditional_skipped": 0,
@@ -370,14 +402,37 @@
    "emblem_added_traits": 1,
    "emblem_duplicate_innate": 0,
    "ignored_units": 0,
+   "star_weighted_units": 0
+  },
+  "conditions_trait_count": 3,
+  "conditions_hero_count": 2,
+  "has_strategy": true,
+  "raw_play_rate": 0.41727294285036753,
+  "pick_rate_converted": 5.2159,
+  "comp_games_extra_base": 87982,
+  "team_hex_augments": 9,
+  "team_hex_failed_codes": []
+ },
+ {
+  "source_comp_id": "16373",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 2,
+   "emblem_added_traits": 2,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
    "star_weighted_units": 1
   },
   "conditions_trait_count": 3,
   "conditions_hero_count": 2,
   "has_strategy": true,
-  "raw_play_rate": 0.01,
-  "pick_rate_converted": 0.125,
-  "comp_games_extra_base": 616
+  "raw_play_rate": 0.00958027033436092,
+  "pick_rate_converted": 0.1198,
+  "comp_games_extra_base": 2020,
+  "team_hex_augments": 9,
+  "team_hex_failed_codes": []
  },
  {
   "source_comp_id": "16377",
@@ -394,9 +449,11 @@
   "conditions_trait_count": 1,
   "conditions_hero_count": 2,
   "has_strategy": true,
-  "raw_play_rate": 0.17,
-  "pick_rate_converted": 2.125,
-  "comp_games_extra_base": 9045
+  "raw_play_rate": 0.06788712354754566,
+  "pick_rate_converted": 0.8486,
+  "comp_games_extra_base": 14314,
+  "team_hex_augments": 9,
+  "team_hex_failed_codes": []
  },
  {
   "source_comp_id": "16396",
@@ -404,8 +461,8 @@
   "trait_diagnostics": {
    "sona_conditional_skipped": 0,
    "sona_conditional_applied": 0,
-   "emblem_items": 2,
-   "emblem_added_traits": 2,
+   "emblem_items": 3,
+   "emblem_added_traits": 3,
    "emblem_duplicate_innate": 0,
    "ignored_units": 0,
    "star_weighted_units": 1
@@ -413,47 +470,11 @@
   "conditions_trait_count": 2,
   "conditions_hero_count": 3,
   "has_strategy": true,
-  "raw_play_rate": 0.13,
-  "pick_rate_converted": 1.625,
-  "comp_games_extra_base": 6803
- },
- {
-  "source_comp_id": "16397",
-  "unknown_equips": [],
-  "trait_diagnostics": {
-   "sona_conditional_skipped": 0,
-   "sona_conditional_applied": 0,
-   "emblem_items": 1,
-   "emblem_added_traits": 1,
-   "emblem_duplicate_innate": 0,
-   "ignored_units": 0,
-   "star_weighted_units": 0
-  },
-  "conditions_trait_count": 2,
-  "conditions_hero_count": 3,
-  "has_strategy": true,
-  "raw_play_rate": 0.1,
-  "pick_rate_converted": 1.25,
-  "comp_games_extra_base": 5432
- },
- {
-  "source_comp_id": "16398",
-  "unknown_equips": [],
-  "trait_diagnostics": {
-   "sona_conditional_skipped": 0,
-   "sona_conditional_applied": 0,
-   "emblem_items": 0,
-   "emblem_added_traits": 0,
-   "emblem_duplicate_innate": 0,
-   "ignored_units": 0,
-   "star_weighted_units": 2
-  },
-  "conditions_trait_count": 1,
-  "conditions_hero_count": 3,
-  "has_strategy": true,
-  "raw_play_rate": 0.04,
-  "pick_rate_converted": 0.5,
-  "comp_games_extra_base": 1852
+  "raw_play_rate": 0.21118804837562247,
+  "pick_rate_converted": 2.6399,
+  "comp_games_extra_base": 44529,
+  "team_hex_augments": 9,
+  "team_hex_failed_codes": []
  },
  {
   "source_comp_id": "16399",
@@ -470,9 +491,14 @@
   "conditions_trait_count": 2,
   "conditions_hero_count": 2,
   "has_strategy": true,
-  "raw_play_rate": 0.02,
-  "pick_rate_converted": 0.25,
-  "comp_games_extra_base": 904
+  "raw_play_rate": 0.011510552525492056,
+  "pick_rate_converted": 0.1439,
+  "comp_games_extra_base": 2427,
+  "team_hex_augments": 7,
+  "team_hex_failed_codes": [
+   "By",
+   "BM"
+  ]
  },
  {
   "source_comp_id": "16402",
@@ -486,12 +512,14 @@
    "ignored_units": 0,
    "star_weighted_units": 0
   },
-  "conditions_trait_count": 4,
-  "conditions_hero_count": 2,
+  "conditions_trait_count": 2,
+  "conditions_hero_count": 3,
   "has_strategy": true,
-  "raw_play_rate": 0.02,
-  "pick_rate_converted": 0.25,
-  "comp_games_extra_base": 852
+  "raw_play_rate": 0.09039127341712118,
+  "pick_rate_converted": 1.1299,
+  "comp_games_extra_base": 19059,
+  "team_hex_augments": 9,
+  "team_hex_failed_codes": []
  },
  {
   "source_comp_id": "16407",
@@ -499,8 +527,8 @@
   "trait_diagnostics": {
    "sona_conditional_skipped": 0,
    "sona_conditional_applied": 0,
-   "emblem_items": 0,
-   "emblem_added_traits": 0,
+   "emblem_items": 1,
+   "emblem_added_traits": 1,
    "emblem_duplicate_innate": 0,
    "ignored_units": 0,
    "star_weighted_units": 0
@@ -508,9 +536,11 @@
   "conditions_trait_count": 3,
   "conditions_hero_count": 3,
   "has_strategy": true,
-  "raw_play_rate": 0.01,
-  "pick_rate_converted": 0.125,
-  "comp_games_extra_base": 684
+  "raw_play_rate": 0.003139672753142044,
+  "pick_rate_converted": 0.0392,
+  "comp_games_extra_base": 662,
+  "team_hex_augments": 9,
+  "team_hex_failed_codes": []
  },
  {
   "source_comp_id": "16408",
@@ -527,9 +557,11 @@
   "conditions_trait_count": 1,
   "conditions_hero_count": 3,
   "has_strategy": true,
-  "raw_play_rate": 0.04,
-  "pick_rate_converted": 0.5,
-  "comp_games_extra_base": 1943
+  "raw_play_rate": 0.0565710220535926,
+  "pick_rate_converted": 0.7071,
+  "comp_games_extra_base": 11928,
+  "team_hex_augments": 8,
+  "team_hex_failed_codes": []
  },
  {
   "source_comp_id": "16409",
@@ -546,9 +578,34 @@
   "conditions_trait_count": 2,
   "conditions_hero_count": 3,
   "has_strategy": true,
-  "raw_play_rate": 0.28,
-  "pick_rate_converted": 3.5,
-  "comp_games_extra_base": 14805
+  "raw_play_rate": 0.2404126156035096,
+  "pick_rate_converted": 3.0052,
+  "comp_games_extra_base": 50691,
+  "team_hex_augments": 8,
+  "team_hex_failed_codes": [
+   "AC"
+  ]
+ },
+ {
+  "source_comp_id": "16412",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 1,
+   "emblem_added_traits": 1,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 0
+  },
+  "conditions_trait_count": 1,
+  "conditions_hero_count": 3,
+  "has_strategy": true,
+  "raw_play_rate": 0.10358548731325587,
+  "pick_rate_converted": 1.2948,
+  "comp_games_extra_base": 21841,
+  "team_hex_augments": 9,
+  "team_hex_failed_codes": []
  },
  {
   "source_comp_id": "16413",
@@ -565,9 +622,13 @@
   "conditions_trait_count": 0,
   "conditions_hero_count": 3,
   "has_strategy": true,
-  "raw_play_rate": 0.31,
-  "pick_rate_converted": 3.875,
-  "comp_games_extra_base": 16732
+  "raw_play_rate": 0.24576713303296183,
+  "pick_rate_converted": 3.0721,
+  "comp_games_extra_base": 51820,
+  "team_hex_augments": 8,
+  "team_hex_failed_codes": [
+   "AC"
+  ]
  },
  {
   "source_comp_id": "16414",
@@ -584,9 +645,11 @@
   "conditions_trait_count": 3,
   "conditions_hero_count": 2,
   "has_strategy": true,
-  "raw_play_rate": 0.03,
-  "pick_rate_converted": 0.375,
-  "comp_games_extra_base": 1661
+  "raw_play_rate": 0.0066350486127578845,
+  "pick_rate_converted": 0.0829,
+  "comp_games_extra_base": 1399,
+  "team_hex_augments": 8,
+  "team_hex_failed_codes": []
  },
  {
   "source_comp_id": "16415",
@@ -603,28 +666,13 @@
   "conditions_trait_count": 1,
   "conditions_hero_count": 1,
   "has_strategy": true,
-  "raw_play_rate": 0.07,
-  "pick_rate_converted": 0.875,
-  "comp_games_extra_base": 3848
- },
- {
-  "source_comp_id": "16416",
-  "unknown_equips": [],
-  "trait_diagnostics": {
-   "sona_conditional_skipped": 0,
-   "sona_conditional_applied": 0,
-   "emblem_items": 0,
-   "emblem_added_traits": 0,
-   "emblem_duplicate_innate": 0,
-   "ignored_units": 0,
-   "star_weighted_units": 0
-  },
-  "conditions_trait_count": 2,
-  "conditions_hero_count": 3,
-  "has_strategy": true,
-  "raw_play_rate": 0.01,
-  "pick_rate_converted": 0.125,
-  "comp_games_extra_base": 456
+  "raw_play_rate": 0.06070666350486128,
+  "pick_rate_converted": 0.7588,
+  "comp_games_extra_base": 12800,
+  "team_hex_augments": 8,
+  "team_hex_failed_codes": [
+   "Bu"
+  ]
  },
  {
   "source_comp_id": "16417",
@@ -638,12 +686,14 @@
    "ignored_units": 0,
    "star_weighted_units": 0
   },
-  "conditions_trait_count": 2,
+  "conditions_trait_count": 0,
   "conditions_hero_count": 3,
   "has_strategy": true,
-  "raw_play_rate": 0.06,
-  "pick_rate_converted": 0.75,
-  "comp_games_extra_base": 3486
+  "raw_play_rate": 0.2508892577661845,
+  "pick_rate_converted": 3.1361,
+  "comp_games_extra_base": 52900,
+  "team_hex_augments": 9,
+  "team_hex_failed_codes": []
  },
  {
   "source_comp_id": "16418",
@@ -651,18 +701,20 @@
   "trait_diagnostics": {
    "sona_conditional_skipped": 0,
    "sona_conditional_applied": 0,
-   "emblem_items": 0,
-   "emblem_added_traits": 0,
+   "emblem_items": 1,
+   "emblem_added_traits": 1,
    "emblem_duplicate_innate": 0,
    "ignored_units": 0,
    "star_weighted_units": 2
   },
-  "conditions_trait_count": 4,
+  "conditions_trait_count": 1,
   "conditions_hero_count": 3,
   "has_strategy": true,
-  "raw_play_rate": 0.36,
-  "pick_rate_converted": 4.5,
-  "comp_games_extra_base": 19160
+  "raw_play_rate": 0.23343609200853688,
+  "pick_rate_converted": 2.918,
+  "comp_games_extra_base": 49220,
+  "team_hex_augments": 9,
+  "team_hex_failed_codes": []
  },
  {
   "source_comp_id": "16422",
@@ -679,31 +731,14 @@
   "conditions_trait_count": 2,
   "conditions_hero_count": 3,
   "has_strategy": true,
-  "raw_play_rate": 0.08,
-  "pick_rate_converted": 1,
-  "comp_games_extra_base": 3958
+  "raw_play_rate": 0.05405738676784444,
+  "pick_rate_converted": 0.6757,
+  "comp_games_extra_base": 11398,
+  "team_hex_augments": 9,
+  "team_hex_failed_codes": []
  },
  {
   "source_comp_id": "16423",
-  "unknown_equips": [],
-  "trait_diagnostics": {
-   "sona_conditional_skipped": 0,
-   "sona_conditional_applied": 0,
-   "emblem_items": 1,
-   "emblem_added_traits": 1,
-   "emblem_duplicate_innate": 0,
-   "ignored_units": 0,
-   "star_weighted_units": 2
-  },
-  "conditions_trait_count": 1,
-  "conditions_hero_count": 3,
-  "has_strategy": true,
-  "raw_play_rate": 0.28,
-  "pick_rate_converted": 3.5,
-  "comp_games_extra_base": 14732
- },
- {
-  "source_comp_id": "16424",
   "unknown_equips": [],
   "trait_diagnostics": {
    "sona_conditional_skipped": 0,
@@ -717,8 +752,136 @@
   "conditions_trait_count": 1,
   "conditions_hero_count": 3,
   "has_strategy": true,
-  "raw_play_rate": 0,
-  "pick_rate_converted": 0,
-  "comp_games_extra_base": 8
+  "raw_play_rate": 0.30645956841356414,
+  "pick_rate_converted": 3.8307,
+  "comp_games_extra_base": 64617,
+  "team_hex_augments": 9,
+  "team_hex_failed_codes": []
+ },
+ {
+  "source_comp_id": "16427",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 1,
+   "emblem_added_traits": 1,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 0
+  },
+  "conditions_trait_count": 1,
+  "conditions_hero_count": 3,
+  "has_strategy": true,
+  "raw_play_rate": 0.19386293573630542,
+  "pick_rate_converted": 2.4233,
+  "comp_games_extra_base": 40876,
+  "team_hex_augments": 9,
+  "team_hex_failed_codes": []
+ },
+ {
+  "source_comp_id": "16429",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 0,
+   "emblem_added_traits": 0,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 2
+  },
+  "conditions_trait_count": 1,
+  "conditions_hero_count": 3,
+  "has_strategy": true,
+  "raw_play_rate": 0.42685321318472846,
+  "pick_rate_converted": 5.3357,
+  "comp_games_extra_base": 90002,
+  "team_hex_augments": 9,
+  "team_hex_failed_codes": []
+ },
+ {
+  "source_comp_id": "16430",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 1,
+   "emblem_added_traits": 1,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 2
+  },
+  "conditions_trait_count": 3,
+  "conditions_hero_count": 3,
+  "has_strategy": true,
+  "raw_play_rate": 0.29740573867678444,
+  "pick_rate_converted": 3.7176,
+  "comp_games_extra_base": 62708,
+  "team_hex_augments": 9,
+  "team_hex_failed_codes": []
+ },
+ {
+  "source_comp_id": "16431",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 1,
+   "emblem_added_traits": 1,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 0
+  },
+  "conditions_trait_count": 1,
+  "conditions_hero_count": 3,
+  "has_strategy": true,
+  "raw_play_rate": 0.03719705952098648,
+  "pick_rate_converted": 0.465,
+  "comp_games_extra_base": 7843,
+  "team_hex_augments": 9,
+  "team_hex_failed_codes": []
+ },
+ {
+  "source_comp_id": "16433",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 1,
+   "emblem_added_traits": 1,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 0
+  },
+  "conditions_trait_count": 1,
+  "conditions_hero_count": 3,
+  "has_strategy": true,
+  "raw_play_rate": 0.011159592127104576,
+  "pick_rate_converted": 0.1395,
+  "comp_games_extra_base": 2353,
+  "team_hex_augments": 9,
+  "team_hex_failed_codes": []
+ },
+ {
+  "source_comp_id": "16434",
+  "unknown_equips": [],
+  "trait_diagnostics": {
+   "sona_conditional_skipped": 0,
+   "sona_conditional_applied": 0,
+   "emblem_items": 2,
+   "emblem_added_traits": 2,
+   "emblem_duplicate_innate": 0,
+   "ignored_units": 0,
+   "star_weighted_units": 0
+  },
+  "conditions_trait_count": 1,
+  "conditions_hero_count": 2,
+  "has_strategy": true,
+  "raw_play_rate": 0.007213658999288594,
+  "pick_rate_converted": 0.0902,
+  "comp_games_extra_base": 1521,
+  "team_hex_augments": 9,
+  "team_hex_failed_codes": []
  }
 ]

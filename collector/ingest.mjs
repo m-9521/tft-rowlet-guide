@@ -66,21 +66,69 @@ function boardHexes() {
 }
 
 function positioningFor(variant, boardMap, alias) {
+  const roster = Array.isArray(variant.roster) ? variant.roster : [];
+  const normHex = (u) => {
+    if (u && u.hex && Number.isInteger(u.hex.row) && Number.isInteger(u.hex.col)) return { row: u.hex.row, col: u.hex.col };
+    if (u && Number.isInteger(u.row) && Number.isInteger(u.col)) return { row: u.row, col: u.col };
+    return null;
+  };
+  const validHex = (h) => h && h.row >= 0 && h.row < 4 && h.col >= 0 && h.col < 7;
+  const findSlot = (unitKey, chessId, claimed) => {
+    for (let i = 0; i < roster.length; i++) {
+      if (claimed.has(i)) continue;
+      const r = roster[i];
+      if ((unitKey && r.unit_key === unitKey) || (chessId != null && r.chessId != null && String(r.chessId) === String(chessId))) return i;
+    }
+    return null;
+  };
+  if (variant.positioning && Array.isArray(variant.positioning.units) && variant.positioning.units.length) {
+    const claimed = new Set();
+    const units = [];
+    for (const u of variant.positioning.units) {
+      const hex = normHex(u);
+      if (!validHex(hex)) continue;
+      let slot = null;
+      if (Number.isInteger(u.slot_index)) {
+        const r = roster[u.slot_index];
+        const matches = r && ((u.unit_key && r.unit_key === u.unit_key) || (u.chessId != null && r.chessId != null && String(u.chessId) === String(r.chessId)));
+        if (matches && !claimed.has(u.slot_index)) slot = u.slot_index;
+      }
+      if (slot == null) slot = findSlot(u.unit_key, u.chessId, claimed);
+      if (slot != null) claimed.add(slot);
+      const r = slot != null ? roster[slot] : null;
+      const star = u.star ?? r?.star ?? null;
+      const items = Array.isArray(u.items) ? u.items.slice() : (Array.isArray(r?.items) ? r.items.slice() : []);
+      units.push({
+        unit_key: u.unit_key ?? r?.unit_key ?? null,
+        chessId: u.chessId ?? r?.chessId ?? null,
+        ...(slot != null ? { slot_index: slot } : {}),
+        star,
+        items,
+        hex,
+      });
+    }
+    if (units.length) return { basis: variant.positioning.basis || (variant.source + '_board_hex'), units };
+  }
   if (variant.source !== 'tftlabs') return null;
   const board = boardMap.get(String(variant.source_comp_id));
-  const roster = variant.roster || [];
   if (!board || board.length !== roster.length) return null;
   const canon = (k) => (k == null ? null : (alias[k] || k));
   const aligned = roster.every((u, i) => canon(board[i]?.championKey) === u.unit_key);
   if (!aligned) return null;
   const units = [];
+  // tftlabs 源数据以 row=0 为后排、row=3 为前排；入库时垂直镜像至 row=0 前排（与 tftacademy/lolchess 一致），
+  // 并标记 basis=tftlabs_board_hex_frontline，避免前端重复翻转。
   roster.forEach((u, i) => {
     const hex = board[i]?.hex;
-    if (hex && Number.isInteger(hex.row) && Number.isInteger(hex.col)) {
-      units.push({ unit_key: u.unit_key, chessId: u.chessId ?? null, hex: { row: hex.row, col: hex.col } });
+    if (hex && Number.isInteger(hex.row) && Number.isInteger(hex.col) && validHex(hex)) {
+      units.push({
+        unit_key: u.unit_key, chessId: u.chessId ?? null, slot_index: i,
+        star: u.star ?? null, items: (u.items || []).slice(),
+        hex: { row: 3 - hex.row, col: hex.col },
+      });
     }
   });
-  return units.length ? { basis: 'tftlabs_board_hex', units } : null;
+  return units.length ? { basis: 'tftlabs_board_hex_frontline', units } : null;
 }
 
 export function ingest({ db, runId = `ingest-${new Date().toISOString()}-${process.pid}`, startedAt = Date.now(), notes = null } = {}) {
@@ -114,7 +162,7 @@ export function ingest({ db, runId = `ingest-${new Date().toISOString()}-${proce
   const obsRows = [];
   const obsSources = [];
   let snapshotMax = null;
-  const mainFiles = ['datatft', 'tactics', 'opgg', 'tftlabs'];
+  const mainFiles = ['datatft', 'tactics', 'opgg', 'metatft', 'tftlabs', 'lolchess', 'tftacademy'];
   for (const source of mainFiles) {
     const p = path.join(HERE, 'normalized', `${source}.json`);
     if (!exists(p)) continue;
@@ -185,8 +233,11 @@ export function ingest({ db, runId = `ingest-${new Date().toISOString()}-${proce
       curated_tier: v.curated_tier, team_code: v.team_code, team_code_basis: v.team_code_basis, team_code_note: v.team_code_note,
       name_cn: v.name_cn, name_cn_partial: v.name_cn_partial ? 1 : 0,
       roster_json: JSON.stringify(v.roster || []), traits_json: JSON.stringify(v.traits || []),
-      positioning_json: positioningFor(v, boardMap, alias) ? JSON.stringify(positioningFor(v, boardMap, alias)) : null,
+      positioning_json: (() => { const pos = positioningFor(v, boardMap, alias); return pos ? JSON.stringify(pos) : null; })(),
       source_url: v.source_url, flags_json: JSON.stringify(v.flags || []), snapshot_at: v.snapshot_at,
+      is_situational: v.is_situational ? 1 : 0, situational_reason: v.situational_reason ?? null,
+      has_duplicate_units: v.has_duplicate_units ? 1 : 0,
+      adj_avg_place: v.adj_avg_place ?? null, effective_n: v.effective_n ?? null, effective_n_basis: v.effective_n_basis ?? null,
       sort_no: sortNo, ingested_run: runId,
     });
     metRows.push({
@@ -227,7 +278,8 @@ export function ingest({ db, runId = `ingest-${new Date().toISOString()}-${proce
     ['variant_id', 'family_id', 'unclassified', 'reason', 'source', 'source_comp_id', 'source_comp_name', 'set_no',
       'patch', 'patch_family', 'region', 'tier', 'window', 'cohort', 'queue', 'sample_size', 'pick_rate_basis',
       'curated_tier', 'team_code', 'team_code_basis', 'team_code_note', 'name_cn', 'name_cn_partial',
-      'roster_json', 'traits_json', 'positioning_json', 'source_url', 'flags_json', 'snapshot_at', 'sort_no', 'ingested_run'],
+      'roster_json', 'traits_json', 'positioning_json', 'source_url', 'flags_json', 'snapshot_at',
+      'is_situational', 'situational_reason', 'has_duplicate_units', 'adj_avg_place', 'effective_n', 'effective_n_basis', 'sort_no', 'ingested_run'],
     varRows, ['variant_id'], 'ingested_run', runId);
   counts.variants_classified = varRows.filter((r) => !r.unclassified).length;
   counts.variants_unclassified = varRows.filter((r) => r.unclassified).length;

@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "data_version": "24",
+    "match_id": "TFT19_EDGE_CASES",
+    "participants": ["edge0001-0000-0000-0000-000000000001", "edge0002-0000-0000-0000-000000000002", "edge0003-0000-0000-0000-000000000003", "edge0004-0000-0000-0000-000000000004", "edge0005-0000-0000-0000-000000000005", "edge0006-0000-0000-0000-000000000006", "edge0007-0000-0000-0000-000000000007", "edge0008-0000-0000-0000-000000000008"]
+  },
+  "info": {
+    "game_variation": "TFT19",
+    "game_version": "Version 15.24.312.1234 (Dec 9 2026)",
+    "tft_game_type": "standard",
+    "tft_set_number": 19,
+    "game_datetime": 1797000000000,
+    "game_length": 2050.0,
+    "gameId": 4535399999,
+    "mapId": 22,
+    "queueId": 1100,
+    "participants": [
+      {"puuid": "edge0001-0000-0000-0000-000000000001", "partner_group_id": 0, "placement": 1, "level": 9, "last_round": 38, "time_eliminated": 2050.0, "gold_left": 0, "players_eliminated": 0, "total_damage_to_players": 0, "augments": [], "traits": [], "units": []},
+      {"puuid": "edge0002-0000-0000-0000-000000000002", "partner_group_id": 0, "placement": 2, "level": 9, "last_round": 35, "time_eliminated": 1900.0, "gold_left": 0, "players_eliminated": 0, "total_damage_to_players": 0, "augments": [], "traits": [{"name": "TFT19_Frontman", "num_units": 2, "style": 1, "tier_current": 2, "tier_total": 3}], "units": [{"character_id": "TFT19_Kobuko", "name": "Kobuko", "rarity": 0, "tier": 2, "chosen": null, "items": [], "itemNames": []}]},
+      {"puuid": "edge0003-0000-0000-0000-000000000003", "partner_group_id": 0, "placement": 2, "level": 9, "last_round": 35, "time_eliminated": 1900.0, "gold_left": 0, "players_eliminated": 0, "total_damage_to_players": 0, "augments": [], "traits": [{"name": "TFT19_Frontman", "num_units": 2, "style": 1, "tier_current": 2, "tier_total": 3}], "units": [{"character_id": "TFT19_Kobuko", "name": "Kobuko", "rarity": 0, "tier": 2, "chosen": null, "items": [], "itemNames": []}]},
+      {"puuid": "edge0004-0000-0000-0000-000000000004", "partner_group_id": 0, "placement": 4, "level": 8, "last_round": 32, "time_eliminated": 1700.0, "gold_left": 0, "players_eliminated": 0, "total_damage_to_players": 0, "augments": [], "traits": [], "units": []},
+      {"puuid": "edge0005-0000-0000-0000-000000000005", "partner_group_id": 0, "placement": 5, "level": 8, "last_round": 29, "time_eliminated": 1500.0, "gold_left": 5, "players_eliminated": 0, "total_damage_to_players": 0, "augments": [], "traits": [], "units": []},
+      {"puuid": "edge0006-0000-0000-0000-000000000006", "partner_group_id": 0, "placement": 6, "level": 7, "last_round": 25, "time_eliminated": 1200.0, "gold_left": 10, "players_eliminated": 0, "total_damage_to_players": 0, "augments": [], "traits": [], "units": []},
+      {"puuid": "edge0007-0000-0000-0000-000000000007", "partner_group_id": 0, "placement": 7, "level": 7, "last_round": 22, "time_eliminated": 1000.0, "gold_left": 2, "players_eliminated": 0, "total_damage_to_players": 0, "augments": [], "traits": [], "units": []},
+      {"puuid": "edge0008-0000-0000-0000-000000000008", "partner_group_id": 0, "placement": 8, "level": 6, "last_round": 18, "time_eliminated": 800.0, "gold_left": 20, "players_eliminated": 0, "total_damage_to_players": 0, "augments": [], "traits": [], "units": []}
+    ]
+  }
+}

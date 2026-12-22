@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "normalization": "percentile",
+  "resolve_degenerate": "redistribute",
+  "grading": {
+    "method": "threshold",
+    "thresholds": {"S": 0.75, "A": 0.58, "B": 0.40, "C": 0.22},
+    "rank_quota": ["S", "A", "A", "B", "B", "C", "C", "D"],
+    "tie_policy": "same_score_same_grade"
+  },
+  "postmatch": {
+    "dimensions": [
+      {
+        "key": "result", "label": "结果", "weight": 0.25,
+        "metrics": [
+          {"key": "placement", "label": "最终名次", "weight": 0.75, "higher_better": false, "source": "official"},
+          {"key": "survival_time", "label": "存活时长", "weight": 0.25, "higher_better": true, "source": "official"}
+        ]
+      },
+      {
+        "key": "combat", "label": "战斗", "weight": 0.50,
+        "metrics": [
+          {"key": "damage_to_players", "label": "对玩家总伤害", "weight": 0.65, "higher_better": true, "source": "official"},
+          {"key": "players_eliminated", "label": "淘汰人数", "weight": 0.35, "higher_better": true, "source": "official"}
+        ]
+      },
+      {
+        "key": "economy", "label": "运营", "weight": 0.10,
+        "metrics": [
+          {"key": "level", "label": "终局等级", "weight": 0.55, "higher_better": true, "source": "official"},
+          {"key": "gold_left", "label": "残币", "weight": 0.45, "higher_better": true, "source": "official"}
+        ]
+      },
+      {
+        "key": "comp", "label": "阵容", "weight": 0.15,
+        "metrics": [
+          {"key": "trait_quality", "label": "羁绊质量", "weight": 0.45, "higher_better": true, "source": "official"},
+          {"key": "board_value", "label": "棋盘价值", "weight": 0.40, "higher_better": true, "source": "official"},
+          {"key": "item_count", "label": "成型装备数", "weight": 0.15, "higher_better": true, "source": "official"}
+        ]
+      }
+    ]
+  }
+}

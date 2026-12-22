@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-11T13:02:12.518+08:00",
-  "patch": "19.1c",
-  "data_count": 419136,
-  "observations": 38,
-  "list_rows": 38,
+  "generated_at": "2026-12-18T14:10:45.262+08:00",
+  "patch": "19.2",
+  "data_count": 1686800,
+  "observations": 41,
+  "list_rows": 41,
   "id_set_equal": true,
   "name_mismatches": [],
   "spot_checks": [
@@ -11,61 +11,49 @@
       "id": "16346",
       "ok": true,
       "source": {
-        "pick_raw_avg_players": 0.01,
-        "pick_converted_share": 0.125,
-        "top4": 52.4,
-        "won": 6.8,
-        "place": 4.416
+        "pick_raw_avg_players": 0.011093194213896134,
+        "pick_converted_share": 0.1387,
+        "top4": 56.2,
+        "won": 6.1,
+        "place": 4.3138
       },
       "normalized": {
-        "avg_place": 4.42,
-        "top4_rate": 52.4,
-        "win_rate": 6.8,
-        "pick_rate": 0.125
+        "avg_place": 4.31,
+        "top4_rate": 56.2,
+        "win_rate": 6.1,
+        "pick_rate": 0.1387
       }
     },
     {
       "id": "16415",
       "ok": true,
       "source": {
-        "pick_raw_avg_players": 0.07,
-        "pick_converted_share": 0.875,
-        "top4": 73,
+        "pick_raw_avg_players": 0.06070666350486128,
+        "pick_converted_share": 0.7588,
+        "top4": 74.6,
         "won": 45.9,
-        "place": 2.9619
+        "place": 2.8844
       },
       "normalized": {
-        "avg_place": 2.96,
-        "top4_rate": 73,
+        "avg_place": 2.88,
+        "top4_rate": 74.6,
         "win_rate": 45.9,
-        "pick_rate": 0.875
+        "pick_rate": 0.7588
       }
     },
     {
       "id": "16424",
-      "ok": true,
-      "source": {
-        "pick_raw_avg_players": 0,
-        "pick_converted_share": 0,
-        "top4": 42.9,
-        "won": 28.6,
-        "place": 4.7143
-      },
-      "normalized": {
-        "avg_place": 4.71,
-        "top4_rate": 42.9,
-        "win_rate": 28.6,
-        "pick_rate": 0
-      }
+      "ok": false,
+      "reason": "missing"
     }
   ],
   "pick_rate_evidence": {
     "raw_unit": "average players per game (0-8)",
     "conversion": "share_percent = raw/8*100",
-    "sum_share_percent": 50.125,
-    "games_vs_raw_ratio_median": 1.013,
-    "games_vs_raw_ratio_min": 0.777,
-    "games_vs_raw_ratio_max": 1.506,
+    "sum_share_percent": 57.553,
+    "games_vs_raw_ratio_median": 1,
+    "games_vs_raw_ratio_min": 1,
+    "games_vs_raw_ratio_max": 1,
     "dom_evidence": "label 出场率, bare value (0.07, no %); 37/38 titles match raw playRate; top4/win show %.",
     "evidence_files": [
       ".scratch/tft-meta-work/a/playrate-static-evidence.txt",
@@ -75,50 +63,54 @@
   },
   "comparator": {
     "rule": "pinList first -> tier desc(S5..D1) -> score desc -> place asc (no pinList in payload)",
-    "order_diff_count": 37,
+    "order_diff_count": 41,
     "order_diff_ids": [
-      16415,
-      16418,
-      16377,
-      16371,
-      16408,
-      16409,
-      16413,
-      16362,
-      16352,
-      16350,
-      16355,
-      16365,
-      16367,
-      16402,
       16423,
+      16413,
+      16429,
+      16430,
+      16415,
+      16427,
+      16402,
+      16418,
       16422,
-      16414,
-      16366,
-      16396,
-      16407,
-      16398,
-      16399,
-      16416,
+      16409,
       16351,
-      16424,
-      16347,
-      16346,
-      16356,
-      16363,
-      16353,
+      16372,
+      16371,
+      16367,
+      16396,
+      16408,
+      16377,
+      16365,
+      16434,
+      16362,
+      16414,
       16348,
-      16349,
-      16360,
+      16347,
+      16352,
+      16366,
+      16350,
       16370,
-      16397,
+      16431,
+      16412,
+      16417,
+      16399,
+      16356,
+      16346,
+      16353,
       16373,
-      16417
+      16355,
+      16407,
+      16433,
+      16349,
+      16363,
+      16360
     ],
     "note": "team/list returns rows in id-ascending order, not display order, so this diff is expected. Against the site /team/rank display order (2026-12-10 probe, 38 ids) the comparator reproduces 36/38; the 2 diffs are the score=0 comps 16422/16423. See .scratch/tft-meta-work/a/REPORT.md."
   },
-  "families": 38,
-  "variants": 38,
+  "families": 39,
+  "variants": 41,
   "unclassified": 0,
   "coverage_missing": [],
   "coverage_extra": [],
@@ -141,7 +133,7 @@
     ],
     "collab_count": 3
   },
-  "low_sample_rows": 2,
+  "low_sample_rows": 0,
   "anomaly_rows": 1,
   "unknown_equip_keys": []
 }

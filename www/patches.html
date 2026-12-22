@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B101B">
+<title>版本更新 · 云顶之弈 S19 冲分站</title>
+<link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
+<script>(function(){try{var t=localStorage.getItem('tft-theme');document.documentElement.dataset.theme=(t==='light'?'light':'dark');}catch(e){document.documentElement.dataset.theme='dark';}})();</script>
+<link rel="stylesheet" href="assets/site.css?v=20261222e">
+<link rel="stylesheet" href="assets/patches.css?v=20261221a">
+</head>
+<body>
+<a class="skip" href="#main">跳到主内容</a>
+
+<header class="topbar" id="top">
+  <a class="brand" href="index.html">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 21 6.75v10.5L12 22.5 3 17.25V6.75Z" fill="none" stroke="currentColor" stroke-width="1.6" style="color:var(--gold)"/><path d="M12 6.2 16.8 9v6L12 17.8 7.2 15V9Z" fill="var(--gold)" opacity=".85"/></svg>
+    <span class="txt">云顶之弈 <b>S19</b> 冲分站</span>
+  </a>
+  <nav class="topnav" aria-label="主导航">
+    <a href="index.html" data-nav="index">阵容榜</a>
+    <a href="opening.html" data-nav="opening">开局定阵</a>
+    <a href="items.html" data-nav="items">装备查询</a>
+    <a href="augments.html" data-nav="augments">海克斯</a>
+    <a href="diff.html" data-nav="diff">各服风向</a>
+    <a href="emblems.html" data-nav="emblems">转职推荐</a>
+    <a href="mechanics.html" data-nav="mechanics">赛季速查</a>
+    <a href="editor.html" data-nav="editor">阵容编辑器</a>
+    <a href="patches.html" data-nav="patches" aria-current="page">版本更新</a>
+    <a href="smeech.html" data-nav="smeech">史密奇模拟器</a>
+    <a href="sources.html" data-nav="sources">数据说明</a>
+  </nav>
+  <div class="top-right">
+    <span class="src-ver closed" id="src-ver">
+      <button class="ver-pill" id="src-ver-toggle" type="button" aria-expanded="false" aria-controls="src-ver-body"><span id="ver-pill-label">…</span><span class="tri" aria-hidden="true">▾</span></button>
+      <div class="src-ver-body" id="src-ver-body" role="region" aria-label="各数据源当前版本"></div>
+    </span>
+    <button class="theme-btn" id="theme-btn" type="button">浅色</button>
+  </div>
+</header>
+
+<header class="hero">
+  <h1>版本更新<span class="accent">大版本公告 · 热修小补丁 · 跨版本检索</span></h1>
+  <p class="lede">汇总国服官网大版本公告、不停机更新热修与 Riot 官方 MID-PATCH UPDATES；一次搜索，查遍所有版本的英雄、羁绊、装备、海克斯与机制改动。</p>
+  <div class="pn-hero-stats" id="pn-hero-stats" aria-label="收录概览"></div>
+</header>
+
+<div class="wrap" id="main">
+  <section class="pn-search-sec" aria-label="跨版本搜索">
+    <div class="pn-searchbox">
+      <span class="pn-search-ic" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+      </span>
+      <input id="pn-q" class="pn-search-input" type="search" autocomplete="off" spellcheck="false" placeholder="搜索英雄 / 羁绊 / 装备 / 海克斯 / 机制… 如：酒桶、羊刀、K/DA、安妮" aria-label="跨版本搜索改动" aria-describedby="pn-alias-hint">
+      <button id="pn-q-clear" class="pn-clear" type="button" hidden aria-label="清空搜索">×</button>
+    </div>
+    <div class="pn-alias-hint" id="pn-alias-hint">支持中文/英文目录名与常见别名：<b>酒桶 → 古拉加斯</b>、<b>羊刀 → 鬼索的狂暴之刃</b>；输入多个词用空格分隔可同时匹配。</div>
+    <div class="pn-filters" id="pn-filters" role="group" aria-label="按类型筛选"></div>
+  </section>
+
+  <section id="pn-results" class="pn-results" hidden aria-live="polite">
+    <div class="pn-res-head">
+      <div class="pn-res-summary" id="pn-res-summary"></div>
+      <p class="pn-res-alias" id="pn-res-alias" hidden></p>
+      <div class="pn-res-chips" id="pn-res-chips" aria-label="命中版本快速跳转"></div>
+    </div>
+    <div class="pn-res-list" id="pn-res-list"></div>
+  </section>
+
+  <div class="pn-layout" id="pn-browse">
+    <aside class="pn-timeline" aria-label="版本时间线">
+      <div class="pn-tl-head">
+        <h2>版本时间线</h2>
+        <span class="pn-tl-count" id="pn-tl-count"></span>
+      </div>
+      <div class="pn-tl-list" id="pn-tl-list" role="list"></div>
+    </aside>
+    <main class="pn-version" id="pn-version" aria-live="polite"></main>
+  </div>
+</div>
+
+<footer class="site">
+  <div class="foot-inner" id="foot-meta"></div>
+  <div class="foot-inner" style="padding-top:0">
+    <b>站内导航</b>：<a href="index.html">版本阵容榜</a> · <a href="opening.html">开局定阵</a> · <a href="items.html">装备查询</a> · <a href="augments.html">海克斯强化</a> · <a href="diff.html">各服风向</a> · <a href="emblems.html">转职推荐</a> · <a href="mechanics.html">赛季速查</a> · <a href="editor.html">阵容编辑器</a> · <a href="patches.html">版本更新</a> · <a href="smeech.html">史密奇模拟器</a> · <a href="sources.html">数据说明</a>
+  </div>
+</footer>
+
+<script src="assets/site.js?v=20261222f"></script>
+<script src="assets/patches.js?v=20261221a"></script>
+</body>
+</html>

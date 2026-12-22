@@ -1,0 +1,22 @@
+模式: realtime | 对局: 4535342565 | 回合数: 8 | 配置: D:\opencode_prj\日常工作\tft评分体系\config.json
+player          place           composite       grade           result          tempo           growth          board         
+------------------------------------------------------------------------------------------------------------------------------
+NeonRogue#1155  1               0.9871          S               1.000           1.000           0.929           1.000         
+TacoNano#PBE    2               0.8700          S               0.857           0.857           0.929           0.857         
+ShadowByte#6332  3               0.6498          A               0.714           0.650           0.571           0.571         
+GlitchFox#0815  4               0.5326          B               0.571           0.507           0.571           0.429         
+ArcadeWolf#PBE  5               0.5319          B               0.429           0.557           0.571           0.714         
+PixelNova#PBE   6               0.2729          C               0.286           0.286           0.214           0.286         
+CyberFang#111   7               0.1557          D               0.143           0.143           0.214           0.143         
+QuantumAce#euww  8               0.0000          D               0.000           0.000           0.000           0.000         
+
+本地玩家过程指标档案（battle_stats，仅本人可得）:
+  damage_per_round: raw=2005.0 / ref=2400.0 -> 0.835
+  damage_conversion: raw=286.43 / ref=300.0 -> 0.955
+  healing_per_round: raw=88.33 / ref=120.0 -> 0.736
+  mitigation_per_round: raw=954.17 / ref=700.0 -> 1.000
+  综合过程分: 0.8783 (S)  伤害转化=伤害÷估算金币收入(42.0)
+
+政策警示: 实时动态信息/侦察对手属 Riot 不获批用途；本模式仅限个人复盘与研究，不得在局内提供实时评分提示。
+
+结果已写入: D:\opencode_prj\日常工作\tft评分体系\证据\realtime_result.json

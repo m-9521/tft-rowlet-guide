@@ -1,0 +1,727 @@
+{
+  "mode": "realtime",
+  "source": "D:\\opencode_prj\\日常工作\\tft评分体系\\样例数据\\realtime_sample.json",
+  "config": "D:\\opencode_prj\\日常工作\\tft评分体系\\config.json",
+  "match_id": "4535342565",
+  "game_length": 2135,
+  "set": "TFTSet19",
+  "lobby": [
+    {
+      "player": "NeonRogue#1155",
+      "index": 0,
+      "localplayer": false,
+      "pvp_rounds": 8,
+      "pvp_wins": 7,
+      "placement": 1,
+      "composite": 0.9871,
+      "grade": "S",
+      "dimensions": {
+        "result": {
+          "score": 1.0,
+          "eff_dim_weight": 0.4,
+          "metrics": {
+            "final_standing": {
+              "raw": 1,
+              "norm": 1.0,
+              "weight": 1.0,
+              "effective_weight": 1.0,
+              "flags": []
+            }
+          }
+        },
+        "tempo": {
+          "score": 1.0,
+          "eff_dim_weight": 0.27,
+          "metrics": {
+            "avg_health": {
+              "raw": 63.25,
+              "norm": 1.0,
+              "weight": 0.55,
+              "effective_weight": 0.55,
+              "flags": []
+            },
+            "round_win_rate": {
+              "raw": 0.875,
+              "norm": 1.0,
+              "weight": 0.45,
+              "effective_weight": 0.45,
+              "flags": []
+            }
+          }
+        },
+        "growth": {
+          "score": 0.9286,
+          "eff_dim_weight": 0.18,
+          "metrics": {
+            "max_level": {
+              "raw": 10,
+              "norm": 0.9286,
+              "weight": 1.0,
+              "effective_weight": 1.0,
+              "flags": []
+            }
+          }
+        },
+        "board": {
+          "score": 1.0,
+          "eff_dim_weight": 0.15,
+          "metrics": {
+            "board_value": {
+              "raw": 210,
+              "norm": 1.0,
+              "weight": 1.0,
+              "effective_weight": 1.0,
+              "flags": []
+            }
+          }
+        }
+      }
+    },
+    {
+      "player": "TacoNano#PBE",
+      "index": 1,
+      "localplayer": false,
+      "pvp_rounds": 8,
+      "pvp_wins": 5,
+      "placement": 2,
+      "composite": 0.87,
+      "grade": "S",
+      "dimensions": {
+        "result": {
+          "score": 0.8571,
+          "eff_dim_weight": 0.4,
+          "metrics": {
+            "final_standing": {
+              "raw": 2,
+              "norm": 0.8571,
+              "weight": 1.0,
+              "effective_weight": 1.0,
+              "flags": []
+            }
+          }
+        },
+        "tempo": {
+          "score": 0.8571,
+          "eff_dim_weight": 0.27,
+          "metrics": {
+            "avg_health": {
+              "raw": 51.88,
+              "norm": 0.8571,
+              "weight": 0.55,
+              "effective_weight": 0.55,
+              "flags": []
+            },
+            "round_win_rate": {
+              "raw": 0.625,
+              "norm": 0.8571,
+              "weight": 0.45,
+              "effective_weight": 0.45,
+              "flags": []
+            }
+          }
+        },
+        "growth": {
+          "score": 0.9286,
+          "eff_dim_weight": 0.18,
+          "metrics": {
+            "max_level": {
+              "raw": 10,
+              "norm": 0.9286,
+              "weight": 1.0,
+              "effective_weight": 1.0,
+              "flags": []
+            }
+          }
+        },
+        "board": {
+          "score": 0.8571,
+          "eff_dim_weight": 0.15,
+          "metrics": {
+            "board_value": {
+              "raw": 195,
+              "norm": 0.8571,
+              "weight": 1.0,
+              "effective_weight": 1.0,
+              "flags": []
+            }
+          }
+        }
+      }
+    },
+    {
+      "player": "ShadowByte#6332",
+      "index": 2,
+      "localplayer": true,
+      "pvp_rounds": 8,
+      "pvp_wins": 4,
+      "placement": 3,
+      "composite": 0.6498,
+      "grade": "A",
+      "dimensions": {
+        "result": {
+          "score": 0.7143,
+          "eff_dim_weight": 0.4,
+          "metrics": {
+            "final_standing": {
+              "raw": 3,
+              "norm": 0.7143,
+              "weight": 1.0,
+              "effective_weight": 1.0,
+              "flags": []
+            }
+          }
+        },
+        "tempo": {
+          "score": 0.65,
+          "eff_dim_weight": 0.27,
+          "metrics": {
+            "avg_health": {
+              "raw": 50.88,
+              "norm": 0.7143,
+              "weight": 0.55,
+              "effective_weight": 0.55,
+              "flags": []
+            },
+            "round_win_rate": {
+              "raw": 0.5,
+              "norm": 0.5714,
+              "weight": 0.45,
+              "effective_weight": 0.45,
+              "flags": []
+            }
+          }
+        },
+        "growth": {
+          "score": 0.5714,
+          "eff_dim_weight": 0.18,
+          "metrics": {
+            "max_level": {
+              "raw": 9,
+              "norm": 0.5714,
+              "weight": 1.0,
+              "effective_weight": 1.0,
+              "flags": []
+            }
+          }
+        },
+        "board": {
+          "score": 0.5714,
+          "eff_dim_weight": 0.15,
+          "metrics": {
+            "board_value": {
+              "raw": 168,
+              "norm": 0.5714,
+              "weight": 1.0,
+              "effective_weight": 1.0,
+              "flags": []
+            }
+          }
+        }
+      }
+    },
+    {
+      "player": "GlitchFox#0815",
+      "index": 3,
+      "localplayer": false,
+      "pvp_rounds": 7,
+      "pvp_wins": 3,
+      "placement": 4,
+      "composite": 0.5326,
+      "grade": "B",
+      "dimensions": {
+        "result": {
+          "score": 0.5714,
+          "eff_dim_weight": 0.4,
+          "metrics": {
+            "final_standing": {
+              "raw": 4,
+              "norm": 0.5714,
+              "weight": 1.0,
+              "effective_weight": 1.0,
+              "flags": []
+            }
+          }
+        },
+        "tempo": {
+          "score": 0.5071,
+          "eff_dim_weight": 0.27,
+          "metrics": {
+            "avg_health": {
+              "raw": 45.75,
+              "norm": 0.5714,
+              "weight": 0.55,
+              "effective_weight": 0.55,
+              "flags": []
+            },
+            "round_win_rate": {
+              "raw": 0.4286,
+              "norm": 0.4286,
+              "weight": 0.45,
+              "effective_weight": 0.45,
+              "flags": []
+            }
+          }
+        },
+        "growth": {
+          "score": 0.5714,
+          "eff_dim_weight": 0.18,
+          "metrics": {
+            "max_level": {
+              "raw": 9,
+              "norm": 0.5714,
+              "weight": 1.0,
+              "effective_weight": 1.0,
+              "flags": []
+            }
+          }
+        },
+        "board": {
+          "score": 0.4286,
+          "eff_dim_weight": 0.15,
+          "metrics": {
+            "board_value": {
+              "raw": 142,
+              "norm": 0.4286,
+              "weight": 1.0,
+              "effective_weight": 1.0,
+              "flags": []
+            }
+          }
+        }
+      }
+    },
+    {
+      "player": "ArcadeWolf#PBE",
+      "index": 4,
+      "localplayer": false,
+      "pvp_rounds": 7,
+      "pvp_wins": 4,
+      "placement": 5,
+      "composite": 0.5319,
+      "grade": "B",
+      "dimensions": {
+        "result": {
+          "score": 0.4286,
+          "eff_dim_weight": 0.4,
+          "metrics": {
+            "final_standing": {
+              "raw": 5,
+              "norm": 0.4286,
+              "weight": 1.0,
+              "effective_weight": 1.0,
+              "flags": []
+            }
+          }
+        },
+        "tempo": {
+          "score": 0.5571,
+          "eff_dim_weight": 0.27,
+          "metrics": {
+            "avg_health": {
+              "raw": 40.5,
+              "norm": 0.4286,
+              "weight": 0.55,
+              "effective_weight": 0.55,
+              "flags": []
+            },
+            "round_win_rate": {
+              "raw": 0.5714,
+              "norm": 0.7143,
+              "weight": 0.45,
+              "effective_weight": 0.45,
+              "flags": []
+            }
+          }
+        },
+        "growth": {
+          "score": 0.5714,
+          "eff_dim_weight": 0.18,
+          "metrics": {
+            "max_level": {
+              "raw": 9,
+              "norm": 0.5714,
+              "weight": 1.0,
+              "effective_weight": 1.0,
+              "flags": []
+            }
+          }
+        },
+        "board": {
+          "score": 0.7143,
+          "eff_dim_weight": 0.15,
+          "metrics": {
+            "board_value": {
+              "raw": 170,
+              "norm": 0.7143,
+              "weight": 1.0,
+              "effective_weight": 1.0,
+              "flags": []
+            }
+          }
+        }
+      }
+    },
+    {
+      "player": "PixelNova#PBE",
+      "index": 5,
+      "localplayer": false,
+      "pvp_rounds": 6,
+      "pvp_wins": 2,
+      "placement": 6,
+      "composite": 0.2729,
+      "grade": "C",
+      "dimensions": {
+        "result": {
+          "score": 0.2857,
+          "eff_dim_weight": 0.4,
+          "metrics": {
+            "final_standing": {
+              "raw": 6,
+              "norm": 0.2857,
+              "weight": 1.0,
+              "effective_weight": 1.0,
+              "flags": []
+            }
+          }
+        },
+        "tempo": {
+          "score": 0.2857,
+          "eff_dim_weight": 0.27,
+          "metrics": {
+            "avg_health": {
+              "raw": 36.5,
+              "norm": 0.2857,
+              "weight": 0.55,
+              "effective_weight": 0.55,
+              "flags": []
+            },
+            "round_win_rate": {
+              "raw": 0.3333,
+              "norm": 0.2857,
+              "weight": 0.45,
+              "effective_weight": 0.45,
+              "flags": []
+            }
+          }
+        },
+        "growth": {
+          "score": 0.2143,
+          "eff_dim_weight": 0.18,
+          "metrics": {
+            "max_level": {
+              "raw": 8,
+              "norm": 0.2143,
+              "weight": 1.0,
+              "effective_weight": 1.0,
+              "flags": []
+            }
+          }
+        },
+        "board": {
+          "score": 0.2857,
+          "eff_dim_weight": 0.15,
+          "metrics": {
+            "board_value": {
+              "raw": 102,
+              "norm": 0.2857,
+              "weight": 1.0,
+              "effective_weight": 1.0,
+              "flags": []
+            }
+          }
+        }
+      }
+    },
+    {
+      "player": "CyberFang#111",
+      "index": 6,
+      "localplayer": false,
+      "pvp_rounds": 5,
+      "pvp_wins": 1,
+      "placement": 7,
+      "composite": 0.1557,
+      "grade": "D",
+      "dimensions": {
+        "result": {
+          "score": 0.1429,
+          "eff_dim_weight": 0.4,
+          "metrics": {
+            "final_standing": {
+              "raw": 7,
+              "norm": 0.1429,
+              "weight": 1.0,
+              "effective_weight": 1.0,
+              "flags": []
+            }
+          }
+        },
+        "tempo": {
+          "score": 0.1429,
+          "eff_dim_weight": 0.27,
+          "metrics": {
+            "avg_health": {
+              "raw": 31.75,
+              "norm": 0.1429,
+              "weight": 0.55,
+              "effective_weight": 0.55,
+              "flags": []
+            },
+            "round_win_rate": {
+              "raw": 0.2,
+              "norm": 0.1429,
+              "weight": 0.45,
+              "effective_weight": 0.45,
+              "flags": []
+            }
+          }
+        },
+        "growth": {
+          "score": 0.2143,
+          "eff_dim_weight": 0.18,
+          "metrics": {
+            "max_level": {
+              "raw": 8,
+              "norm": 0.2143,
+              "weight": 1.0,
+              "effective_weight": 1.0,
+              "flags": []
+            }
+          }
+        },
+        "board": {
+          "score": 0.1429,
+          "eff_dim_weight": 0.15,
+          "metrics": {
+            "board_value": {
+              "raw": 78,
+              "norm": 0.1429,
+              "weight": 1.0,
+              "effective_weight": 1.0,
+              "flags": []
+            }
+          }
+        }
+      }
+    },
+    {
+      "player": "QuantumAce#euww",
+      "index": 7,
+      "localplayer": false,
+      "pvp_rounds": 4,
+      "pvp_wins": 0,
+      "placement": 8,
+      "composite": 0.0,
+      "grade": "D",
+      "dimensions": {
+        "result": {
+          "score": 0.0,
+          "eff_dim_weight": 0.4,
+          "metrics": {
+            "final_standing": {
+              "raw": 8,
+              "norm": 0.0,
+              "weight": 1.0,
+              "effective_weight": 1.0,
+              "flags": []
+            }
+          }
+        },
+        "tempo": {
+          "score": 0.0,
+          "eff_dim_weight": 0.27,
+          "metrics": {
+            "avg_health": {
+              "raw": 24.5,
+              "norm": 0.0,
+              "weight": 0.55,
+              "effective_weight": 0.55,
+              "flags": []
+            },
+            "round_win_rate": {
+              "raw": 0.0,
+              "norm": 0.0,
+              "weight": 0.45,
+              "effective_weight": 0.45,
+              "flags": []
+            }
+          }
+        },
+        "growth": {
+          "score": 0.0,
+          "eff_dim_weight": 0.18,
+          "metrics": {
+            "max_level": {
+              "raw": 7,
+              "norm": 0.0,
+              "weight": 1.0,
+              "effective_weight": 1.0,
+              "flags": []
+            }
+          }
+        },
+        "board": {
+          "score": 0.0,
+          "eff_dim_weight": 0.15,
+          "metrics": {
+            "board_value": {
+              "raw": 56,
+              "norm": 0.0,
+              "weight": 1.0,
+              "effective_weight": 1.0,
+              "flags": []
+            }
+          }
+        }
+      }
+    }
+  ],
+  "local_combat_profile": {
+    "summoner": "ShadowByte",
+    "battles_captured": 6,
+    "rounds_total": 8,
+    "gold_income_estimate": 42.0,
+    "totals": {
+      "damage": 12030.0,
+      "phy": 7190.0,
+      "mag": 4840.0,
+      "true": 0.0,
+      "healed": 530.0,
+      "shielded": 1170.0,
+      "blocked": 4555.0
+    },
+    "metrics": {
+      "damage_per_round": {
+        "raw": 2005.0,
+        "reference_full_score": 2400.0,
+        "score": 0.8354,
+        "weight": 0.35
+      },
+      "damage_conversion": {
+        "raw": 286.43,
+        "reference_full_score": 300.0,
+        "score": 0.9548,
+        "weight": 0.25
+      },
+      "healing_per_round": {
+        "raw": 88.33,
+        "reference_full_score": 120.0,
+        "score": 0.7361,
+        "weight": 0.2
+      },
+      "mitigation_per_round": {
+        "raw": 954.17,
+        "reference_full_score": 700.0,
+        "score": 1.0,
+        "weight": 0.2
+      }
+    },
+    "profile_score": 0.8783,
+    "per_battle": [
+      {
+        "stage": "2-1",
+        "outcome": "defeat",
+        "opponent": "QuantumAce",
+        "team0_damage": 1750.0,
+        "team0_phys": 1100.0,
+        "team0_mag": 650.0,
+        "team0_true": 0.0,
+        "team0_healed": 60.0,
+        "team0_shielded": 120.0,
+        "team0_blocked": 620.0
+      },
+      {
+        "stage": "2-5",
+        "outcome": "victory",
+        "opponent": "CyberFang",
+        "team0_damage": 2210.0,
+        "team0_phys": 1300.0,
+        "team0_mag": 910.0,
+        "team0_true": 0.0,
+        "team0_healed": 130.0,
+        "team0_shielded": 200.0,
+        "team0_blocked": 750.0
+      },
+      {
+        "stage": "3-3",
+        "outcome": "victory",
+        "opponent": "GlitchFox",
+        "team0_damage": 1980.0,
+        "team0_phys": 1200.0,
+        "team0_mag": 780.0,
+        "team0_true": 0.0,
+        "team0_healed": 90.0,
+        "team0_shielded": 230.0,
+        "team0_blocked": 820.0
+      },
+      {
+        "stage": "4-1",
+        "outcome": "victory",
+        "opponent": "PixelNova",
+        "team0_damage": 2650.0,
+        "team0_phys": 1510.0,
+        "team0_mag": 1140.0,
+        "team0_true": 0.0,
+        "team0_healed": 210.0,
+        "team0_shielded": 270.0,
+        "team0_blocked": 915.0
+      },
+      {
+        "stage": "4-5",
+        "outcome": "victory",
+        "opponent": "ArcadeWolf",
+        "team0_damage": 1950.0,
+        "team0_phys": 1200.0,
+        "team0_mag": 750.0,
+        "team0_true": 0.0,
+        "team0_healed": 40.0,
+        "team0_shielded": 190.0,
+        "team0_blocked": 770.0
+      },
+      {
+        "stage": "5-1",
+        "outcome": "defeat",
+        "opponent": "NeonRogue",
+        "team0_damage": 1490.0,
+        "team0_phys": 880.0,
+        "team0_mag": 610.0,
+        "team0_true": 0.0,
+        "team0_healed": 0.0,
+        "team0_shielded": 160.0,
+        "team0_blocked": 680.0
+      }
+    ],
+    "notes": [
+      "伤害/治疗/护盾/格挡来自 battle_stats 逐单位字段(team=0)",
+      "damage_conversion 为近似口径：总伤害 ÷ 估算金币收入(起步2+每回合5金×回合数)，GEP 只给存量 gold，无法还原真实支出/利息/连胜奖励"
+    ]
+  },
+  "diagnostics": {
+    "normalization": "percentile",
+    "resolve_degenerate": "redistribute",
+    "degenerate_metrics": [],
+    "grading": {
+      "method": "threshold",
+      "thresholds": {
+        "S": 0.75,
+        "A": 0.58,
+        "B": 0.4,
+        "C": 0.22
+      },
+      "rank_quota": [
+        "S",
+        "A",
+        "A",
+        "B",
+        "B",
+        "C",
+        "C",
+        "D"
+      ],
+      "tie_policy": "same_score_same_grade"
+    }
+  },
+  "quality_notes": [
+    "roster.index/rank 局内不可靠（官方注释：仅本人死亡或夺冠后准确），final_standing 取自 end_game.ffaStanding，局中截断输入会缺该指标"
+  ],
+  "policy_warning": "Riot 政策：实时动态信息/决策建议/侦察对手属不获批用途；强化数据禁第三方展示。本结果仅限个人复盘与研究，不得在对局中展示实时评分。"
+}

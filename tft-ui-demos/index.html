@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>云顶 S19 数据聚合站 · 四套视觉方向</title>
+<style>
+:root{
+  --bg:#eef0ec; --panel:#f9faf7; --ink:#14171a; --ink2:#3e4441; --muted:#5b615b;
+  --line:#d2d6ce; --line2:#e3e6e0;
+  --sans:"Helvetica Neue",Arial,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif;
+  --focus:#14171a;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.55}
+a{color:var(--ink)}
+button{font:inherit;cursor:pointer}
+svg{display:block}
+.skip{position:absolute;left:12px;top:-70px;background:var(--ink);color:#fff;padding:10px 16px;font-weight:700;z-index:99;text-decoration:none}
+.skip:focus{top:10px}
+:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
+.wrap{width:min(1180px,100% - 56px);margin-inline:auto}
+.num{font-variant-numeric:tabular-nums}
+
+.top{border-bottom:1px solid var(--line);background:var(--bg)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:58px;font-size:12px;color:var(--muted);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:9px;font-weight:700;color:var(--ink);font-size:13px;letter-spacing:.01em}
+.brand .sq{width:9px;height:9px;background:var(--ink)}
+.top .meta{display:flex;gap:16px;flex-wrap:wrap}
+
+.intro{padding:46px 0 30px}
+.kick{margin:0;font-size:12px;color:var(--muted);letter-spacing:.02em}
+h1{font-size:clamp(42px,7vw,88px);line-height:.96;letter-spacing:-.035em;margin:14px 0 0;font-weight:700}
+.lead{max-width:52ch;color:var(--ink2);font-size:16.5px;line-height:1.7;margin:20px 0 0}
+.lead b{font-weight:700;color:var(--ink)}
+
+.inkstrip{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:12px 0;margin-top:30px}
+.ig{display:grid;gap:6px}
+.ig .tiles{display:flex;height:16px;gap:2px}
+.ig .tiles i{flex:1;border:1px solid rgba(20,23,26,.16)}
+.ig .cap{font-size:11px;color:var(--muted);display:flex;gap:7px;align-items:baseline}
+.ig .cap b{color:var(--ink);font-size:12px}
+
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;padding:34px 0 6px}
+.card{background:var(--panel);border:1px solid var(--line);display:flex;flex-direction:column;min-width:0;
+  transition:border-color .16s}
+.card:hover{border-color:var(--ink)}
+.thumb{aspect-ratio:16/9;position:relative;overflow:hidden;border-bottom:1px solid var(--line2);background:#111}
+.cbody{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.crow{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:4px}
+.idx{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
+.dir{font-size:10.5px;color:var(--muted);letter-spacing:.05em}
+h2{font-size:23px;line-height:1.15;letter-spacing:-.015em;margin:0;font-weight:700}
+.claim{font-size:13.5px;color:var(--ink2);line-height:1.6;margin:8px 0 14px;max-width:42ch}
+.spec{display:grid;gap:0;margin:0;border-top:1px solid var(--line2);font-size:11.5px}
+.spec>div{display:grid;grid-template-columns:64px 1fr;gap:10px;padding:7px 0;border-bottom:1px solid var(--line2)}
+.spec dt{color:var(--muted);margin:0}
+.spec dd{margin:0;color:var(--ink2);min-width:0}
+.sw{display:inline-flex;gap:3px;margin-right:7px;vertical-align:-2px}
+.sw i{width:11px;height:11px;border:1px solid rgba(20,23,26,.18);display:inline-block}
+.hexes{font-variant-numeric:tabular-nums}
+.cfoot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;flex-wrap:wrap}
+.go{display:inline-flex;align-items:center;border:1px solid var(--ink);padding:9px 16px;font-size:12.5px;font-weight:700;
+  text-decoration:none;background:var(--ink);color:#fff}
+.go:hover{background:#000}
+.note{font-size:10.5px;color:var(--muted)}
+
+.guide{margin:34px 0 0;border-top:1px solid var(--ink);padding:18px 0 0;display:grid;grid-template-columns:1.1fr 2fr;gap:24px}
+.guide h2{font-size:15px}
+.guide p{margin:0;font-size:12.5px;color:var(--ink2);line-height:1.75;max-width:80ch}
+.guide b{font-weight:700;color:var(--ink)}
+
+footer{margin-top:40px;border-top:1px solid var(--line);padding:18px 0 34px;font-size:11.5px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer b{color:var(--ink)}
+footer .fine{max-width:78ch;line-height:1.6}
+footer a{color:var(--ink)}
+
+/* thumbnails */
+.thumb *{position:absolute}
+.tA{background:#0b1424}
+.tA .mast{left:8%;top:12%;width:34%;height:3px;background:#e9eff8;opacity:.9}
+.tA .kick{left:8%;top:19%;width:22%;height:2px;background:#5fe6d4;opacity:.6}
+.tA .live{right:8%;top:12%;width:8px;height:8px;border-radius:50%;background:#ff5d62;box-shadow:0 0 0 3px rgba(255,93,98,.2)}
+.tA .title{left:8%;top:29%;font-family:var(--sans);font-size:clamp(24px,4.2vw,44px);font-weight:700;color:#e9eff8;letter-spacing:-.02em;line-height:1}
+.tA .score{left:8%;top:58%;font-size:clamp(18px,2.6vw,26px);color:#ffc061;font-variant-numeric:tabular-nums;font-weight:700}
+.tA .bar1{left:30%;top:60%;width:22%;height:4px;background:#5fe6d4;opacity:.85}
+.tA .bar2{left:30%;top:66%;width:12%;height:4px;background:#26374f}
+.tA .row{left:8%;width:46%;height:2px;background:#26374f}
+.tA .r1{top:78%}.tA .r2{top:84%}.tA .r3{top:90%}
+.tA .pill{right:8%;bottom:9%;width:34%;height:22px;border:1px solid #2c3f5c;border-radius:999px;background:#152440}
+.tA .pill::after{content:"";position:absolute;left:5px;top:5px;width:42%;height:10px;border-radius:999px;background:#5fe6d4}
+
+.tB{background:linear-gradient(90deg,#06231c 0 62%,#f1e7d3 62% 100%)}
+.tB .disc{left:57%;top:50%;width:46%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;
+  background:repeating-radial-gradient(circle at 50% 50%,#0a2a22 0 2px,#061e19 2px 4px);
+  box-shadow:inset 0 0 0 1px rgba(241,231,211,.3)}
+.tB .disc::after{content:"";position:absolute;inset:34%;border-radius:50%;background:#f1e7d3;border:3px solid #ff6a52}
+.tB .word{left:8%;top:26%;font-family:Georgia,"Times New Roman","SimSun",serif;font-weight:700;font-size:clamp(26px,4.4vw,46px);line-height:1;color:#f1e7d3}
+.tB .sub{left:8%;top:55%;width:26%;height:2px;background:#ff6a52}
+.tB .sub2{left:8%;top:61%;width:18%;height:2px;background:rgba(241,231,211,.4)}
+.tB .tick{right:7%;bottom:12%;width:20%;height:34%;background:#e7dbc2;transform:rotate(-6deg);box-shadow:0 6px 14px rgba(0,0,0,.25)}
+.tB .tick::after{content:"";position:absolute;left:10%;right:10%;top:44%;border-top:1px dashed #b9a98a}
+
+.tC{background:#e9dfc7}
+.tC .hexrow{left:8%;top:30%;display:flex;gap:3px}
+.tC .hexrow i{position:relative;width:clamp(18px,3.2vw,30px);aspect-ratio:1/1.1547;
+  clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:rgba(75,82,54,.25)}
+.tC .hexrow i.on{background:#4b5236}
+.tC .hexrow i.pin{background:transparent;position:relative}
+.tC .hexrow i.pin::after{content:"";position:absolute;left:50%;top:26%;width:8px;height:8px;transform:translateX(-50%);
+  border-radius:50%;background:#b02f26;box-shadow:0 0 0 3px rgba(184,52,43,.2)}
+.tC .word{left:8%;top:58%;font-size:clamp(22px,3.8vw,38px);font-weight:700;letter-spacing:-.01em;color:#20231a}
+.tC .line{left:8%;bottom:14%;width:36%;height:1px;background:#4b5236;opacity:.5}
+.tC .tag{right:8%;top:12%;width:16%;height:2px;background:#b02f26}
+
+.tD{background:#fcfcfa}
+.tD .word{left:8%;top:18%;font-size:clamp(30px,5.2vw,54px);font-weight:700;letter-spacing:-.04em;color:#121212;line-height:.95}
+.tD .rule{left:8%;top:63%;width:56%;height:2px;background:#121212}
+.tD .sig{left:8%;top:69%;width:18%;height:4px;background:#f04a1a}
+.tD .t1{left:56%;top:16%;width:34%;height:1px;background:#d8d8d2}
+.tD .t2{left:56%;top:24%;width:34%;height:1px;background:#d8d8d2}
+.tD .t3{left:56%;top:32%;width:34%;height:1px;background:#d8d8d2}
+.tD .num{right:8%;bottom:12%;font-size:clamp(18px,2.8vw,28px);font-weight:700;color:#121212;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tD .num small{font-size:11px;color:#5a5a56;font-weight:400;margin-left:4px;white-space:nowrap}
+
+@media (max-width:960px){
+  .cards{grid-template-columns:1fr;gap:20px}
+  .card{max-width:680px}
+  .inkstrip{grid-template-columns:repeat(2,1fr);gap:12px 20px}
+  .guide{grid-template-columns:1fr;gap:8px}
+}
+@media (max-width:600px){
+  .wrap{width:calc(100% - 28px)}
+  .intro{padding:30px 0 22px}
+  h1{font-size:44px}
+  .lead{font-size:15px}
+  .inkstrip{margin-top:22px}
+  .cards{padding-top:24px}
+  .cbody{padding:16px}
+  .spec>div{grid-template-columns:58px 1fr}
+  .spec{font-size:11px}
+  .cfoot{gap:8px}
+  .thumb{aspect-ratio:16/10}
+  .top .wrap{min-height:0;padding:10px 0;font-size:11px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition-duration:.01ms !important;animation-duration:.01ms !important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到主内容</a>
+
+<header class="top">
+  <div class="wrap">
+    <span class="brand"><i class="sq" aria-hidden="true"></i>云顶 S19 视觉试样</span>
+    <span class="meta"><span>2026-12-11</span><span>四套方向 / 单文件 demo</span><span>示例数据</span></span>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <section class="intro">
+      <p class="kick">云顶之弈 S19 数据聚合站 / 界面方向</p>
+      <h1>四套方向，<br>挑一套。</h1>
+      <p class="lead">同一个数据模型，四种完全不同的读榜方式。点开任意一套看完整交互；全部是<b>静态示例</b>，不接线上数据，也不改动正在重构的真站。</p>
+
+      <div class="inkstrip" aria-label="四套方向主色">
+        <div class="ig">
+          <div class="tiles" aria-hidden="true"><i style="background:#0b1424"></i><i style="background:#5fe6d4"></i><i style="background:#ffc061"></i></div>
+          <div class="cap"><b>A</b> 转播 · 石墨蓝 / 电光青 / 琥珀</div>
+        </div>
+        <div class="ig">
+          <div class="tiles" aria-hidden="true"><i style="background:#06231c"></i><i style="background:#f1e7d3"></i><i style="background:#ff6a52"></i></div>
+          <div class="cap"><b>B</b> 唱片 · 墨绿 / 奶白 / 珊瑚</div>
+        </div>
+        <div class="ig">
+          <div class="tiles" aria-hidden="true"><i style="background:#e9dfc7"></i><i style="background:#4b5236"></i><i style="background:#b02f26"></i></div>
+          <div class="cap"><b>C</b> 战术板 · 沙 / 橄榄 / 信号红</div>
+        </div>
+        <div class="ig">
+          <div class="tiles" aria-hidden="true"><i style="background:#fcfcfa"></i><i style="background:#121212"></i><i style="background:#f04a1a"></i></div>
+          <div class="cap"><b>D</b> 数据报 · 纸白 / 墨 / 信号朱</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cards" aria-label="四套方向">
+      <article class="card">
+        <div class="thumb tA" aria-hidden="true">
+          <span class="mast"></span><span class="kick"></span><span class="live"></span>
+          <span class="title">四源共识台</span>
+          <span class="score">97.1</span><span class="bar1"></span><span class="bar2"></span>
+          <span class="row r1"></span><span class="row r2"></span><span class="row r3"></span>
+          <span class="pill"></span>
+        </div>
+        <div class="cbody">
+          <div class="crow"><span class="idx num">01</span><span class="dir">方向 A（赛事转播）</span></div>
+          <h2>四源共识台</h2>
+          <p class="claim">像看赛事转播一样读榜单：分数、分歧与信号都摊在同一块屏幕上，适合快速判断“现在练哪套”。</p>
+          <dl class="spec">
+            <div><dt>色板</dt><dd><span class="sw"><i style="background:#0b1424"></i><i style="background:#5fe6d4"></i><i style="background:#ffc061"></i></span><span class="hexes">#0b1424 · #5fe6d4 · #ffc061</span></dd></div>
+            <div><dt>字体</dt><dd>Bahnschrift（记分数字）/ Segoe UI / 微软雅黑</dd></div>
+            <div><dt>信息架构</dt><dd>哈希路由四视图 · 底部悬浮胶囊导航</dd></div>
+            <div><dt>记忆点</dt><dd>当前版本直播条 + 四源信号电平</dd></div>
+          </dl>
+          <div class="cfoot"><a class="go" href="a-broadcast.html">进入 A 套</a><span class="note">设计说明在页内折叠区</span></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb tB" aria-hidden="true">
+          <span class="word">双面<br>唱片</span>
+          <span class="disc"></span><span class="tick"></span>
+          <span class="sub"></span><span class="sub2"></span>
+        </div>
+        <div class="cbody">
+          <div class="crow"><span class="idx num">02</span><span class="dir">方向 B（音乐节曲目单）</span></div>
+          <h2>双面唱片</h2>
+          <p class="claim">把四个源当成一张双面唱片：A 面放它们都点头的曲目，B 面放它们各执一词的地方。</p>
+          <dl class="spec">
+            <div><dt>色板</dt><dd><span class="sw"><i style="background:#06231c"></i><i style="background:#f1e7d3"></i><i style="background:#ff6a52"></i></span><span class="hexes">#06231c · #f1e7d3 · #ff6a52</span></dd></div>
+            <div><dt>字体</dt><dd>Georgia / 宋体（标题）/ Segoe UI / 微软雅黑</dd></div>
+            <div><dt>信息架构</dt><dd>单页锚点 · A/B 双面 + 阵容内页 + 解锁流程</dd></div>
+            <div><dt>记忆点</dt><dd>会转动的黑胶、票根，以及 A/B 分栏</dd></div>
+          </dl>
+          <div class="cfoot"><a class="go" href="b-lineup.html">进入 B 套</a><span class="note">设计说明在页内折叠区</span></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb tC" aria-hidden="true">
+          <span class="hexrow"><i class="on"></i><i></i><i class="on"></i><i class="pin"></i><i></i><i class="on"></i><i></i></span>
+          <span class="word">摊开棋盘</span>
+          <span class="tag"></span><span class="line"></span>
+        </div>
+        <div class="cbody">
+          <div class="crow"><span class="idx num">03</span><span class="dir">方向 C（六边形战术板）</span></div>
+          <h2>六边形战术板</h2>
+          <p class="claim">把阵容摊在六边形沙盘上：站位、坐标、装备与纹章一起看，适合讲清楚“这套怎么摆”。</p>
+          <dl class="spec">
+            <div><dt>色板</dt><dd><span class="sw"><i style="background:#e9dfc7"></i><i style="background:#4b5236"></i><i style="background:#b02f26"></i></span><span class="hexes">#e9dfc7 · #4b5236 · #b02f26</span></dd></div>
+            <div><dt>字体</dt><dd>Arial Narrow / Consolas（坐标）/ 微软雅黑</dd></div>
+            <div><dt>信息架构</dt><dd>单页锚点 · 右侧竖向导航（窄屏转底部）</dd></div>
+            <div><dt>记忆点</dt><dd>A–G / 1–4 坐标沙盘与红针分歧标记</dd></div>
+          </dl>
+          <div class="cfoot"><a class="go" href="c-hexboard.html">进入 C 套</a><span class="note">设计说明在页内折叠区</span></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb tD" aria-hidden="true">
+          <span class="word">该练<br>哪套？</span>
+          <span class="t1"></span><span class="t2"></span><span class="t3"></span>
+          <span class="rule"></span><span class="sig"></span>
+          <span class="num">Δ −0.07<small>名次</small></span>
+        </div>
+        <div class="cbody">
+          <div class="crow"><span class="idx num">04</span><span class="dir">方向 D（瑞士数据报）</span></div>
+          <h2>数据报</h2>
+          <p class="claim">最克制的一版：白纸黑字、发丝线与一条 Δ 刻度。所有口径都写在台面上，不靠颜色说话。</p>
+          <dl class="spec">
+            <div><dt>色板</dt><dd><span class="sw"><i style="background:#fcfcfa"></i><i style="background:#121212"></i><i style="background:#f04a1a"></i></span><span class="hexes">#fcfcfa · #121212 · #f04a1a</span></dd></div>
+            <div><dt>字体</dt><dd>Helvetica Neue / Arial / 微软雅黑</dd></div>
+            <div><dt>信息架构</dt><dd>哈希路由四视图 · 顶部悬浮胶囊导航</dd></div>
+            <div><dt>记忆点</dt><dd>跨服 Δ 点图与巨型问句标题</dd></div>
+          </dl>
+          <div class="cfoot"><a class="go" href="d-swiss.html">进入 D 套</a><span class="note">设计说明在页内折叠区</span></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="guide" aria-label="选型提示">
+      <h2>怎么选</h2>
+      <p>要强赛事感、像数据台，选 <b>A</b>；想突出 S19 的音乐赛季语汇，选 <b>B</b>；准备把站位和变体讲细，选 <b>C</b>；希望最克制、最像公开数据刊物，选 <b>D</b>。四套都覆盖共识榜、展开变体、跨服差异与一个工具节，只差在叙事方式。所有家族名、分数、阵容码均为示例；徽章含义与口径文案沿用真站定义。</p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="fine">静态单文件 demo：无 CDN、无外链字体、file:// 双击可开；图标均为内联 SVG。<b>示例数据</b>，不代表当期榜单，也未改动 tft-site-v2。</p>
+    <a href="#main">回到顶部</a>
+  </div>
+</footer>
+</body>
+</html>

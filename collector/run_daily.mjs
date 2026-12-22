@@ -5,7 +5,7 @@
 //   node collector/run_daily.mjs --dry-run       # 不发起任何网络请求：语法检查适配器 + 本地 build
 //   node collector/run_daily.mjs --only=datatft,opgg
 //   node collector/run_daily.mjs --no-force --skip-extra --no-build
-//   node collector/run_daily.mjs --prune         # 额外执行 raw 轮转（把超期日期快照移入 raw/_archive/）
+//   node collector/run_daily.mjs --prune         # 额外执行 raw 轮转：留档保留 3 天，超期删除/归档
 //
 // 2C2G 约束：所有 node 子进程强制 --max-old-space-size=512；适配器若出现 headless Chrome
 // 分支默认拒绝执行（需显式 TFT_ALLOW_CHROME=1 才放行，本机与 ECS 均不应设置）。
@@ -13,7 +13,7 @@
 // build 之后会尝试攻略页重建（可选，E 的 collector/guide/build_guide.mjs）：存在才执行并刷新 .gz，
 // stdout 含 SIGNALS_PENDING 只记 warning；失败记 partial_failure；不存在跳过不报错。
 //
-// 退出码: 0=成功, 1=build/参数致命失败, 2=datatft 42000 触发全停, 3=部分源失败或攻略页重建失败（聚合 data 已产出）
+// 退出码: 0=成功, 1=build/参数致命失败, 2=datatft 42000 限流（其余与 DataTFT 无关的数据源与 build 照常执行，DataTFT 沿用旧快照）, 3=部分源失败或攻略页重建失败（聚合 data 已产出）
 //
 // 适配器现状（A/B 实现，本脚本不重写）:
 //   datatft.mjs        取数 + 归一化（API，串行 ≥450ms，42000 立即停，退出码 3）
@@ -24,6 +24,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { snapshotRawDaily, pruneRawDaily, RAW_KEEP_DAYS as DAILY_KEEP_DAYS } from './raw_archive.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const SITE_ROOT = path.resolve(HERE, '..');
@@ -40,7 +41,7 @@ const NO_FORCE = args.includes('--no-force');
 const SKIP_EXTRA = args.includes('--skip-extra');
 const NO_BUILD = args.includes('--no-build');
 const PRUNE = args.includes('--prune');
-const NODE_MAX_OLD_SPACE = '--max-old-space-size=512';
+const NODE_MAX_OLD_SPACE = '--max-old-space-size=384';
 const ALLOW_CHROME = process.env.TFT_ALLOW_CHROME === '1';
 const CHROME_RE = /puppeteer|playwright|chrome-launcher|--remote-debugging|headless\s*:\s*(true|['"]?new)/i;
 const onlyArg = args.find((a) => a.startsWith('--only='));
@@ -51,11 +52,15 @@ const STEPS = [
   { name: 'tactics', file: 'adapters/tactics.mjs', fetch_mode: 'ssr_api', timeout_ms: 20 * 60 * 1000 },
   { name: 'opgg', file: 'adapters/opgg.mjs', fetch_mode: 'ssr_api_regions', timeout_ms: 80 * 60 * 1000 },
   { name: 'tftlabs', file: 'adapters/tftlabs.mjs', fetch_mode: 'ssr_api', timeout_ms: 20 * 60 * 1000 },
+  { name: 'metatft', file: 'adapters/metatft.mjs', fetch_mode: 'api', timeout_ms: 10 * 60 * 1000 },
+  { name: 'lolchess', file: 'adapters/lolchess.mjs', fetch_mode: 'ssr_next', timeout_ms: 10 * 60 * 1000 },
+  { name: 'tftacademy', file: 'adapters/tftacademy.mjs', fetch_mode: 'ssr_svelte', timeout_ms: 10 * 60 * 1000 },
   { name: 'icons_overseas', file: 'adapters/icons_overseas.mjs', fetch_mode: 'cdn', timeout_ms: 20 * 60 * 1000, optional: true },
+  { name: 'patch_notes', file: 'adapters/patch_notes.mjs', fetch_mode: 'web_pages', timeout_ms: 8 * 60 * 1000, post_build: true },
 ];
 const selected = only ? STEPS.filter((s) => only.includes(s.name)) : STEPS;
 if (only) {
-  const unknown = only.filter((n) => !STEPS.some((s) => s.name === n));
+  const unknown = only.filter((n) => n !== 'unit_items' && !STEPS.some((s) => s.name === n));
   if (unknown.length) { console.error('unknown --only source(s):', unknown.join(',')); process.exit(1); }
 }
 
@@ -101,7 +106,7 @@ function adapterRequests(source, stdout) {
 
 // ---- raw 轮转（默认只报告；--prune 才移动） ----
 const RAW_DIR = path.join(HERE, 'raw');
-const RAW_KEEP_DAYS = 7;
+const RAW_ROTATE_KEEP_DAYS = 7;
 const DATE_DIR_RE = /^\d{4}-\d{2}-\d{2}$/;
 const dirBytes = (p) => {
   let n = 0;
@@ -112,7 +117,7 @@ const dirBytes = (p) => {
   return n;
 };
 function scanRawRotation({ prune = false, nowMs = Date.now() } = {}) {
-  const cutoff = nowMs - RAW_KEEP_DAYS * 86400000;
+  const cutoff = nowMs - RAW_ROTATE_KEEP_DAYS * 86400000;
   const kept = [], expired = [], staleFiles = [];
   const walk = (dir, depth) => {
     let ents;
@@ -121,7 +126,7 @@ function scanRawRotation({ prune = false, nowMs = Date.now() } = {}) {
       const p = path.join(dir, e.name);
       const rp = path.relative(SITE_ROOT, p).replace(/\\/g, '/');
       if (e.isDirectory()) {
-        if (depth === 0 && (e.name === '_fetch_probe' || e.name === '_archive')) continue;
+        if (depth === 0 && (e.name === '_fetch_probe' || e.name === '_archive' || e.name === '_daily')) continue;
         if (DATE_DIR_RE.test(e.name)) {
           const t = Date.parse(`${e.name}T00:00:00Z`);
           const mt = fs.statSync(p).mtime.toISOString();
@@ -150,7 +155,7 @@ function scanRawRotation({ prune = false, nowMs = Date.now() } = {}) {
   }
   return {
     mode: prune ? 'prune' : 'report_only',
-    keep_days: RAW_KEEP_DAYS,
+    keep_days: RAW_ROTATE_KEEP_DAYS,
     dated_dirs_kept: kept,
     dated_dirs_expired: expired,
     stale_fixed_files_advisory: { count: staleFiles.length, sample: staleFiles.slice(0, 20), note: '现行 fixed-path 布局（非日期目录）里超期未刷新的文件；只提示不删——它们仍可能是 build 的输入，且 _fetch_probe/_probes/_source 永不参与轮转。' },
@@ -193,14 +198,27 @@ let versionProbe = null;
   }
 }
 
-// 2) adapters
-for (const step of selected) {
+// 2) adapters (split into pre-build and post-build)
+const preBuildSteps = selected.filter((s) => !s.post_build);
+const postBuildSteps = selected.filter((s) => s.post_build);
+
+async function runAdapterStep(step) {
   const adapterPath = path.join(HERE, step.file);
   const stepStart = now();
   if (!exists(adapterPath)) {
     const rec = { name: step.name, status: 'failed', fetch_mode: step.fetch_mode, reason: 'adapter_missing', started_at: stepStart, finished_at: now() };
     steps.push(rec); failures.push({ name: step.name, reason: 'adapter_missing' });
-    continue;
+    return;
+  }
+  if (!DRY && step.requires_datatft_online && rateLimited) {
+    const snap = snapshotInfo(step.name);
+    steps.push({
+      name: step.name, status: 'skipped_datatft_rate_limit', fetch_mode: step.fetch_mode,
+      started_at: stepStart, finished_at: now(), reason: 'datatft_rate_limited',
+      fallback: snap ? { using_previous_snapshot: true, ...snap } : { using_previous_snapshot: false, reason: 'no_previous_snapshot' },
+    });
+    warnings.push(`${step.name} 依赖 DataTFT 在线请求，因 DataTFT 触发 42000 限流已跳过，沿用旧快照`);
+    return;
   }
   // 2C2G 红线：适配器不得启动 headless Chrome。扫描到相关代码且未显式授权 → 拒绝执行。
   let chromeHit = null;
@@ -213,10 +231,10 @@ for (const step of selected) {
     });
     failures.push({ name: step.name, reason: 'headless_chrome_blocked' });
     warnings.push(`${step.name} 含 headless Chrome 代码（${chromeHit}），已按默认策略跳过，build 沿用旧快照`);
-    continue;
+    return;
   }
   if (DRY) {
-    const canDryRun = ['tactics', 'opgg', 'tftlabs'].includes(step.name);
+    const canDryRun = ['tactics', 'opgg', 'metatft', 'tftlabs', 'lolchess', 'tftacademy', 'patch_notes'].includes(step.name);
     const r = canDryRun
       ? await run(process.execPath, [adapterPath, '--dry-run'], { timeoutMs: 3 * 60 * 1000 })
       : await run(process.execPath, ['--check', adapterPath], { timeoutMs: 30000 });
@@ -231,7 +249,7 @@ for (const step of selected) {
       note: ok ? (canDryRun ? 'dry_run: adapter executed with --dry-run (zero network, no writes)' : 'dry_run: node --check only; adapter not executed') : 'dry_run check failed',
     });
     if (!ok) failures.push({ name: step.name, reason: canDryRun ? 'adapter_dry_run_failed' : 'syntax_check_failed' });
-    continue;
+    return;
   }
 
   const argv = [adapterPath];
@@ -272,11 +290,14 @@ for (const step of selected) {
 
   if (rate) {
     rateLimited = true;
-    warnings.push(`datatft rate limited (42000); stopped remaining collection steps, build will use previous snapshots`);
-    stopped = true;
-    break;
+    const snapWhen = beforeSnap?.snapshot_at || beforeSnap?.mtime || '旧';
+    warnings.push(`${step.name} 触发 42000 限流，已沿用 ${snapWhen} 快照；继续执行其余与 DataTFT 无关的数据源与构建`);
   }
-  await sleep(step.name === 'datatft' ? 600 : 1000);
+}
+
+for (const step of preBuildSteps) {
+  await runAdapterStep(step);
+  if (!DRY) await sleep(step.name === 'datatft' ? 600 : 1000);
 }
 
 // 3) build
@@ -295,6 +316,44 @@ if (!NO_BUILD) {
     stdout_tail: tail(r.stdout), stderr_tail: tail(r.stderr),
   };
   if (r.code !== 0) failures.push({ name: 'build', status: 'failed', reason: `exit_${r.code}` });
+}
+
+// 3.1) post-build adapters（patch_notes 等依赖最新 catalog.json 的步骤）
+const postBuildLiveRan = !DRY && postBuildSteps.length > 0;
+for (let i = 0; i < postBuildSteps.length; i++) {
+  await runAdapterStep(postBuildSteps[i]);
+  if (!DRY && i + 1 < postBuildSteps.length) await sleep(1000);
+}
+
+// 3.2) unit-items 产物重建（可选，非阻塞：失败/超时只记 warning，绝不改变 run_daily 退出码）
+const unitItemsPath = path.join(HERE, 'build_unit_items.mjs');
+let unitItemsRec = { status: 'skipped', reason: 'not_selected' };
+if (DRY) {
+  unitItemsRec = { name: 'unit_items', status: 'skipped', reason: 'dry_run' };
+} else if (NO_BUILD) {
+  unitItemsRec = { name: 'unit_items', status: 'skipped', reason: 'build_skipped' };
+} else if (buildRec.status !== 'ok') {
+  unitItemsRec = { name: 'unit_items', status: 'skipped', reason: 'build_failed' };
+} else if (only && !only.includes('unit_items')) {
+  unitItemsRec = { name: 'unit_items', status: 'skipped', reason: 'not_in_only' };
+} else if (!exists(unitItemsPath)) {
+  unitItemsRec = { name: 'unit_items', status: 'skipped', reason: 'script_missing' };
+} else {
+  const stepStart = now();
+  try {
+    const r = await run(process.execPath, [unitItemsPath, '--datatft-cache-only'], { timeoutMs: 6 * 60 * 1000 });
+    const ok = r.code === 0 && !r.timedOut;
+    unitItemsRec = {
+      name: 'unit_items', status: ok ? 'ok' : 'warning', exit_code: r.code, timed_out: r.timedOut,
+      duration_ms: r.duration_ms, started_at: stepStart, finished_at: now(),
+      stdout_tail: tail(r.stdout), stderr_tail: tail(r.stderr),
+    };
+    if (!ok) warnings.push(`unit_items 重建未完成（exit ${r.code}${r.timedOut ? ', timeout' : ''}），主看板数据不受影响`);
+  } catch (e) {
+    unitItemsRec = { name: 'unit_items', status: 'warning', error: String(e.message || e), started_at: stepStart, finished_at: now() };
+    warnings.push(`unit_items 重建异常（非致命）：${e.message || e}`);
+  }
+  steps.push(unitItemsRec);
 }
 
 // 3.5) 攻略页重建（可选，E 的 collector/guide/build_guide.mjs）
@@ -341,6 +400,11 @@ if (NO_BUILD) {
   console.log('guide: skipped(not ported yet)');
 }
 
+if (!DRY && postBuildLiveRan && (NO_BUILD || !exists(guidePath))) {
+  const gzr = await run(process.execPath, [path.join(HERE, 'split.mjs'), '--gzip'], { timeoutMs: 3 * 60 * 1000 });
+  if (gzr.code !== 0) warnings.push(`post-build 后 .gz 刷新失败（exit ${gzr.code}）：请手动 node collector/split.mjs --gzip`);
+}
+
 // 4) real-run manifest caveats for failed sources / stale snapshots
 if (!DRY && exists(path.join(WWW_DATA, 'manifest.json')) && (failures.length || partialFailures.length)) {
   try {
@@ -358,16 +422,37 @@ if (!DRY && exists(path.join(WWW_DATA, 'manifest.json')) && (failures.length || 
       manifest.caveats.push(`run_daily @${startedAt}: ${p.name} 本轮部分失败（exit 3），沿用 ${when} 快照写出 normalized。`);
     }
     fs.writeFileSync(mp, JSON.stringify(manifest, null, 2) + '\n', 'utf8');
+    // manifest.json 已更新：立刻重产 .gz，避免 gzip_static 在失败/降级日吐出不含 caveat 的旧 manifest
+    const gzr = await run(process.execPath, [path.join(HERE, 'split.mjs'), '--gzip'], { timeoutMs: 120 * 1000 });
+    if (gzr.code !== 0) warnings.push(`manifest caveat 后 .gz 刷新失败（exit ${gzr.code}）`);
   } catch (e) {
     warnings.push(`failed to append manifest caveats: ${e.message}`);
   }
 }
 
-// 4.5) raw 轮转：默认只列清单写进 last_run；--prune 才把超期日期快照移入 raw/_archive/
+// 4.4) 每日 raw 留档：本轮抓取/写入的 raw 文件复制到 raw/_daily/YYYY-MM-DD/（保留 3 天供查验）
+let rawArchive = null;
+if (!DRY) {
+  try {
+    rawArchive = snapshotRawDaily({
+      rawDir: RAW_DIR,
+      startedMs: t0,
+      nowMs: Date.now(),
+      extra: { run_id: `run-${startedAt}`, mode: 'live', steps: steps.filter((x) => x.name !== 'guide').map((x) => ({ name: x.name, status: x.status })) },
+    });
+  } catch (e) {
+    warnings.push(`raw archive failed: ${e.message}`);
+  }
+}
+
+// 4.5) raw 轮转：默认只列清单写进 last_run；--prune 才清理超期日期快照（含 _daily 3 天留档）
 let rawRotation = null;
 try {
-  rawRotation = scanRawRotation({ prune: PRUNE });
-  if (PRUNE && rawRotation.actions.length) warnings.push(`raw rotation: moved ${rawRotation.actions.length} expired dated snapshot dir(s) to raw/_archive/`);
+  const doPrune = PRUNE && !DRY;
+  rawRotation = scanRawRotation({ prune: doPrune });
+  rawRotation.daily_retention = pruneRawDaily({ rawDir: RAW_DIR, keepDays: DAILY_KEEP_DAYS, dryRun: !doPrune });
+  if (doPrune && rawRotation.actions.length) warnings.push(`raw rotation: moved ${rawRotation.actions.length} expired dated snapshot dir(s) to raw/_archive/`);
+  if (doPrune && rawRotation.daily_retention.actions.length) warnings.push(`raw daily retention: deleted ${rawRotation.daily_retention.actions.length} snapshot dir(s) older than ${DAILY_KEEP_DAYS} days`);
 } catch (e) {
   warnings.push(`raw rotation failed: ${e.message}`);
 }
@@ -393,9 +478,11 @@ const lastRun = {
     augment_entries: counts.augment_entries,
   } : null,
   build: buildRec,
+  unit_items: unitItemsRec,
   guide: guideRec,
   node_options: NODE_MAX_OLD_SPACE,
   headless_chrome: ALLOW_CHROME ? 'allowed_by_env' : 'blocked',
+  raw_archive: rawArchive,
   raw_rotation: rawRotation,
   failures,
   partial_failures: partialFailures,

@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>方向 A：四源共识台 — 云顶 S19 视觉试样</title>
+<style>
+:root{
+  --bg:#0b1424; --bg2:#0e1a2e; --panel:#121f36; --panel2:#16253f;
+  --line:#26374f; --line-soft:#1d2c44;
+  --fg:#e9eff8; --dim:#aab8cd; --muted:#8494ad;
+  --cyan:#5fe6d4; --cyan-ink:#04231d; --amber:#ffc061; --amber-ink:#2a1b04;
+  --red:#ff5d62;
+  --num:"Bahnschrift","DIN Alternate","Segoe UI",system-ui,sans-serif;
+  --body:"Segoe UI","Microsoft YaHei","PingFang SC",system-ui,sans-serif;
+  --r:999px;
+  --focus:#ffd98f;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:
+  radial-gradient(1100px 520px at 78% -10%, rgba(95,230,212,.10), transparent 60%),
+  linear-gradient(180deg,#0b1424 0%,#0a1220 100%);
+  color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.55;
+  padding-bottom:118px;
+}
+img,svg{display:block}
+a{color:var(--cyan)}
+button{font:inherit;color:inherit;cursor:pointer}
+.skip{position:absolute;left:12px;top:-60px;background:var(--cyan);color:var(--cyan-ink);
+  padding:10px 16px;border-radius:8px;font-weight:700;z-index:99;text-decoration:none}
+.skip:focus{top:12px}
+:focus-visible{outline:2px solid var(--focus);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.num{font-family:var(--num);font-variant-numeric:tabular-nums;letter-spacing:.01em}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* masthead */
+.mast{padding:26px 0 18px;border-bottom:1px solid var(--line-soft)}
+.mast .wrap{display:grid;grid-template-columns:auto 1fr auto;align-items:end;gap:28px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--dim);font-size:13px;letter-spacing:.02em}
+.brand svg{width:26px;height:26px;color:var(--cyan)}
+.brand b{color:var(--fg);font-weight:700}
+.kicker{margin:0 0 4px;color:var(--dim);font-size:13px}
+h1{font-family:var(--num);font-size:clamp(30px,4.6vw,54px);line-height:1.02;margin:0;
+  letter-spacing:-.015em;font-weight:700}
+.live{display:flex;flex-direction:column;align-items:flex-end;gap:6px;font-size:13px;color:var(--dim)}
+.live .row{display:flex;align-items:center;gap:8px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 3px rgba(255,93,98,.16)}
+.meters{display:flex;align-items:flex-end;gap:3px;height:20px}
+.meters i{width:4px;border-radius:1px;background:var(--cyan);height:var(--h,10px);transform-origin:bottom;
+  animation:meter .8s cubic-bezier(.2,.8,.2,1) both}
+.meters i:nth-child(2){animation-delay:.08s}
+.meters i:nth-child(3){animation-delay:.16s}
+.meters i:nth-child(4){animation-delay:.24s}
+@keyframes meter{from{transform:scaleY(.15)}to{transform:scaleY(1)}}
+
+/* signal bar */
+.signalbar{border-bottom:1px solid var(--line-soft);background:linear-gradient(90deg,rgba(95,230,212,.06),transparent 55%)}
+.signalbar .wrap{display:flex;align-items:center;gap:14px;padding:10px 0;font-size:13px;color:var(--dim);flex-wrap:wrap}
+.tag{white-space:nowrap;display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--cyan);border:1px solid rgba(95,230,212,.35);
+  background:rgba(95,230,212,.08);border-radius:6px;padding:3px 9px;font-weight:600}
+.tag.amber{color:var(--amber);border-color:rgba(255,192,97,.4);background:rgba(255,192,97,.09)}
+.weekbar{flex:1;min-width:160px;height:4px;border-radius:2px;background:#1b2a42;position:relative;overflow:hidden}
+.weekbar i{position:absolute;inset:0 auto 0 0;width:62%;background:linear-gradient(90deg,var(--cyan),#9ff3e8)}
+.signalbar .meta{color:var(--muted)}
+
+/* dock */
+.dock{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:60;
+  display:flex;align-items:center;gap:4px;padding:6px;max-width:calc(100vw - 24px);
+  background:rgba(15,26,44,.94);border:1px solid #2c3f5c;border-radius:var(--r);
+  box-shadow:0 18px 50px rgba(0,0,0,.5);overflow-x:auto;scrollbar-width:none}
+.dock::-webkit-scrollbar{display:none}
+.dock a,.dock button{white-space:nowrap;text-decoration:none;background:none;border:0;
+  padding:9px 15px;border-radius:var(--r);font-size:14px;color:#b8c6db;font-weight:600}
+.dock a:hover,.dock button:hover{background:#1b2b46;color:var(--fg)}
+.dock a[aria-current="page"]{background:var(--cyan);color:var(--cyan-ink)}
+.dock .sep{width:1px;height:22px;background:var(--line);margin:0 4px;flex:none}
+.dock .aux{color:var(--muted);font-weight:500}
+
+/* demo note + meta */
+.demo-note{display:flex;gap:10px;align-items:flex-start;margin:18px 0 0;padding:10px 14px;
+  border:1px dashed #34486a;border-radius:8px;color:var(--dim);font-size:13px;background:rgba(18,31,54,.5)}
+.demo-note strong{color:var(--amber);font-weight:700}
+.meta-bar{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);
+  border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:16px 0 0}
+.meta-bar>div{background:var(--bg2);padding:10px 14px}
+.meta-bar .k{font-size:12px;color:var(--muted);display:block;margin-bottom:2px}
+.meta-bar .v{font-size:14px;color:var(--fg)}
+.meta-bar .v small{color:var(--dim);font-size:12px}
+
+main{display:block;padding-top:8px}
+.view{display:none;padding:34px 0 10px}
+.view.on{display:block}
+.viewhead{display:flex;align-items:baseline;justify-content:space-between;gap:18px;margin:0 0 6px;flex-wrap:wrap}
+h2{font-family:var(--num);font-size:clamp(22px,2.6vw,30px);margin:0;letter-spacing:-.01em}
+.viewhead p{margin:0;color:var(--dim);font-size:14px;max-width:62ch}
+.rule{height:1px;background:linear-gradient(90deg,var(--cyan) 0 72px,var(--line) 72px);margin:14px 0 22px}
+
+/* consensus table */
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+thead th{text-align:left;font-size:12px;font-weight:600;color:var(--dim);
+  padding:11px 14px;background:#0f1b30;border-bottom:1px solid var(--line);white-space:nowrap}
+thead th small{display:block;color:var(--muted);font-weight:400;font-size:11px}
+tbody td{padding:12px 14px;border-bottom:1px solid var(--line-soft);vertical-align:middle}
+tbody tr:last-child td{border-bottom:0}
+tbody tr.row:hover{background:#152440}
+tbody tr.row:focus-within{background:#152440}
+.rank{font-family:var(--num);font-variant-numeric:tabular-nums;color:var(--muted);font-size:15px;width:2ch;display:inline-block}
+tr.row.top .rank{color:var(--amber)}
+.fam{display:block;font-weight:650;color:#f2f6fc;font-size:15px}
+.sub{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+.score{display:flex;align-items:center;gap:10px}
+.score b{font-size:20px;font-weight:600;color:var(--fg);min-width:4.2ch}
+.pbar{width:64px;height:5px;border-radius:3px;background:#24344e;overflow:hidden;flex:none}
+.pbar i{display:block;height:100%;width:calc(var(--v)*1%);background:linear-gradient(90deg,#2fb8a7,var(--cyan))}
+.divnum{color:var(--amber)}
+.c-div .lbl{display:none}
+.src{display:flex;gap:8px 16px;flex-wrap:wrap;color:var(--dim);font-size:12.5px}
+.src>span{display:block;min-width:36px;line-height:1.25}
+.src abbr{display:block;text-decoration:none;font-size:10.5px;color:var(--muted)}
+.src b{display:block;color:var(--fg);font-weight:600;font-family:var(--num);font-variant-numeric:tabular-nums;font-size:14px}
+.src .na{color:#64748b}
+.badges{display:flex;gap:5px;flex-wrap:wrap}
+.badge{display:inline-block;font-size:11.5px;line-height:1;padding:5px 8px;border-radius:5px;
+  border:1px solid transparent;white-space:nowrap;font-weight:600}
+.b-single{background:#2a2342;color:#d9c8ff;border-color:#453a67}
+.b-patch{background:#3a2c16;color:#ffd58a;border-color:#5c4720}
+.b-low{background:#153345;color:#a6dcf7;border-color:#265069}
+.b-anom{background:#3d1f22;color:#ffb8b2;border-color:#63313a}
+.legend{display:flex;gap:14px;flex-wrap:wrap;margin:12px 2px 0;color:var(--muted);font-size:12px}
+.legend .badge{margin-right:4px}
+.legend span{display:inline-flex;align-items:center;gap:4px}
+
+/* expandable variant */
+.variant{margin-top:26px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(180deg,#142239,#101c31);overflow:hidden}
+.vhead{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 18px;border-bottom:1px solid var(--line-soft);flex-wrap:wrap}
+.vhead h3{margin:0;font-size:17px;font-family:var(--body);font-weight:700}
+.vhead p{margin:2px 0 0;color:var(--muted);font-size:12.5px}
+.toggle{background:#1a2a45;border:1px solid #2e4262;border-radius:8px;padding:7px 12px;font-size:13px;color:var(--fg)}
+.toggle:hover{background:#213555}
+.vbody{display:grid;grid-template-columns:minmax(260px,1.05fr) minmax(260px,.95fr);gap:22px;padding:18px}
+.vbody[hidden]{display:none}
+.boardblock h4,.sideblock h4{margin:0 0 8px;font-size:12.5px;color:var(--dim);font-weight:600}
+.board{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;background:#0a1526;border:1px solid #22324c;
+  border-radius:10px;padding:9px}
+.cell{aspect-ratio:1;border-radius:6px;background:#131f34;border:1px solid #1e2d46;display:grid;place-items:center;padding:2px}
+.cell .tok{width:88%;height:88%;border-radius:50%;display:grid;place-items:center;font-size:10.5px;
+  background:#1d3a55;color:#d9f6f0;border:1px solid #305a78;text-align:center;line-height:1.05;padding:1px}
+.cell .tok.carry{background:#3a2a10;border:2px solid var(--amber);color:#ffe4b0;font-weight:700;font-size:11.5px}
+.cell .tok.tank{background:#26384a;border-color:#3d5670;color:#cfe0ee}
+.cell .tok.empty-t{visibility:hidden}
+.boardleg{display:flex;gap:14px;margin-top:8px;color:var(--muted);font-size:12px;flex-wrap:wrap}
+.boardleg i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.sideblock{display:flex;flex-direction:column;gap:14px;min-width:0}
+.chiprow{display:flex;gap:6px;flex-wrap:wrap}
+.star{display:inline-flex;align-items:center;gap:4px;border:1px solid #3b4d69;border-radius:6px;padding:4px 8px;font-size:12px;color:var(--fg);background:#17263e}
+.star svg{width:13px;height:13px;color:var(--amber);fill:currentColor}
+.items{display:flex;gap:10px;flex-wrap:wrap}
+.item{width:78px;display:flex;flex-direction:column;align-items:center;gap:5px;background:#17263e;border:1px solid #2b3d59;
+  border-radius:8px;padding:8px 4px 7px;text-align:center}
+.item svg{width:24px;height:24px;color:var(--cyan)}
+.item span{font-size:11px;color:var(--dim);line-height:1.2}
+.aug{display:inline-flex;flex-direction:column;gap:1px;background:rgba(95,230,212,.08);border:1px solid rgba(95,230,212,.28);
+  border-radius:7px;padding:5px 9px;font-size:12px;color:#c8f4ec}
+.aug small{color:var(--dim);font-size:10.5px}
+.codeline{display:flex;align-items:center;gap:8px;background:#081222;border:1px solid #22324c;border-radius:8px;padding:9px 10px}
+.codeline code{font-family:"Cascadia Mono",Consolas,monospace;font-size:11.5px;color:#bcd3e8;overflow-wrap:anywhere;flex:1;line-height:1.4}
+.copy{background:var(--cyan);color:var(--cyan-ink);border:0;border-radius:7px;padding:8px 12px;font-weight:700;font-size:13px;
+  display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.copy:hover{background:#8ff2e4}
+.copy.ok{background:#8ff2e4}
+.copy.err{background:#ffb3a3;color:#3a0d05}
+.copy svg{width:14px;height:14px}
+.varlist{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line-soft)}
+.vrow{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line-soft);font-size:12.5px}
+.vrow:last-child{border-bottom:0}
+.vrow .srcname{color:var(--dim);font-size:11.5px}
+.vrow .vname{color:var(--fg)}
+.vrow .vmeta{color:var(--muted);font-size:11px;grid-column:2}
+.vrow .vscore{font-family:var(--num);font-variant-numeric:tabular-nums;color:var(--cyan)}
+
+/* diff */
+.diffnote{display:flex;gap:8px;align-items:flex-start;background:rgba(255,192,97,.07);border:1px solid rgba(255,192,97,.25);
+  border-radius:8px;padding:10px 13px;color:#f0d7a8;font-size:13px;margin-bottom:14px;max-width:80ch}
+.delta-pos{color:var(--amber);font-family:var(--num);font-variant-numeric:tabular-nums}
+.delta-neg{color:var(--cyan);font-family:var(--num);font-variant-numeric:tabular-nums}
+.cmp{color:var(--muted);font-size:12px}
+tr.nocmp td{background:rgba(255,192,97,.04)}
+tr.nocmp .badge{background:#3a2c16;color:#ffd58a;border-color:#5c4720}
+
+/* tempo */
+.tempo{display:grid;grid-template-columns:repeat(6,1fr);border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--panel)}
+.stop{padding:16px 14px;border-right:1px solid var(--line-soft);position:relative}
+.stop:last-child{border-right:0}
+.stop .lv{font-family:var(--num);font-size:26px;font-weight:700;color:var(--cyan);line-height:1}
+.stop .turn{color:var(--dim);font-size:12px;margin:3px 0 12px}
+.stop .gold{font-family:var(--num);font-variant-numeric:tabular-nums;font-size:13px;color:var(--amber)}
+.stop .act{margin:8px 0 0;font-size:12.5px;color:var(--fg);line-height:1.4}
+.stop::after{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--line)}
+.stop.hot::after{background:var(--amber)}
+.temponote{margin-top:12px;color:var(--muted);font-size:13px}
+
+/* emblems */
+.embgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.emb{display:grid;grid-template-columns:48px 1fr auto;gap:12px;align-items:center;border:1px solid var(--line);
+  border-radius:10px;background:var(--panel);padding:12px 14px}
+.emb .ico{width:48px;height:48px;border:1px solid #3a5170;border-radius:8px;display:grid;place-items:center;background:#172640;color:var(--amber)}
+.emb .ico svg{width:24px;height:24px}
+.emb .name{font-weight:650}
+.emb .fit{color:var(--muted);font-size:12px;margin-top:2px}
+.emb .cover{font-family:var(--num);font-variant-numeric:tabular-nums;color:var(--cyan);font-size:13px;text-align:right}
+.emb .cover small{display:block;color:var(--muted);font-size:10.5px;font-family:var(--body)}
+
+/* footer */
+footer{margin-top:44px;border-top:1px solid var(--line-soft);padding:26px 0 10px;color:var(--muted);font-size:12.5px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr;gap:26px}
+footer p{margin:0 0 8px;max-width:74ch;line-height:1.6}
+footer a{color:var(--dim)}
+footer .links{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+footer a:hover{color:var(--cyan)}
+
+/* design notes */
+.notes{margin:28px 0 0;border:1px solid var(--line);border-radius:10px;background:var(--bg2)}
+.notes summary{cursor:pointer;padding:12px 16px;font-weight:650;font-size:14px;list-style:none;display:flex;align-items:center;gap:8px}
+.notes summary::-webkit-details-marker{display:none}
+.notes summary::before{content:"+";font-family:var(--num);color:var(--cyan);width:14px}
+.notes[open] summary::before{content:"–"}
+.notes dl{margin:0}
+.notes .inner{padding:0 16px 16px;display:grid;grid-template-columns:repeat(2,1fr);gap:16px;font-size:13px;color:var(--dim)}
+.notes dt{color:var(--fg);font-weight:600;margin-bottom:3px}
+.notes dd{margin:0 0 10px}
+.swatches{display:flex;gap:6px;margin-top:4px}
+.swatches i{width:22px;height:22px;border-radius:4px;border:1px solid rgba(255,255,255,.2)}
+
+#toast{position:fixed;left:50%;bottom:92px;transform:translate(-50%,14px);background:#f3f8ff;color:#0b1424;
+  border-radius:8px;padding:10px 16px;font-size:13px;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.35);
+  opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;z-index:80;max-width:calc(100vw - 40px)}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .mast .wrap{grid-template-columns:1fr auto;gap:10px 20px}
+  .brand{order:1}
+  .title{order:3;grid-column:1/-1}
+  .live{order:2}
+  .vbody{grid-template-columns:1fr}
+  .tempo{grid-template-columns:repeat(3,1fr)}
+  .stop:nth-child(3){border-right:0}
+  .stop:nth-child(-n+3){border-bottom:1px solid var(--line-soft)}
+  .embgrid{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  body{padding-bottom:104px}
+  .wrap{width:calc(100% - 28px)}
+  .meta-bar{grid-template-columns:1fr 1fr}
+  .dock{bottom:10px;padding:5px;gap:2px}
+  .dock a,.dock button{padding:8px 11px;font-size:13px}
+  .tablewrap:has(.consensus-table){border-radius:10px;overflow:visible;border:0;background:none}
+  .consensus-table,.consensus-table thead,.consensus-table tbody,.consensus-table tr,.consensus-table td{display:block}
+  .consensus-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .consensus-table tbody{display:grid;gap:10px}
+  tr.row{display:grid;grid-template-columns:auto 1fr;grid-template-areas:
+    "rank fam" "score div" "src src" "badge badge";gap:6px 10px;
+    border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:12px 14px}
+  tr.row td{border:0;padding:0}
+  .c-rank{grid-area:rank;align-self:start}
+  .c-fam{grid-area:fam}
+  .c-score{grid-area:score}
+  .c-div{grid-area:div;justify-self:end;text-align:right}
+  .c-src{grid-area:src}
+  .c-badge{grid-area:badge}
+  .c-div .lbl{display:inline;color:var(--muted);font-size:11px;margin-right:4px}
+  .difftable{min-width:760px}
+  .tablewrap:has(.difftable){overflow-x:auto}
+  .vbody{padding:14px}
+  .vrow{grid-template-columns:1fr auto}
+  .vrow .vmeta{display:none}
+  .tempo{grid-template-columns:1fr 1fr}
+  .stop{border-right:0;border-bottom:1px solid var(--line-soft)}
+  .stop:nth-child(2n){border-right:0}
+  .stop:nth-child(odd){border-right:1px solid var(--line-soft)}
+  .notes .inner,footer .cols{grid-template-columns:1fr}
+  .emb{grid-template-columns:40px 1fr auto;padding:10px 12px}
+  .emb .ico{width:40px;height:40px}
+  .mast{padding-top:20px}
+  .live{align-items:flex-start}
+  #toast{bottom:84px}
+}
+@media (max-width:600px){
+  .dock{flex-wrap:wrap;justify-content:center;border-radius:14px;width:calc(100vw - 24px)}
+  .dock .sep{display:none}
+  #toast{bottom:112px}
+}
+@media (max-width:420px){
+  .dock a,.dock button{padding:8px 9px;font-size:12.5px}
+  .score b{font-size:18px}
+  .pbar{width:52px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到主内容</a>
+
+<header class="mast">
+  <div class="wrap">
+    <div class="brand">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 18V9M9 18V5M14 18v-6M19 18V8"/></svg>
+      <span><b>云顶 S19</b> 四源共识台</span>
+    </div>
+    <div class="title">
+      <p class="kicker">四源数据聚合 / 赛事数据视角</p>
+      <h1>四源共识台</h1>
+    </div>
+    <div class="live" aria-label="信号状态">
+      <span class="row"><span class="dot" aria-hidden="true"></span>四源信号 4/4</span>
+      <div class="meters" aria-hidden="true"><i style="--h:9px"></i><i style="--h:17px"></i><i style="--h:13px"></i><i style="--h:20px"></i></div>
+      <span>快照 12-11 06:57</span>
+    </div>
+  </div>
+</header>
+
+<div class="signalbar">
+  <div class="wrap">
+    <span class="tag">当前版本 19.1c</span>
+    <span>战术源已更新到 19.1d，其余三源停在 19.1c</span>
+    <span class="weekbar" aria-hidden="true"><i></i></span>
+    <span class="meta">距下个补丁约 9 天 · 示例</span>
+  </div>
+</div>
+
+<nav class="dock" aria-label="视图与站点入口">
+  <a href="#consensus" data-go="consensus" aria-current="page">共识榜</a>
+  <a href="#diff" data-go="diff">跨服差异</a>
+  <a href="#tempo" data-go="tempo">解锁节奏</a>
+  <a href="#emblems" data-go="emblems">纹章清单</a>
+  <span class="sep" aria-hidden="true"></span>
+  <button type="button" class="aux" data-demo="editor">阵容编辑器</button>
+  <button type="button" class="aux" data-demo="sources">数据源</button>
+</nav>
+
+<main id="main">
+  <div class="demo-note wrap" role="note">
+    <span class="tag amber">示例</span>
+    <span>本页是版式与交互试样：家族、分数、阵容码均为示例值，不是当期榜单。真实站的数据口径以线上站为准。</span>
+  </div>
+
+  <div class="wrap">
+    <div class="meta-bar" aria-label="口径条">
+      <div><span class="k">数据源</span><span class="v">国服源 · 战术源 · 全球源 <small>（策展源不计分）</small></span></div>
+      <div><span class="k">补丁</span><span class="v">19.1c / 19.1d <small>按补丁族对齐</small></span></div>
+      <div><span class="k">快照</span><span class="v">12-11 06:57 <small>四源各自抓取</small></span></div>
+      <div><span class="k">覆盖</span><span class="v">82 个家族 <small>全球 + 14 个地区</small></span></div>
+    </div>
+  </div>
+
+  <section class="view on wrap" id="v-consensus" data-view="consensus" aria-labelledby="h-consensus">
+    <div class="viewhead">
+      <h2 id="h-consensus">羁绊族共识榜</h2>
+      <p>共识分是各源百分位的加权中位数，分歧度是源间百分位的最大差。只比较同快照、同补丁族的收录。</p>
+    </div>
+    <div class="rule" aria-hidden="true"></div>
+
+    <div class="tablewrap">
+      <table class="consensus-table">
+        <caption class="sr">羁绊族共识榜，示例数据，共 7 行</caption>
+        <thead>
+          <tr>
+            <th scope="col">序</th>
+            <th scope="col">家族 · 主C <small>主羁绊 / 费用</small></th>
+            <th scope="col">共识分 <small>0–100</small></th>
+            <th scope="col">分歧度 <small>百分位差</small></th>
+            <th scope="col">各源百分位 <small>国服 / 战术 / 全球</small></th>
+            <th scope="col">标注</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="row top">
+            <td class="c-rank"><span class="rank">01</span></td>
+            <td class="c-fam"><span class="fam">烬 · 古典乐</span><span class="sub">烬 · 4 费 · 古典乐 · 4 个变体</span></td>
+            <td class="c-score"><div class="score"><span class="num scoreVal">97.1</span><span class="pbar" aria-hidden="true"><i style="--v:97"></i></span></div></td>
+            <td class="c-div"><span class="lbl">分歧</span><span class="num divnum">23.6</span></td>
+            <td class="c-src"><div class="src"><span><abbr title="DataTFT">国服</abbr><b>73.5</b></span><span><abbr title="Tactics.tools">战术</abbr><span class="na">—</span></span><span><abbr title="OP.GG">全球</abbr><b>97.1</b></span></div></td>
+            <td class="c-badge"><span class="badges"><span class="badge b-low">小样本</span></span></td>
+          </tr>
+          <tr class="row">
+            <td class="c-rank"><span class="rank">02</span></td>
+            <td class="c-fam"><span class="fam">德莱文 · 花式射手</span><span class="sub">德莱文 · 3 费 · 花式射手 · 3 个变体</span></td>
+            <td class="c-score"><div class="score"><span class="num scoreVal">97.1</span><span class="pbar" aria-hidden="true"><i style="--v:97"></i></span></div></td>
+            <td class="c-div"><span class="lbl">分歧</span><span class="num divnum">57.1</span></td>
+            <td class="c-src"><div class="src"><span><abbr title="DataTFT">国服</abbr><b>97.1</b></span><span><abbr title="Tactics.tools">战术</abbr><b>100</b></span><span><abbr title="OP.GG">全球</abbr><b>42.9</b></span></div></td>
+            <td class="c-badge"><span class="badges"><span class="badge b-patch">补丁不一致</span></span></td>
+          </tr>
+          <tr class="row">
+            <td class="c-rank"><span class="rank">03</span></td>
+            <td class="c-fam"><span class="fam">凯尔 · 迅击鼓手</span><span class="sub">凯尔 · 4 费 · 迅击鼓手 · 1 个变体</span></td>
+            <td class="c-score"><div class="score"><span class="num scoreVal">94.3</span><span class="pbar" aria-hidden="true"><i style="--v:94"></i></span></div></td>
+            <td class="c-div"><span class="lbl">分歧</span><span class="num divnum">0</span></td>
+            <td class="c-src"><div class="src"><span><abbr title="DataTFT">国服</abbr><span class="na">—</span></span><span><abbr title="Tactics.tools">战术</abbr><span class="na">—</span></span><span><abbr title="OP.GG">全球</abbr><b>94.3</b></span></div></td>
+            <td class="c-badge"><span class="badges"><span class="badge b-single">仅单源</span></span></td>
+          </tr>
+          <tr class="row">
+            <td class="c-rank"><span class="rank">04</span></td>
+            <td class="c-fam"><span class="fam">妮蔻 · K/DA</span><span class="sub">妮蔻 · 1 费 · K/DA · 2 个变体</span></td>
+            <td class="c-score"><div class="score"><span class="num scoreVal">94.1</span><span class="pbar" aria-hidden="true"><i style="--v:94"></i></span></div></td>
+            <td class="c-div"><span class="lbl">分歧</span><span class="num divnum">0</span></td>
+            <td class="c-src"><div class="src"><span><abbr title="DataTFT">国服</abbr><b>94.1</b></span><span><abbr title="Tactics.tools">战术</abbr><span class="na">—</span></span><span><abbr title="OP.GG">全球</abbr><span class="na">—</span></span></div></td>
+            <td class="c-badge"><span class="badges"><span class="badge b-single">仅单源</span></span></td>
+          </tr>
+          <tr class="row">
+            <td class="c-rank"><span class="rank">05</span></td>
+            <td class="c-fam"><span class="fam">吉格斯 · 高能流行</span><span class="sub">吉格斯 · 1 费 · 高能流行 · 3 个变体</span></td>
+            <td class="c-score"><div class="score"><span class="num scoreVal">91.4</span><span class="pbar" aria-hidden="true"><i style="--v:91"></i></span></div></td>
+            <td class="c-div"><span class="lbl">分歧</span><span class="num divnum">35.5</span></td>
+            <td class="c-src"><div class="src"><span><abbr title="DataTFT">国服</abbr><b>55.9</b></span><span><abbr title="Tactics.tools">战术</abbr><span class="na">—</span></span><span><abbr title="OP.GG">全球</abbr><b>91.4</b></span></div></td>
+            <td class="c-badge"><span class="badges"><span class="badge b-anom">异常</span></span></td>
+          </tr>
+          <tr class="row">
+            <td class="c-rank"><span class="rank">06</span></td>
+            <td class="c-fam"><span class="fam">薇恩 · 主宰</span><span class="sub">薇恩 · 4 费 · 主宰 · 4 个变体</span></td>
+            <td class="c-score"><div class="score"><span class="num scoreVal">85.3</span><span class="pbar" aria-hidden="true"><i style="--v:85"></i></span></div></td>
+            <td class="c-div"><span class="lbl">分歧</span><span class="num divnum">13.5</span></td>
+            <td class="c-src"><div class="src"><span><abbr title="DataTFT">国服</abbr><b>85.3</b></span><span><abbr title="Tactics.tools">战术</abbr><b>72.2</b></span><span><abbr title="OP.GG">全球</abbr><b>85.7</b></span></div></td>
+            <td class="c-badge"><span class="badges"><span class="badge b-patch">补丁不一致</span></span></td>
+          </tr>
+          <tr class="row">
+            <td class="c-rank"><span class="rank">07</span></td>
+            <td class="c-fam"><span class="fam">阿狸 · 编舞师</span><span class="sub">阿狸 · 4 费 · 编舞师 · 3 个变体</span></td>
+            <td class="c-score"><div class="score"><span class="num scoreVal">65.7</span><span class="pbar" aria-hidden="true"><i style="--v:66"></i></span></div></td>
+            <td class="c-div"><span class="lbl">分歧</span><span class="num divnum">10.8</span></td>
+            <td class="c-src"><div class="src"><span><abbr title="DataTFT">国服</abbr><b>76.5</b></span><span><abbr title="Tactics.tools">战术</abbr><span class="na">—</span></span><span><abbr title="OP.GG">全球</abbr><b>65.7</b></span></div></td>
+            <td class="c-badge"><span class="badges"><span class="badge b-low">小样本</span></span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="legend" aria-label="标注说明">
+      <span><span class="badge b-low">小样本</span>样本量不足 50 或其代理口径未验证</span>
+      <span><span class="badge b-anom">异常</span>触发源内异常规则，移出排名</span>
+      <span><span class="badge b-single">仅单源</span>只有一个源收录，不做跨源交叉</span>
+      <span><span class="badge b-patch">补丁不一致</span>同补丁族、实际补丁不同</span>
+    </div>
+
+    <article class="variant" aria-labelledby="v-title">
+      <div class="vhead">
+        <div>
+          <h3 id="v-title">变体：阿狸 · 编舞师</h3>
+          <p>三个源各收一组；站位、装备与强化为示例。阵法面向 4-1 之后的八级阵容。</p>
+        </div>
+        <button type="button" class="toggle" aria-expanded="true" aria-controls="vbody">收起变体</button>
+      </div>
+      <div class="vbody" id="vbody">
+        <div class="boardblock">
+          <h4>站位：4 排 × 7 格棋盘（前沿在上）</h4>
+          <div class="board" role="img" aria-label="阿狸编舞师示例站位：前排艾翁、妮蔻、拉露恩、娑娜、莉莉娅、卡尔玛，二排阿狸主C，后排辛德拉与安妮">
+            <div class="cell"><span class="tok tank">艾翁</span></div><div class="cell"><span class="tok tank">妮蔻</span></div><div class="cell"><span class="tok tank">拉露恩</span></div><div class="cell"><span class="tok tank">娑娜</span></div><div class="cell"><span class="tok tank">莉莉娅</span></div><div class="cell"><span class="tok tank">卡尔玛</span></div><div class="cell"><span class="tok empty-t">空</span></div>
+            <div class="cell"><span class="tok empty-t">空</span></div><div class="cell"><span class="tok carry">阿狸</span></div><div class="cell"><span class="tok">辛德拉</span></div><div class="cell"><span class="tok empty-t">空</span></div><div class="cell"><span class="tok">安妮</span></div><div class="cell"><span class="tok empty-t">空</span></div><div class="cell"><span class="tok empty-t">空</span></div>
+            <div class="cell"><span class="tok empty-t">空</span></div><div class="cell"><span class="tok empty-t">空</span></div><div class="cell"><span class="tok empty-t">空</span></div><div class="cell"><span class="tok empty-t">空</span></div><div class="cell"><span class="tok empty-t">空</span></div><div class="cell"><span class="tok empty-t">空</span></div><div class="cell"><span class="tok empty-t">空</span></div>
+            <div class="cell"><span class="tok empty-t">空</span></div><div class="cell"><span class="tok empty-t">空</span></div><div class="cell"><span class="tok empty-t">空</span></div><div class="cell"><span class="tok empty-t">空</span></div><div class="cell"><span class="tok empty-t">空</span></div><div class="cell"><span class="tok empty-t">空</span></div><div class="cell"><span class="tok empty-t">空</span></div>
+          </div>
+          <div class="boardleg"><span><i style="background:#3a2a10;border:2px solid #ffc061"></i>主C</span><span><i style="background:#26384a;border:1px solid #3d5670"></i>前排</span><span><i style="background:#1d3a55"></i>功能位</span></div>
+        </div>
+        <div class="sideblock">
+          <div>
+            <h4>星级与核心装</h4>
+            <div class="chiprow" style="margin-bottom:8px">
+              <span class="star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 6.6 7 .9-5.1 4.8 1.3 7L12 18l-6.2 3.3 1.3-7L2 9.5l7-.9z"/></svg>2 星</span>
+              <span class="star" style="color:#8494ad"><svg viewBox="0 0 24 24" aria-hidden="true" style="color:#4c5f78"><path d="M12 2l3 6.6 7 .9-5.1 4.8 1.3 7L12 18l-6.2 3.3 1.3-7L2 9.5l7-.9z"/></svg>追 3 星</span>
+            </div>
+            <div class="items">
+              <span class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3c3 4 6 7 6 10a6 6 0 0 1-12 0c0-3 3-6 6-10z"/></svg><span>蓝霸符</span></span>
+              <span class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3v15M8 6h8M9 21h6"/><circle cx="12" cy="4" r="2"/></svg><span>大天使之杖</span></span>
+              <span class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 4h9a3 3 0 0 1 3 3v6H9a3 3 0 0 1-3-3zM9 13v7M6 20h7"/></svg><span>珠光护手</span></span>
+            </div>
+          </div>
+          <div>
+            <h4>适配强化</h4>
+            <div class="chiprow">
+              <span class="aug">玻璃大炮 II<small>装备 · 阶段 3-2</small></span>
+              <span class="aug">杖之工匠<small>经济 · 阶段 4-2</small></span>
+              <span class="aug">8 级 D 干的传说<small>经济 · 阶段 3-2</small></span>
+            </div>
+          </div>
+          <div>
+            <h4>各源变体</h4>
+            <div class="varlist">
+              <div class="vrow"><span class="srcname" title="DataTFT">国服源</span><span class="vname">阿狸 拉露恩</span><span class="vscore">76.5</span><span class="vmeta">19.1c · 翡翠 · 5 天 · 平均名次 4.08</span></div>
+              <div class="vrow"><span class="srcname" title="OP.GG">全球源</span><span class="vname">编舞师 阿狸</span><span class="vscore">65.7</span><span class="vmeta">19.1c · 铂金+ · 72 小时 · 平均名次 4.45</span></div>
+              <div class="vrow"><span class="srcname" title="TFTLabs">策展源</span><span class="vname">编舞师 阿狸</span><span class="vscore">—</span><span class="vmeta">19.1C · S 级 · 无对局指标，不计入共识</span></div>
+            </div>
+          </div>
+          <div>
+            <h4>阵容码：可直接在游戏内导入</h4>
+            <div class="codeline">
+              <code>024014114123fb43943e3ee4183e9000TFTSet19</code>
+              <button type="button" class="copy" data-code="024014114123fb43943e3ee4183e9000TFTSet19">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+                <span>复制阵容码</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section class="view wrap" id="v-diff" data-view="diff" aria-labelledby="h-diff">
+    <div class="viewhead">
+      <h2 id="h-diff">跨服差异</h2>
+      <p>统一以艾希 · 主宰为样本。Δ = 地区 − 全球，平均名次越低越好，因此负值代表地区表现更好。</p>
+    </div>
+    <div class="rule" aria-hidden="true"></div>
+
+    <div class="diffnote">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" style="flex:none;margin-top:2px"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+      <span>同名阵容只在同源、同段位、同时间窗的条件下相减；跨源或跨口径的数据只并列，写明原因，不给 Δ。</span>
+    </div>
+
+    <div class="tablewrap">
+      <table class="difftable">
+        <caption class="sr">跨服差异，示例数据，共 5 行</caption>
+        <thead>
+          <tr>
+            <th scope="col">地区</th>
+            <th scope="col">Δ 平均名次</th>
+            <th scope="col">地区平均名次</th>
+            <th scope="col">口径</th>
+            <th scope="col">样本</th>
+            <th scope="col">备注</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="drow">
+            <td><span class="fam">韩服</span><span class="sub">kr</span></td>
+            <td><span class="delta-neg num">−0.07</span></td>
+            <td class="num">4.07</td>
+            <td class="cmp">全球源 · 铂金+ · 72 小时</td>
+            <td class="num">6,346 局</td>
+            <td class="cmp">样本充足</td>
+          </tr>
+          <tr class="drow">
+            <td><span class="fam">巴西</span><span class="sub">br</span></td>
+            <td><span class="delta-neg num">−0.06</span></td>
+            <td class="num">4.08</td>
+            <td class="cmp">全球源 · 铂金+ · 72 小时</td>
+            <td class="num">626 局</td>
+            <td class="cmp">小样本地区，参考为主</td>
+          </tr>
+          <tr class="drow">
+            <td><span class="fam">西欧</span><span class="sub">euw</span></td>
+            <td><span class="delta-pos num">+0.06</span></td>
+            <td class="num">4.20</td>
+            <td class="cmp">全球源 · 铂金+ · 72 小时</td>
+            <td class="num">1,163 局</td>
+            <td class="cmp">样本充足</td>
+          </tr>
+          <tr class="drow">
+            <td><span class="fam">日服</span><span class="sub">jp</span></td>
+            <td><span class="delta-pos num">+0.09</span></td>
+            <td class="num">4.23</td>
+            <td class="cmp">全球源 · 铂金+ · 72 小时</td>
+            <td class="num">1,147 局</td>
+            <td class="cmp">样本充足</td>
+          </tr>
+          <tr class="drow nocmp">
+            <td><span class="fam">国服</span><span class="sub">cn</span></td>
+            <td><span class="cmp">只并列</span></td>
+            <td class="num">4.02</td>
+            <td class="cmp">国服源 · 翡翠 · 5 天</td>
+            <td class="cmp">不公开（代理 26,418 局）</td>
+            <td class="cmp"><span class="badge">不可比</span> 跨源跨口径：段位与时间窗不同，不出 Δ</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="temponote">快照时间各不相同：全球值为 12-11 08:48，地区值同批抓取；国服源为 12-10 16:54。全球值不等于各地区之和。</p>
+  </section>
+<section class="view wrap" id="v-tempo" data-view="tempo" aria-labelledby="h-tempo">
+    <div class="viewhead">
+      <h2 id="h-tempo">解锁节奏</h2>
+      <p>通用冲分节奏线。变体卡里的强化阶段对应这条线，不按单一阵容改数字。</p>
+    </div>
+    <div class="rule" aria-hidden="true"></div>
+    <div class="tempo" role="list" aria-label="从 4 级到 9 级的回合节奏">
+      <div class="stop" role="listitem"><div class="lv num">4</div><div class="turn">2-1 回合</div><div class="gold num">8–14 金币</div><p class="act">只买体系牌，不刷新</p></div>
+      <div class="stop" role="listitem"><div class="lv num">5</div><div class="turn">2-5 回合</div><div class="gold num">20–30 金币</div><p class="act">连胜就补前排质量</p></div>
+      <div class="stop" role="listitem"><div class="lv num">6</div><div class="turn">3-2 回合</div><div class="gold num">32–40 金币</div><p class="act">拿第二件核心装</p></div>
+      <div class="stop hot" role="listitem"><div class="lv num">7</div><div class="turn">4-1 回合</div><div class="gold num">48–56 金币</div><p class="act">搜主C二星，卡利息</p></div>
+      <div class="stop" role="listitem"><div class="lv num">8</div><div class="turn">4-5 回合</div><div class="gold num">20–30 金币</div><p class="act">补四费副C与羁绊</p></div>
+      <div class="stop" role="listitem"><div class="lv num">9</div><div class="turn">6-1 回合</div><div class="gold num">50+ 金币</div><p class="act">上五费，或补满羁绊</p></div>
+    </div>
+    <p class="temponote">落点看经济与血量，不强行对齐回合。标亮的 4-1 是多数四费主C的第一次强势窗口。</p>
+  </section>
+
+  <section class="view wrap" id="v-emblems" data-view="emblems" aria-labelledby="h-emblems">
+    <div class="viewhead">
+      <h2 id="h-emblems">纹章清单</h2>
+      <p>覆盖数表示四个源里，有几个源出现了以该纹章为核心的变体。它是收录广度，不是强度。</p>
+    </div>
+    <div class="rule" aria-hidden="true"></div>
+    <div class="embgrid">
+      <div class="emb">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3l7 4v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V7z"/><path d="M9 12l2 2 4-4"/></svg></span>
+        <div><div class="name">主宰纹章</div><div class="fit">适配 艾希·主宰 / 薇恩·主宰</div></div>
+        <div class="cover">3/4<small>源覆盖</small></div>
+      </div>
+      <div class="emb">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 14c0-4 3.5-7 8-7s8 3 8 7-3.5 5-8 5-8-1-8-5z"/><path d="M8 10c1.5-2 6.5-2 8 0M12 7v10"/></svg></span>
+        <div><div class="name">编舞师纹章</div><div class="fit">适配 阿狸·编舞师</div></div>
+        <div class="cover">2/4<small>源覆盖</small></div>
+      </div>
+      <div class="emb">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 17l4-10 3 6 3-6 4 10z"/><path d="M7 20h10"/></svg></span>
+        <div><div class="name">五杀乐队纹章</div><div class="fit">适配 凯尔·五杀乐队</div></div>
+        <div class="cover">2/4<small>源覆盖</small></div>
+      </div>
+      <div class="emb">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.4"/><path d="M12 4v3M12 17v3M4 12h3M17 12h3"/></svg></span>
+        <div><div class="name">爵士乐纹章</div><div class="fit">适配 金克丝·爵士乐 / 阿狸·爵士乐</div></div>
+        <div class="cover">3/4<small>源覆盖</small></div>
+      </div>
+      <div class="emb">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 18V8l6-4 6 4v10"/><path d="M9 18v-5h6v5"/></svg></span>
+        <div><div class="name">高能流行纹章</div><div class="fit">适配 吉格斯·高能流行</div></div>
+        <div class="cover">2/4<small>源覆盖</small></div>
+      </div>
+      <div class="emb">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16V8l8-5 8 5v8l-8 5z"/><path d="M12 3v18M4 8l8 5 8-5"/></svg></span>
+        <div><div class="name">舞者纹章</div><div class="fit">适配 佛耶戈·舞者</div></div>
+        <div class="cover">1/4<small>源覆盖</small></div>
+      </div>
+    </div>
+    <p class="temponote">纹章可以改变阵容的羁绊上限，但不会改善单个英雄的质量。先看覆盖，再看变体卡里的装备需求。</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <p><strong style="color:var(--fg)">口径：</strong>共识分只取国服源、战术源、全球源三个带对局指标的源；策展源只做交叉参考，不参与计算。两个源的最低样本为代理口径，详见数据源页。</p>
+        <p>本站只收录公开榜单的结构化字段，不收录、不复述任何攻略原文。页内数字为样式示例，快照与补丁以线上站为准。</p>
+      </div>
+      <div class="links">
+        <a href="index.html">返回方向选择</a>
+        <a href="#consensus" data-go="consensus">回到共识榜</a>
+        <a href="#" data-demo="sources">查看数据源与口径</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<details class="notes wrap">
+  <summary>设计说明</summary>
+  <div class="inner">
+    <dl>
+      <dt>色板</dt>
+      <dd>石墨蓝 #0b1424 / 面板 #121f36 / 电光青 #5fe6d4 / 琥珀 #ffc061 / 信号红 #ff5d62 / 文字 #e9eff8。青与琥珀是双信号色，分别承担“数据”和“分歧、告警”。<div class="swatches"><i style="background:#0b1424"></i><i style="background:#121f36"></i><i style="background:#5fe6d4"></i><i style="background:#ffc061"></i><i style="background:#ff5d62"></i></div></dd>
+      <dt>字体</dt>
+      <dd>Bahnschrift（记分牌数字与标题，表格数字启用 tabular-nums）；正文 Segoe UI / 微软雅黑。无外链字体。</dd>
+      <dt>信息架构</dt>
+      <dd>哈希路由分四视图：共识榜 / 跨服差异 / 解锁节奏 / 纹章清单。底部悬浮胶囊导航同时承载编辑器与数据源入口。</dd>
+    </dl>
+    <dl>
+      <dt>记忆点</dt>
+      <dd>开场是转播直播条：四格电平表只播放一次，右侧常驻“四源信号 4/4”与快照时间。除此之外动效只发生在展开与复制反馈。</dd>
+      <dt>避开的默认脸</dt>
+      <dd>不是近黑 #0B0B0B 冒充黑，而是带蓝的石墨；不用单一酸绿；没有 ALL-CAPS 眉题、没有“A · B · C”中点串、没有等宽小标签、没有链接尾箭头。</dd>
+      <dt>质量</dt>
+      <dd>375 / 768 / 1024 / 1440 四档实测；焦点环 2px 琥珀；reduced-motion 下电平与过渡停用。示例按钮点击给出说明而不假装跳转。</dd>
+    </dl>
+  </div>
+</details>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var views = Array.prototype.slice.call(document.querySelectorAll('[data-view]'));
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-go]'));
+  function show(name){
+    var found = false;
+    views.forEach(function(v){
+      var on = v.getAttribute('data-view') === name;
+      v.classList.toggle('on', on);
+      if(on) found = true;
+    });
+    if(!found) return false;
+    links.forEach(function(a){
+      if(!a.closest('.dock')) return;
+      if(a.getAttribute('data-go') === name) a.setAttribute('aria-current','page');
+      else a.removeAttribute('aria-current');
+    });
+    return true;
+  }
+  function fromHash(){
+    var name = location.hash.replace(/^#/,'');
+    if(!name || !show(name)) show('consensus');
+  }
+  links.forEach(function(a){
+    a.addEventListener('click', function(ev){
+      var name = a.getAttribute('data-go');
+      if(!name) return;
+      ev.preventDefault();
+      if(location.hash !== '#' + name) location.hash = name;
+      else show(name);
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  });
+  window.addEventListener('hashchange', fromHash);
+  fromHash();
+
+  var toggle = document.querySelector('.toggle');
+  var vbody = document.getElementById('vbody');
+  if(toggle && vbody){
+    toggle.addEventListener('click', function(){
+      var open = vbody.hidden;
+      vbody.hidden = !open;
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.textContent = open ? '收起变体' : '展开变体';
+    });
+  }
+
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch(e) { ok = false; }
+    ta.remove();
+    return ok;
+  }
+  function copyText(text){
+    if(navigator.clipboard && window.isSecureContext){
+      return navigator.clipboard.writeText(text).then(function(){return true;}, function(){return fallbackCopy(text);});
+    }
+    return Promise.resolve(fallbackCopy(text));
+  }
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function say(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 3200);
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('.copy'), function(btn){
+    var span = btn.querySelector('span');
+    var original = span ? span.textContent : '';
+    btn.addEventListener('click', function(){
+      copyText(btn.getAttribute('data-code') || '').then(function(ok){
+        btn.classList.toggle('ok', ok);
+        btn.classList.toggle('err', !ok);
+        if(span) span.textContent = ok ? '已复制阵容码' : '复制失败，请手动选择';
+        setTimeout(function(){
+          btn.classList.remove('ok','err');
+          if(span) span.textContent = original;
+        }, 2200);
+      });
+    });
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll('[data-demo]'), function(el){
+    el.addEventListener('click', function(ev){
+      ev.preventDefault();
+      say('编辑器与数据源在真实站内；本页是样式试样，不接数据。');
+    });
+  });
+})();
+</script>
+</body>
+</html>

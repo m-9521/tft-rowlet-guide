@@ -111,11 +111,11 @@ export function extractAugDict(html) {
 }
 
 function patchFromHtml(html) {
-  const m = html.match(/for patch (\d+\.\d+[A-Za-z])/i) || html.match(/patch (\d+\.\d+[a-z])/i);
+  const m = html.match(/for patch (\d+\.\d+[A-Za-z]?)/i) || html.match(/patch (\d+\.\d+[a-z]?)/i);
   return m ? m[1] : null;
 }
 
-export function normalizeSnapshots({ comps, augDict, patch, data19, tun, snapshotAt }) {
+export function normalizeSnapshots({ comps, augDict, patch, data19, tun, snapshotAt, detailSlugs = null }) {
   const norm = k => k.replace(/^TFT_Item_/, '').replace(/^DA_/, '').toLowerCase();
   const itemNameByNorm = {};
   for (const [k, v] of Object.entries(data19.items)) itemNameByNorm[norm(k)] = v.name;
@@ -174,6 +174,23 @@ export function normalizeSnapshots({ comps, augDict, patch, data19, tun, snapsho
     }
     const traits = Object.entries(traitCount).sort((a, b) => b[1] - a[1]).slice(0, 8).map(([k, n]) => ({ key: k, name: traitName(k), count: n }));
 
+    const tlItems = board.flatMap(b => b.items || []);
+    const required_emblems = [...new Set(tlItems.filter(x => /emblem/i.test(String(x))))];
+    const tlHeroAug = /HeroAugment/i.test(JSON.stringify(c.augments || []));
+    const hero_augment_key_raw = (() => {
+      for (const row of (c.augments || [])) for (const a of (row || [])) if (a && /HeroAugment/i.test(String(a.key || ''))) return String(a.key);
+      return null;
+    })();
+    const tlEmblem = required_emblems.length > 0;
+    const tlArtifact = tlItems.some(x => /artifact|ornn/i.test(String(x)));
+    const tlReasons = [];
+    if (tlHeroAug) tlReasons.push('英雄强化专属');
+    if (tlEmblem) tlReasons.push('需特定转职');
+    if (tlArtifact) tlReasons.push('神器限定');
+    const is_situational = tlReasons.length > 0;
+    const situational_reason = tlReasons.length ? tlReasons.join('；') : null;
+    const hasDetail = detailSlugs && detailSlugs.has(String(c.slug));
+
     rows.push({
       source: SRC,
       source_comp_id: c.slug,
@@ -193,9 +210,14 @@ export function normalizeSnapshots({ comps, augDict, patch, data19, tun, snapsho
       metrics: { avg_place: null, top4_rate: null, win_rate: null, pick_rate: null },
       roster,
       traits,
+      is_situational,
+      situational_reason,
+      required_emblems,
+      hero_augment: tlHeroAug,
+      hero_augment_key: hero_augment_key_raw,
       augments: augmentsOf(c).map(({ key, ...a }) => a),
       snapshot_at: snapshotAt,
-      source_url: SOURCE_URL,
+      source_url: hasDetail ? `https://www.tftlabs.cc/en/comps/${encodeURIComponent(String(c.slug))}` : SOURCE_URL,
       flags: []
     });
   }
@@ -273,10 +295,12 @@ export async function collect(opts = {}) {
 
   const comps = JSON.parse(fs.readFileSync(compsFile, 'utf8'));
   const augDict = JSON.parse(fs.readFileSync(dictFile, 'utf8'));
-  const patch = fs.existsSync(enFile) ? patchFromHtml(fs.readFileSync(enFile, 'utf8')) : null;
+  const enHtml = fs.existsSync(enFile) ? fs.readFileSync(enFile, 'utf8') : '';
+  const patch = enHtml ? patchFromHtml(enHtml) : null;
+  const detailSlugs = new Set([...enHtml.matchAll(/href="\/en\/comps\/([^"?#]+)"/g)].map(m => m[1]));
   const { data19, tun } = loadTacticsAssets(rawDir);
   const snapshotAt = new Date().toISOString();
-  const out = normalizeSnapshots({ comps, augDict, patch, data19, tun, snapshotAt });
+  const out = normalizeSnapshots({ comps, augDict, patch, data19, tun, snapshotAt, detailSlugs });
   stats.warnings.push(...out.warnings);
 
   if (!dryRun) {

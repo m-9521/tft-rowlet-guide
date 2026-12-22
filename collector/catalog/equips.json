@@ -268,7 +268,7 @@
     "key": "DA_AdaptiveHelm",
     "name": "适应性头盔",
     "type": "common",
-    "effect": "从所有来源中获得额外的15%法力值。携带者获得基于其角色定位的一个额外加成：<br>坦克和战士：获得30护甲和魔法抗性。<br>其它角色定位：获得10%物理加成和法术加成。",
+    "effect": "从所有来源中获得额外的15%法力值。携带者获得基于其角色定位的一个额外加成：<br>坦克和战士：获得35护甲和魔法抗性。<br>其它角色定位：获得10%物理加成和法术加成。",
     "emblemTraitKey": null
   },
   {
@@ -324,7 +324,7 @@
     "key": "DA_DragonsClaw",
     "name": "巨龙之爪",
     "type": "common",
-    "effect": "获得6%最大生命值。每2秒，回复2.5%最大生命值。",
+    "effect": "获得9%最大生命值。每2秒，回复2.5%最大生命值。",
     "emblemTraitKey": null
   },
   {
@@ -468,7 +468,7 @@
     "key": "DA_Artifact_TheIndomitable",
     "name": "顽强不屈",
     "type": "aoen",
-    "effect": "携带者的移动速度大幅降低。<br>获得15%最大生命值、不可阻挡效果，并将当前目标拉到近战距离。",
+    "effect": "携带者的移动速度大幅降低。<br>获得15%最大生命值、不可阻挡效果，并将当前目标拉到近战距离。<br><tftitemrules>唯一 - 每个弈子仅可装备1件</tftitemrules>",
     "emblemTraitKey": null
   },
   {
@@ -580,7 +580,7 @@
     "key": "DA_Artifact_BlightingJewel",
     "name": "枯萎珠宝",
     "type": "aoen",
-    "effect": "造成魔法伤害时会将目标的魔法抗性削减3。如果目标的魔法抗性是0，则转而为携带者提供2法力值。<br><tftitemrules>持续伤害每</tftitemrules>0.5<tftitemrules>秒仅能在每个敌人身上触发1次该效果。</tftitemrules>",
+    "effect": "造成魔法伤害时会将目标的魔法抗性削减2。如果目标的魔法抗性是0，则转而为携带者提供2法力值。<br><tftitemrules>持续伤害每</tftitemrules>0.5<tftitemrules>秒仅能在每个敌人身上触发1次该效果。</tftitemrules>",
     "emblemTraitKey": null
   },
   {
@@ -596,7 +596,7 @@
     "key": "DA_Artifact_LichBane",
     "name": "巫妖之祸",
     "type": "aoen",
-    "effect": "携带者在每次技能施放后的第一次攻击造成200/300/400/500/600额外魔法伤害。<br><tftitemrules>这个伤害基于阶段数提升。</tftitemrules>",
+    "effect": "携带者在每次技能施放后的第一次攻击造成175/275/375/475/575额外魔法伤害。<br><tftitemrules>这个伤害基于阶段数提升。</tftitemrules>",
     "emblemTraitKey": null
   },
   {
@@ -636,7 +636,7 @@
     "key": "DA_Artifact_ForbiddenIdol",
     "name": "禁忌雕像",
     "type": "aoen",
-    "effect": "护盾效果会将其40%的护盾值转化为最大生命值作为替代。",
+    "effect": "护盾效果会将其50%的护盾值转化为最大生命值作为替代。",
     "emblemTraitKey": null
   },
   {
@@ -786,7 +786,7 @@
   {
     "equipId": 1620,
     "key": "DA_CrownguardRadiant",
-    "name": "棱彩版冕卫",
+    "name": "光明版冕卫",
     "type": "guangming",
     "effect": "战斗开始时：获得持续8秒的相当于30<TFTRadiantItemBonus>%</TFTRadiantItemBonus>最大生命值的护盾值。<br>携带者获得的所有治疗量和护盾值提升50%。",
     "emblemTraitKey": null
@@ -836,7 +836,7 @@
     "key": "DA_AdaptiveHelm_Radiant",
     "name": "光明版适应性头盔",
     "type": "guangming",
-    "effect": "从所有来源中获得额外的30%法力值。携带者获得基于其角色定位的一个额外加成：<br>坦克和战士：获得80护甲和魔法抗性。<br>其它角色定位：获得35%物理加成和法术加成。",
+    "effect": "从所有来源中获得额外的30%法力值。携带者获得基于其角色定位的一个额外加成：<br>坦克和战士：获得85护甲和魔法抗性。<br>其它角色定位：获得35%物理加成和法术加成。",
     "emblemTraitKey": null
   },
   {
@@ -1156,7 +1156,7 @@
     "key": "DA_RanduinsOmen",
     "name": "兰顿之兆",
     "type": "other",
-    "effect": "提供33护甲和魔法抗性给携带者和1格内的友军。",
+    "effect": "提供40护甲和魔法抗性给携带者和1格内的友军。",
     "emblemTraitKey": null
   },
   {
