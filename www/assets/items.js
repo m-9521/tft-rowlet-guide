@@ -40,7 +40,60 @@
   }
 
   /* ================= state & cache ================= */
-  const state = { cost: 'all', q: '', unitKey: '', src: 'tactics', picked: [], itemCat: 'hot', itemQ: '', hideLow: false, builderSort: 'delta', tab: 'trios', tabSort: 'count' };
+  const SAMPLE_FILTERS = [0, 50, 100, 500];
+  const state = {
+    cost: 'all',
+    q: '',
+    unitKey: '',
+    src: 'tactics',
+    picked: [],
+    itemCat: 'hot',
+    itemQ: '',
+    hideLow: false,
+    builderSort: 'delta',
+    builderSortDir: 'asc',
+    builderMinSample: 0,
+    tab: 'trios',
+    tabSort: 'count',
+    tabSortDir: 'desc',
+    tabMinSample: 0
+  };
+  function defaultSortDir(col) {
+    return (col === 'delta' || col === 'place') ? 'asc' : 'desc';
+  }
+  function sortTh(scope, curCol, curDir, col, label, isNum) {
+    const active = curCol === col;
+    const cls = 'th-sort-btn' + (active ? (curDir === 'desc' ? ' is-desc' : ' is-asc') : '');
+    const ariaSort = active ? (curDir === 'desc' ? 'descending' : 'ascending') : 'none';
+    return '<th' + (isNum ? ' class="n"' : '') + ' aria-sort="' + ariaSort + '">' +
+      '<button type="button" class="' + cls + '" data-sort-scope="' + scope + '" data-sort-col="' + TFT.esc(col) + '" title="点击按' + TFT.esc(label) + '升序/降序切换">' +
+        '<span>' + TFT.esc(label) + '</span>' +
+        '<span class="th-sort-arrows" aria-hidden="true"><i class="arr-up">▲</i><i class="arr-dn">▼</i></span>' +
+      '</button></th>';
+  }
+  function sampleFilterHTML(scope, minVal) {
+    return '<span class="emb-sample-filter" role="group" aria-label="样本数筛选">' +
+      '<span class="emb-sf-lbl">样本筛选</span>' +
+      SAMPLE_FILTERS.map((v) => {
+        const on = minVal === v;
+        const txt = v === 0 ? '全部' : '≥ ' + v;
+        const tip = v === 0 ? '显示全部记录（含低样本）' : '仅保留样本数 ≥ ' + v + ' 场的统计记录';
+        return '<button type="button" class="emb-sf-btn' + (on ? ' on' : '') + '" data-sf-scope="' + scope + '" data-min-sample="' + v + '" aria-pressed="' + String(on) + '" title="' + TFT.esc(tip) + '">' + TFT.esc(txt) + '</button>';
+      }).join('') +
+      '</span>';
+  }
+  function applyMinSample(arr, minVal) {
+    if (!(minVal > 0)) return arr;
+    return arr.filter((x) => x && x.n != null && Number.isFinite(Number(x.n)) && Number(x.n) >= minVal);
+  }
+  function syncBuilderControls() {
+    const cb = el('hide-low-sample');
+    if (cb) cb.checked = state.builderMinSample === 50;
+    const bs = el('builder-sort');
+    if (bs && ['delta', 'place', 'count', 't4', 'won'].indexOf(state.builderSort) >= 0) {
+      bs.value = state.builderSort;
+    }
+  }
   const unitCache = new Map();
   let currentUnitData = null, loadToken = 0;
 
@@ -224,9 +277,17 @@
     const clear = el('clear-slots');
     if (clear) clear.addEventListener('click', () => { state.picked = []; renderBuilder(); });
     const hideLow = el('hide-low-sample');
-    if (hideLow) hideLow.addEventListener('change', function () { state.hideLow = !!this.checked; renderBuilder(); });
+    if (hideLow) hideLow.addEventListener('change', function () {
+      state.hideLow = !!this.checked;
+      state.builderMinSample = this.checked ? 50 : 0;
+      renderBuilder();
+    });
     const bsort = el('builder-sort');
-    if (bsort) bsort.addEventListener('change', function () { state.builderSort = this.value; renderBuilder(); });
+    if (bsort) bsort.addEventListener('change', function () {
+      state.builderSort = this.value;
+      state.builderSortDir = defaultSortDir(this.value);
+      renderBuilder();
+    });
     const iq = el('item-q');
     if (iq) iq.addEventListener('input', () => { state.itemQ = iq.value || ''; renderBuilder(); });
 
@@ -253,8 +314,24 @@
       const ul = e.target.closest('[data-unhide-low]');
       if (ul) {
         state.hideLow = false;
-        const cb = el('hide-low-sample');
-        if (cb) cb.checked = false;
+        state.builderMinSample = 0;
+        syncBuilderControls();
+        renderBuilder(); return;
+      }
+      const sbtn = e.target.closest('.th-sort-btn[data-sort-scope="builder"]');
+      if (sbtn) {
+        const col = sbtn.getAttribute('data-sort-col');
+        if (state.builderSort === col) state.builderSortDir = state.builderSortDir === 'asc' ? 'desc' : 'asc';
+        else { state.builderSort = col; state.builderSortDir = defaultSortDir(col); }
+        syncBuilderControls();
+        renderBuilder(); return;
+      }
+      const sf = e.target.closest('.emb-sf-btn[data-sf-scope="builder"]');
+      if (sf) {
+        const v = Number(sf.getAttribute('data-min-sample')) || 0;
+        state.builderMinSample = v;
+        state.hideLow = v === 50;
+        syncBuilderControls();
         renderBuilder(); return;
       }
     });
@@ -278,13 +355,31 @@
         const use = e.target.closest('[data-use-single]');
         if (use && use.getAttribute('data-use-single')) {
           state.picked = [use.getAttribute('data-use-single')];
-          renderBuilder();
+          renderBuilder(); return;
+        }
+        const sbtn = e.target.closest('.th-sort-btn[data-sort-scope="tab"]');
+        if (sbtn) {
+          const col = sbtn.getAttribute('data-sort-col');
+          if (state.tabSort === col) state.tabSortDir = state.tabSortDir === 'asc' ? 'desc' : 'asc';
+          else { state.tabSort = col; state.tabSortDir = defaultSortDir(col); }
+          renderTabs(); return;
+        }
+        const sf = e.target.closest('.emb-sf-btn[data-sf-scope="tab"]');
+        if (sf) {
+          state.tabMinSample = Number(sf.getAttribute('data-min-sample')) || 0;
+          renderTabs(); return;
+        }
+        const rst = e.target.closest('[data-reset-tab-sample]');
+        if (rst) {
+          state.tabMinSample = 0;
+          renderTabs();
         }
       });
       panel.addEventListener('change', (e) => {
         const s = e.target.closest('#tab-sort');
         if (!s) return;
         state.tabSort = s.value;
+        state.tabSortDir = defaultSortDir(s.value);
         renderTabs();
       });
     }
@@ -328,13 +423,24 @@
     const m = itemMeta(k);
     return '<span class="item-cell">' + itemImg(k, 24) + '<span>' + TFT.esc(m.cn) + '</span></span>';
   }
-  function sortRows(arr, by) {
+  function sortRows(arr, by, dir) {
+    const d = dir || defaultSortDir(by);
+    const sign = d === 'desc' ? -1 : 1;
+    const fieldMap = { place: 'p', delta: 'd', count: 'n', won: 'w', t4: 't4' };
+    const fk = fieldMap[by] || 'd';
     return arr.slice().sort((a, b) => {
-      if (by === 'place') return (a.p - b.p) || (b.n - a.n);
-      if (by === 'won') return (b.w - a.w) || (a.p - b.p);
-      if (by === 'count') return (b.n - a.n) || (a.p - b.p);
-      const da = a.d == null ? 99 : a.d, db = b.d == null ? 99 : b.d;
-      return (da - db) || (a.p - b.p) || (b.n - a.n);
+      const avRaw = a ? a[fk] : null;
+      const bvRaw = b ? b[fk] : null;
+      const av = avRaw != null && Number.isFinite(Number(avRaw)) ? Number(avRaw) : null;
+      const bv = bvRaw != null && Number.isFinite(Number(bvRaw)) ? Number(bvRaw) : null;
+      if (av == null && bv == null) return 0;
+      if (av == null) return 1;
+      if (bv == null) return -1;
+      if (av !== bv) return (av - bv) * sign;
+      const ap = a.p != null ? Number(a.p) : Infinity;
+      const bp = b.p != null ? Number(b.p) : Infinity;
+      if (ap !== bp) return ap - bp;
+      return (Number(b.n) || 0) - (Number(a.n) || 0);
     });
   }
   function togglePick(k) {
@@ -419,9 +525,18 @@
     if (state.picked.length === 1) {
       const allP = srcPairs.filter((p) => containsMultiset(p.ks, state.picked));
       const pSum = allP.reduce((s, x) => s + (x.n || 0), 0);
-      const pList = sortRows(state.hideLow ? allP.filter((x) => x.n >= 50) : allP, state.builderSort).slice(0, 20);
-      const pHtml = pList.length ? '<div class="small" style="margin:4px 0 6px"><b>最佳第 2 件搭档</b>（共 ' + pList.length + ' 种 · 合计 ' + fmtCnt(pSum) + ' 场）</div>' +
-        '<div class="scroll"><table id="second-item-table"><thead><tr><th>推荐第 2 件</th><th>类别</th><th class="n">条件出场</th><th class="n">样本数</th><th class="n">场均排名</th><th class="n">差值 Δ</th><th class="n">前四率</th><th class="n">登顶率</th><th class="c">操作</th></tr></thead><tbody>' +
+      const pFilt = applyMinSample(allP, state.builderMinSample);
+      const pList = sortRows(pFilt, state.builderSort, state.builderSortDir).slice(0, 20);
+      const pCountTxt = state.builderMinSample > 0
+        ? '展示 ' + pList.length + ' / ' + allP.length + ' 种 · 合计 ' + fmtCnt(pSum) + ' 场'
+        : '共 ' + pList.length + ' 种 · 合计 ' + fmtCnt(pSum) + ' 场';
+      const pHead = '<div class="emb-panel-head"><div class="emb-panel-info"><b>最佳第 2 件搭档</b><span class="small">（' + pCountTxt + '）</span></div>' +
+        sampleFilterHTML('builder', state.builderMinSample) + '</div>';
+      const bTh = (col, label) => sortTh('builder', state.builderSort, state.builderSortDir, col, label, true);
+      const pHtml = pList.length ? pHead +
+        '<div class="scroll"><table id="second-item-table"><thead><tr><th>推荐第 2 件</th><th>类别</th>' +
+        bTh('count', '条件出场') + bTh('count', '样本数') + bTh('place', '场均排名') + bTh('delta', '差值 Δ') + bTh('t4', '前四率') + bTh('won', '登顶率') +
+        '<th class="c">操作</th></tr></thead><tbody>' +
         pList.map((p) => {
           const bk = remainingItems(p.ks, state.picked)[0] || p.ks[0];
           return '<tr' + (p.n < 50 ? ' class="low-row"' : '') + '><td>' + itemCellHTML(bk) + '</td><td>' + catTag(itemMeta(bk).cat) + '</td>' +
@@ -431,15 +546,18 @@
             '<td class="c"><button type="button" class="chip" data-add-item="' + TFT.esc(bk) + '">设为第2件</button></td></tr>';
         }).join('') + '</tbody></table></div>'
         : (allP.length === 0 && srcTrios.length > 0
-          ? '<div class="small">OP.GG 仅提供单件与完整三神装统计（暂不单独拆出两件套）；以下展示含所选装备的热门三神装，点右侧按钮可快速设第 2 件再查第 3 件。</div>'
-          : '<div class="empty">暂无符合条件的两件套搭档' + (state.hideLow && allP.length ? ' <button type="button" class="chip" data-unhide-low="1">显示低样本</button>' : '') + '</div>');
+          ? pHead + '<div class="small">OP.GG 仅提供单件与完整三神装统计（暂不单独拆出两件套）；以下展示含所选装备的热门三神装，点右侧按钮可快速设第 2 件再查第 3 件。</div>'
+          : pHead + '<div class="empty">暂无符合条件的两件套搭档' + (state.builderMinSample > 0 && allP.length ? ' <button type="button" class="chip" data-unhide-low="1">显示全部样本</button>' : '') + '</div>');
 
       const allT = srcTrios.filter((t) => containsMultiset(t.ks, state.picked));
       const tSum = allT.reduce((s, x) => s + (x.n || 0), 0);
-      const tList = sortRows(state.hideLow ? allT.filter((x) => x.n >= 50) : allT, state.builderSort).slice(0, 12);
+      const tFilt = applyMinSample(allT, state.builderMinSample);
+      const tList = sortRows(tFilt, state.builderSort, state.builderSortDir).slice(0, 12);
       const needAction = allP.length === 0;
       const tHtml = tList.length ? '<div class="small" style="margin:12px 0 6px"><b>含已有装备的热门三神装</b>（展示前 ' + tList.length + ' / ' + allT.length + ' 组）</div>' +
-        '<div class="scroll"><table><thead><tr><th>完整三神装</th><th class="n">条件出场</th><th class="n">样本数</th><th class="n">场均排名</th><th class="n">差值 Δ</th><th class="n">前四率</th><th class="n">登顶率</th>' + (needAction ? '<th class="c">操作</th>' : '') + '</tr></thead><tbody>' +
+        '<div class="scroll"><table><thead><tr><th>完整三神装</th>' +
+        bTh('count', '条件出场') + bTh('count', '样本数') + bTh('place', '场均排名') + bTh('delta', '差值 Δ') + bTh('t4', '前四率') + bTh('won', '登顶率') +
+        (needAction ? '<th class="c">操作</th>' : '') + '</tr></thead><tbody>' +
         tList.map((t) => {
           const nk = needAction ? (remainingItems(t.ks, state.picked)[0] || '') : '';
           return '<tr' + (t.n < 50 ? ' class="low-row"' : '') + '><td>' + trioIconsHTML(t.ks) + '</td>' +
@@ -454,14 +572,21 @@
 
     const all3 = srcTrios.filter((t) => containsMultiset(t.ks, state.picked));
     const sum3 = all3.reduce((s, x) => s + (x.n || 0), 0);
-    const list3 = sortRows(state.hideLow ? all3.filter((x) => x.n >= 50) : all3, state.builderSort);
+    const filt3 = applyMinSample(all3, state.builderMinSample);
+    const list3 = sortRows(filt3, state.builderSort, state.builderSortDir);
+    const bTh3 = (col, label) => sortTh('builder', state.builderSort, state.builderSortDir, col, label, true);
+    const head3 = '<div class="emb-panel-head"><div class="emb-panel-info"><b>最佳第 3 件装备推荐</b><span class="small">（' +
+      (state.builderMinSample > 0 ? '展示 ' + list3.length + ' / ' + all3.length + ' 种' : '共 ' + list3.length + ' 种搭配') +
+      ' · 合计 ' + fmtCnt(sum3) + ' 场）</span></div>' + sampleFilterHTML('builder', state.builderMinSample) + '</div>';
     if (!list3.length) {
-      res.innerHTML = '<div class="empty">当前数据源未收录该双件组合的三神装样本，可切换数据源或调整已有装备。' +
-        (state.hideLow && all3.length ? ' <button type="button" class="chip" data-unhide-low="1">显示低样本</button>' : '') + '</div>';
+      res.innerHTML = head3 + '<div class="empty">当前筛选下未收录该双件组合的三神装样本，可降低样本阈值、切换数据源或调整已有装备。' +
+        (state.builderMinSample > 0 && all3.length ? ' <button type="button" class="chip" data-unhide-low="1">显示全部样本</button>' : '') + '</div>';
       return;
     }
-    res.innerHTML = '<div class="small" style="margin:4px 0 6px"><b>最佳第 3 件装备推荐</b>（共 ' + list3.length + ' 种搭配 · 合计 ' + fmtCnt(sum3) + ' 场）</div>' +
-      '<div class="scroll"><table id="third-item-table"><thead><tr><th>推荐第 3 件</th><th>类别</th><th>完整三神装</th><th class="n">条件出场</th><th class="n">样本数</th><th class="n">场均排名</th><th class="n">差值 Δ</th><th class="n">前四率</th><th class="n">登顶率</th></tr></thead><tbody>' +
+    res.innerHTML = head3 +
+      '<div class="scroll"><table id="third-item-table"><thead><tr><th>推荐第 3 件</th><th>类别</th><th>完整三神装</th>' +
+      bTh3('count', '条件出场') + bTh3('count', '样本数') + bTh3('place', '场均排名') + bTh3('delta', '差值 Δ') + bTh3('t4', '前四率') + bTh3('won', '登顶率') +
+      '</tr></thead><tbody>' +
       list3.map((t) => {
         const ck = remainingItems(t.ks, state.picked)[0] || t.ks[2];
         return '<tr' + (t.n < 50 ? ' class="low-row"' : '') + '><td>' + itemCellHTML(ck) + '</td><td>' + catTag(itemMeta(ck).cat) + '</td>' +
@@ -490,34 +615,51 @@
     tb.innerHTML = tabs.map((t) => '<button type="button" class="tab-btn' + (state.tab === t[0] ? ' on' : '') + '" data-tab="' + t[0] + '" role="tab" aria-selected="' + (state.tab === t[0]) + '">' + t[1] + ' (' + counts[t[0]] + ')</button>').join('');
 
     if (!srcD) { panel.innerHTML = '<div class="empty">当前数据源暂无统计数据</div>'; return; }
-    const sortBar = '<div class="toolbar"><span class="count">共 ' + counts[state.tab] + ' 条</span>' +
+    const baseTabList = state.tab === 'trios'
+      ? srcTrios
+      : srcItems.filter((x) => itemMeta(x.k).cat === state.tab);
+    const filteredTabList = applyMinSample(baseTabList, state.tabMinSample);
+    const totalCount = baseTabList.length;
+    const shownCount = state.tab === 'trios' ? Math.min(filteredTabList.length, 60) : filteredTabList.length;
+    const countTxt = state.tabMinSample > 0
+      ? '共 ' + shownCount + ' / ' + totalCount + ' 条'
+      : '共 ' + totalCount + ' 条';
+    const tTh = (col, label) => sortTh('tab', state.tabSort, state.tabSortDir, col, label, true);
+    const sortBar = '<div class="toolbar">' +
+      '<span class="count" style="margin-left:0">' + countTxt + '</span>' +
+      sampleFilterHTML('tab', state.tabMinSample) +
       '<select id="tab-sort" class="ctl" aria-label="列表排序">' +
-      [['count', '出场 / 样本 ↓'], ['delta', '差值 Δ ↑'], ['place', '场均排名 ↑'], ['won', '登顶率 ↓']].map((o) =>
+      [['count', '出场 / 样本 ↓'], ['delta', '差值 Δ ↑'], ['place', '场均排名 ↑'], ['t4', '前四率 ↓'], ['won', '登顶率 ↓']].map((o) =>
         '<option value="' + o[0] + '"' + (state.tabSort === o[0] ? ' selected' : '') + '>' + o[1] + '</option>').join('') +
       '</select></div>';
 
     if (state.tab === 'trios') {
-      const list = sortRows(srcTrios, state.tabSort).slice(0, 60);
+      const list = sortRows(filteredTabList, state.tabSort, state.tabSortDir).slice(0, 60);
       panel.innerHTML = sortBar + (list.length
-        ? '<div class="scroll"><table id="trios-table"><thead><tr><th>完整三神装</th><th class="n">出场率</th><th class="n">样本数</th><th class="n">场均排名</th><th class="n">差值 Δ</th><th class="n">前四率</th><th class="n">登顶率</th><th class="c">操作</th></tr></thead><tbody>' +
+        ? '<div class="scroll"><table id="trios-table"><thead><tr><th>完整三神装</th>' +
+          tTh('count', '出场率') + tTh('count', '样本数') + tTh('place', '场均排名') + tTh('delta', '差值 Δ') + tTh('t4', '前四率') + tTh('won', '登顶率') +
+          '<th class="c">操作</th></tr></thead><tbody>' +
           list.map((t) => '<tr' + (t.n < 50 ? ' class="low-row"' : '') + '><td>' + trioIconsHTML(t.ks) + '</td>' +
             '<td class="n">' + fmtPct(rateOf(t.n, srcD.base)) + '</td><td class="n">' + fmtCnt(t.n) + '</td>' +
             '<td class="n"><b>' + fmtNum2(t.p) + '</b></td><td class="n">' + fmtDelta(t.d) + '</td>' +
             '<td class="n">' + fmtPct(t.t4) + '</td><td class="n">' + fmtPct(t.w) + '</td>' +
             '<td class="c"><button type="button" class="chip" data-prefill="' + TFT.esc((t.ks || []).slice(0, 2).join('|')) + '">填入前2件</button></td></tr>').join('') +
           '</tbody></table></div>'
-        : '<div class="empty">暂无三神装样本</div>');
+        : (state.tabMinSample > 0 && totalCount > 0
+          ? '<div class="empty">当前样本筛选（≥ ' + TFT.esc(state.tabMinSample) + ' 场）下暂无三神装样本。<button type="button" class="chip" data-reset-tab-sample="1" style="margin-left:6px">显示全部</button></div>'
+          : '<div class="empty">暂无三神装样本</div>'));
       return;
     }
 
-    const list = sortRows(srcItems.filter((x) => itemMeta(x.k).cat === state.tab), state.tabSort);
+    const list = sortRows(filteredTabList, state.tabSort, state.tabSortDir);
     const isStd = state.tab === 'standard';
     const otherKeys = ['tactics', 'metatft', 'opgg', 'datatft'].filter((k) => k !== state.src);
     const altLabels = { tactics: 'Tactics 均名', metatft: 'MetaTFT 均名', opgg: 'OP.GG 均名/出场', datatft: 'DataTFT 均名' };
     const altMaps = otherKeys.map((k) => new Map((((currentUnitData && currentUnitData[k]) || {}).items || []).map((x) => [x.k, x])));
 
     panel.innerHTML = sortBar + (list.length
-      ? '<div class="scroll"><table id="single-items-table"><thead><tr><th>装备</th><th class="n">出场率</th><th class="n">样本数</th><th class="n">场均排名</th><th class="n">差值 Δ</th><th class="n">前四率</th><th class="n">登顶率</th>' +
+      ? '<div class="scroll"><table id="single-items-table"><thead><tr><th>装备</th>' +
+        tTh('count', '出场率') + tTh('count', '样本数') + tTh('place', '场均排名') + tTh('delta', '差值 Δ') + tTh('t4', '前四率') + tTh('won', '登顶率') +
         (isStd ? otherKeys.map((k) => '<th class="n">' + altLabels[k] + '</th>').join('') : '') + '<th class="c">操作</th></tr></thead><tbody>' +
         list.map((x) => {
           const als = isStd ? altMaps.map((m) => m.get(x.k)) : [];
@@ -532,7 +674,9 @@
             }).join('') : '') +
             '<td class="c"><button type="button" class="chip" data-use-single="' + TFT.esc(x.k) + '">设为已有</button></td></tr>';
         }).join('') + '</tbody></table></div>'
-      : '<div class="empty">当前分类暂无样本</div>');
+      : (state.tabMinSample > 0 && totalCount > 0
+        ? '<div class="empty">当前样本筛选（≥ ' + TFT.esc(state.tabMinSample) + ' 场）下暂无匹配装备。<button type="button" class="chip" data-reset-tab-sample="1" style="margin-left:6px">显示全部</button></div>'
+        : '<div class="empty">当前分类暂无样本</div>'));
   }
 
   TFT.boot(['manifest', 'unit-items-index'], init);

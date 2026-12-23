@@ -1308,6 +1308,11 @@ function daysBetweenIso(a, b) {
   if (!Number.isFinite(t1) || !Number.isFinite(t2)) return 999;
   return Math.round(Math.abs(t2 - t1) / 86400000);
 }
+function signedDaysBetweenIso(fromIso, toIso) {
+  const t1 = Date.parse(fromIso + 'T00:00:00Z'), t2 = Date.parse(toIso + 'T00:00:00Z');
+  if (!Number.isFinite(t1) || !Number.isFinite(t2)) return 999;
+  return Math.round((t2 - t1) / 86400000);
+}
 function riotHeadingInfo(title) {
   const t = cleanText(title).toUpperCase();
   if (/^[\d\s]*COST\s*(UNITS|UNIT)/.test(t) || /COST.*UNITS?/.test(t)) {
@@ -1523,20 +1528,51 @@ function entitySetOfNode(node, maps) {
   }
   return set;
 }
+function numericTokensOfNode(node) {
+  const set = new Set();
+  for (const sec of node.sections || []) {
+    for (const e of sec.entries || []) {
+      for (const c of e.changes || []) {
+        const text = String((c && c.text) || '');
+        const matches = text.match(/\d+(?:\.\d+)?(?:\/\d+(?:\.\d+)?)+/g);
+        if (matches) {
+          for (const tok of matches) set.add(tok);
+        }
+      }
+    }
+  }
+  return set;
+}
 function matchScore(cnNode, riotNode, maps) {
-  // date window: Riot 日期按美西→北京时间近似 +1 天，再与 CN 公告日期比较 ±1 天
+  // date window: Riot 日期按美西→北京时间近似 +1 天，常规比较 ±1 天；国服跨周末/延迟公告放宽至滞后 6 天（需更高内容重合阈值）
   const cnDate = cnNode.published_at;
   const riotDate = riotNode.published_at;
+  const lagDays = signedDaysBetweenIso(riotDate, cnDate);
   const shifted = addDaysIso(riotDate, 1);
   const diff = daysBetweenIso(shifted, cnDate);
-  if (diff > 1) return { ok: false, diff };
+  if (lagDays < -1 || lagDays > 6) return { ok: false, diff, lag_days: lagDays };
   const A = entitySetOfNode(cnNode, maps), B = entitySetOfNode(riotNode, maps);
   let inter = 0;
   const common = [];
   for (const x of A) if (B.has(x)) { inter++; common.push(x); }
   const ratio = inter / Math.max(1, Math.min(A.size, B.size));
-  const ok = inter >= 1 && (ratio >= 0.25 || inter >= 3);
-  return { ok, diff, inter, ratio: Number(ratio.toFixed(2)), common: common.slice(0, 8), cn_size: A.size, riot_size: B.size };
+  const numA = numericTokensOfNode(cnNode), numB = numericTokensOfNode(riotNode);
+  let numInter = 0;
+  for (const tok of numA) if (numB.has(tok)) numInter++;
+  const ok = diff <= 1
+    ? (inter >= 1 && (ratio >= 0.25 || inter >= 3))
+    : ((inter >= 2 && ratio >= 0.5) || (inter >= 1 && numInter >= 2));
+  return {
+    ok,
+    diff,
+    lag_days: lagDays,
+    inter,
+    num_inter: numInter,
+    ratio: Number(ratio.toFixed(2)),
+    common: common.slice(0, 8),
+    cn_size: A.size,
+    riot_size: B.size,
+  };
 }
 function mergeSameSubject(sections) {
   for (const sec of sections) {
@@ -1877,7 +1913,9 @@ async function main() {
       if (rc.parent !== cn.parent || matchedRiot.has(rc)) continue;
       const m = matchScore(cnNodeForMatch, rc, maps);
       if (!m.ok) continue;
-      if (!best || (m.inter / Math.max(1, m.riot_size)) > (best.m.score.inter / Math.max(1, best.m.score.riot_size)) || (m.inter > best.m.score.inter)) {
+      const scoreRatio = m.inter / Math.max(1, m.riot_size);
+      const bestRatio = best ? (best.m.inter / Math.max(1, best.m.riot_size)) : -1;
+      if (!best || scoreRatio > bestRatio || (scoreRatio === bestRatio && (m.inter > best.m.inter || (m.inter === best.m.inter && m.diff < best.m.diff)))) {
         best = { rc, m };
       }
     }

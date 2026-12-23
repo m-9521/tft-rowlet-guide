@@ -102,26 +102,26 @@ input, select { font: inherit; color: inherit; }
 .topbar {
   position: sticky; top: 0; z-index: 60;
   height: var(--topbar-h);
-  display: flex; align-items: center; gap: 14px;
-  padding: 0 18px;
+  display: flex; align-items: center; gap: 10px;
+  padding: 0 14px;
   background: color-mix(in srgb, var(--surface) 88%, transparent);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--line);
 }
-.brand { display: flex; align-items: center; gap: 9px; color: var(--fg); font-weight: 700; font-size: 14.5px; white-space: nowrap; }
+.brand { display: flex; align-items: center; gap: 9px; color: var(--fg); font-weight: 700; font-size: 14.5px; white-space: nowrap; flex: 0 0 auto; }
 .brand:hover { text-decoration: none; }
 .brand svg { width: 26px; height: 26px; flex: 0 0 auto; }
 .brand b { color: var(--gold); }
-.topnav { display: flex; align-items: center; gap: 2px; margin-left: 6px; overflow-x: auto; scrollbar-width: none; flex: 1 1 auto; min-width: 0; }
+.topnav { display: flex; align-items: center; gap: 1px; margin-left: 2px; overflow-x: auto; scrollbar-width: none; flex: 1 1 auto; min-width: 0; }
 .topnav::-webkit-scrollbar { display: none; }
 .topnav a {
-  position: relative; white-space: nowrap; padding: 6px 11px; border-radius: 8px;
-  color: var(--fg2); font-size: 13px; font-weight: 600;
+  position: relative; white-space: nowrap; padding: 6px 8px; border-radius: 8px;
+  color: var(--fg2); font-size: 12.5px; font-weight: 600; flex: 0 0 auto;
 }
 .topnav a:hover { background: var(--elev); color: var(--fg); text-decoration: none; }
 .topnav a[aria-current="page"] { color: var(--gold); background: var(--gold-soft); }
 .topnav a[aria-current="page"]::after {
-  content: ""; position: absolute; left: 11px; right: 11px; bottom: 2px; height: 2px;
+  content: ""; position: absolute; left: 8px; right: 8px; bottom: 2px; height: 2px;
   background: var(--gold); border-radius: 2px;
 }
 .top-right { display: flex; align-items: center; gap: 8px; margin-left: auto; flex: 0 0 auto; }
@@ -637,6 +637,22 @@ thead th.n .th-sort-btn { justify-content: flex-end; }
 .pgb-link:hover { border-bottom-color: var(--gold); text-decoration: none; }
 .pgb-link:hover .pgb-arr { transform: translateX(2px); }
 .pgb-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; border-radius: 3px; }
+@media (max-width: 1260px) and (min-width: 769px) {
+  :root, [data-theme="dark"], [data-theme="light"] { --topbar-h: 88px; }
+  .topbar {
+    height: auto; min-height: var(--topbar-h);
+    flex-wrap: wrap; align-content: center;
+    gap: 4px 10px; padding: 6px 14px 4px;
+  }
+  .topnav {
+    order: 3; flex: 1 0 100%; width: 100%;
+    margin-left: 0; padding: 4px 0 2px;
+    border-top: 1px solid var(--line);
+    justify-content: flex-start;
+  }
+  .topnav a { padding: 4px 8px; font-size: 12.5px; }
+  .topnav a[aria-current="page"]::after { bottom: 1px; }
+}
 @media (max-width: 768px) {
   .page-guide-bar { display: flex; width: 100%; align-items: flex-start; padding: 7px 11px; font-size: 11.5px; }
   .pgb-ico { margin-top: 2px; }
